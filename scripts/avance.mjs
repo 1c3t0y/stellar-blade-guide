@@ -20,7 +20,7 @@ const cats = categorias.filter((c) => items.some((i) => i.cat === c.id));
 const rows = [...regiones.map((r) => [r.id, r.nombre]), ['global', 'General (sin región)']];
 const cell = (arr) => {
   if (!arr.length) return '·';
-  const pos = arr.filter((i) => i.pos).length;
+  const pos = arr.filter((i) => i.pos || i.lugares).length;
   const ver = arr.filter((i) => i.verificado).length;
   return `${arr.length} / ${pos} / ${ver}`;
 };

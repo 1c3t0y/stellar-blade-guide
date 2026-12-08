@@ -1383,7 +1383,7 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "notas": "Las fuentes no dan el nombre en el juego; por su lugar (el refugio de los sobrevivientes) debe ser el que Game8 llama Survivor's Hideout.",
    "pos": {
     "x": 808,
     "y": 705,
@@ -1402,7 +1402,7 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "notas": "Las fuentes no dan el nombre en el juego; por su lugar (al bajar el elevador después del Rotten Labyrinth) debe ser Temporary Armory Entrance. Desde aquí no se puede regresar al laberinto.",
    "pos": {
     "x": 602,
     "y": 705,

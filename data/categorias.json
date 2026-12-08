@@ -60,12 +60,12 @@
    "id": "pez",
    "nombre": "Peces",
    "singular": "Pez",
-   "prefijo": "fi-",
+   "prefijo": "p-",
    "archivo": "peces.json",
    "acumula": true,
    "color": "#00838f",
    "prioridad": 6,
-   "descripcion": "25 especies. La pesca se abre en el Great Desert."
+   "descripcion": "25 especies en 7 lugares de pesca. La pesca se abre en el Great Desert."
   },
   {
    "id": "lagrima",
@@ -115,7 +115,7 @@
    "id": "contrasena",
    "nombre": "Contraseñas",
    "singular": "Contraseña",
-   "prefijo": "p-",
+   "prefijo": "pw-",
    "archivo": "contrasenas.json",
    "acumula": true,
    "color": "#37474f",

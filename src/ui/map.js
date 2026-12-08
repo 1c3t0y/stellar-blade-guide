@@ -45,7 +45,7 @@ export function initMap(el) {
 
   map = L.map(mapEl, {
     crs: L.CRS.Simple, minZoom: -2, maxZoom: 3, zoomSnap: 0.25, zoomDelta: 0.5,
-    attributionControl: false, maxBounds: BOUNDS.pad(0.25), maxBoundsViscosity: 0.8,
+    attributionControl: false, maxBounds: BOUNDS.pad(0.6), maxBoundsViscosity: 0.8, fadeAnimation: false,
   });
   map.fitBounds(BOUNDS);
   const zoomClass = () => { mapEl.dataset.zoom = map.getZoom() < -0.75 ? 'lejos' : map.getZoom() < 0.5 ? 'medio' : 'cerca'; };
@@ -156,7 +156,7 @@ function drawMarkers() {
   const cats = visibleCats();
   const editing = mode === 'editar';
   for (const it of app.catalog.items) {
-    if (it.region !== currentRegion || !app.visible(it)) continue;
+    if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // los peces van en su lugar de pesca
     if (cats && !cats.has(it.cat)) continue;
     const pos = effectivePos(it, app.puntos.mover, app.catalog);
     if (!pos || pos.viaCampamento) continue;
@@ -172,6 +172,60 @@ function drawMarkers() {
     m.addTo(markersLayer);
     markerById.set(it.id, m);
   }
+  drawSpots();
+}
+
+// Lugares de pesca: un marcador por lugar, con sus peces, la carnada y la casilla de cada uno.
+function drawSpots(force) {
+  const cats = visibleCats();
+  for (const l of app.catalog.lugares) {
+    if (l.region !== currentRegion || markerById.has(l.id)) continue;
+    if (cats && !cats.has('pez') && l.id !== force) continue;
+    const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
+    const faltan = peces.filter((p) => !app.progress.isDone(p.id)).length;
+    const title = `Lugar de pesca: ${l.nombre_es} (${faltan ? `te faltan ${faltan}` : 'completo'})`;
+    const fix = app.puntos.mover[l.id];
+    const m = L.marker(toLL(fix || l.pos), {
+      icon: L.divIcon({ className: 'pin-wrap', html: `<span class="pin spot aprox${faltan ? '' : ' done'}${fix ? ' fixed' : ''}"></span>`, iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -12] }),
+      title, alt: title, keyboard: true, draggable: mode === 'editar', riseOnHover: true, zIndexOffset: 200,
+    });
+    m.on('click', () => openSpot(l, m));
+    m.on('dragend', () => {
+      app.puntos.mover[l.id] = fromLL(m.getLatLng());
+      app.savePuntos();
+      toast(`Punto corregido: ${l.nombre_es}`);
+    });
+    m.addTo(markersLayer);
+    markerById.set(l.id, m);
+  }
+}
+
+function openSpot(l, m, resaltar = []) {
+  const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
+  const content = h('div', { class: 'popup spot-popup' },
+    h('strong', null, '🎣 ' + l.nombre_es),
+    h('p', { class: 'small' }, app.sinSpoilers(l.como)),
+    h('ul', null, peces.map((p) => {
+      const st = app.progress.status(p.id);
+      const n = p.lugares.find((x) => x.id === l.id).fuentes.length;
+      const cb = h('input', { type: 'checkbox', 'aria-label': t('item.marcar', { nombre: plainName(p) }) });
+      cb.checked = st.done;
+      cb.disabled = st.done && !st.own;
+      cb.dataset.pez = p.id;
+      cb.addEventListener('change', () => {
+        app.progress.set(p.id, cb.checked); // redibuja los puntos y cierra la ventana: se vuelve a abrir
+        const again = markerById.get(l.id);
+        if (!again) return;
+        openSpot(l, again, resaltar);
+        document.querySelector(`.spot-popup input[data-pez="${p.id}"]`)?.focus({ preventScroll: true });
+      });
+      return h('li', { class: resaltar.includes(p.id) ? 'hit' : '' }, cb,
+        h('button', { type: 'button', class: 'linklike', onclick: () => { m.closePopup(); openDetail(p.id); } }, p.nombre_en),
+        h('span', { class: 'muted small' }, p.carnada + (n === 1 ? ' · 1 sola guía' : '')));
+    })));
+  m.unbindPopup();
+  // La lista cabe en el mapa del celular y no queda debajo de los botones de zoom.
+  m.bindPopup(content, { maxWidth: 225, maxHeight: Math.max(170, Math.round(map.getSize().y * 0.45)), autoPanPaddingTopLeft: [60, 12], autoPanPaddingBottomRight: [12, 12] }).openPopup();
 }
 
 function openPopup(it, m) {
@@ -263,18 +317,23 @@ export function updateNearby() {
 }
 
 /** Centra el mapa y resalta esos puntos. Lo usan "Ver en el mapa" y el asistente (mostrar_en_mapa). */
-export function showItems({ ids }) {
+export function showItems({ ids, lugar }) {
   const items = ids.map((id) => app.catalog.BY_ID.get(app.catalog.resolve(id))).filter(Boolean);
-  const withPos = items.map((it) => ({ it, pos: effectivePos(it, app.puntos.mover, app.catalog) })).filter((x) => x.pos && app.visible(x.it));
+  // Un pez se muestra en el lugar pedido, en la región abierta si también sale ahí, o en su mejor lugar.
+  const posOf = (it) => (lugar && it.lugares ? effectivePos({ lugares: it.lugares.filter((l) => l.id === lugar) }, app.puntos.mover, app.catalog) : null)
+    || (it.lugares && effectivePos(it, app.puntos.mover, app.catalog, currentRegion))
+    || effectivePos(it, app.puntos.mover, app.catalog);
+  const withPos = items.map((it) => ({ it, pos: posOf(it) })).filter((x) => x.pos && app.visible(x.it)).map((x) => ({ ...x, region: x.pos.region || x.it.region }));
   if (!withPos.length) return { mostrados: 0 };
-  const region = withPos[0].it.region;
-  const sameRegion = withPos.filter((x) => x.it.region === region);
+  const region = withPos[0].region;
+  const sameRegion = withPos.filter((x) => x.region === region);
   const run = async () => {
     map.invalidateSize();
     if (currentRegion !== region) await setRegion(region);
     highlightLayer.clearLayers();
     // Si la categoría está oculta en "Qué mostrar", agrega el punto de todos modos.
     for (const { it, pos } of sameRegion) {
+      if (pos.lugar) { drawSpots(pos.lugar); continue; }
       if (markerById.has(it.id)) continue;
       const m = L.marker(toLL(pos), { icon: iconFor(it, app.progress.isDone(it.id), pos), title: plainName(it), alt: plainName(it), keyboard: true });
       m.on('click', () => openPopup(it, m));
@@ -286,8 +345,10 @@ export function showItems({ ids }) {
     }
     if (sameRegion.length === 1) map.setView(toLL(sameRegion[0].pos), 1.5);
     else map.fitBounds(L.latLngBounds(sameRegion.map((x) => toLL(x.pos))).pad(0.3));
-    const first = markerById.get(sameRegion[0].it.id);
-    if (first) openPopup(sameRegion[0].it, first);
+    const first = sameRegion[0];
+    const m = markerById.get(first.pos.lugar || first.it.id);
+    if (m && first.pos.lugar) openSpot(app.catalog.LUGAR.get(first.pos.lugar), m, sameRegion.map((x) => x.it.id));
+    else if (m) openPopup(first.it, m);
     setTimeout(() => highlightLayer.clearLayers(), 8000);
   };
   setTimeout(run, 60); // da tiempo a que la vista del mapa se muestre y Leaflet mida el contenedor
@@ -295,7 +356,7 @@ export function showItems({ ids }) {
 }
 
 function fillCapas(panel) {
-  const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id && i.pos));
+  const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id && (i.pos || i.lugares)));
   const sel = visibleCats();
   const quick = (val) => () => { app.ui.mapa.capas = val; app.saveUI(); drawMarkers(); fillCapas(panel); };
   clear(panel).append(h('div', { class: 'row-btns' },
@@ -355,7 +416,7 @@ function fillFondo(panel) {
 export function exportCorrections() {
   const puntos = {};
   for (const [id, p] of Object.entries(app.puntos.mover)) {
-    const it = app.catalog.BY_ID.get(id);
+    const it = app.catalog.BY_ID.get(id) || app.catalog.LUGAR.get(id);
     if (!it) continue;
     puntos[id] = { region: it.region, nombre: it.nombre_en, antes: it.pos ? { x: it.pos.x, y: it.pos.y } : null, despues: { x: p.x, y: p.y } };
   }

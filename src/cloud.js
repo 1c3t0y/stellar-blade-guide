@@ -3,7 +3,6 @@
 // documento data/users/<uid>/progress con {checked, updatedAt}. Además guarda las partidas.
 // Si window.claude.use no existe o devuelve null, el guardado es solo local.
 import { app } from './app.js';
-import { normalizeState } from './core/progress.js';
 
 let ref = null;
 let timer = null;
@@ -47,13 +46,14 @@ async function flush() {
 
 /** Une lo remoto con lo local sin perder marcas. */
 function mergeRemote(data) {
-  const remote = normalizeState(data);
+  const remote = app.progress.load(data);
   const local = app.progress.state;
   const byId = new Map(local.perfiles.map((p) => [p.id, p]));
   for (const rp of remote.perfiles) {
     const lp = byId.get(rp.id);
-    if (lp) Object.assign(lp.checked, rp.checked);
-    else if (!data.perfiles && rp.id === 'p1') Object.assign(app.progress.active.checked, rp.checked);
+    // Formato del Banco de datos de EVE ({checked}, sin partidas): va a la partida activa.
+    if (!data.perfiles) Object.assign(app.progress.active.checked, rp.checked);
+    else if (lp) Object.assign(lp.checked, rp.checked);
     else local.perfiles.push(rp);
   }
   if (data.perfiles && remote.perfilActivo) local.perfilActivo = remote.perfilActivo;
@@ -81,7 +81,7 @@ export async function connectCloud() {
     ref.onSnapshot((s) => {
       if (s.metadata?.hasPendingWrites || dirty || inflight || !s.exists) return;
       const data = s.data() || {};
-      const next = normalizeState(data.perfiles ? data : { checked: data.checked });
+      const next = app.progress.load(data.perfiles ? data : { checked: data.checked });
       if (JSON.stringify(next.perfiles) === JSON.stringify(app.progress.state.perfiles)) return;
       applyingRemote = true;
       try {

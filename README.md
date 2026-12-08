@@ -15,7 +15,7 @@ Sin backend, sin cuentas, sin anuncios y sin rastreo.
 
 ## Qué cubre
 
-Unos 1,260 objetos: 45 trofeos, 130 trajes, 49 latas, 89 campamentos, 20 Beta Cores, 20 Body Cores, 12 exospinas, 15 módulos del Tumbler, 26 módulos del dron, núcleos de arma, 23 contraseñas, 112 documentos, 186 memory sticks, unas 300 cajas, datos de Naytiba, 25 peces, 31 fotos de retos, 15 Stellar Tears, 35 misiones secundarias, 28 peticiones del tablón, las misiones de NIKKE y el Boss Challenge, además de los puntos de no retorno, los 3 finales y la barra de Lily.
+Unos 1,260 objetos: 45 trofeos, 130 trajes, 49 latas, 89 campamentos, 20 Beta Cores, 20 Body Cores, 12 exospinas, 15 módulos del Tumbler, 26 módulos del dron, núcleos de arma, 23 contraseñas, 112 documentos, 186 memory sticks, unas 300 cajas, datos de Naytiba, 25 peces en 7 lugares de pesca, 31 fotos de retos, 15 Stellar Tears, 35 misiones secundarias, 28 peticiones del tablón, las misiones de NIKKE y el Boss Challenge, además de los puntos de no retorno, los 3 finales y la barra de Lily.
 
 El estado detallado, con lo que falta y lo que no se pudo verificar, está en [docs/AVANCE.md](docs/AVANCE.md).
 

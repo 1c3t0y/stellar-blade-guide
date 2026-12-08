@@ -24,14 +24,16 @@ Segunda zona abierta. El juego no trae mapa de esta región, así que el esquema
 ## Pesca y premios de Clyde
 La pesca se abre con la misión Looking Glass en el Oasis del Great Desert. Clyde vende cebos y mejoras a cambio de puntos de pesca.
 - Cebos: Small Shrimp (peces pequeños), Wriggling Insect (medianos), Fish Slice (grandes), Special Bait (gigantes) y Fantastic Bait (jumbo, solo con este cebo; se abre con la petición Where Is The Fantastic Bait). Strange Bait sube la probabilidad de sacar cajas y objetos.
+- Los 7 lugares de pesca: Oasis (Great Desert), estanque del camino de Xion a Wasteland, cueva al norte de la Solar Tower y Plant (Wasteland), reloj gigante y alcantarilla (Eidos 7) y Atelier (Eidos 9). En el mapa, cada uno lista sus peces y la carnada.
+- Truco de jugadores: con peces de 2 estrellas o más aparecen signos de exclamación al picar. Si buscas uno raro, no jales hasta verlos; así no gastas carnada.
 - Mejoras de pesca en la tienda de Clyde: Fishing Data (200 puntos), Advanced Fishing Data (600) y Fantastic Fishing Data (1,200). Best Fishing Data es premio de la petición A Gift for a Fishing Maniac. Si una no aparece, pesca más y vuelve.
 - Conviene activar en accesibilidad "Fishing Controls Replacement": basta con mantener presionado en lugar de presionar muchas veces.
 - Trofeo Pescadora solitaria: 20 de las 25 especies.
 - Ocean Maid: premio de Clyde por las 25 especies. En NG+ hay que completar otra vez Looking Glass para que Clyde te hable.
 - Wave Diver Bikini: patrón en la tienda de Clyde por 1,500 puntos de pesca; se fabrica en un campamento.
 - Tidal Maid: se pesca como caja en el Oasis con Strange Bait. La versión anterior de esta guía indicaba llevar puesto Ocean Maid; la guía de Steam de Iron dice que podría no hacer falta.
-- FUENTES NO COINCIDEN: PowerPyx y Game8 no coinciden en dónde se pescan algunas especies (Footballfish, Pacific Bluefin Tuna, Pirarucu, Porcupinefish). Cada pez lo indica en su ficha.
-- Fuentes: ppx-peces, g8-pesca, steam-iron
+- FUENTES NO COINCIDEN: Ninguna guía lista todos los lugares de cada pez; la ficha dice cuántas coinciden en cada uno. The Escapist asegura que los 25 salen en el Oasis, pero ninguna otra guía lo confirma.
+- Fuentes: ppx-peces, g8-pesca, gradar-pesca, pci-pesca, esc-pesca, steam-iron
 
 ## Los 3 finales
 Se deciden en la misión Selection of Species, en el Nido: tomar o no la mano de Adam, y si la barra de Lily está al 100%.
@@ -99,12 +101,12 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 - Campamentos (prefijo de ID `cp-`): 89 campamentos. Según la versión anterior de esta guía, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas). Se acumula entre partidas.
 - Beta Cores (prefijo de ID `bc-`): 20 Beta Cores para mejorar la energía beta. Cuenta por partida.
 - Body Cores (prefijo de ID `bd-`): 20 Body Cores para mejorar la salud. Cuenta por partida.
-- Peces (prefijo de ID `fi-`): 25 especies. La pesca se abre en el Great Desert. Se acumula entre partidas.
+- Peces (prefijo de ID `p-`): 25 especies en 7 lugares de pesca. La pesca se abre en el Great Desert. Se acumula entre partidas.
 - Stellar Tears (prefijo de ID `e-`): DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil. Cuenta por partida.
 - Bone-Wrenches (prefijo de ID `bw-`): DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt. Cuenta por partida.
 - Misiones secundarias (prefijo de ID `q-`): Misiones secundarias: qué desbloquean y si suben la barra de Lily. Cuenta por partida.
 - Peticiones del tablón (prefijo de ID `r-`): Peticiones del tablón de Xion y de otros personajes. Cuenta por partida.
-- Contraseñas (prefijo de ID `p-`): Contraseñas de cofres y puertas. Se acumula entre partidas.
+- Contraseñas (prefijo de ID `pw-`): Contraseñas de cofres y puertas. Se acumula entre partidas.
 - Retos de fotos (prefijo de ID `f-`): 4 retos del tablón de Xion con 31 selfies. Cuenta por partida.
 - Exospinas (prefijo de ID `x-`): 12 exospinas (más variantes MK2 en NG+). Cuenta por partida.
 - Módulos del Tumbler (prefijo de ID `mt-`): 15 módulos de expansión del Tumbler. Cuenta por partida.
@@ -138,6 +140,9 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 - g8-gd: https://game8.co/games/Stellar-Blade/archives/453150
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
+- gradar-pesca: https://www.gamesradar.com/games/action/stellar-blade-fishing/
+- pci-pesca: https://www.pcinvasion.com/stellar-blade-fishing-guide-all-25-fish-locations/
+- esc-pesca: https://www.escapistmagazine.com/how-to-catch-every-fish-in-stellar-blade/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
 - g8-finales: https://game8.co/games/Stellar-Blade/archives/452362
 - ppx-colec: https://www.powerpyx.com/stellar-blade-all-collectible-locations/

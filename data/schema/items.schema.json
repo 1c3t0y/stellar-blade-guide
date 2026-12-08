@@ -3,74 +3,252 @@
   "$id": "items.schema.json",
   "title": "Archivo de una categoría de la guía",
   "type": "object",
-  "required": ["categoria", "items"],
+  "required": [
+    "categoria",
+    "items"
+  ],
   "properties": {
-    "$schema": { "type": "string" },
-    "categoria": { "type": "string" },
-    "nota": { "type": "string" },
+    "$schema": {
+      "type": "string"
+    },
+    "categoria": {
+      "type": "string"
+    },
+    "nota": {
+      "type": "string"
+    },
     "grupos": {
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["id"],
-        "properties": { "id": { "type": "string" }, "nombre": { "type": "string" } }
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "nombre": {
+            "type": "string"
+          }
+        }
       }
     },
-    "items": { "type": "array", "items": { "$ref": "#/definitions/item" } }
+    "items": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/item"
+      }
+    }
   },
   "additionalProperties": false,
   "definitions": {
     "item": {
       "type": "object",
-      "required": ["id", "region", "fuentes", "verificado"],
+      "required": [
+        "id",
+        "region",
+        "fuentes",
+        "verificado"
+      ],
       "properties": {
-        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
-        "nombre_en": { "type": "string", "minLength": 1 },
-        "nombre_es": { "type": "string" },
-        "nombre_es_oficial": { "type": "boolean" },
-        "nombre_es_latam": { "type": "string" },
-        "region": { "type": "string" },
-        "zona": { "type": "string" },
-        "campamento": { "type": "string" },
-        "grupo": { "type": "string" },
-        "num": { "type": "integer", "minimum": 0 },
-        "codigo": { "type": "string" },
-        "tipo": { "type": "string" },
-        "obtencion": { "enum": ["cofre", "tienda", "mision", "premio", "jefe", "pesca", "suelo", "enemigo", "caja", "otro"] },
-        "etiqueta": { "type": "string" },
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "nombre_en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "nombre_es": {
+          "type": "string"
+        },
+        "nombre_es_oficial": {
+          "type": "boolean"
+        },
+        "nombre_es_latam": {
+          "type": "string"
+        },
+        "region": {
+          "type": "string"
+        },
+        "zona": {
+          "type": "string"
+        },
+        "campamento": {
+          "type": "string"
+        },
+        "grupo": {
+          "type": "string"
+        },
+        "num": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "codigo": {
+          "type": "string"
+        },
+        "tipo": {
+          "type": "string"
+        },
+        "obtencion": {
+          "enum": [
+            "cofre",
+            "tienda",
+            "mision",
+            "premio",
+            "jefe",
+            "pesca",
+            "suelo",
+            "enemigo",
+            "caja",
+            "otro"
+          ]
+        },
+        "etiqueta": {
+          "type": "string"
+        },
         "pos": {
           "type": "object",
-          "required": ["x", "y", "precision"],
+          "required": [
+            "x",
+            "y",
+            "precision"
+          ],
           "properties": {
-            "x": { "type": "number" },
-            "y": { "type": "number" },
-            "precision": { "enum": ["aprox", "confirmada"] }
+            "x": {
+              "type": "number"
+            },
+            "y": {
+              "type": "number"
+            },
+            "precision": {
+              "enum": [
+                "aprox",
+                "confirmada"
+              ]
+            }
           },
           "additionalProperties": false
         },
-        "pasos": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 1 },
+        "pasos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
         "requisitos": {
           "type": "object",
           "properties": {
-            "partida": { "enum": ["cualquiera", "primera", "ng", "ngp", "ngpp", "ng3"] },
-            "habilidad": { "type": "array", "items": { "type": "string" } },
-            "mision": { "type": "array", "items": { "type": "string" } },
-            "otros": { "type": "array", "items": { "type": "string" } }
+            "partida": {
+              "enum": [
+                "cualquiera",
+                "primera",
+                "ng",
+                "ngp",
+                "ngpp",
+                "ng3"
+              ]
+            },
+            "habilidad": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "mision": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "otros": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
           },
           "additionalProperties": false
         },
-        "premio": { "type": "string" },
-        "contrasena": { "type": "string" },
-        "lily": { "type": "boolean" },
-        "perdible": { "type": ["boolean", "string"] },
-        "historia": { "type": "boolean" },
-        "spoiler": { "type": "boolean" },
-        "discrepancia": { "type": "string" },
-        "notas": { "type": "string" },
-        "verificado": { "type": "boolean" },
-        "fuentes": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
-        "alias": { "type": "array", "items": { "type": "string" } },
-        "relacion": { "type": "array", "items": { "type": "string" } }
+        "premio": {
+          "type": "string"
+        },
+        "contrasena": {
+          "type": "string"
+        },
+        "lily": {
+          "type": "boolean"
+        },
+        "perdible": {
+          "type": [
+            "boolean",
+            "string"
+          ]
+        },
+        "historia": {
+          "type": "boolean"
+        },
+        "spoiler": {
+          "type": "boolean"
+        },
+        "discrepancia": {
+          "type": "string"
+        },
+        "notas": {
+          "type": "string"
+        },
+        "verificado": {
+          "type": "boolean"
+        },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "alias": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "relacion": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "carnada": {
+          "type": "string"
+        },
+        "lugares": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "fuentes"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "fuentes": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        }
       },
       "additionalProperties": false
     }

@@ -530,9 +530,9 @@
   {
    "id": "r-unforgettable-fish-dish",
    "nombre_en": "Unforgettable Fish Dish",
-   "region": "wasteland",
+   "region": "xion",
    "pasos": [
-    "Pesca un Channel Catfish (Wriggling Insect)."
+    "Pesca un Channel Catfish con Wriggling Insect. El mejor lugar es el estanque del camino de Xion a Wasteland (lo listan 4 guías); también sale en la cueva al norte de la Solar Tower."
    ],
    "premio": "3000 de oro",
    "requisitos": {
@@ -545,7 +545,12 @@
    "fuentes": [
     "ppx-tablon",
     "g8-peticiones"
-   ]
+   ],
+   "pos": {
+    "x": 248,
+    "y": 922,
+    "precision": "aprox"
+   }
   },
   {
    "id": "r-fish-research",
@@ -565,7 +570,12 @@
    "fuentes": [
     "ppx-tablon",
     "g8-peticiones"
-   ]
+   ],
+   "pos": {
+    "x": 645,
+    "y": 540,
+    "precision": "aprox"
+   }
   },
   {
    "id": "r-a-gift-for-a-fishing-maniac",
@@ -598,7 +608,7 @@
    "region": "wasteland",
    "pasos": [
     "Pesca 20 especies distintas, habla con Clyde (\"About the Fantastic Bait\") y compra a Roxanne el documento Information: Fantastic Bait.",
-    "Ve a la zona inundada de Wasteland y entra nadando por el hoyo hasta la caja."
+    "Ve a la zona inundada de la Plant, al sureste de Wasteland, y entra nadando por el hoyo hasta la caja."
    ],
    "premio": "6000 de oro y Fantastic Bait",
    "requisitos": {
@@ -610,8 +620,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-tablon",
-    "g8-peticiones"
-   ]
+    "g8-peticiones",
+    "gradar-pesca"
+   ],
+   "pos": {
+    "x": 868,
+    "y": 684,
+    "precision": "aprox"
+   },
+   "campamento": "cp-junkyard-supply-camp",
+   "discrepancia": "PowerPyx dice que la zona inundada está al suroeste de Wasteland; GamesRadar la ubica en la Plant, en la esquina sureste. El punto del mapa sigue a GamesRadar."
   },
   {
    "id": "r-the-fish-of-legends",
@@ -641,25 +659,34 @@
   {
    "id": "r-strange-signal",
    "nombre_en": "Strange Signal",
-   "region": "matrix-11",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 655,
+    "y": 165,
+    "precision": "aprox"
+   },
    "pasos": [
-    "Aparece en el tablón de Xion cuando ya recibiste el dispositivo de An Unknown Present y completaste CnL - Communicate and Link.",
-    "Lleva a la puerta secreta de Matrix 11 donde está Ocean String."
+    "Acéptala en el tablón de Xion.",
+    "Ve al campamento Scrap Yard Entrance, en Wasteland, y usa la máquina vieja: recibes el registro Strange Information.",
+    "Vuelve al tablón y entrégala: solo entonces se puede abrir la puerta de Ocean String."
    ],
-   "premio": "Acceso a Ocean String",
+   "premio": "Abre la sala secreta de Ocean String (Matrix 11)",
    "requisitos": {
     "mision": [
-     "An Unknown Present",
      "CnL - Communicate and Link",
      "Madame Machine"
     ]
    },
-   "verificado": false,
-   "fuentes": [
-    "steam-iron",
-    "gr-trajes"
+   "relacion": [
+    "s-extra-ocean-string"
    ],
-   "notas": "Petición agregada en una actualización; PowerPyx no la incluye en su lista de 27. La versión anterior de esta guía indicaba como requisitos CnL, Madame Machine y Strange Signal."
+   "verificado": true,
+   "fuentes": [
+    "grant-ocean",
+    "steam-iron"
+   ],
+   "notas": "Petición de la actualización 1.014; PowerPyx no la incluye en su lista de 27. La guía de Steam de Iron pide An Unknown Present y CnL; Game Rant, terminar las historias de D1G-g2r y de Enya."
   }
  ],
  "nota": "Peticiones del tablón de Xion (27 según PowerPyx). Se aceptan solo en el tablón de Xion; el de Wasteland sirve para entregarlas. Todas se pueden hacer hasta que viajas a Eidos 9 o a Spire 4 (lo que llegue primero): el juego avisa que se cierran. Las de fotos están en \"Retos de fotos\"."

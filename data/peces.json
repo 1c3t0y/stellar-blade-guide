@@ -1,742 +1,1407 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "pez",
- "nota": "25 especies. La pesca se abre con la misión Looking Glass en el Great Desert. Pescadora solitaria pide 20 especies; Clyde da Ocean Maid por las 25. El punto del mapa es el lugar de pesca, no el pez.",
+ "nota": "25 especies, ID p-<slug del nombre en inglés>. Tamaño y carnada coinciden en las 5 guías consultadas (GamesRadar omite Salmon). Cada lugar lleva las guías que lo listan (PowerPyx, Game8, GamesRadar y PC Invasion); el primero es el que más coinciden. Verificado: el mejor lugar aparece en 2 guías o más.",
  "items": [
   {
-   "id": "fi-arowana",
+   "id": "p-arowana",
    "nombre_en": "Arowana",
    "nombre_es": "Arowana",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "gigante",
+   "carnada": "Special Bait",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-9-atelier",
+     "fuentes": [
+      "ppx-peces",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez gigante: usa Special Bait."
    ],
-   "tipo": "gigante",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "180 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
-   "pos": {
-    "x": 488,
-    "y": 442,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-arowana"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "180 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-betta",
+   "id": "p-betta",
    "nombre_en": "Betta",
    "nombre_es": "Betta",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "36 puntos de pesca (Game8)",
-   "pos": {
-    "x": 459,
-    "y": 454,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-betta"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "36 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-butterflyfish",
+   "id": "p-butterflyfish",
    "nombre_en": "Butterflyfish",
    "nombre_es": "Pez mariposa",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "42 puntos de pesca (Game8)",
-   "pos": {
-    "x": 502,
-    "y": 411,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-butterflyfish"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "42 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-channel-catfish",
+   "id": "p-channel-catfish",
    "nombre_en": "Channel Catfish",
    "nombre_es": "Bagre de canal",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-alcantarilla",
+     "fuentes": [
+      "gradar-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 252,
-    "y": 935,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-channel-catfish"
+   ],
+   "premio": "60 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-dunkleosteus",
+   "id": "p-dunkleosteus",
    "nombre_en": "Dunkleosteus",
    "nombre_es": "Dunkleosteus",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
-   "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
-    "Es un pez jumbo: usa Fantastic Bait.",
-    "Los jumbo solo pican con Fantastic Bait (petición Where Is The Fantastic Bait). Antes compra las mejoras de pesca en la tienda de Clyde."
-   ],
    "tipo": "jumbo",
+   "carnada": "Fantastic Bait",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
+   "pasos": [
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
+    "Es un pez jumbo: usa Fantastic Bait."
+   ],
    "requisitos": {
     "mision": [
-     "Looking Glass (abre la pesca, Great Desert)"
+     "Looking Glass (abre la pesca, Great Desert)",
+     "Where Is the Fantastic Bait"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
+   "alias": [
+    "fi-dunkleosteus"
+   ],
+   "campamento": "cp-oasis-supply-camp",
    "premio": "450 puntos de pesca (Game8)",
-   "pos": {
-    "x": 454,
-    "y": 435,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "notas": "Sale antes de Spire 4; es cuestión de suerte, sigue usando Fantastic Bait (no se gasta)."
   },
   {
-   "id": "fi-flying-fish",
+   "id": "p-flying-fish",
    "nombre_en": "Flying Fish",
    "nombre_es": "Pez volador",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 214,
-    "y": 946,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-flying-fish"
+   ],
+   "premio": "60 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-footballfish",
+   "id": "p-footballfish",
    "nombre_en": "Footballfish",
    "nombre_es": "Pez balón",
-   "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "region": "wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Lago de la cueva al norte de la Solar Tower. En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": false,
+   "alias": [
+    "fi-footballfish"
+   ],
+   "campamento": "cp-solar-tower-entrance-supply-camp",
    "premio": "84 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "discrepancia": "PowerPyx lo pone en: Lago de la cueva del norte/noroeste de Wasteland; Game8, en: Estanque del camino de Xion a Wasteland, Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records), Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
-   "pos": {
-    "x": 232,
-    "y": 919,
-    "precision": "aprox"
-   }
+   "notas": "Game8 no lista la cueva de Wasteland; las otras tres guías sí. Jugadores reportan haberlo sacado también en el reloj de Eidos 7 y en el estanque de Xion."
   },
   {
-   "id": "fi-goldfish",
+   "id": "p-goldfish",
    "nombre_en": "Goldfish",
    "nombre_es": "Pez dorado",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-9-atelier",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "30 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
-   "pos": {
-    "x": 449,
-    "y": 396,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-goldfish",
+    "p-gold-fish"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "30 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-great-white-shark",
+   "id": "p-great-white-shark",
    "nombre_en": "Great White Shark",
    "nombre_es": "Tiburón blanco",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "gigante",
+   "carnada": "Special Bait",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-9-atelier",
+     "fuentes": [
+      "ppx-peces",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez gigante: usa Special Bait."
    ],
-   "tipo": "gigante",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "204 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
-   "pos": {
-    "x": 472,
-    "y": 407,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-great-white-shark"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "204 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-halibut",
+   "id": "p-halibut",
    "nombre_en": "Halibut",
    "nombre_es": "Halibut",
    "region": "eidos-7",
-   "zona": "Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)",
+   "tipo": "grande",
+   "carnada": "Fish Slice",
+   "lugares": [
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+    "Pesca en: Estanque del reloj gigante de Eidos 7. El estanque frente al reloj gigante roto, antes de la Memory Tower.",
     "Es un pez grande: usa Fish Slice."
    ],
-   "tipo": "grande",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "120 puntos de pesca (Game8)",
-   "pos": {
-    "x": 615,
-    "y": 513,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-halibut"
+   ],
+   "campamento": "cp-e7-8",
+   "premio": "120 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-koi",
+   "id": "p-koi",
    "nombre_en": "Koi",
    "nombre_es": "Koi",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "72 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 208,
-    "y": 932,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-koi"
+   ],
+   "premio": "72 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-lobster",
+   "id": "p-lobster",
    "nombre_en": "Lobster",
    "nombre_es": "Langosta",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "30 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 495,
-    "y": 387,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-lobster"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "30 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-mackerel",
+   "id": "p-mackerel",
    "nombre_en": "Mackerel",
    "nombre_es": "Caballa",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 249,
-    "y": 926,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-mackerel"
+   ],
+   "premio": "60 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-mahi-mahi",
+   "id": "p-mahi-mahi",
    "nombre_en": "Mahi-Mahi",
    "nombre_es": "Dorado (mahi-mahi)",
    "region": "wasteland",
-   "zona": "Lago de la cueva del norte/noroeste de Wasteland",
+   "tipo": "grande",
+   "carnada": "Fish Slice",
+   "lugares": [
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Lago de la cueva del norte/noroeste de Wasteland.",
+    "Pesca en: Lago de la cueva al norte de la Solar Tower. En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
     "Es un pez grande: usa Fish Slice."
    ],
-   "tipo": "grande",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "120 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 172,
-    "y": 270,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-mahi-mahi"
+   ],
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "premio": "120 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-mudskipper",
+   "id": "p-mudskipper",
    "nombre_en": "Mudskipper",
    "nombre_es": "Saltarín del fango",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "30 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 517,
-    "y": 437,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "alias": [
+    "fi-mudskipper"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "premio": "30 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-ocean-sunfish",
+   "id": "p-ocean-sunfish",
    "nombre_en": "Ocean Sunfish",
    "nombre_es": "Pez luna",
    "region": "wasteland",
-   "zona": "Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8)",
+   "tipo": "grande",
+   "carnada": "Fish Slice",
+   "lugares": [
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
+    "Pesca en: Zona inundada de la Plant (sureste). La zona inundada de la Plant, en la esquina sureste de Wasteland.",
     "Es un pez grande: usa Fish Slice."
    ],
-   "tipo": "grande",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
+   "alias": [
+    "fi-ocean-sunfish"
+   ],
+   "campamento": "cp-junkyard-supply-camp",
    "premio": "120 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 835,
-    "y": 654,
-    "precision": "aprox"
-   }
+   "notas": "Es de una estrella, así que no avisa con signos de exclamación al picar. Varios jugadores lo sacaron más rápido en el reloj de Eidos 7."
   },
   {
-   "id": "fi-pacific-bluefin-tuna",
+   "id": "p-pacific-bluefin-tuna",
    "nombre_en": "Pacific Bluefin Tuna",
    "nombre_es": "Atún rojo del Pacífico",
    "region": "wasteland",
-   "zona": "Lago de la cueva del norte/noroeste de Wasteland",
+   "tipo": "grande",
+   "carnada": "Fish Slice",
+   "lugares": [
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Lago de la cueva del norte/noroeste de Wasteland.",
+    "Pesca en: Lago de la cueva al norte de la Solar Tower. En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
     "Es un pez grande: usa Fish Slice."
    ],
-   "tipo": "grande",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "esc-pesca"
    ],
-   "verificado": false,
+   "alias": [
+    "fi-pacific-bluefin-tuna"
+   ],
+   "campamento": "cp-solar-tower-entrance-supply-camp",
    "premio": "138 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "discrepancia": "PowerPyx lo pone en: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Game8, en: Lago de la cueva del norte/noroeste de Wasteland.",
-   "pos": {
-    "x": 199,
-    "y": 260,
-    "precision": "aprox"
-   }
+   "notas": "PowerPyx solo lista Eidos 7 y Game8 solo la cueva de Wasteland; GamesRadar confirma las dos. Ayuda tener Best Fishing Data."
   },
   {
-   "id": "fi-pirarucu",
+   "id": "p-pirarucu",
    "nombre_en": "Pirarucu",
    "nombre_es": "Pirarucú",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "gigante",
+   "carnada": "Special Bait",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-9-atelier",
+     "fuentes": [
+      "ppx-peces",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez gigante: usa Special Bait."
    ],
-   "tipo": "gigante",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": false,
+   "alias": [
+    "fi-pirarucu"
+   ],
+   "campamento": "cp-oasis-supply-camp",
    "premio": "180 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
-   "discrepancia": "PowerPyx lo pone en: Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9); Game8, en: Oasis (Great Desert), donde pesca Clyde.",
-   "pos": {
-    "x": 437,
-    "y": 421,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "notas": "PowerPyx y PC Invasion solo listan Eidos 9, pero Game8, GamesRadar y varios jugadores lo sacaron en el Oasis: no hace falta abrir Eidos 9."
   },
   {
-   "id": "fi-porcupinefish",
+   "id": "p-porcupinefish",
    "nombre_en": "Porcupinefish",
    "nombre_es": "Pez erizo",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
+   "tipo": "pequeño",
+   "carnada": "Small Shrimp",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
     "Es un pez pequeño: usa Small Shrimp."
    ],
-   "tipo": "pequeño",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": false,
+   "alias": [
+    "fi-porcupinefish"
+   ],
+   "campamento": "cp-oasis-supply-camp",
    "premio": "30 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
-   "discrepancia": "PowerPyx lo pone en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Game8, en: Oasis (Great Desert), donde pesca Clyde, Estanque del camino de Xion a Wasteland, Lago de la cueva del norte/noroeste de Wasteland.",
-   "pos": {
-    "x": 420,
-    "y": 440,
-    "precision": "aprox"
-   },
-   "campamento": "cp-oasis-supply-camp"
+   "notas": "PowerPyx solo lo lista en Wasteland, pero su guía de peticiones y las otras tres lo ponen en el Oasis. Es el más raro de los pequeños."
   },
   {
-   "id": "fi-red-seabream",
+   "id": "p-red-seabream",
    "nombre_en": "Red Seabream",
    "nombre_es": "Pargo rojo",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "84 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
-   "pos": {
-    "x": 210,
-    "y": 941,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-red-seabream"
+   ],
+   "premio": "84 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-sailfish",
+   "id": "p-sailfish",
    "nombre_en": "Sailfish",
    "nombre_es": "Pez vela",
    "region": "eidos-7",
-   "zona": "Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)",
+   "tipo": "grande",
+   "carnada": "Fish Slice",
+   "lugares": [
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca",
+      "gradar-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+    "Pesca en: Estanque del reloj gigante de Eidos 7. El estanque frente al reloj gigante roto, antes de la Memory Tower.",
     "Es un pez grande: usa Fish Slice."
    ],
-   "tipo": "grande",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "138 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
-   "pos": {
-    "x": 611,
-    "y": 486,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-sailfish"
+   ],
+   "campamento": "cp-e7-8",
+   "premio": "138 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-salmon",
+   "id": "p-salmon",
    "nombre_en": "Salmon",
    "nombre_es": "Salmón",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "72 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 237,
-    "y": 950,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-salmon"
+   ],
+   "premio": "72 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-sea-bass",
+   "id": "p-sea-bass",
    "nombre_en": "Sea Bass",
    "nombre_es": "Lubina",
    "region": "xion",
-   "zona": "Estanque del camino de Xion a Wasteland",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Estanque del camino de Xion a Wasteland.",
+    "Pesca en: Estanque del camino de Xion a Wasteland. En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "pos": {
-    "x": 211,
-    "y": 927,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-sea-bass"
+   ],
+   "premio": "60 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-triggerfish",
+   "id": "p-triggerfish",
    "nombre_en": "Triggerfish",
    "nombre_es": "Pez ballesta",
    "region": "wasteland",
-   "zona": "Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8)",
+   "tipo": "mediano",
+   "carnada": "Wriggling Insect",
+   "lugares": [
+    {
+     "id": "lp-wasteland-planta",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-7-reloj",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    },
+    {
+     "id": "lp-xion",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-wasteland-cueva",
+     "fuentes": [
+      "g8-pesca"
+     ]
+    },
+    {
+     "id": "lp-eidos-9-atelier",
+     "fuentes": [
+      "ppx-peces"
+     ]
+    }
+   ],
    "pasos": [
-    "Mejor punto: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
+    "Pesca en: Zona inundada de la Plant (sureste). La zona inundada de la Plant, en la esquina sureste de Wasteland.",
     "Es un pez mediano: usa Wriggling Insect."
    ],
-   "tipo": "mediano",
    "requisitos": {
     "mision": [
      "Looking Glass (abre la pesca, Great Desert)"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
-   "pos": {
-    "x": 866,
-    "y": 665,
-    "precision": "aprox"
-   }
+   "alias": [
+    "fi-triggerfish"
+   ],
+   "campamento": "cp-junkyard-supply-camp",
+   "premio": "60 puntos de pesca (Game8)"
   },
   {
-   "id": "fi-whale-shark",
+   "id": "p-whale-shark",
    "nombre_en": "Whale Shark",
    "nombre_es": "Tiburón ballena",
    "region": "great-desert",
-   "zona": "Oasis (Great Desert), donde pesca Clyde",
-   "pasos": [
-    "Mejor punto: Oasis (Great Desert), donde pesca Clyde.",
-    "Es un pez jumbo: usa Fantastic Bait.",
-    "Los jumbo solo pican con Fantastic Bait (petición Where Is The Fantastic Bait). Antes compra las mejoras de pesca en la tienda de Clyde."
-   ],
    "tipo": "jumbo",
+   "carnada": "Fantastic Bait",
+   "lugares": [
+    {
+     "id": "lp-oasis",
+     "fuentes": [
+      "ppx-peces",
+      "g8-pesca",
+      "gradar-pesca",
+      "pci-pesca"
+     ]
+    }
+   ],
+   "pasos": [
+    "Pesca en: Oasis del Great Desert. El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
+    "Es un pez jumbo: usa Fantastic Bait."
+   ],
    "requisitos": {
     "mision": [
-     "Looking Glass (abre la pesca, Great Desert)"
+     "Looking Glass (abre la pesca, Great Desert)",
+     "Where Is the Fantastic Bait"
     ]
    },
+   "verificado": true,
    "fuentes": [
     "ppx-peces",
-    "g8-pesca"
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca",
+    "esc-pesca"
    ],
-   "verificado": true,
-   "pos": {
-    "x": 488,
-    "y": 425,
-    "precision": "aprox"
-   },
+   "alias": [
+    "fi-whale-shark"
+   ],
    "campamento": "cp-oasis-supply-camp"
   }
  ]

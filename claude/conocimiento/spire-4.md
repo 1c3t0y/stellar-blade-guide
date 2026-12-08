@@ -50,8 +50,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `bd-s4-4` Body Core #4 · camp. Spire 4 Camp #9 · Cuando para el elevador, cruza la puerta, sube y baja por el elevador pequeño: el cuerpo queda detrás de la escalera. · [sin verificar] · mapa 770,682 · [ppx-s4]
 
 ## Contraseñas (2)
-- `p-s4-1` Dam Gate Passcode · Detrás del agua de la presa, entra al centro y abre la puerta: un cuerpo trae el memory stick y la contraseña de la presa. · Contraseña: ιθγηκλ · [sin verificar] · mapa 399,106 · [ppx-s4]
-- `p-s4-2` Gate 2 Passcode · camp. Spire 4 Camp #7 · Junto al muro de vidrio hay un sillón con un cuerpo recargado atrás: memory stick y contraseña de la Gate 2. · Contraseña: ηεγβεγ · [sin verificar] · mapa 577,543 · [ppx-s4]
+- `pw-s4-1` Dam Gate Passcode · Detrás del agua de la presa, entra al centro y abre la puerta: un cuerpo trae el memory stick y la contraseña de la presa. · Contraseña: ιθγηκλ · [sin verificar] · mapa 399,106 · [ppx-s4]
+- `pw-s4-2` Gate 2 Passcode · camp. Spire 4 Camp #7 · Junto al muro de vidrio hay un sillón con un cuerpo recargado atrás: memory stick y contraseña de la Gate 2. · Contraseña: ηεγβεγ · [sin verificar] · mapa 577,543 · [ppx-s4]
 
 ## Exospinas (1)
 - `x-judgement-type-exospine` Judgement-Type Exospine · camp. Spire 4 Camp #3 · Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type. · [sin verificar] · mapa 578,288 · [ppx-s4, ppx-exospinas]

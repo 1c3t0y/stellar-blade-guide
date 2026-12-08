@@ -68,7 +68,7 @@ export function render() {
     h('caption', null, t('progreso.tabla')),
     h('thead', null, h('tr', null, h('th', { scope: 'col' }, 'Región'), cats.map((c) => h('th', { scope: 'col', title: c.nombre }, c.nombre)))),
     h('tbody', null, [...regs.map((r) => r.id), 'global'].map((rid) => {
-      const inReg = items.filter((i) => i.region === rid);
+      const inReg = items.filter((i) => app.catalog.inRegion(i, rid));
       if (!inReg.length && !app.regionVisible(rid)) return null;
       return h('tr', null, h('th', { scope: 'row' }, app.regionName(rid)), cats.map((c) => {
         const arr = inReg.filter((i) => i.cat === c.id);

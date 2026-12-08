@@ -54,7 +54,7 @@ Además de los coleccionables, la guía cubre estas categorías, que no dependen
 | Stellar Tears (DLC NieR) | 15 | 8 Wasteland, 7 Great Desert; tienda de Emil |
 | Bone-Wrenches (DLC NIKKE) | 5 misiones × 2 | Peticiones de Scarlet y Volt; tienda de Volt (Wasteland) |
 | Boss Challenge | 19 jefes | Dificultades, presets y recompensas |
-| Pesca | 25 especies | Puntos de pesca y premios de Clyde |
+| Pesca | 25 especies en 7 lugares | Oasis (Great Desert), camino de Xion a Wasteland, cueva y Plant (Wasteland), reloj y alcantarilla (Eidos 7), Atelier (Eidos 9); premios de Clyde |
 | Retos de fotos | 4 retos, 31 fotos | Xion (1 + 10), Wasteland (10), Great Desert (10) |
 | Misiones secundarias y peticiones | 35 misiones, 27 peticiones + Strange Signal | Qué desbloquean y si suben la barra de Lily |
 | Barra de Lily | 1 mecánica | Qué la sube y cómo saber el porcentaje |
@@ -67,21 +67,21 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 | Región | Trajes | Latas | Campamentos | Beta Cores | Body Cores | Peces | Stellar Tears | Bone-Wrenches | Misiones secundarias | Peticiones del tablón | Contraseñas | Retos de fotos | Exospinas | Módulos del Tumbler | Módulos del dron | Núcleos de arma | Documentos | Memory sticks | Datos de Naytiba | Cajas | Boss Challenge | Trofeos | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Eidos 7 | 9 / 6 / 9 | 3 / 3 / 3 | 14 / 14 / 0 | 5 / 5 / 0 | 5 / 5 / 0 | 2 / 2 / 2 | · | · | 5 / 0 / 5 | 4 / 2 / 4 | 6 / 6 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 7 / 6 / 6 | 34 / 34 / 33 | 15 / 15 / 14 | 43 / 43 / 0 | · | 4 / 0 / 4 | 169 / 154 / 80 |
-| Xion | 34 / 26 / 32 | 8 / 7 / 8 | · | · | 1 / 0 / 0 | 8 / 8 / 7 | · | · | 12 / 1 / 12 | 8 / 6 / 8 | 1 / 1 / 0 | 11 / 11 / 10 | · | · | · | · | 48 / 44 / 27 | 5 / 0 / 0 | · | 10 / 10 / 0 | · | · | 146 / 114 / 104 |
-| Wasteland | 21 / 16 / 21 | 15 / 13 / 15 | 11 / 11 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 4 / 4 / 3 | 8 / 8 / 8 | 5 / 5 / 5 | 9 / 5 / 9 | 8 / 5 / 8 | 4 / 4 / 0 | 10 / 10 / 10 | 3 / 3 / 0 | 1 / 1 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 15 / 12 / 11 | 37 / 36 / 36 | 13 / 13 / 12 | 59 / 56 / 0 | · | 1 / 0 / 1 | 238 / 216 / 139 |
+| Eidos 7 | 9 / 6 / 9 | 3 / 3 / 3 | 14 / 14 / 0 | 5 / 5 / 0 | 5 / 5 / 0 | 2 / 2 / 2 | · | · | 5 / 0 / 5 | 4 / 3 / 4 | 6 / 6 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 7 / 6 / 6 | 34 / 34 / 33 | 15 / 15 / 14 | 43 / 43 / 0 | · | 4 / 0 / 4 | 169 / 155 / 80 |
+| Xion | 34 / 26 / 32 | 8 / 7 / 8 | · | · | 1 / 0 / 0 | 7 / 7 / 7 | · | · | 12 / 1 / 12 | 9 / 7 / 9 | 1 / 1 / 0 | 11 / 11 / 10 | · | · | · | · | 48 / 44 / 27 | 5 / 0 / 0 | · | 10 / 10 / 0 | · | · | 146 / 114 / 105 |
+| Wasteland | 21 / 16 / 21 | 15 / 13 / 15 | 11 / 11 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 5 / 5 / 5 | 8 / 8 / 8 | 5 / 5 / 5 | 9 / 5 / 9 | 8 / 7 / 8 | 4 / 4 / 0 | 10 / 10 / 10 | 3 / 3 / 0 | 1 / 1 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 15 / 12 / 11 | 37 / 36 / 36 | 13 / 13 / 12 | 59 / 57 / 0 | · | 1 / 0 / 1 | 239 / 220 / 141 |
 | Altess Levoire | · | · | 5 / 5 / 0 | · | · | · | · | · | · | · | 1 / 1 / 0 | · | · | 1 / 1 / 0 | 2 / 2 / 0 | 1 / 1 / 0 | 6 / 6 / 0 | · | 2 / 2 / 0 | 7 / 7 / 0 | · | 1 / 0 / 1 | 26 / 25 / 1 |
-| Matrix 11 | 10 / 7 / 9 | 3 / 3 / 3 | 11 / 11 / 0 | 4 / 4 / 0 | 4 / 4 / 0 | · | · | · | · | 3 / 1 / 2 | 4 / 4 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 6 / 6 / 0 | 3 / 3 / 0 | 6 / 6 / 5 | 23 / 23 / 18 | 10 / 10 / 10 | 41 / 41 / 0 | · | 3 / 0 / 3 | 138 / 130 / 50 |
-| Great Desert | 16 / 15 / 14 | 16 / 16 / 15 | 20 / 19 / 19 | 3 / 3 / 2 | 3 / 3 / 3 | 11 / 11 / 9 | 7 / 7 / 7 | · | 9 / 7 / 9 | 5 / 4 / 5 | 5 / 5 / 4 | 10 / 10 / 10 | 2 / 2 / 0 | 1 / 1 / 1 | 4 / 4 / 2 | 3 / 3 / 0 | 19 / 18 / 17 | 52 / 51 / 50 | 4 / 4 / 4 | 70 / 70 / 0 | · | 2 / 0 / 2 | 262 / 253 / 173 |
+| Matrix 11 | 10 / 8 / 10 | 3 / 3 / 3 | 11 / 11 / 0 | 4 / 4 / 0 | 4 / 4 / 0 | · | · | · | · | 2 / 1 / 2 | 4 / 4 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 6 / 6 / 0 | 3 / 3 / 0 | 6 / 6 / 5 | 23 / 23 / 18 | 10 / 10 / 10 | 41 / 41 / 0 | · | 3 / 0 / 3 | 137 / 131 / 51 |
+| Great Desert | 16 / 15 / 14 | 16 / 16 / 15 | 20 / 19 / 19 | 3 / 3 / 2 | 3 / 3 / 3 | 11 / 11 / 11 | 7 / 7 / 7 | · | 9 / 7 / 9 | 5 / 4 / 5 | 5 / 5 / 4 | 10 / 10 / 10 | 2 / 2 / 0 | 1 / 1 / 1 | 4 / 4 / 2 | 3 / 3 / 0 | 19 / 18 / 17 | 52 / 51 / 50 | 4 / 4 / 4 | 70 / 70 / 0 | · | 2 / 0 / 2 | 262 / 253 / 175 |
 | Abyss Levoire | 3 / 1 / 3 | · | 7 / 7 / 0 | · | · | · | · | · | · | · | · | · | · | 1 / 1 / 0 | 2 / 2 / 0 | 1 / 1 / 0 | 5 / 5 / 4 | · | · | 11 / 11 / 0 | · | 1 / 0 / 1 | 31 / 28 / 8 |
 | Eidos 9 | 9 / 5 / 9 | · | 6 / 6 / 0 | · | · | · | · | · | · | · | · | · | · | · | 2 / 2 / 0 | 1 / 1 / 0 | 4 / 4 / 4 | 7 / 7 / 6 | 1 / 1 / 1 | 25 / 25 / 0 | · | · | 55 / 51 / 20 |
 | Spire 4 | 8 / 6 / 8 | 4 / 4 / 4 | 13 / 13 / 0 | 4 / 4 / 0 | 4 / 4 / 0 | · | · | · | · | · | 2 / 2 / 0 | · | 1 / 1 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 2 / 2 / 0 | 28 / 28 / 0 | 13 / 13 / 9 | 39 / 39 / 0 | · | 3 / 0 / 3 | 130 / 125 / 24 |
 | Zona final | · | · | 2 / 0 / 0 | · | · | · | · | · | · | · | · | · | · | · | · | 2 / 0 / 0 | · | · | 6 / 0 / 3 | · | · | 4 / 0 / 4 | 14 / 0 / 7 |
 | General (sin región) | 20 / 0 / 15 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 4 / 0 / 3 | 26 / 0 / 26 | 50 / 0 / 44 |
-| **Total** | **130 / 82 / 120** | **49 / 46 / 48** | **89 / 86 / 19** | **20 / 20 / 2** | **20 / 19 / 3** | **25 / 25 / 21** | **15 / 15 / 15** | **5 / 5 / 5** | **35 / 13 / 35** | **28 / 18 / 27** | **23 / 23 / 4** | **31 / 31 / 30** | **12 / 12 / 0** | **15 / 15 / 1** | **26 / 26 / 2** | **20 / 18 / 0** | **112 / 103 / 74** | **186 / 179 / 143** | **64 / 58 / 53** | **305 / 302 / 0** | **4 / 0 / 3** | **45 / 0 / 45** | **1259 / 1096 / 650** |
+| **Total** | **130 / 83 / 121** | **49 / 46 / 48** | **89 / 86 / 19** | **20 / 20 / 2** | **20 / 19 / 3** | **25 / 25 / 25** | **15 / 15 / 15** | **5 / 5 / 5** | **35 / 13 / 35** | **28 / 22 / 28** | **23 / 23 / 4** | **31 / 31 / 30** | **12 / 12 / 0** | **15 / 15 / 1** | **26 / 26 / 2** | **20 / 18 / 0** | **112 / 103 / 74** | **186 / 179 / 143** | **64 / 58 / 53** | **305 / 303 / 0** | **4 / 0 / 3** | **45 / 0 / 45** | **1259 / 1102 / 656** |
 
-- Objetos con fuentes que no coinciden (campo `discrepancia`): 27.
-- Objetos sin verificar (una sola fuente o sin cruce): 609.
+- Objetos con fuentes que no coinciden (campo `discrepancia`): 24.
+- Objetos sin verificar (una sola fuente o sin cruce): 603.
 <!-- AVANCE:FIN -->
 
 ## Decisiones
@@ -90,12 +90,17 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba el chat original ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que `mi-progreso.json` se importe sin perder marcas.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
 
+- **IDs de peces y contraseñas:** los peces usan `p-<slug del nombre en inglés>`, como el Banco de datos de EVE. Las contraseñas, que usaban `p-`, pasaron a `pw-`. Los IDs anteriores (`fi-…` y `p-gd-1`, etc.) quedan como alias y se traducen al importar y al cargar el progreso guardado.
+- **Peces en varias regiones:** un pez cuenta en cada región donde se pesca, así que en la tabla de Progreso las regiones no suman 25. En la tabla de este archivo cada pez va solo en la región de su mejor lugar.
+
 ## Qué quedó sin verificar o pendiente
 
 - **Cajas (≈300), núcleos de arma, la mayoría de módulos, cores y exospinas:** solo PowerPyx los describe uno por uno. Tienen fuente y punto, pero se muestran como "sin verificar".
 - **Campamentos de las regiones lineales** (Eidos 7, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9 y Spire 4): las fuentes no dan su nombre en el juego, así que van con el número de PowerPyx ("Eidos 7 Camp #3"). En el Great Desert y en Wasteland sí tienen nombre (cruce de PowerPyx, Game8 y Wand). En el desierto, los números 2, 3 y 4 podrían estar intercambiados; en Wasteland, los números 1 y 2.
 - **Nombres de trofeos en español latinoamericano:** sin verificar. Se usa el nombre de España (Eliteguías) y el del chat original queda como alternativo.
 - **`nombre_es_oficial` de los trajes:** viene de la versión anterior de esta guía y no se pudo comprobar contra el juego.
+- **Peces del Banco de datos:** el zip del 8 de diciembre no trae el bloque `peces` en `datos-banco-eve.json`, así que los datos salen de las guías. Cuando el archivo lo traiga, `npm test` comprueba que cada ID tenga equivalente.
+- **Lugares de pesca con una sola guía:** la alcantarilla de Eidos 7 (solo GamesRadar, y solo para Channel Catfish) y los que la ficha de cada pez marca como "1 de 4 guías".
 - **Boss Challenge:** ninguna fuente legible da la lista completa de los 19 jefes; la guía lista los retos con premio verificado y una lista parcial de jefes.
 - **Códigos de las Stellar Tears:** la ubicación está verificada con Sportskeeda, pero el código de cada una solo viene de la versión anterior de esta guía.
 - **Sin punto en el mapa:** la entrada a Matrix 11 en el Great Desert, el BAR 99 y la biblioteca de Eidos 7 (el BAR 99 se ubicó después con la guía de peticiones), la Villa de Wasteland y lo de la zona final. Ninguna fuente de texto dice dónde están.
@@ -103,6 +108,12 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Todas las posiciones son aproximadas:** se colocaron a mano a partir de descripciones de texto. La forma de mejorarlas es el modo edición y el envío de correcciones.
 
 ## Bitácora
+
+- 2026-12-08: pesca y Ocean String.
+  - Los 25 peces, contrastados entre PowerPyx, Game8, GamesRadar y PC Invasion (lugares) y The Escapist (tamaño y carnada): todos verificados y sin los 4 conflictos anteriores. El mapa tiene un marcador por lugar de pesca con sus peces, la carnada y las casillas.
+  - Ocean String: ruta corregida (Rail Yard → Underground Sewer → Rotten Labyrinth), confirmada por un comentario en Game Rant. Strange Signal se completa en el Scrap Yard de Wasteland, no en Matrix 11.
+  - Progreso: los IDs viejos se traducen también al cargar lo guardado, y las marcas que Claude haga en `checked` desde un chat ya no se ignoran.
+  - Pruebas: 22 unitarias (1 más en espera del bloque `peces`) y 40 en navegador.
 
 - 2026-12-07: lectura del contexto, inventario y plan.
 - 2026-12-07: fase 6. README en español (instalación en iPhone y Android, uso con Claude, artifact, correcciones, fuentes y aviso legal), licencias MIT y CC BY 4.0, flujo de GitHub Actions (validación, pruebas y publicación en Pages), plantilla de issue y revisión de accesibilidad con axe (0 fallas WCAG A/AA en tema claro y oscuro). Gatos y mariposas, cruzados con Siliconera.

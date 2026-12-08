@@ -63,6 +63,14 @@ function fill(id) {
     if (it.pasos?.length) {
       body.push(h('h3', null, t('item.comollegar')), h('ol', { class: 'steps' }, it.pasos.map((p) => h('li', null, S(p)))));
     }
+    if (it.lugares) {
+      const ls = it.lugares.map((l) => ({ l: app.catalog.LUGAR.get(l.id), n: l.fuentes.length })).filter(({ l }) => app.regionVisible(l.region));
+      body.push(h('h3', null, 'Carnada'), h('p', null, it.carnada),
+        h('h3', null, 'Dónde se pesca'),
+        h('ul', { class: 'fish-spots' }, ls.map(({ l, n }) => h('li', null,
+          h('button', { type: 'button', class: 'btn small', 'aria-label': `Ver ${l.nombre_es} en el mapa`, onclick: () => { dlg.close(); app.emit('mostrar', { ids: [it.id], lugar: l.id }); } }, '📍 ' + l.nombre_es),
+          h('span', { class: 'muted small' }, n === 1 ? 'lo dice 1 de 4 guías' : `lo dicen ${n} de 4 guías`)))));
+    }
     const req = it.requisitos || {};
     const reqRows = [];
     reqRows.push([t('item.partida'), PARTIDA_TXT(req.partida)]);

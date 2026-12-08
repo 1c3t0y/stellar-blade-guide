@@ -82,7 +82,7 @@ export function filteredItems() {
   let ocultosSpoiler = 0;
   const out = [];
   for (const it of app.catalog.items) {
-    if (f.region && it.region !== f.region) continue;
+    if (f.region && !app.catalog.inRegion(it, f.region)) continue;
     if (f.cat && it.cat !== f.cat) continue;
     if (!app.visible(it)) { ocultosSpoiler++; continue; }
     if (f.sinVerificar && it.verificado) continue;
@@ -102,7 +102,7 @@ export function render() {
   const chips = root.querySelector('.cat-chips');
   clear(chips);
   for (const c of app.catalog.categorias) {
-    const ofCat = app.catalog.items.filter((i) => i.cat === c.id && (!f.region || i.region === f.region) && app.visible(i));
+    const ofCat = app.catalog.items.filter((i) => i.cat === c.id && (!f.region || app.catalog.inRegion(i, f.region)) && app.visible(i));
     if (!ofCat.length) continue;
     const cnt = app.progress.counts(ofCat);
     chips.append(h('button', { type: 'button', class: 'chip' + (f.cat === c.id ? ' on' : ''), 'data-cat': c.id, 'aria-pressed': f.cat === c.id ? 'true' : 'false', style: { '--c': c.color } },
@@ -124,7 +124,7 @@ export function render() {
   // Agrupa por región y categoría, con contador por grupo.
   const groups = new Map();
   for (const it of visibles) {
-    const key = it.region + '|' + it.cat;
+    const key = (f.region || it.region) + '|' + it.cat;
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(it);
   }
@@ -132,7 +132,7 @@ export function render() {
   for (const [key, arr] of groups) {
     if (count >= shown) break;
     const [region, cat] = key.split('|');
-    const all = items.filter((i) => i.region === region && i.cat === cat);
+    const all = items.filter((i) => (f.region || i.region) === region && i.cat === cat);
     const c = app.progress.counts(all);
     const catDef = app.catalog.CAT.get(cat);
     const ul = h('ul', { class: 'items' });

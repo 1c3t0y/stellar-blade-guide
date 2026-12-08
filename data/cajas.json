@@ -322,7 +322,7 @@
    "num": 16,
    "contrasena": "μηζεεγ",
    "relacion": [
-    "p-gd-2"
+    "pw-gd-2"
    ],
    "fuentes": [
     "ppx-gd"
@@ -975,7 +975,7 @@
    "num": 47,
    "contrasena": "ηηαμμδ",
    "relacion": [
-    "p-gd-4"
+    "pw-gd-4"
    ],
    "fuentes": [
     "ppx-gd"
@@ -1105,7 +1105,7 @@
    "contrasena": "λλλλαθ",
    "discrepancia": "PowerPyx lo pone en el agua cerca del campamento Oasis; Game8 dice al oeste del campamento y la versión anterior de esta guía decía al noroeste del Oasis.",
    "relacion": [
-    "p-gd-1",
+    "pw-gd-1",
     "s-base-cybernetic-bondage"
    ],
    "fuentes": [
@@ -1173,7 +1173,7 @@
    "num": 56,
    "contrasena": "λβιιδα",
    "relacion": [
-    "p-gd-5"
+    "pw-gd-5"
    ],
    "fuentes": [
     "ppx-gd"
@@ -3675,9 +3675,19 @@
    ],
    "num": 57,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "gradar-pesca"
    ],
-   "verificado": false
+   "verificado": false,
+   "pos": {
+    "x": 876,
+    "y": 692,
+    "precision": "aprox"
+   },
+   "campamento": "cp-junkyard-supply-camp",
+   "relacion": [
+    "r-where-is-the-fantastic-bait"
+   ]
   },
   {
    "id": "b-al-01",

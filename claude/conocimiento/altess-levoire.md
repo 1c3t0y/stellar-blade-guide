@@ -14,7 +14,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `cp-al-5` Altess Levoire Camp #5 · Arriba de la escalera, desde la caja anterior. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 239,910 · [ppx-al]
 
 ## Contraseñas (1)
-- `p-al-1` Vent Gate Passcode · camp. Altess Levoire Camp #4 · La contraseña está en un cuerpo a la mitad del pasillo infectado; el módulo del dron está en un carrito cercano. · Contraseña: μηλαμη · [sin verificar] · mapa 607,726 · [ppx-al]
+- `pw-al-1` Vent Gate Passcode · camp. Altess Levoire Camp #4 · La contraseña está en un cuerpo a la mitad del pasillo infectado; el módulo del dron está en un carrito cercano. · Contraseña: μηλαμη · [sin verificar] · mapa 607,726 · [ppx-al]
 
 ## Módulos del Tumbler (1)
 - `mt-al-1` Tumbler Expansion Module #1 · camp. Altess Levoire Camp #5 · Desde el campamento, no subas la escalera: al otro lado del cuarto, un robot suelta el módulo. · [sin verificar] · mapa 216,931 · [ppx-al]

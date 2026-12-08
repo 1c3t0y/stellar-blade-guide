@@ -65,7 +65,7 @@ function fill() {
   clear(chips);
   const sel = new Set(c.cats || []);
   for (const cat of app.catalog.categorias) {
-    if (!app.catalog.items.some((i) => i.cat === cat.id && i.region === c.region && (i.pos || i.campamento))) continue;
+    if (!app.catalog.items.some((i) => i.cat === cat.id && app.catalog.inRegion(i, c.region) && (i.pos || i.lugares || i.campamento))) continue;
     chips.append(h('button', { type: 'button', class: 'chip' + (sel.has(cat.id) ? ' on' : ''), 'data-cat': cat.id, 'aria-pressed': String(sel.has(cat.id)), style: { '--c': cat.color } },
       h('span', { class: 'dot', 'aria-hidden': 'true' }), cat.nombre));
   }
@@ -121,8 +121,9 @@ export function renderNearby(panel, res, { region, enMapa }) {
           h('span', { class: 'badge' }, `${distanceLabel(d)} · ${dir === 'aquí' ? 'aquí' : 'al ' + dir}`),
           pos.viaCampamento ? h('span', { class: 'badge warn' }, 'junto al campamento') : null,
           !it.verificado ? h('span', { class: 'badge warn' }, t('item.sinverificar')) : null),
-        it.pasos?.[0] ? h('p', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),
-      h('button', { type: 'button', class: 'btn small', 'aria-label': `Ver ${plainName(it)} en el mapa`, onclick: () => app.emit('mostrar', { ids: [it.id] }) }, '📍')));
+        pos.lugar ? h('p', { class: 'how' }, `${app.catalog.LUGAR.get(pos.lugar).nombre_es} · ${it.carnada}`)
+          : it.pasos?.[0] ? h('p', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),
+      h('button', { type: 'button', class: 'btn small', 'aria-label': `Ver ${plainName(it)} en el mapa`, onclick: () => app.emit('mostrar', { ids: [it.id], lugar: pos.lugar }) }, '📍')));
   }
   panel.append(ul);
   if (res.total > res.items.length) panel.append(h('p', { class: 'muted small' }, `Y ${res.total - res.items.length} más, más lejos.`));

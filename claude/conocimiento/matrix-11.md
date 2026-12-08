@@ -16,7 +16,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-ngpp-aqua-pearl` Aqua Pearl (Perla aguamarina) · Variante de Vestido de punto cómodo. Matrix 11, Closed Off Platform, dentro de un vagón. · Req.: NG++ · mapa 451,78 · [gr-trajes, steam-iron]
 - `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) (Traje de buceo planetario (5º)) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · [gr-trajes, steam-iron]
 - `s-ngpp-shadow-kunoichi` Shadow Kunoichi (Kunoichi de las sombras) · Matrix 11, alcantarillas. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-extra-ocean-string` Ocean String (Cuerda oceánica) · Puerta secreta de Matrix 11 (sala de desarrolladores). Requisitos: CnL, Madame Machine y la petición Strange Signal. Desde el campamento Temporary Armory Entrance ve a la izquierda, sube el elevador y sigue a la derecha hasta los Cricket Butchers. La puerta queda a tu izquierda. Puerta θεθλβλ, cofre de la 2.ª sala θβδζκε. · Contraseña: Puerta θεθλβλ · cofre θβδζκε · FUENTES NO COINCIDEN: La guía de Steam de Iron lo ubica en el Rotten Labyrinth; Game Rant y la corrección de la versión anterior de esta guía lo ubican en una puerta secreta de Matrix 11 (sala de desarrolladores). Las contraseñas θεθλβλ y θβδζκε vienen de Game Rant; una guía de Steam no coincide. · [sin verificar] · [gr-trajes, steam-iron]
+- `s-extra-ocean-string` Ocean String (Cuerda oceánica) · camp. Matrix 11 Camp #7 · Es una puerta secreta (sala de desarrolladores) al final del Rotten Labyrinth, en Matrix 11. Viaja al campamento Rail Yard y sigue el camino de la historia por el Underground Sewer y el Rotten Labyrinth. Pasa el refugio de los sobrevivientes. Antes del elevador que baja a Temporary Armory, mata a los Cricket Butchers: la puerta queda a tu izquierda. Abre la puerta con θεθλβλ y, en la segunda sala, el cofre con θβδζκε. · Req.: misión: CnL - Communicate and Link, Madame Machine, Strange Signal (entregada en el tablón) · Contraseña: Puerta θεθλβλ · cofre θβδζκε · FUENTES NO COINCIDEN: Game Rant y otras guías mandan a salir de Temporary Armory Entrance y subir por el elevador. Esa ruta no funciona: desde ahí el juego no deja regresar. Lo confirma un comentario en la propia página de Game Rant. · mapa 690,700 · [grant-ocean, steam-iron, gr-trajes]
 
 ## Latas (3)
 - `c-newfoundland-dry` Newfoundland Dry · camp. Matrix 11 Camp #8 · Arena del Juggernaut: sube por los contenedores azules a la barricada y baja las escaleras. · Lily+ · mapa 387,748 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
@@ -30,8 +30,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `cp-m11-4` Matrix 11 Camp #4 · Date la vuelta, pasa la rampa que cruza el tren: el campamento está al final. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 398,295 · [ppx-m11]
 - `cp-m11-5` Matrix 11 Camp #5 · Se activa sola durante una escena. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 90,398 · [ppx-m11]
 - `cp-m11-6` Matrix 11 Camp #6 · Siguiendo el camino, a la izquierda. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 602,500 · [ppx-m11]
-- `cp-m11-7` Matrix 11 Camp #7 · Sube la escalera del mismo cuarto: el campamento y la caja están arriba. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 808,705 · [ppx-m11]
-- `cp-m11-8` Matrix 11 Camp #8 · Justo después del viaje en elevador. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 602,705 · [ppx-m11]
+- `cp-m11-7` Matrix 11 Camp #7 · Sube la escalera del mismo cuarto: el campamento y la caja están arriba. · Nota: Las fuentes no dan el nombre en el juego; por su lugar (el refugio de los sobrevivientes) debe ser el que Game8 llama Survivor's Hideout. · [sin verificar] · mapa 808,705 · [ppx-m11]
+- `cp-m11-8` Matrix 11 Camp #8 · Justo después del viaje en elevador. · Nota: Las fuentes no dan el nombre en el juego; por su lugar (al bajar el elevador después del Rotten Labyrinth) debe ser Temporary Armory Entrance. Desde aquí no se puede regresar al laberinto. · [sin verificar] · mapa 602,705 · [ppx-m11]
 - `cp-m11-9` Matrix 11 Camp #9 · En la arena, sube la escalera hacia la salida: caja (acertijo de flechas) y campamento. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 192,705 · [ppx-m11]
 - `cp-m11-10` Matrix 11 Camp #10 · Tras abrir la reja del Train Graveyard, nada bajo el ducto metálico: el campamento está en el cuarto siguiente. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 192,910 · [ppx-m11]
 - `cp-m11-11` Matrix 11 Camp #11 · Se activa solo al pasar ese Hive. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 602,910 · [ppx-m11]
@@ -48,16 +48,15 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `bd-m11-3` Body Core #3 · camp. Matrix 11 Camp #9 · Desde el último tren hundido, a la izquierda: el cuerpo está en una plataforma de metal (usa las tablas). · [sin verificar] · mapa 51,801 · [ppx-m11]
 - `bd-m11-4` Body Core #4 · camp. Matrix 11 Camp #11 · Desde el campamento, sube las escaleras: el cuerpo está detrás del siguiente tramo. · [sin verificar] · mapa 579,931 · [ppx-m11]
 
-## Peticiones del tablón (3)
+## Peticiones del tablón (2)
 - `r-wife-s-medicine` Wife's Medicine · La medicina está en Matrix 11, pasando el jefe Stalker, en el Rotten Labyrinth (después de inundar un cuarto). · Req.: Al completar Wisdom Puzzle · Premio: 3000 de oro y 4 Vitcoin · mapa 808,500 · [ppx-tablon, g8-peticiones]
 - `r-source-of-the-nightmare` Source of the Nightmare · Vence a 10 Skulls en Matrix 11 (los Skullings se convierten en Skulls al pegarse a cuerpos). · Req.: Al completar Wisdom Puzzle · Premio: 3600 de oro y 4 Vitcoin · [ppx-tablon, g8-peticiones]
-- `r-strange-signal` Strange Signal · Aparece en el tablón de Xion cuando ya recibiste el dispositivo de An Unknown Present y completaste CnL - Communicate and Link. Lleva a la puerta secreta de Matrix 11 donde está Ocean String. · Req.: misión: An Unknown Present, CnL - Communicate and Link, Madame Machine · Premio: Acceso a Ocean String · Nota: Petición agregada en una actualización; PowerPyx no la incluye en su lista de 27. La versión anterior de esta guía indicaba como requisitos CnL, Madame Machine y Strange Signal. · [sin verificar] · [steam-iron, gr-trajes]
 
 ## Contraseñas (4)
-- `p-m11-1` Box #9 Passcode · camp. Matrix 11 Camp #1 · Recorre el pasillo y entra al de la derecha: un cuerpo trae el memory stick y la contraseña de la caja #9. · Contraseña: αγδμθδ · [sin verificar] · mapa 591,133 · [ppx-m11]
-- `p-m11-2` Box #21 Passcode · camp. Matrix 11 Camp #5 · En las alcantarillas, baja la escalera: los dos están en los cuerpos de adelante. · Contraseña: εκακδζ · [sin verificar] · mapa 195,465 · [ppx-m11]
-- `p-m11-3` Box #29 Passcode · camp. Matrix 11 Camp #6 · Pasa la siguiente reja, sube la escalera y cruza la barra a la otra cornisa: un robot suelta la contraseña de la caja #29. · Contraseña: λβκβδβ · [sin verificar] · mapa 844,477 · [ppx-m11]
-- `p-m11-4` Train Graveyard Gate Passcode · camp. Matrix 11 Camp #9 · Sigue los trenes hundidos: en el último, un cuerpo trae la contraseña. · Contraseña: μηλδκα · [sin verificar] · mapa 113,838 · [ppx-m11]
+- `pw-m11-1` Box #9 Passcode · camp. Matrix 11 Camp #1 · Recorre el pasillo y entra al de la derecha: un cuerpo trae el memory stick y la contraseña de la caja #9. · Contraseña: αγδμθδ · [sin verificar] · mapa 591,133 · [ppx-m11]
+- `pw-m11-2` Box #21 Passcode · camp. Matrix 11 Camp #5 · En las alcantarillas, baja la escalera: los dos están en los cuerpos de adelante. · Contraseña: εκακδζ · [sin verificar] · mapa 195,465 · [ppx-m11]
+- `pw-m11-3` Box #29 Passcode · camp. Matrix 11 Camp #6 · Pasa la siguiente reja, sube la escalera y cruza la barra a la otra cornisa: un robot suelta la contraseña de la caja #29. · Contraseña: λβκβδβ · [sin verificar] · mapa 844,477 · [ppx-m11]
+- `pw-m11-4` Train Graveyard Gate Passcode · camp. Matrix 11 Camp #9 · Sigue los trenes hundidos: en el último, un cuerpo trae la contraseña. · Contraseña: μηλδκα · [sin verificar] · mapa 113,838 · [ppx-m11]
 
 ## Exospinas (3)
 - `x-reflex-type-exospine` Reflex-Type Exospine · camp. Matrix 11 Camp #1 · Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type. · [sin verificar] · mapa 563,83 · [ppx-m11, ppx-exospinas]
@@ -183,6 +182,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-m11: https://www.powerpyx.com/stellar-blade-matrix-11-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- grant-ocean: https://gamerant.com/stellar-blade-ocean-string-outfit-dev-room-strrange-signal/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-m11: https://game8.co/games/Stellar-Blade/archives/453170
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309

@@ -3025,22 +3025,36 @@
    "region": "matrix-11",
    "obtencion": "cofre",
    "pasos": [
-    "Puerta secreta de Matrix 11 (sala de desarrolladores).",
-    "Requisitos: CnL, Madame Machine y la petición Strange Signal.",
-    "Desde el campamento Temporary Armory Entrance ve a la izquierda, sube el elevador y sigue a la derecha hasta los Cricket Butchers.",
-    "La puerta queda a tu izquierda.",
-    "Puerta θεθλβλ, cofre de la 2.ª sala θβδζκε."
+    "Es una puerta secreta (sala de desarrolladores) al final del Rotten Labyrinth, en Matrix 11.",
+    "Viaja al campamento Rail Yard y sigue el camino de la historia por el Underground Sewer y el Rotten Labyrinth.",
+    "Pasa el refugio de los sobrevivientes. Antes del elevador que baja a Temporary Armory, mata a los Cricket Butchers: la puerta queda a tu izquierda.",
+    "Abre la puerta con θεθλβλ y, en la segunda sala, el cofre con θβδζκε."
    ],
    "requisitos": {
-    "partida": "cualquiera"
+    "partida": "cualquiera",
+    "mision": [
+     "CnL - Communicate and Link",
+     "Madame Machine",
+     "Strange Signal (entregada en el tablón)"
+    ]
    },
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "gr-trajes",
-    "steam-iron"
+    "grant-ocean",
+    "steam-iron",
+    "gr-trajes"
    ],
    "contrasena": "Puerta θεθλβλ · cofre θβδζκε",
-   "discrepancia": "La guía de Steam de Iron lo ubica en el Rotten Labyrinth; Game Rant y la corrección de la versión anterior de esta guía lo ubican en una puerta secreta de Matrix 11 (sala de desarrolladores). Las contraseñas θεθλβλ y θβδζκε vienen de Game Rant; una guía de Steam no coincide."
+   "discrepancia": "Game Rant y otras guías mandan a salir de Temporary Armory Entrance y subir por el elevador. Esa ruta no funciona: desde ahí el juego no deja regresar. Lo confirma un comentario en la propia página de Game Rant.",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 690,
+    "y": 700,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "r-strange-signal"
+   ]
   },
   {
    "id": "s-extra-planet-diving-suit-captain",

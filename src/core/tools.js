@@ -59,6 +59,11 @@ export function createTools(ctx) {
     };
     if (camp) out.campamento = camp.nombre_en;
     if (it.requisitos && Object.keys(it.requisitos).length) out.requisitos = it.requisitos;
+    if (it.carnada) out.carnada = it.carnada;
+    if (it.lugares) {
+      out.lugares = it.lugares.map((l) => ({ l: catalog.LUGAR.get(l.id), guias: l.fuentes.length }))
+        .filter(({ l }) => visible({ region: l.region })).map(({ l, guias }) => ({ lugar: l.nombre_es, guias }));
+    }
     if (it.contrasena) out.contrasena = it.contrasena;
     if (it.premio) out.premio = it.premio;
     if (it.codigo) out.codigo = it.codigo;
@@ -88,7 +93,7 @@ export function createTools(ctx) {
         const c = catId(input.categoria);
         const hits = [];
         for (const it of catalog.items) {
-          if (r && it.region !== r) continue;
+          if (r && !catalog.inRegion(it, r)) continue;
           if (c && it.cat !== c) continue;
           if (!visible(it)) continue;
           if (!words.every((w) => it._q.includes(w))) continue;
@@ -138,9 +143,10 @@ export function createTools(ctx) {
         return {
           desde,
           total_pendientes_con_punto: res.total,
-          items: res.items.map(({ it, d, dir }) => ({
+          items: res.items.map(({ it, d, dir, pos }) => ({
             id: it.id, nombre: nombre(it), categoria: catalog.CAT.get(it.cat).singular,
-            distancia: distanceLabel(d), direccion: dir, como: (it.pasos || []).slice(0, 2),
+            distancia: distanceLabel(d), direccion: dir,
+            como: pos.lugar ? [`Pesca en: ${catalog.LUGAR.get(pos.lugar).nombre_es}, con ${it.carnada}.`] : (it.pasos || []).slice(0, 2),
             ...(it.requisitos?.mision ? { requisitos: it.requisitos } : {}),
             verificado: !!it.verificado,
           })),
@@ -153,7 +159,7 @@ export function createTools(ctx) {
       inputSchema: { type: 'object', properties: { region: { type: 'string', description: 'Opcional: una región.' } } },
       execute(input) {
         const r = regionId(input?.region);
-        const items = catalog.items.filter((it) => visible(it) && (!r || it.region === r));
+        const items = catalog.items.filter((it) => visible(it) && (!r || catalog.inRegion(it, r)));
         const conteos = {};
         for (const c of catalog.categorias) {
           const arr = items.filter((i) => i.cat === c.id);

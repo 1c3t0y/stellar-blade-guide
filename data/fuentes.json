@@ -260,6 +260,26 @@
    "id": "silic-fotos",
    "nombre": "Siliconera: retos de fotos",
    "url": "https://www.siliconera.com/how-to-complete-the-photo-requests-for-new-outfits-in-stellar-blade/"
+  },
+  {
+   "id": "gradar-pesca",
+   "nombre": "GamesRadar: pesca, lugares y carnadas",
+   "url": "https://www.gamesradar.com/games/action/stellar-blade-fishing/"
+  },
+  {
+   "id": "pci-pesca",
+   "nombre": "PC Invasion: los 25 peces",
+   "url": "https://www.pcinvasion.com/stellar-blade-fishing-guide-all-25-fish-locations/"
+  },
+  {
+   "id": "esc-pesca",
+   "nombre": "The Escapist: cada pez y su carnada",
+   "url": "https://www.escapistmagazine.com/how-to-catch-every-fish-in-stellar-blade/"
+  },
+  {
+   "id": "grant-ocean",
+   "nombre": "Game Rant: sala secreta y Ocean String (y su comentario con la ruta corregida)",
+   "url": "https://gamerant.com/stellar-blade-ocean-string-outfit-dev-room-strrange-signal/"
   }
  ]
 }

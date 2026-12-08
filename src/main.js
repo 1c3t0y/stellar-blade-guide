@@ -55,7 +55,7 @@ function start() {
   fillProfiles();
 
   app.on('ir', (v) => setView(v));
-  app.on('mostrar', ({ ids }) => { setView('mapa'); showItems({ ids }); });
+  app.on('mostrar', (sel) => { setView('mapa'); showItems(sel); });
   app.on('cerca-en-mapa', (region) => { setView('mapa'); startNearbyOnMap(region); });
   app.on('cerca-cambio', () => updateNearby());
 

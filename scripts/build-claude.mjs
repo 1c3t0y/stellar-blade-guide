@@ -34,6 +34,8 @@ function line(it, usedSrc) {
   if (req.mision?.length) r.push('misión: ' + req.mision.join(', '));
   if (req.otros?.length) r.push(req.otros.join(', '));
   if (r.length) parts.push('Req.: ' + r.join('; '));
+  if (it.carnada) parts.push('Carnada: ' + it.carnada);
+  if (it.lugares) parts.push('Lugares (guías que coinciden, de 4): ' + it.lugares.map((l) => `${cat.LUGAR.get(l.id).nombre_es} ${l.fuentes.length}`).join('; '));
   if (it.contrasena) parts.push('Contraseña: ' + it.contrasena);
   if (it.premio) parts.push('Premio: ' + it.premio);
   if (it.lily) parts.push('Lily+');
@@ -55,7 +57,7 @@ for (const f of fs.readdirSync(OUT)) if (f.endsWith('.md')) fs.unlinkSync(path.j
 
 const resumen = [];
 for (const reg of [...cat.regiones, { id: 'global', nombre: 'General', orden: 99, descripcion: 'Objetos sin una región concreta: trajes de premio, DLC y parches, trofeos.' }]) {
-  const items = cat.items.filter((i) => i.region === reg.id);
+  const items = cat.items.filter((i) => cat.inRegion(i, reg.id));
   if (!items.length) continue;
   const used = new Set();
   const out = [`# ${reg.nombre} · Guía 100% Stellar Blade`, '', AVISO, '', reg.descripcion || '', '',

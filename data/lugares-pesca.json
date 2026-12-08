@@ -1,0 +1,133 @@
+{
+ "$schema": "./schema/meta.schema.json",
+ "lugares": [
+  {
+   "id": "lp-oasis",
+   "nombre_en": "Great Desert Oasis",
+   "nombre_es": "Oasis del Great Desert",
+   "region": "great-desert",
+   "pos": {
+    "x": 470,
+    "y": 425,
+    "precision": "aprox"
+   },
+   "como": "El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca"
+   ],
+   "campamento": "cp-oasis-supply-camp"
+  },
+  {
+   "id": "lp-xion",
+   "nombre_en": "Xion exit to the Wasteland",
+   "nombre_es": "Estanque del camino de Xion a Wasteland",
+   "region": "xion",
+   "pos": {
+    "x": 230,
+    "y": 935,
+    "precision": "aprox"
+   },
+   "como": "En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca"
+   ]
+  },
+  {
+   "id": "lp-wasteland-cueva",
+   "nombre_en": "Wasteland northern cave",
+   "nombre_es": "Lago de la cueva al norte de la Solar Tower",
+   "region": "wasteland",
+   "pos": {
+    "x": 175,
+    "y": 255,
+    "precision": "aprox"
+   },
+   "como": "En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca"
+   ],
+   "campamento": "cp-solar-tower-entrance-supply-camp"
+  },
+  {
+   "id": "lp-wasteland-planta",
+   "nombre_en": "Wasteland Plant",
+   "nombre_es": "Zona inundada de la Plant (sureste)",
+   "region": "wasteland",
+   "pos": {
+    "x": 850,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "como": "La zona inundada de la Plant, en la esquina sureste de Wasteland.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca"
+   ],
+   "campamento": "cp-junkyard-supply-camp"
+  },
+  {
+   "id": "lp-eidos-7-reloj",
+   "nombre_en": "Eidos 7 Clock Tower",
+   "nombre_es": "Estanque del reloj gigante de Eidos 7",
+   "region": "eidos-7",
+   "pos": {
+    "x": 628,
+    "y": 524,
+    "precision": "aprox"
+   },
+   "como": "El estanque frente al reloj gigante roto, antes de la Memory Tower.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "gradar-pesca",
+    "pci-pesca"
+   ],
+   "campamento": "cp-e7-8"
+  },
+  {
+   "id": "lp-eidos-7-alcantarilla",
+   "nombre_en": "Eidos 7 Sewer",
+   "nombre_es": "Alcantarilla inundada de Eidos 7",
+   "region": "eidos-7",
+   "pos": {
+    "x": 505,
+    "y": 938,
+    "precision": "aprox"
+   },
+   "como": "Desde el cráter donde peleaste con Gigas, regresa a la alcantarilla hasta la zona inundada.",
+   "fuentes": [
+    "gradar-pesca"
+   ],
+   "campamento": "cp-e7-14"
+  },
+  {
+   "id": "lp-eidos-9-atelier",
+   "nombre_en": "Eidos 9 Atelier",
+   "nombre_es": "Estanque del Atelier de Eidos 9",
+   "region": "eidos-9",
+   "pos": {
+    "x": 716,
+    "y": 934,
+    "precision": "aprox"
+   },
+   "como": "Al final de Eidos 9, en el estanque pequeño fuera del camino principal. Solo si abriste Eidos 9.",
+   "fuentes": [
+    "ppx-peces",
+    "gradar-pesca",
+    "pci-pesca"
+   ],
+   "campamento": "cp-e9-6"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "categoria": "contrasena",
  "items": [
   {
-   "id": "p-gd-1",
+   "id": "pw-gd-1",
    "nombre_en": "Passcode λλλλαθ",
    "region": "great-desert",
    "campamento": "cp-northern-great-desert-legion-camp",
@@ -25,10 +25,13 @@
     "ppx-gd",
     "g8-gd"
    ],
-   "verificado": true
+   "verificado": true,
+   "alias": [
+    "p-gd-1"
+   ]
   },
   {
-   "id": "p-gd-2",
+   "id": "pw-gd-2",
    "nombre_en": "Passcode μηζεεγ",
    "region": "great-desert",
    "campamento": "cp-abandoned-overpass-supply-camp",
@@ -49,10 +52,13 @@
     "ppx-gd",
     "g8-gd"
    ],
-   "verificado": true
+   "verificado": true,
+   "alias": [
+    "p-gd-2"
+   ]
   },
   {
-   "id": "p-gd-3",
+   "id": "pw-gd-3",
    "nombre_en": "Passcode ηαεδγγ",
    "region": "great-desert",
    "campamento": "cp-abandoned-overpass-supply-camp",
@@ -69,10 +75,13 @@
    "fuentes": [
     "ppx-gd"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-gd-3"
+   ]
   },
   {
-   "id": "p-gd-4",
+   "id": "pw-gd-4",
    "nombre_en": "Passcode ηηαμμδ",
    "region": "great-desert",
    "campamento": "cp-north-of-buried-ruins-legion-camp",
@@ -93,10 +102,13 @@
     "ppx-gd",
     "g8-gd"
    ],
-   "verificado": true
+   "verificado": true,
+   "alias": [
+    "p-gd-4"
+   ]
   },
   {
-   "id": "p-gd-5",
+   "id": "pw-gd-5",
    "nombre_en": "Passcode λβιιδα",
    "region": "great-desert",
    "campamento": "cp-north-of-buried-ruins-legion-camp",
@@ -117,10 +129,13 @@
     "ppx-gd",
     "g8-gd"
    ],
-   "verificado": true
+   "verificado": true,
+   "alias": [
+    "p-gd-5"
+   ]
   },
   {
-   "id": "p-e7-1",
+   "id": "pw-e7-1",
    "nombre_en": "Gate Passcode",
    "region": "eidos-7",
    "pos": {
@@ -135,10 +150,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-1"
+   ]
   },
   {
-   "id": "p-e7-2",
+   "id": "pw-e7-2",
    "nombre_en": "Box #8 Passcode",
    "region": "eidos-7",
    "campamento": "cp-e7-1",
@@ -154,10 +172,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-2"
+   ]
   },
   {
-   "id": "p-e7-3",
+   "id": "pw-e7-3",
    "nombre_en": "Flood Underground Parking Lot Passcode",
    "region": "eidos-7",
    "campamento": "cp-e7-5",
@@ -173,10 +194,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-3"
+   ]
   },
   {
-   "id": "p-e7-4",
+   "id": "pw-e7-4",
    "nombre_en": "Flooded Section Gate Passcode",
    "region": "eidos-7",
    "campamento": "cp-e7-7",
@@ -192,10 +216,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-4"
+   ]
   },
   {
-   "id": "p-e7-5",
+   "id": "pw-e7-5",
    "nombre_en": "Memory Tower Underground Passcode",
    "region": "eidos-7",
    "campamento": "cp-e7-9",
@@ -211,10 +238,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-5"
+   ]
   },
   {
-   "id": "p-e7-6",
+   "id": "pw-e7-6",
    "nombre_en": "Box #40 Passcode",
    "region": "eidos-7",
    "campamento": "cp-e7-7",
@@ -235,10 +265,13 @@
    "fuentes": [
     "ppx-e7"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-e7-6"
+   ]
   },
   {
-   "id": "p-xi-1",
+   "id": "pw-xi-1",
    "nombre_en": "Box #6 Passcode",
    "region": "xion",
    "pos": {
@@ -253,10 +286,13 @@
    "fuentes": [
     "ppx-xion"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-xi-1"
+   ]
   },
   {
-   "id": "p-wl-1",
+   "id": "pw-wl-1",
    "nombre_en": "Box #39 Passcode",
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
@@ -272,10 +308,13 @@
    "fuentes": [
     "ppx-wl"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-wl-1"
+   ]
   },
   {
-   "id": "p-wl-2",
+   "id": "pw-wl-2",
    "nombre_en": "Box #27 Passcode",
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -295,10 +334,13 @@
    "verificado": false,
    "relacion": [
     "b-wl-25b"
+   ],
+   "alias": [
+    "p-wl-2"
    ]
   },
   {
-   "id": "p-wl-3",
+   "id": "pw-wl-3",
    "nombre_en": "Box #37 Passcode",
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
@@ -314,10 +356,13 @@
    "fuentes": [
     "ppx-wl"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-wl-3"
+   ]
   },
   {
-   "id": "p-wl-4",
+   "id": "pw-wl-4",
    "nombre_en": "Xion Locker Passcode",
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
@@ -338,10 +383,13 @@
    "fuentes": [
     "ppx-wl"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-wl-4"
+   ]
   },
   {
-   "id": "p-al-1",
+   "id": "pw-al-1",
    "nombre_en": "Vent Gate Passcode",
    "region": "altess-levoire",
    "campamento": "cp-al-4",
@@ -357,10 +405,13 @@
    "fuentes": [
     "ppx-al"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-al-1"
+   ]
   },
   {
-   "id": "p-m11-1",
+   "id": "pw-m11-1",
    "nombre_en": "Box #9 Passcode",
    "region": "matrix-11",
    "campamento": "cp-m11-1",
@@ -376,10 +427,13 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-m11-1"
+   ]
   },
   {
-   "id": "p-m11-2",
+   "id": "pw-m11-2",
    "nombre_en": "Box #21 Passcode",
    "region": "matrix-11",
    "campamento": "cp-m11-5",
@@ -395,10 +449,13 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-m11-2"
+   ]
   },
   {
-   "id": "p-m11-3",
+   "id": "pw-m11-3",
    "nombre_en": "Box #29 Passcode",
    "region": "matrix-11",
    "campamento": "cp-m11-6",
@@ -414,10 +471,13 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-m11-3"
+   ]
   },
   {
-   "id": "p-m11-4",
+   "id": "pw-m11-4",
    "nombre_en": "Train Graveyard Gate Passcode",
    "region": "matrix-11",
    "campamento": "cp-m11-9",
@@ -433,10 +493,13 @@
    "fuentes": [
     "ppx-m11"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-m11-4"
+   ]
   },
   {
-   "id": "p-s4-1",
+   "id": "pw-s4-1",
    "nombre_en": "Dam Gate Passcode",
    "region": "spire-4",
    "pos": {
@@ -451,10 +514,13 @@
    "fuentes": [
     "ppx-s4"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-s4-1"
+   ]
   },
   {
-   "id": "p-s4-2",
+   "id": "pw-s4-2",
    "nombre_en": "Gate 2 Passcode",
    "region": "spire-4",
    "campamento": "cp-s4-7",
@@ -470,7 +536,10 @@
    "fuentes": [
     "ppx-s4"
    ],
-   "verificado": false
+   "verificado": false,
+   "alias": [
+    "p-s4-2"
+   ]
   }
  ]
 }

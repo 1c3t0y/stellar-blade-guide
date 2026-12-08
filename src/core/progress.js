@@ -49,6 +49,9 @@ export function normalizeState(raw) {
       }));
     if (!perfiles.length) return emptyState();
     const activo = perfiles.some((p) => p.id === raw.perfilActivo) ? raw.perfilActivo : perfiles[0].id;
+    // La guía siempre escribe `checked` igual al de la partida activa. Si llega distinto, alguien lo editó por
+    // fuera (por ejemplo, Claude al marcar algo desde un chat): esa edición manda.
+    if (raw.checked && typeof raw.checked === 'object') perfiles.find((p) => p.id === activo).checked = cleanChecked(raw.checked);
     return { version: 1, perfilActivo: activo, perfiles, updatedAt: Number(raw.updatedAt) || 0 };
   }
   if (raw.checked) {
@@ -67,8 +70,15 @@ export class Progress {
    */
   constructor(catalog, state) {
     this.catalog = catalog;
-    this.state = normalizeState(state);
+    this.state = this.load(state);
     this.listeners = new Set();
+  }
+
+  /** Normaliza un estado guardado y traduce los IDs viejos, para que un cambio de ID no pierda marcas. */
+  load(raw) {
+    const s = normalizeState(raw);
+    for (const p of s.perfiles) p.checked = this.translate(p.checked).checked;
+    return s;
   }
 
   onChange(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
@@ -140,8 +150,7 @@ export class Progress {
   importData(obj, { reemplazarTodo = false } = {}) {
     if (!obj || typeof obj !== 'object') throw new Error('El archivo no tiene el formato esperado.');
     if (Array.isArray(obj.perfiles) && reemplazarTodo) {
-      this.state = normalizeState(obj);
-      for (const p of this.state.perfiles) p.checked = this.translate(p.checked).checked;
+      this.state = this.load(obj);
       this.emit('import');
       return { modo: 'respaldo', perfiles: this.state.perfiles.length };
     }
@@ -226,7 +235,7 @@ export class Progress {
 
   /** Reemplaza el estado completo (por ejemplo, al llegar desde la nube). */
   replace(state, reason = 'remoto') {
-    this.state = normalizeState(state);
+    this.state = this.load(state);
     for (const fn of this.listeners) fn(reason);
   }
 }

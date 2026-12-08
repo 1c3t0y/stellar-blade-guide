@@ -67,7 +67,7 @@ export function buildHandoffText(o) {
   }
   if (reg) {
     const prio = ['traje', 'lata', 'campamento', 'beta-core', 'pez', 'lagrima', 'contrasena', 'foto'];
-    const pend = items.filter((i) => i.region === reg.id && prio.includes(i.cat) && !progress.isDone(i.id))
+    const pend = items.filter((i) => catalog.inRegion(i, reg.id) && prio.includes(i.cat) && !progress.isDone(i.id))
       .sort((a, b) => prio.indexOf(a.cat) - prio.indexOf(b.cat)).slice(0, 30);
     if (pend.length) {
       lines.push('');
