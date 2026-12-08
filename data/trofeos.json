@@ -1,0 +1,1070 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "trofeo",
+ "nota": "Nombres oficiales en español de España según Eliteguías. Los nombres latinoamericanos que usaba el chat original no se pudieron verificar y se guardan en nombre_es_latam; sus IDs viejos quedan como alias. 45 trofeos: 43 del juego base (1 platino, 3 oro, 12 plata, 27 bronce) y 2 de NG+.",
+ "grupos": [
+  {
+   "id": "platino",
+   "nombre": "Platino"
+  },
+  {
+   "id": "oro",
+   "nombre": "Oro"
+  },
+  {
+   "id": "plata",
+   "nombre": "Plata"
+  },
+  {
+   "id": "bronce",
+   "nombre": "Bronce"
+  }
+ ],
+ "items": [
+  {
+   "id": "t-protocolo-eve",
+   "nombre_en": "EVE Protocol",
+   "nombre_es": "Protocolo EVE",
+   "nombre_es_oficial": true,
+   "tipo": "platino",
+   "region": "global",
+   "perdible": false,
+   "historia": false,
+   "pasos": [
+    "Consigue los otros 42 trofeos del juego base. Los 2 de NG+ no cuentan."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "platino"
+  },
+  {
+   "id": "t-preparacion-de-campamento",
+   "nombre_en": "Camp Preparation",
+   "nombre_es": "Preparación de campamento",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "eidos-7",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Activa el primer campamento. Es parte de la historia."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-abadon",
+   "nombre_en": "Abaddon",
+   "nombre_es": "Abadón",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "eidos-7",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Eidos 7, en la azotea del estacionamiento."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-corruptor",
+   "nombre_en": "Corrupter",
+   "nombre_es": "Corruptor",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "eidos-7",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Eidos 7, justo después de recibir la Hyper Cell."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-gigas",
+   "nombre_en": "Gigas",
+   "nombre_es": "Gigas",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "eidos-7",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia al final de Eidos 7, dentro del cráter."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-bestia",
+   "nombre_en": "Brute",
+   "nombre_es": "Bestia",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "wasteland",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Jefe opcional de Wasteland, durante la misión secundaria Life of the Scavengers."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-altess-levoire",
+   "nombre_en": "Altess Levoire",
+   "nombre_es": "Altess Levoire",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "altess-levoire",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Recupera la Hyper Cell de Altess Levoire al vencer al jefe del final de la zona."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-acosador",
+   "nombre_en": "Stalker",
+   "nombre_es": "Acosador",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "matrix-11",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Matrix 11, al entrar al Rail Yard."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-juggernaut",
+   "nombre_en": "Juggernaut",
+   "nombre_es": "Juggernaut",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "matrix-11",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Matrix 11, al fondo del elevador de carga gigante."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-tachy",
+   "nombre_en": "Tachy",
+   "nombre_es": "Tachy",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "matrix-11",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Matrix 11, en la planta purificadora de agua contaminada."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-mastodonte",
+   "nombre_en": "Behemoth",
+   "nombre_es": "Mastodonte",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "great-desert",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Jefe opcional del Great Desert, durante la misión secundaria Encounter."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-abismo-de-levoire",
+   "nombre_en": "Abyss Levoire",
+   "nombre_es": "Abismo de Levoire",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "abyss-levoire",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Recupera la Hyper Cell de Abyss Levoire al vencer al jefe del final de la zona."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-belial",
+   "nombre_en": "Belial",
+   "nombre_es": "Belial",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "spire-4",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia al final del Space Center de Spire 4."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-karakuri",
+   "nombre_en": "Karakuri",
+   "nombre_es": "Karakuri",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "spire-4",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en el Vermillion Garden de Spire 4."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-demogorgon",
+   "nombre_en": "Demogorgon",
+   "nombre_es": "Demogorgon",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "spire-4",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en el Central Core de Spire 4."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-raven",
+   "nombre_en": "Raven",
+   "nombre_es": "Raven",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "zona-final",
+   "perdible": false,
+   "historia": true,
+   "pasos": [
+    "Jefe de historia en Wasteland, afuera del Nido."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "spoiler": true,
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-vuelta-a-la-colonia",
+   "nombre_en": "Return to the Colony",
+   "nombre_es": "Vuelta a la Colonia",
+   "nombre_es_oficial": true,
+   "tipo": "oro",
+   "region": "zona-final",
+   "perdible": true,
+   "historia": true,
+   "pasos": [
+    "En el Nido, no tomes la mano de Adam. Así peleas contra el Elder Naytiba. Haz un guardado en la nube antes de la decisión para poder sacar otro final desde ahí."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Regreso a la Colonia",
+   "notas": "El chat original lo llamaba \"Regreso a la Colonia\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-regreso-a-la-colonia"
+   ],
+   "spoiler": true,
+   "grupo": "oro"
+  },
+  {
+   "id": "t-coste-de-los-recuerdos-perdidos",
+   "nombre_en": "Cost of Lost Memories",
+   "nombre_es": "Coste de los recuerdos perdidos",
+   "nombre_es_oficial": true,
+   "tipo": "oro",
+   "region": "zona-final",
+   "perdible": true,
+   "historia": true,
+   "pasos": [
+    "Barra de Lily por debajo del 100%, no visites Eidos 9 y toma la mano de Adam en el Nido. Choca con Creando nuevos recuerdos, así que conviene en otra partida."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Costo de los recuerdos perdidos",
+   "notas": "El chat original lo llamaba \"Costo de los recuerdos perdidos\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-costo-de-los-recuerdos-perdidos"
+   ],
+   "spoiler": true,
+   "grupo": "oro"
+  },
+  {
+   "id": "t-creando-nuevos-recuerdos",
+   "nombre_en": "Making New Memories",
+   "nombre_es": "Creando nuevos recuerdos",
+   "nombre_es_oficial": true,
+   "tipo": "oro",
+   "region": "zona-final",
+   "perdible": true,
+   "historia": true,
+   "pasos": [
+    "Barra de Lily al 100%, visita Eidos 9 antes de Spire 4 y toma la mano de Adam en el Nido."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Making New Memories",
+   "notas": "El chat original lo llamaba \"Making New Memories\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "spoiler": true,
+   "grupo": "oro"
+  },
+  {
+   "id": "t-coleccionista-de-latas",
+   "nombre_en": "Can Collector",
+   "nombre_es": "Coleccionista de latas",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Las 49 latas. Las de partidas anteriores cuentan; revisa la máquina del refugio en Xion."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "notas": "Eliteguías lo escribe \"Colecionista de latas\"; se asume errata.",
+   "grupo": "plata"
+  },
+  {
+   "id": "t-coleccionista-de-nanotrajes",
+   "nombre_en": "Nano Suit Collector",
+   "nombre_es": "Coleccionista de nanotrajes",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Consigue 30 nanotrajes."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-coleccionista-de-registros",
+   "nombre_en": "Records Collector",
+   "nombre_es": "Coleccionista de registros",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "200 entradas del banco de datos: memory sticks, documentos o contraseñas."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-pescadora-solitaria",
+   "nombre_en": "Lonely Fisherman",
+   "nombre_es": "Pescadora solitaria",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "great-desert",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Pesca 20 de las 25 especies. La pesca se abre en el Great Desert."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-cazacajas",
+   "nombre_en": "Box Hunter",
+   "nombre_es": "Cazacajas",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Abre 200 cajas. Hay unas 299, así que no hacen falta todas."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-investigadora-de-naytibos",
+   "nombre_en": "Naytiba Researcher",
+   "nombre_es": "Investigadora de Naytibos",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Información de todos los Naytibas (67). Debes llevar 63 antes de Spire 4; los últimos 3 solo existen en el final Vuelta a la Colonia."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Investigadora Naytiba",
+   "notas": "El chat original lo llamaba \"Investigadora Naytiba\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-investigadora-naytiba"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-exploradora-meticulosa",
+   "nombre_en": "Meticulous Explorer",
+   "nombre_es": "Exploradora meticulosa",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Activa los 89 campamentos. Debes llevar 87 antes de Spire 4; los 2 últimos están en la zona final."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-exoespina-perfecta",
+   "nombre_en": "Perfect Exospine",
+   "nombre_es": "Exoespina perfecta",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Mejora 10 exospinas al máximo."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-filo-sangriento-perfecto",
+   "nombre_en": "Perfect Blood Edge",
+   "nombre_es": "Filo sangriento perfecto",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Mejora la Blood Edge al máximo con Weapon Cores."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-tambor-recargable-perfecto",
+   "nombre_en": "Perfect Rechargeable Tumbler",
+   "nombre_es": "Tambor recargable perfecto",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Mejora el Tumbler al máximo con los módulos de expansión."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-mejora-fisica-perfecta",
+   "nombre_en": "Perfect Physical Enhancement",
+   "nombre_es": "Mejora física perfecta",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Mejora la salud al máximo con los Body Cores."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-mejora-de-energia-beta-perfecta",
+   "nombre_en": "Perfect Beta Energy Enhancement",
+   "nombre_es": "Mejora de energía beta perfecta",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Mejora la energía beta al máximo con los 20 Beta Cores."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Energía beta perfeccionada",
+   "notas": "El chat original lo llamaba \"Energía beta perfeccionada\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-energia-beta-perfeccionada"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-tecnica-minuciosa",
+   "nombre_en": "Thorough Technician",
+   "nombre_es": "Técnica minuciosa",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Aprende las 96 habilidades del juego base (las de NG+ no hacen falta). Si te falta SP, junta en Spire 4."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Técnica rigurosa",
+   "notas": "El chat original lo llamaba \"Técnica rigurosa\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-tecnica-rigurosa"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-mas-alla-del-destino",
+   "nombre_en": "Beyond Fate",
+   "nombre_es": "Más allá del destino",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Completa la historia de Enya y Su: Looking at You, Keeping Secrets y Madame Machine."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-amor-de-hermana",
+   "nombre_en": "Sisterly Love",
+   "nombre_es": "Amor de hermana",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Completa la historia de Kaya: The Scavenger's Story y Encounter."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-bip",
+   "nombre_en": "Beep!",
+   "nombre_es": "¡Bip!",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "Completa la historia de D1G-g2r: Plan to Clean the Earth y CnL - Communicate and Link (pide afinidad 2 con D1G-g2r)."
+   ],
+   "requisitos": {
+    "partida": "primera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-artista-marcial-del-campo-de-batalla",
+   "nombre_en": "Battlefield Martial Artist",
+   "nombre_es": "Artista marcial del campo de batalla",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "200 esquivas perfectas. Aprende Perfect Dodge (1 SP, rama Survival); Blink y Repulse no cuentan."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "notas": "Eliteguías lo escribe \"Artista marical\"; se asume errata.",
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-gladiadora-agil",
+   "nombre_en": "Agile Gladiator",
+   "nombre_es": "Gladiadora ágil",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "300 bloqueos perfectos (parry con L1 justo antes del golpe)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-verduga-silenciosa",
+   "nombre_en": "Silent Executioner",
+   "nombre_es": "Verduga silenciosa",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "50 enemigos con ejecución. Aprende Ambush (1 SP, rama Attack) y remata con triángulo."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-cazadora-de-naytibos",
+   "nombre_en": "Naytiba Hunter",
+   "nombre_es": "Cazadora de Naytibos",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "100 enemigos con habilidades beta (L1 + botón)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-destructora-implacable",
+   "nombre_en": "Relentless Destroyer",
+   "nombre_es": "Destructora implacable",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "50 enemigos con habilidades de estallido (R1 + botón). Se desbloquean al vencer al Stalker."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-agente-de-la-venganza",
+   "nombre_en": "Revenging Agent",
+   "nombre_es": "Agente de la venganza",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "50 enemigos en Modo Tachy (L3 + R3). Se desbloquea tras el jefe Tachy."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "notas": "Eliteguías lo escribe \"Agnete de la venganza\"; se asume errata.",
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-francotiradora-despiadada",
+   "nombre_en": "Cold-blooded Sniper",
+   "nombre_es": "Francotiradora despiadada",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "150 enemigos con ataques a distancia."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-libertadora-cruel",
+   "nombre_en": "Cruel Liberator",
+   "nombre_es": "Libertadora cruel",
+   "nombre_es_oficial": true,
+   "tipo": "plata",
+   "region": "global",
+   "perdible": true,
+   "historia": false,
+   "pasos": [
+    "1,500 enemigos derrotados. Sale jugando la historia."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "grupo": "plata"
+  },
+  {
+   "id": "t-protocolos-repetidos",
+   "nombre_en": "Repeating Protocols",
+   "nombre_es": "Protocolos repetidos",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": false,
+   "historia": false,
+   "pasos": [
+    "Termina una NG+. Se puede jugar en la dificultad más baja y saltar las escenas."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Terminar NG+ (Repeating Protocols)",
+   "notas": "El chat original lo llamaba \"Terminar NG+ (Repeating Protocols)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-terminar-ng-repeating-protocols"
+   ],
+   "grupo": "bronce"
+  },
+  {
+   "id": "t-hoja-infinita",
+   "nombre_en": "Infinite Blade",
+   "nombre_es": "Hoja infinita",
+   "nombre_es_oficial": true,
+   "tipo": "bronce",
+   "region": "global",
+   "perdible": false,
+   "historia": false,
+   "pasos": [
+    "Aprende las 12 habilidades exclusivas de NG+ (6 SP cada una, 72 SP en total)."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "ppx-trofeos",
+    "eliteguias"
+   ],
+   "nombre_es_latam": "Habilidades de NG+ (Infinite Blade)",
+   "notas": "El chat original lo llamaba \"Habilidades de NG+ (Infinite Blade)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "alias": [
+    "t-habilidades-de-ng-infinite-blade"
+   ],
+   "grupo": "bronce"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "region": "eidos-9",
+ "titulo": "Eidos 9",
+ "fondo": "ciudad",
+ "formas": [
+  {
+   "tipo": "rect",
+   "x": 40,
+   "y": 40,
+   "w": 920,
+   "h": 920,
+   "r": 20,
+   "clase": "zona"
+  }
+ ],
+ "referencias": [
+  {
+   "x": 500,
+   "y": 480,
+   "en": "Esquema en construcción",
+   "es": "Pronto: contornos, referencias y campamentos"
+  }
+ ]
+}

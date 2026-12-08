@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Guía 100% Stellar Blade (no oficial)</title>
+  <meta name="description" content="Guía de fans, no oficial, para el 100% de Stellar Blade: checklists, mapas esquemáticos, progreso por partida y asistente con Claude.">
+  <meta name="theme-color" content="#14161f">
+  <meta name="color-scheme" content="light dark">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <!-- SHELL:HEAD -->
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="topbar">
+    <div class="brand">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="#icono"></use></svg>
+      <div>
+        <h1>Guía 100% Stellar Blade</h1>
+        <p class="disclaimer">Guía no oficial, sin relación con Shift Up ni Sony.</p>
+      </div>
+    </div>
+    <label class="perfil-sel"><span>Partida</span><select id="perfil" aria-label="Partida activa"></select></label>
+  </header>
+
+  <nav class="tabs" aria-label="Secciones de la guía">
+    <button type="button" data-view="lista"><span aria-hidden="true">☑</span>Lista</button>
+    <button type="button" data-view="mapa"><span aria-hidden="true">🗺</span>Mapa</button>
+    <button type="button" data-view="cerca"><span aria-hidden="true">📍</span>Cerca</button>
+    <button type="button" data-view="progreso"><span aria-hidden="true">📊</span>Progreso</button>
+    <button type="button" data-view="mas"><span aria-hidden="true">⋯</span>Más</button>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section id="view-lista" class="view" aria-labelledby="h-lista"><h2 id="h-lista" class="vh">Lista</h2></section>
+    <section id="view-mapa" class="view" aria-labelledby="h-mapa" hidden><h2 id="h-mapa" class="vh">Mapa</h2></section>
+    <section id="view-cerca" class="view" aria-labelledby="h-cerca" hidden><h2 id="h-cerca">Cerca de mí</h2></section>
+    <section id="view-progreso" class="view" aria-labelledby="h-progreso" hidden><h2 id="h-progreso" class="vh">Progreso</h2><div class="content"></div></section>
+    <section id="view-mas" class="view" aria-labelledby="h-mas" hidden><h2 id="h-mas" class="vh">Más</h2><div class="content"></div></section>
+  </main>
+
+  <div class="fab" id="fab">
+    <button type="button" class="btn fab-btn" id="btn-llevar"><span aria-hidden="true">↗</span> Llevar a Claude</button>
+    <button type="button" class="btn fab-btn primary" id="btn-preguntar" hidden><span aria-hidden="true">✦</span> Pregúntale a la guía</button>
+  </div>
+
+  <footer class="foot">
+    <p>Guía no oficial, sin relación con Shift Up ni Sony. Hecha por fans. Código MIT · Datos CC BY 4.0.</p>
+  </footer>
+
+  <dialog id="detalle" class="sheet" aria-label="Detalle"></dialog>
+  <dialog id="dlg-claude" class="sheet" aria-label="Llevar a Claude"></dialog>
+  <aside id="asistente" class="assistant" hidden aria-label="Pregúntale a la guía"></aside>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icono" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="14" fill="#14161f"/>
+      <path d="M14 50 L44 14 L50 20 L20 50 Z" fill="#e8eaf2"/>
+      <path d="M12 52 L18 46 L22 50 L16 56 Z" fill="#ff8a5b"/>
+      <path d="M46 34 l2.5 6.5 L55 43 l-6.5 2.5 L46 52 l-2.5 -6.5 L37 43 l6.5 -2.5 Z" fill="#ff8a5b"/>
+    </symbol>
+  </svg>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

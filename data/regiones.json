@@ -1,0 +1,105 @@
+{
+ "$schema": "./schema/meta.schema.json",
+ "regiones": [
+  {
+   "id": "eidos-7",
+   "nombre": "Eidos 7",
+   "corto": "e7",
+   "orden": 1,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Primera región. Ciudad en ruinas y lineal, sin mapa en el juego. Se vuelve a visitar más tarde para drenar el sector inundado.",
+   "mapa": "maps/eidos-7.svg"
+  },
+  {
+   "id": "xion",
+   "nombre": "Xion",
+   "corto": "xi",
+   "orden": 2,
+   "tipo": "abierta",
+   "mapa_en_juego": true,
+   "descripcion": "Ciudad base: tiendas, tablón de peticiones y misiones secundarias. Casi todo se cierra al terminar Abyss Levoire (primer punto de no retorno).",
+   "mapa": "maps/xion.svg"
+  },
+  {
+   "id": "wasteland",
+   "nombre": "Wasteland",
+   "corto": "wl",
+   "orden": 3,
+   "tipo": "abierta",
+   "mapa_en_juego": true,
+   "descripcion": "Primera zona abierta, con mapa en el juego. Aquí están la tienda de Volt (DLC NIKKE) y parte de las Stellar Tears (DLC NieR).",
+   "mapa": "maps/wasteland.svg"
+  },
+  {
+   "id": "altess-levoire",
+   "nombre": "Altess Levoire",
+   "corto": "al",
+   "orden": 4,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Instalación lineal, sin mapa ni escaneo.",
+   "mapa": "maps/altess-levoire.svg"
+  },
+  {
+   "id": "matrix-11",
+   "nombre": "Matrix 11",
+   "corto": "m11",
+   "orden": 5,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Zona subterránea lineal, sin mapa en el juego.",
+   "mapa": "maps/matrix-11.svg"
+  },
+  {
+   "id": "great-desert",
+   "nombre": "Great Desert",
+   "corto": "gd",
+   "orden": 6,
+   "tipo": "abierta",
+   "mapa_en_juego": false,
+   "descripcion": "Segunda zona abierta. El juego no trae mapa de esta región, así que aquí el esquema es el mapa. Aquí se abre la pesca.",
+   "mapa": "maps/great-desert.svg"
+  },
+  {
+   "id": "abyss-levoire",
+   "nombre": "Abyss Levoire",
+   "corto": "abl",
+   "orden": 7,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Instalación lineal, sin mapa ni escaneo. Al terminarla llega el primer punto de no retorno.",
+   "mapa": "maps/abyss-levoire.svg"
+  },
+  {
+   "id": "eidos-9",
+   "nombre": "Eidos 9",
+   "corto": "e9",
+   "orden": 8,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Región opcional: solo se abre con la barra de Lily al 100% antes de ir a Spire 4.",
+   "mapa": "maps/eidos-9.svg"
+  },
+  {
+   "id": "spire-4",
+   "nombre": "Spire 4",
+   "corto": "s4",
+   "orden": 9,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Última zona explorable. Al terminarla llega el segundo punto de no retorno.",
+   "mapa": "maps/spire-4.svg"
+  },
+  {
+   "id": "zona-final",
+   "nombre": "Zona final",
+   "corto": "zf",
+   "orden": 10,
+   "tipo": "lineal",
+   "mapa_en_juego": false,
+   "descripcion": "Lo que se juega después del segundo punto de no retorno: la Xion en ruinas y el Nido. Desde aquí no se puede volver a ninguna otra región.",
+   "mapa": "maps/zona-final.svg"
+  }
+ ]
+}

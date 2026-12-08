@@ -1,0 +1,817 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "lata",
+ "nota": "num = número de la lista de PowerPyx. Verificado: nombre y región coinciden con PowerPyx y con el checklist de Wand (Wand solo cubre Xion, Wasteland y Great Desert).",
+ "items": [
+  {
+   "id": "c-cryo-original",
+   "nombre_en": "Cryo Original",
+   "num": 1,
+   "region": "eidos-7",
+   "pasos": [
+    "Tras drenar con Oblivion: máquina expendedora en la parte baja, camino al Warehouse 77."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-e7"
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion (drenar el sector inundado de Eidos 7)"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-cryo-zero",
+   "nombre_en": "Cryo Zero",
+   "num": 2,
+   "region": "wasteland",
+   "pasos": [
+    "Entrada norte del área en forma de cruz, al sur: dispara a todos los puntos del blanco."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-pixie",
+   "nombre_en": "Pixie",
+   "num": 3,
+   "region": "xion",
+   "pasos": [
+    "En el suelo frente a la tienda de maniquíes, al norte."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-pixie-zero",
+   "nombre_en": "Pixie Zero",
+   "num": 4,
+   "region": "wasteland",
+   "pasos": [
+    "Bajo el puente roto: dispara a las vigas que atoran al robot.",
+    "La suelta junto al contenedor verde."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-newfoundland-dry",
+   "nombre_en": "Newfoundland Dry",
+   "num": 5,
+   "region": "matrix-11",
+   "pasos": [
+    "Arena del Juggernaut: sube por los contenedores azules a la barricada y baja las escaleras."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-m11"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-newfoundland-dry-zero",
+   "nombre_en": "Newfoundland Dry Zero",
+   "num": 6,
+   "region": "great-desert",
+   "pasos": [
+    "Dispara a la caja casi enterrada junto al Lesser Lurker."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-milky-pop",
+   "nombre_en": "Milky Pop",
+   "num": 7,
+   "region": "spire-4",
+   "pasos": [
+    "Tras la primera pelea con Belial, pasa el supply camp, rodea el muro y sigue hasta el final."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-s4"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-milky-pop-zero",
+   "nombre_en": "Milky Pop Zero",
+   "num": 8,
+   "region": "great-desert",
+   "pasos": [
+    "Sube las cornisas del acantilado, dispara al blanco para bajar la cuerda y cruza las barras."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-machinetta-americano",
+   "nombre_en": "The Machinetta Americano",
+   "num": 9,
+   "region": "xion",
+   "pasos": [
+    "Máquina del callejón junto a la estética de Gwen."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-machinetta-cafe-latte",
+   "nombre_en": "The Machinetta Café Latte",
+   "num": 10,
+   "region": "wasteland",
+   "pasos": [
+    "Área del lago: pon los 3 carritos en las placas.",
+    "La caja está en la entrada del lago."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-machinetta-caramel-macchiato",
+   "nombre_en": "The Machinetta Caramel Macchiato",
+   "num": 11,
+   "region": "xion",
+   "pasos": [
+    "Primera máquina a la derecha de la estatua gigante."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-cryo-cafe-original",
+   "nombre_en": "Cryo Café Original",
+   "num": 12,
+   "region": "wasteland",
+   "pasos": [
+    "Sal por la parte trasera del barco naufragado.",
+    "Está en el suelo a la izquierda."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-cryo-cafe-vanilla",
+   "nombre_en": "Cryo Café Vanilla",
+   "num": 13,
+   "region": "matrix-11",
+   "pasos": [
+    "Tras el Stalker, detrás de la plataforma giratoria gigante.",
+    "Sube la cornisa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-m11"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-cryo-cafe-mocha",
+   "nombre_en": "Cryo Café Mocha",
+   "num": 14,
+   "region": "great-desert",
+   "pasos": [
+    "Caja en medio del desierto: dispara a los 3 blancos en el orden en que aparecen."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-haven-earl-grey",
+   "nombre_en": "The Haven Earl Grey",
+   "num": 15,
+   "region": "great-desert",
+   "pasos": [
+    "Encima del hypertube junto a Ruined Buildings, al final."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-haven-milk-tea",
+   "nombre_en": "The Haven Milk Tea",
+   "num": 16,
+   "region": "great-desert",
+   "pasos": [
+    "Zona de la Guard Turret: carritos en las plataformas hasta que todo esté en verde."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-the-haven-green-tea",
+   "nombre_en": "The Haven Green Tea",
+   "num": 17,
+   "region": "wasteland",
+   "pasos": [
+    "Baja de la cornisa a las barras y síguelas hasta la caja del final."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-graint-barley",
+   "nombre_en": "GrainT Barley",
+   "num": 18,
+   "region": "wasteland",
+   "pasos": [
+    "Zona cercada junto a Altess Levoire: los 3 carritos en la placa izquierda para que marque 23 y 3."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-graint-oolong",
+   "nombre_en": "GrainT Oolong",
+   "num": 19,
+   "region": "xion",
+   "pasos": [
+    "Desde el refugio, baja por la cuerda a la caja y salta a la roca de atrás."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-graint-corn",
+   "nombre_en": "GrainT Corn",
+   "num": 20,
+   "region": "wasteland",
+   "pasos": [
+    "Máquina a la izquierda del camino hacia la sección de correr por la pared."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-nectar-orange",
+   "nombre_en": "Nectar Orange",
+   "num": 21,
+   "region": "wasteland",
+   "pasos": [
+    "Espectacular junto al campamento Central Great Canyon: mueve el bloque debajo y sube."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-nectar-grape",
+   "nombre_en": "Nectar Grape",
+   "num": 22,
+   "region": "great-desert",
+   "pasos": [
+    "Máquina junto a una roca grande cerca del Oasis."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-nectar-apple",
+   "nombre_en": "Nectar Apple",
+   "num": 23,
+   "region": "spire-4",
+   "pasos": [
+    "Detrás del sillón, arriba a la derecha del cuarto tras el primer campamento del Space Center."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-s4"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-nectar-cranberry",
+   "nombre_en": "Nectar Cranberry",
+   "num": 24,
+   "region": "great-desert",
+   "pasos": [
+    "Cuélgate de la cornisa del muro hasta los robots de mantenimiento y salta entre ellos."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-elixir-carrot",
+   "nombre_en": "Elixir Carrot",
+   "num": 25,
+   "region": "eidos-7",
+   "pasos": [
+    "Tras drenar con Oblivion: mesa del restaurante Red Grill."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-e7"
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion (drenar el sector inundado de Eidos 7)"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-elixir-green",
+   "nombre_en": "Elixir Green",
+   "num": 26,
+   "region": "wasteland",
+   "pasos": [
+    "Encima de las plataformas metálicas, saltando desde la rampa cercana."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-behemoth-red",
+   "nombre_en": "Behemoth Red",
+   "num": 27,
+   "region": "xion",
+   "pasos": [
+    "Máquina del callejón izquierdo del centro."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-behemoth-green",
+   "nombre_en": "Behemoth Green",
+   "num": 28,
+   "region": "wasteland",
+   "pasos": [
+    "Meseta junto al campamento Western Great Canyon: empuja 2 esferas a los botones."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-behemoth-black",
+   "nombre_en": "Behemoth Black",
+   "num": 29,
+   "region": "great-desert",
+   "pasos": [
+    "Estacionamiento: cajas naranjas en los lugares 12, 2 y 13."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-liquid-fire",
+   "nombre_en": "Liquid Fire",
+   "num": 30,
+   "region": "great-desert",
+   "pasos": [
+    "Caja en una azotea: destruye los drones con barriles explosivos que te atacan."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-liquid-lightning",
+   "nombre_en": "Liquid Lightning",
+   "num": 31,
+   "region": "spire-4",
+   "pasos": [
+    "Al final de las bandas transportadoras, detrás de los contenedores de la derecha."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-s4"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-liquid-nuclear",
+   "nombre_en": "Liquid Nuclear",
+   "num": 32,
+   "region": "great-desert",
+   "pasos": [
+    "Por el andamio a un edificio roto.",
+    "Empuja la caja naranja y sal al callejón trasero."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-potential-blast",
+   "nombre_en": "Potential Blast",
+   "num": 33,
+   "region": "eidos-7",
+   "pasos": [
+    "Construction Zone: 3er piso del edificio roto, en la mesa a la derecha de la barra."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-e7"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-potential-tempest",
+   "nombre_en": "Potential Tempest",
+   "num": 34,
+   "region": "wasteland",
+   "pasos": [
+    "Activa todas las terminales azules de la Solar Tower.",
+    "La caja final está sobre contenedores azules."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-potential-frost",
+   "nombre_en": "Potential Frost",
+   "num": 35,
+   "region": "great-desert",
+   "pasos": [
+    "Sube al techo del autobús escolar, usa el subibaja y cruza los láseres."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-dionysus-c",
+   "nombre_en": "Dionysus C",
+   "num": 36,
+   "region": "xion",
+   "pasos": [
+    "Junto a los botes de basura, en el camino al tablón."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-moonwell",
+   "nombre_en": "Moonwell",
+   "num": 37,
+   "region": "spire-4",
+   "pasos": [
+    "Tras la Machine Hive, rodea el muro a la derecha hasta la máquina (también se pesca en el Oasis)."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-s4"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-starwell",
+   "nombre_en": "Starwell",
+   "num": 38,
+   "region": "great-desert",
+   "pasos": [
+    "Al oeste del campamento Crumbling Rooftop, letrero Road Closed: pon una Smart Mine donde parpadea."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-mountain-sparkle-mont-blanc",
+   "nombre_en": "Mountain Sparkle Mont Blanc",
+   "num": 39,
+   "region": "xion",
+   "pasos": [
+    "Máquina expendedora arriba de Sisters' Junk."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-mountain-sparkle-everest",
+   "nombre_en": "Mountain Sparkle Everest",
+   "num": 40,
+   "region": "great-desert",
+   "pasos": [
+    "Desde el campamento Middle Path between Ruins: empuja la caja naranja a los láseres."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-mountain-sparkle-halla",
+   "nombre_en": "Mountain Sparkle Halla",
+   "num": 41,
+   "region": "wasteland",
+   "pasos": [
+    "Al norte del campamento Western Great Canyon, por las cornisas amarillas."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "lily": true
+  },
+  {
+   "id": "c-cryo-the-clear",
+   "nombre_en": "Cryo the Clear",
+   "num": 42,
+   "region": "wasteland",
+   "pasos": [
+    "Desde el punto de viaje rápido, baja al subterráneo y sigue hasta la reja."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-cryo-the-malt",
+   "nombre_en": "Cryo the Malt",
+   "num": 43,
+   "region": "great-desert",
+   "pasos": [
+    "Dispara al blanco, sube a la azotea y activa 3 fusibles antes de que acabe el tiempo."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-bayern-hefe-weissbier",
+   "nombre_en": "Bayern Hefe Weissbier",
+   "num": 44,
+   "region": "wasteland",
+   "pasos": [
+    "Máquina cerca de los edificios rotos."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-bayern-weissbier-dunkel",
+   "nombre_en": "Bayern Weissbier Dunkel",
+   "num": 45,
+   "region": "xion",
+   "pasos": [
+    "Callejón detrás del edificio que será la tienda de Lyle."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-xion",
+    "wand-xion"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-corsair-lager",
+   "nombre_en": "Corsair Lager",
+   "num": 46,
+   "region": "wasteland",
+   "pasos": [
+    "Extremo norte: palanca, vence a 2 torretas, palanca otra vez y corre a la plataforma."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-wl",
+    "wand-wl"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-corsair-ale",
+   "nombre_en": "Corsair Ale",
+   "num": 47,
+   "region": "matrix-11",
+   "pasos": [
+    "Zona de agua del final: nada a la derecha, pasa bajo la reja y sube a la plataforma."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-m11"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-johnson-s-highball-lemon",
+   "nombre_en": "Johnson's Highball Lemon",
+   "num": 48,
+   "region": "great-desert",
+   "pasos": [
+    "Cueva con 2 Lurkers: mueve la caja naranja a las cornisas y sube."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  },
+  {
+   "id": "c-johnson-s-highball-ginger",
+   "nombre_en": "Johnson's Highball Ginger",
+   "num": 49,
+   "region": "great-desert",
+   "pasos": [
+    "Máquina junto al campamento Buried Ruins."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-latas",
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "lily": true
+  }
+ ]
+}

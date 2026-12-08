@@ -1,0 +1,2769 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "traje",
+ "grupos": [
+  {
+   "id": "base",
+   "nombre": "Juego base",
+   "descripcion": "Los 40 trajes del juego base. Los que falten en la primera partida se pueden sacar en NG+."
+  },
+  {
+   "id": "ngp",
+   "nombre": "Variantes NG+",
+   "descripcion": "Salen en NG+ del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. Si consigues el base en la partida actual, la variante se recorre a la siguiente."
+  },
+  {
+   "id": "ngpp",
+   "nombre": "Variantes NG++",
+   "descripcion": "Tercera partida. Salen solo si ya tenías la variante NG+ de una partida anterior."
+  },
+  {
+   "id": "extra",
+   "nombre": "DLC y actualizaciones",
+   "descripcion": "NIKKE, NieR, Boss Challenge, retos de fotos, pesca y trajes de parches."
+  },
+  {
+   "id": "soon",
+   "nombre": "Colaboración Bayonetta",
+   "descripcion": "Gratis con la actualización 1.015 (5 de noviembre de 2026). Deberían aparecer en la lista de nanotrajes; si no, revisa la caja de bonos junto al refugio en Xion."
+  }
+ ],
+ "nota": "nombre_es_oficial viene del chat original y no se pudo comprobar contra el juego.",
+ "items": [
+  {
+   "id": "s-base-black-full-dress",
+   "nombre_en": "Black Full Dress",
+   "nombre_es": "Vestido largo negro",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Lyle, afinidad 2."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-black-pearl",
+   "nombre_en": "Black Pearl",
+   "nombre_es": "Perla negra",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "premio",
+   "pasos": [
+    "Premio por las 49 latas: se reclama en la vitrina de latas junto al Tetrapod (refugio de Xion)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "wand-gd",
+    "wand-wl",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-base-black-rose",
+   "nombre_en": "Black Rose",
+   "nombre_es": "Rosa negra",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Spire 4, sala principal del centro aeroespacial (esquiva los láseres)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-black-wave",
+   "nombre_en": "Black Wave",
+   "nombre_es": "Ola negra",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert, sureste: al este del campamento Debris-filled Entryway (al sur de Buried Ruins).",
+    "Mueve la caja amarilla para trepar al edificio roto.",
+    "El cofre está arriba."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-blue-monsoon",
+   "nombre_en": "Blue Monsoon",
+   "nombre_es": "Monzón azul",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "great-desert",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Precious Treasure."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-cyber-magician",
+   "nombre_en": "Cyber Magician",
+   "nombre_es": "Cibermaga",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, al noreste del basurero.",
+    "En el cofre final dispara a los blancos, no a los rojos."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-cybernetic-bondage",
+   "nombre_en": "Cybernetic Bondage",
+   "nombre_es": "Servidumbre cibernética",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert, cofre con contraseña al noroeste del Oasis."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-cybernetic-dress",
+   "nombre_en": "Cybernetic Dress",
+   "nombre_es": "Vestido cibernético",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, afinidad 3."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-biker",
+   "nombre_en": "Daily Biker",
+   "nombre_es": "Motero cotidiano",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Lyle, afinidad 2."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-denim",
+   "nombre_en": "Daily Denim",
+   "nombre_es": "Tela vaquera cotidiana",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Lyle, afinidad 3."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-force",
+   "nombre_en": "Daily Force",
+   "nombre_es": "Fuerza cotidiana",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Matrix 11, pasando el Rotten Labyrinth."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-knitted-dress",
+   "nombre_en": "Daily Knitted Dress",
+   "nombre_es": "Vestido de punto cotidiano",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Matrix 11, vagón de tren a la izquierda en la estación."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-mascot",
+   "nombre_en": "Daily Mascot",
+   "nombre_es": "Mascota cotidiana",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Matrix 11, alcantarillas: en el hoyo que abre un enemigo."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-daily-sailor",
+   "nombre_en": "Daily Sailor",
+   "nombre_es": "Marinero cotidiano",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert, edificio en ruinas al norte del barco varado."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-fluffy-bear",
+   "nombre_en": "Fluffy Bear",
+   "nombre_es": "Oso blandito",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "global",
+   "obtencion": "mision",
+   "pasos": [
+    "Misión Memories in the Doll."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-base-holiday-rabbit",
+   "nombre_en": "Holiday Rabbit",
+   "nombre_es": "Conejo vacacional",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, basurero noreste, tras vencer al Corrupter y los drones."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-junk-mechanic",
+   "nombre_en": "Junk Mechanic",
+   "nombre_es": "Mecánica de chatarra",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Lyle (Xion), afinidad 3."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-keyhole-suit",
+   "nombre_en": "Keyhole Suit",
+   "nombre_es": "Traje de cerradura",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, afinidad 3."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-base-la-vie-en-rose",
+   "nombre_en": "La Vie en Rose",
+   "nombre_es": "La Vie en Rose",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "wasteland",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Recruit Passcode Specialists: con los 6 Chapters of Trial, abre el contenedor del barco en Great Canyon (Wasteland) con βθαλδζ."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ],
+   "contrasena": "βθαλδζ"
+  },
+  {
+   "id": "s-base-motivation",
+   "nombre_en": "Motivation",
+   "nombre_es": "Motivación",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 9, tras destruir las 6 crisálidas."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-base-moutan-peony",
+   "nombre_en": "Moutan Peony",
+   "nombre_es": "Paeonia suffruticosa",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, afinidad 3."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-ocean-maid",
+   "nombre_en": "Ocean Maid",
+   "nombre_es": "Muchacha oceánica",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "great-desert",
+   "obtencion": "tienda",
+   "pasos": [
+    "Premio de Clyde por los 25 peces."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "steam-iron",
+    "wand-gd",
+    "wand-wl",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-base-orca-engineer",
+   "nombre_en": "Orca Engineer",
+   "nombre_es": "Ingeniera de Orca",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Spire 4: justo después de vencer a Belial, sube la escalera metálica al campamento.",
+    "La caja roja pequeña está detrás de él."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-orca-exploration-suit",
+   "nombre_en": "Orca Exploration Suit",
+   "nombre_es": "Traje de exploración de Orca",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, afinidad 2."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-photogenic",
+   "nombre_en": "Photogenic",
+   "nombre_es": "Fotogénico",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Spire 4, después de la pelea con Karakuri."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-planet-diving-suit-2nd",
+   "nombre_en": "Planet Diving Suit (2nd)",
+   "nombre_es": "Traje de buceo planetario (2º)",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne (Xion), afinidad 2."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-planet-diving-suit-3rd",
+   "nombre_en": "Planet Diving Suit (3rd)",
+   "nombre_es": "Traje de buceo planetario (3º)",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "abyss-levoire",
+   "obtencion": "cofre",
+   "pasos": [
+    "Abyss Levoire, instalación científica (esquiva los láseres)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-planet-diving-suit-6th",
+   "nombre_en": "Planet Diving Suit (6th)",
+   "nombre_es": "Traje de buceo planetario (6º)",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-9",
+   "obtencion": "premio",
+   "pasos": [
+    "Bono de preventa, o caja roja en Eidos 9 (Fallen Overpass, detrás de la puerta)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "steam-iron"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-base-planet-diving-suit-7th",
+   "nombre_en": "Planet Diving Suit (7th)",
+   "nombre_es": "Traje de buceo planetario (7º)",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Traje inicial."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-planet-diving-suit-7th-v2",
+   "nombre_en": "Planet Diving Suit (7th) V2",
+   "nombre_es": "Traje de buceo planetario (7º) V2",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 7, cuarto bajo la estación del monorriel."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-prototype-planet-diving-suit",
+   "nombre_en": "Prototype Planet Diving Suit",
+   "nombre_es": "Prototipo de traje de buceo planetario",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, después de Abyss Levoire."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-punk-top",
+   "nombre_en": "Punk Top",
+   "nombre_es": "Parte de arriba punk",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 9: desde la azotea del estacionamiento de varios pisos, salta a la reja y baja hasta el suelo.",
+    "Ahí está el cofre."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-base-racer-s-high",
+   "nombre_en": "Racer's High",
+   "nombre_es": "Subidón del corredor",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, puente de roca angosto al islote al suroeste del primer campamento."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-raven-suit",
+   "nombre_en": "Raven Suit",
+   "nombre_es": "Traje de cuervo",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Se recibe al empezar NG+."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-red-passion",
+   "nombre_en": "Red Passion",
+   "nombre_es": "Pasión roja",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 7, Construction Zone, con la grúa derecha."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-skin-suit",
+   "nombre_en": "Skin Suit",
+   "nombre_es": "Traje de piel",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Traje inicial."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-base-sky-ace",
+   "nombre_en": "Sky Ace",
+   "nombre_es": "As de los cielos",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Misión Encounter (historia de Kaya)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-base-sporty-yellow",
+   "nombre_en": "Sporty Yellow",
+   "nombre_es": "Amarillo deportivo",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, Forbidden Area.",
+    "Requiere vencer al Brute."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-base-stargazer-suit",
+   "nombre_en": "Stargazer Suit",
+   "nombre_es": "Traje de astrónoma",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Contenido Deluxe: viene en la Deluxe o la Complete Edition, o con el Deluxe Pack que se vende aparte en PS Store."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ],
+   "etiqueta": "Deluxe"
+  },
+  {
+   "id": "s-base-wasteland-adventurer",
+   "nombre_en": "Wasteland Adventurer",
+   "nombre_es": "Aventurero del páramo",
+   "nombre_es_oficial": true,
+   "grupo": "base",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 7, sector inundado, después de drenarlo en Oblivion."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-air-ace",
+   "nombre_en": "Air Ace",
+   "nombre_es": "As del aire",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Variante de As de los cielos. misión Encounter."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-angelic-rose",
+   "nombre_en": "Angelic Rose",
+   "nombre_es": "Rosa angelical",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Rosa negra.",
+    "Spire 4."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-autonetic-bondage",
+   "nombre_en": "Autonetic Bondage",
+   "nombre_es": "Servidumbre autonética",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ de Cybernetic Bondage.",
+    "Sale del mismo cofre sumergido del Oasis, con la misma contraseña, si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-comfort-force",
+   "nombre_en": "Comfort Force",
+   "nombre_es": "Fuerza cómoda",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Fuerza cotidiana.",
+    "Matrix 11."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-comfort-knitted-dress",
+   "nombre_en": "Comfort Knitted Dress",
+   "nombre_es": "Vestido de punto cómodo",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Vestido de punto cotidiano.",
+    "Matrix 11."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-comfort-mascot",
+   "nombre_en": "Comfort Mascot",
+   "nombre_es": "Mascota cómoda",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Mascota cotidiana.",
+    "Matrix 11."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-comfort-sailor",
+   "nombre_en": "Comfort Sailor",
+   "nombre_es": "Marinero cómodo",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ de Daily Sailor.",
+    "Sale del mismo cofre del Great Desert si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-crew-style",
+   "nombre_en": "Crew Style",
+   "nombre_es": "Estilo de tripulación",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Cofre exclusivo de NG+, sur de Wasteland."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "s-ngp-cyber-trickster",
+   "nombre_en": "Cyber Trickster",
+   "nombre_es": "Cibertimadora",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Cibermaga.",
+    "Wasteland."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-cybernetic-suit",
+   "nombre_en": "Cybernetic Suit",
+   "nombre_es": "Traje cibernético",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Vestido cibernético.",
+    "Roxanne."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-emerald-passion",
+   "nombre_en": "Emerald Passion",
+   "nombre_es": "Pasión esmeralda",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Pasión roja.",
+    "Eidos 7."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-fourseconds-biker",
+   "nombre_en": "FourSeconds Biker",
+   "nombre_es": "Motero CuatroSegundos",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Motero cotidiano. patrón de Lyle, afinidad 2.",
+    "Se fabrica en un campamento."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-fourseconds-denim",
+   "nombre_en": "FourSeconds Denim",
+   "nombre_es": "Tela vaquera CuatroSegundos",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Tela vaquera cotidiana.",
+    "Lyle."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-fourseconds-striped-denim",
+   "nombre_en": "FourSeconds Striped Denim",
+   "nombre_es": "Tela vaquera a rayas CuatroSegundos",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Sale del contenedor del barco en Great Canyon (Wasteland), con la contraseña βθαλδζ de la petición Recruit Passcode Specialists, en NG+ y solo si ya tenías La Vie en Rose de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "contrasena": "βθαλδζ"
+  },
+  {
+   "id": "s-ngp-holiday-bunny",
+   "nombre_en": "Holiday Bunny",
+   "nombre_es": "Conejita vacacional",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Conejo vacacional.",
+    "Wasteland."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-junk-engineer",
+   "nombre_en": "Junk Engineer",
+   "nombre_es": "Ingeniera de chatarra",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Mecánica de chatarra. patrón de Lyle, afinidad 3.",
+    "Se fabrica en un campamento."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-keyhole-dress",
+   "nombre_en": "Keyhole Dress",
+   "nombre_es": "Vestido de cerradura",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Traje de cerradura.",
+    "Roxanne."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-orca-pathfinder",
+   "nombre_en": "Orca Pathfinder",
+   "nombre_es": "Explorador de Orca",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Traje de exploración de Orca.",
+    "Roxanne."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-orca-techie",
+   "nombre_en": "Orca Techie",
+   "nombre_es": "Tecnóloga de Orca",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ de Orca Engineer.",
+    "Sale de la misma caja roja tras vencer a Belial en Spire 4 si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-pink-bear",
+   "nombre_en": "Pink Bear",
+   "nombre_es": "Oso rosa",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "global",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Oso blandito.",
+    "Memories in the Doll."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-planet-diving-suit-2nd-v2",
+   "nombre_en": "Planet Diving Suit (2nd) V2",
+   "nombre_es": "Traje de buceo planetario (2º) V2",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante del (2º).",
+    "Roxanne."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-planet-diving-suit-3rd-v2",
+   "nombre_en": "Planet Diving Suit (3rd) V2",
+   "nombre_es": "Traje de buceo planetario (3º) V2",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "abyss-levoire",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante del (3º).",
+    "Abyss Levoire."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-planet-diving-suit-6th-v2",
+   "nombre_en": "Planet Diving Suit (6th) V2",
+   "nombre_es": "Traje de buceo planetario (6º) V2",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ del Planet Diving Suit (6th).",
+    "Sale de la misma caja de Eidos 9 si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngp-planet-diving-suit-7th-v3",
+   "nombre_en": "Planet Diving Suit (7th) V3",
+   "nombre_es": "Traje de buceo planetario (7º) V3",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante del (7º) V2.",
+    "Eidos 7."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-prototype-planet-diving-suit-v2",
+   "nombre_en": "Prototype Planet Diving Suit V2",
+   "nombre_es": "Prototipo de traje de buceo planetario V2",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante del prototipo. patrón en la tienda de Roxanne en NG+.",
+    "Aparece después de Abyss Levoire o al volver de Spire 4 (las guías no coinciden)."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": false,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ],
+   "discrepancia": "Las guías no coinciden en cuándo aparece el patrón en la tienda de Roxanne: unas dicen después de Abyss Levoire y otras al volver de Spire 4."
+  },
+  {
+   "id": "s-ngp-punk-style",
+   "nombre_en": "Punk Style",
+   "nombre_es": "Estilo punk",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ de Punk Top.",
+    "Sale del mismo cofre de Eidos 9 si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngp-red-pearl",
+   "nombre_en": "Red Pearl",
+   "nombre_es": "Perla roja",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Perla negra. patrón en la tienda de Lyle cuando ya tienes la Perla negra (49 latas)."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-resonance",
+   "nombre_en": "Resonance",
+   "nombre_es": "Resonancia",
+   "nombre_es_oficial": false,
+   "grupo": "ngp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Motivación.",
+    "Eidos 9."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngp-speeder-s-high",
+   "nombre_en": "Speeder's High",
+   "nombre_es": "Subidón del acelerador",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Subidón del corredor.",
+    "Wasteland."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-sporty-energy",
+   "nombre_en": "Sporty Energy",
+   "nombre_es": "Energía deportiva",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Amarillo deportivo.",
+    "Forbidden Area."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-telegenic",
+   "nombre_en": "Telegenic",
+   "nombre_es": "Telegénico",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Fotogénico.",
+    "Spire 4."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-wasteland-explorer",
+   "nombre_en": "Wasteland Explorer",
+   "nombre_es": "Explorador del páramo",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Aventurero del páramo.",
+    "Eidos 7."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-white-full-dress",
+   "nombre_en": "White Full Dress",
+   "nombre_es": "Vestido largo blanco",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Variante de Vestido largo negro. patrón de Lyle, afinidad 2.",
+    "Se fabrica en un campamento."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-white-monsoon",
+   "nombre_en": "White Monsoon",
+   "nombre_es": "Monzón blanco",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Monzón azul.",
+    "Precious Treasure."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngp-wild-wave",
+   "nombre_en": "Wild Wave",
+   "nombre_es": "Ola salvaje",
+   "nombre_es_oficial": true,
+   "grupo": "ngp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante NG+ de Black Wave.",
+    "Sale del mismo cofre al este del campamento Debris-filled Entryway si ya tenías el traje base de una partida anterior."
+   ],
+   "requisitos": {
+    "partida": "ngp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-ngpp-aqua-pearl",
+   "nombre_en": "Aqua Pearl",
+   "nombre_es": "Perla aguamarina",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Vestido de punto cómodo.",
+    "Matrix 11, Closed Off Platform, dentro de un vagón."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-black-lotus",
+   "nombre_en": "Black Lotus",
+   "nombre_es": "Loto negro",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 7, sector inundado, después de Oblivion."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-extreme-bunny",
+   "nombre_en": "Extreme Bunny",
+   "nombre_es": "Conejita extrema",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Energía deportiva.",
+    "Forbidden Area, tras el Brute."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-fourseconds-essential-wear",
+   "nombre_en": "FourSeconds Essential Wear",
+   "nombre_es": "Ropa esencial CuatroSegundos",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert, con Precious Treasure desbloqueada: vuela el barril a la izquierda del autobús para abrir el paso del puente."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-hydrangea",
+   "nombre_en": "Hydrangea",
+   "nombre_es": "Hortensia",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Estilo punk.",
+    "Eidos 9, Sector 2, cerca del estacionamiento derrumbado."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngpp-neurocircuit-bondage",
+   "nombre_en": "Neurocircuit Bondage",
+   "nombre_es": "Servidumbre neurocircuito",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert, cofre hundido del Oasis."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-office-style",
+   "nombre_en": "Office Style",
+   "nombre_es": "Estilo de oficina",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, montaña junto a Altess Levoire."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-peony",
+   "nombre_en": "Peony",
+   "nombre_es": "Peonía",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Pasión esmeralda.",
+    "Eidos 7, Construction Zone, detrás del mural derecho cerca de la salida."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "ppx-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-planet-diving-protection-suit-7th",
+   "nombre_en": "Planet Diving Protection Suit (7th)",
+   "nombre_es": "Traje de protección de buceo planetario (7º)",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-7",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 7, Petelos Plaza, bajo el monorriel."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-planet-diving-protection-suit-7th-v2",
+   "nombre_en": "Planet Diving Protection Suit (7th) V2",
+   "nombre_es": "Traje de protección de buceo planetario (7º) V2",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "abyss-levoire",
+   "obtencion": "cofre",
+   "pasos": [
+    "Abyss Levoire, Closed Lobby."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-planet-diving-suit-5th",
+   "nombre_en": "Planet Diving Suit (5th)",
+   "nombre_es": "Traje de buceo planetario (5º)",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Matrix 11, Rotten Labyrinth."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-planet-diving-suit-6th-v3",
+   "nombre_en": "Planet Diving Suit (6th) V3",
+   "nombre_es": "Traje de buceo planetario (6º) V3",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Eidos 9, Sector 1."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngpp-prototype-neurolink-suit",
+   "nombre_en": "Prototype Neurolink Suit",
+   "nombre_es": "Prototipo de traje Neurolink",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland Basin."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-prototype-sensate-suit",
+   "nombre_en": "Prototype Sensate Suit",
+   "nombre_es": "Prototipo de traje sensorial",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Great Desert."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-sensate-skin",
+   "nombre_en": "Sensate Skin",
+   "nombre_es": "Piel sensorial",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Wasteland, Barren Land."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-shadow-kunoichi",
+   "nombre_en": "Shadow Kunoichi",
+   "nombre_es": "Kunoichi de las sombras",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "matrix-11",
+   "obtencion": "cofre",
+   "pasos": [
+    "Matrix 11, alcantarillas."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-silver-kunoichi",
+   "nombre_en": "Silver Kunoichi",
+   "nombre_es": "Kunoichi plateada",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Tecnóloga de Orca.",
+    "Spire 4, entrada del Space Logistics Complex."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-ultimate-bunny",
+   "nombre_en": "Ultimate Bunny",
+   "nombre_es": "Conejita definitiva",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "spire-4",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Rosa angelical.",
+    "Spire 4, sala de la trampa láser."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-war-aegis",
+   "nombre_en": "War Aegis",
+   "nombre_es": "Égida de guerra",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "great-desert",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Ola salvaje.",
+    "Great Desert."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-ngpp-war-suit",
+   "nombre_en": "War Suit",
+   "nombre_es": "Traje de guerra",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "eidos-9",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Resonancia.",
+    "Eidos 9, montaña rusa."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "etiqueta": "Eidos 9"
+  },
+  {
+   "id": "s-ngpp-white-pearl",
+   "nombre_en": "White Pearl",
+   "nombre_es": "Perla blanca",
+   "nombre_es_oficial": false,
+   "grupo": "ngpp",
+   "region": "wasteland",
+   "obtencion": "cofre",
+   "pasos": [
+    "Variante de Cibertimadora.",
+    "Wasteland Basin.",
+    "Dispara a los blancos, no a los rojos."
+   ],
+   "requisitos": {
+    "partida": "ngpp"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-extra-black-kunoichi",
+   "nombre_en": "Black Kunoichi",
+   "nombre_es": "Kunoichi negra",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "premio",
+   "pasos": [
+    "Refugio de Adam (actualización 1.003)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-cooling-suit",
+   "nombre_en": "Cooling Suit",
+   "nombre_es": "Traje refrigerante",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "wasteland",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Volt, 1 Bone-Wrench."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-crimson-wings",
+   "nombre_en": "Crimson Wings",
+   "nombre_es": "Conjunto Alas carmesí",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Regalo automático de la actualización 1.011."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-extra-cyber-bunny",
+   "nombre_en": "Cyber Bunny",
+   "nombre_es": "Ciberconejita",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Roxanne, afinidad 3 (algunas guías dicen que solo en NG++)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "discrepancia": "Algunas guías dicen que solo sale en NG++; la guía de Steam de Iron lo pone en la tienda de Roxanne con afinidad 3, sin pedir NG++."
+  },
+  {
+   "id": "s-extra-cyber-illusionist",
+   "nombre_en": "Cyber Illusionist",
+   "nombre_es": "Ciberilusionista",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "jefe",
+   "pasos": [
+    "Boss Challenge: vence a Raven en Difícil."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-elegant-dress",
+   "nombre_en": "Elegant Dress",
+   "nombre_es": "Vestido elegante",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "wasteland",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Volt (Wasteland), 1 Bone-Wrench."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-elysion-combat-uniform",
+   "nombre_en": "Elysion Combat Uniform",
+   "nombre_es": "Uniforme de combate de Elysion",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "wasteland",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Volt, 1 Bone-Wrench."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-fourseconds-black-denim",
+   "nombre_en": "FourSeconds Black Denim",
+   "nombre_es": "Tela vaquera negra CuatroSegundos",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Like Butterflies."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "s-extra-fourseconds-destroyed-denim",
+   "nombre_en": "FourSeconds Destroyed Denim",
+   "nombre_es": "Tela vaquera rota CuatroSegundos",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Patrón en la tienda de Roxanne (no reaparece si ya lo tienes)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-fourseconds-everyday-wear",
+   "nombre_en": "FourSeconds Everyday Wear",
+   "nombre_es": "Ropa de diario CuatroSegundos",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Photography Club."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-midsummer-alice",
+   "nombre_en": "Midsummer Alice",
+   "nombre_es": "Alicia de pleno verano",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Roxanne."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-midsummer-redhood",
+   "nombre_en": "Midsummer Redhood",
+   "nombre_es": "Caperucita de pleno verano",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Roxanne."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-missing-link",
+   "nombre_en": "Missing Link",
+   "nombre_es": "Enlace perdido",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "wasteland",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Volt, 1 Bone-Wrench."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-neurolink-skin",
+   "nombre_en": "Neurolink Skin",
+   "nombre_es": "Piel Neurolink",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Cat Photo Exhibition."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-extra-neurolink-suit",
+   "nombre_en": "Neurolink Suit",
+   "nombre_es": "Traje Neurolink",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "jefe",
+   "pasos": [
+    "Boss Challenge: los 19 jefes en Normal o Difícil."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-extra-never-look-back",
+   "nombre_en": "Never Look Back",
+   "nombre_es": "Nunca mires atrás",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "wasteland",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Volt, 1 Bone-Wrench."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-ocean-string",
+   "nombre_en": "Ocean String",
+   "nombre_es": "Cuerda oceánica",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "matrix-11",
+   "obtencion": "mision",
+   "pasos": [
+    "Puerta secreta de Matrix 11 (sala de desarrolladores).",
+    "Requisitos: CnL, Madame Machine y la petición Strange Signal.",
+    "Desde el campamento Temporary Armory Entrance ve a la izquierda, sube el elevador y sigue a la derecha hasta los Cricket Butchers.",
+    "La puerta queda a tu izquierda.",
+    "Puerta θεθλβλ, cofre de la 2.ª sala θβδζκε."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "contrasena": "Puerta θεθλβλ · cofre θβδζκε",
+   "discrepancia": "La guía de Steam de Iron lo ubica en el Rotten Labyrinth; Game Rant y la corrección del chat original lo ubican en una puerta secreta de Matrix 11 (sala de desarrolladores). Las contraseñas θεθλβλ y θβδζκε vienen de Game Rant; una guía de Steam no coincide."
+  },
+  {
+   "id": "s-extra-planet-diving-suit-captain",
+   "nombre_en": "Planet Diving Suit (Captain)",
+   "nombre_es": "Traje de buceo planetario (Capitana)",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Incluido en la Complete Edition de PS5 (noviembre de 2025).",
+    "Las fuentes consultadas no mencionan otra forma de conseguirlo."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-royal-guard-suit",
+   "nombre_en": "Royal Guard Suit",
+   "nombre_es": "Traje de guardia real",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "jefe",
+   "pasos": [
+    "Boss Challenge: vence a Mann en Normal o Difícil."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "steam-iron"
+   ]
+  },
+  {
+   "id": "s-extra-santa-dress",
+   "nombre_en": "Santa Dress",
+   "nombre_es": "Vestido de Santa",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Actualización navideña 1.010."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "gr-trajes",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "s-extra-tidal-maid",
+   "nombre_en": "Tidal Maid",
+   "nombre_es": "Muchacha de la marea",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "great-desert",
+   "obtencion": "pesca",
+   "pasos": [
+    "Pesca una caja en el Oasis con Strange Bait (con Muchacha oceánica puesto)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "gr-trajes",
+    "steam-iron"
+   ],
+   "discrepancia": "La guía de Steam de Iron dice que hay rumores de que no hace falta llevar puesto Ocean Maid y un comentario dice que salió de una caja resistente (sturdy box), no de la caja vieja."
+  },
+  {
+   "id": "s-extra-wandering-swordfighter",
+   "nombre_en": "Wandering Swordfighter",
+   "nombre_es": "Espadachina vagabunda",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "jefe",
+   "pasos": [
+    "Vence a Scarlet en Boss Challenge (Normal o más)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "s-extra-war-dress",
+   "nombre_en": "War Dress",
+   "nombre_es": "Vestido de guerra",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "mision",
+   "pasos": [
+    "Petición Pisces (peces del Great Desert)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "s-extra-wave-diver-bikini",
+   "nombre_en": "Wave Diver Bikini",
+   "nombre_es": "Bikini de buceadora ola",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "great-desert",
+   "obtencion": "tienda",
+   "pasos": [
+    "Patrón en la tienda de Clyde (Oasis) por 1,500 de puntaje de pesca.",
+    "Se fabrica en un campamento."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-wave-oblique-monokini",
+   "nombre_en": "Wave Oblique Monokini",
+   "nombre_es": "Monokini oblicuo ola",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "great-desert",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Clyde (Great Desert)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-white-kunoichi",
+   "nombre_en": "White Kunoichi",
+   "nombre_es": "Kunoichi blanca",
+   "nombre_es_oficial": false,
+   "grupo": "extra",
+   "region": "xion",
+   "obtencion": "premio",
+   "pasos": [
+    "Refugio de Adam (actualización 1.003)."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-yorha-no-2-type-b-uniform",
+   "nombre_en": "YoRHa No.2 Type B Uniform",
+   "nombre_es": "YoRHa Type B No.2",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Emil, 2 Stellar Tears."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-yorha-type-a-no-2-uniform",
+   "nombre_en": "YoRHa Type A No.2 Uniform",
+   "nombre_es": "YoRHa Type A No.2",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Emil, 2 Stellar Tears."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-yorha-uniform-1",
+   "nombre_en": "YoRHa Uniform 1",
+   "nombre_es": "Uniforme YoRHa 1",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Emil, 2 Stellar Tears."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-extra-yorha-unofficial-ceremonial-attire",
+   "nombre_en": "YoRHa Unofficial Ceremonial Attire",
+   "nombre_es": "Atuendo ceremonial no oficial YoRHa",
+   "nombre_es_oficial": true,
+   "grupo": "extra",
+   "region": "global",
+   "obtencion": "tienda",
+   "pasos": [
+    "Tienda de Emil, 2 Stellar Tears."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ]
+  },
+  {
+   "id": "s-soon-couture-bullet-bayonetta",
+   "nombre_en": "Couture Bullet: Bayonetta",
+   "nombre_es": "Couture Bullet: Bayonetta",
+   "nombre_es_oficial": true,
+   "grupo": "soon",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Actualización 1.015. trae lentes y aretes de Bayonetta."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron",
+    "ath-bayo"
+   ],
+   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+  },
+  {
+   "id": "s-soon-couture-bullet-black-tresses",
+   "nombre_en": "Couture Bullet: Black Tresses",
+   "nombre_es": "Couture Bullet: Melena negra",
+   "nombre_es_oficial": false,
+   "grupo": "soon",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Actualización 1.015."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron",
+    "ath-bayo"
+   ],
+   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+  },
+  {
+   "id": "s-soon-couture-bullet-jeanne",
+   "nombre_en": "Couture Bullet: Jeanne",
+   "nombre_es": "Couture Bullet: Jeanne",
+   "nombre_es_oficial": true,
+   "grupo": "soon",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Actualización 1.015. trae aretes de Jeanne."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron",
+    "ath-bayo"
+   ],
+   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+  },
+  {
+   "id": "s-soon-couture-bullet-nun",
+   "nombre_en": "Couture Bullet: Nun",
+   "nombre_es": "Couture Bullet: Monja",
+   "nombre_es_oficial": false,
+   "grupo": "soon",
+   "region": "global",
+   "obtencion": "premio",
+   "pasos": [
+    "Actualización 1.015. trae lentes de la Monja."
+   ],
+   "requisitos": {
+    "partida": "cualquiera"
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron",
+    "ath-bayo"
+   ],
+   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+  }
+ ]
+}

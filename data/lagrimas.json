@@ -1,0 +1,236 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "lagrima",
+ "nota": "DLC Stellar Blade x NieR:Automata. Se gastan en la tienda de Emil; cada traje cuesta 2.",
+ "items": [
+  {
+   "id": "e-aw42150",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AW42150",
+   "region": "wasteland",
+   "pasos": [
+    "Solar Tower: en el suelo junto a los paneles del lado oeste."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-ac6258b",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AC6258B",
+   "region": "wasteland",
+   "pasos": [
+    "Barco abandonado al oeste del campamento Western Great Canyon: en el suelo del costado oeste, por la popa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-at4756l",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AT4756L",
+   "region": "wasteland",
+   "pasos": [
+    "Al norte del campamento Western Great Canyon, tras el reto de plataformas y los puentes.",
+    "No brilla: camina por el centro del claro."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-a03521p",
+   "nombre_en": "Stellar Tear",
+   "codigo": "A03521P",
+   "region": "wasteland",
+   "pasos": [
+    "Scrap Yard de D1G-g2r: cornisa del lado noreste, pasando el piano (sube por los contenedores junto al sillón)."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-aj4875l",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AJ4875L",
+   "region": "wasteland",
+   "pasos": [
+    "Junto al campamento Bus Stop Legion: al pie del letrero Sunset, en el montón de chatarra."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-ac8653e",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AC8653E",
+   "region": "wasteland",
+   "pasos": [
+    "Al norte del campamento Central Scrap Plains: sobre un contenedor frente al letrero DG caído."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-at8154e",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AT8154E",
+   "region": "wasteland",
+   "pasos": [
+    "Wasteland Plant, al sureste: zona alta con la grúa pequeña, justo debajo de ella."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-ab6148m",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AB6148M",
+   "region": "wasteland",
+   "pasos": [
+    "Cueva del oasis escondido, al norte del campamento Solar Tower Entrance: plataforma de piedra sobre el agua."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-wl"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-an1632r",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AN1632R",
+   "region": "great-desert",
+   "pasos": [
+    "Al oeste del campamento Twin Rocks: junto a la estatua del ángel, entre Naytibas petrificados."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-af8742f",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AF8742F",
+   "region": "great-desert",
+   "pasos": [
+    "Sur del desierto: entre tres Naytibas petrificados, junto a unas cajas."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-ab3459d",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AB3459D",
+   "region": "great-desert",
+   "pasos": [
+    "Lado oeste del Oasis: al pie de una palmera grande."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-aj9235h",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AJ9235H",
+   "region": "great-desert",
+   "pasos": [
+    "Edificio en ruinas al suroeste del Tetrapod: en el piso más alto."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-a02489j",
+   "nombre_en": "Stellar Tear",
+   "codigo": "A02489J",
+   "region": "great-desert",
+   "pasos": [
+    "Junto al campamento North of Buried Ruins: sube al edificio del letrero morado de neón.",
+    "Sobre cajas grises en la azotea del subibaja."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-an5409p",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AN5409P",
+   "region": "great-desert",
+   "pasos": [
+    "Teatro enterrado junto a North of Buried Ruins: baja con los drones.",
+    "Entre las butacas frente al escenario."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  },
+  {
+   "id": "e-am6131l",
+   "nombre_en": "Stellar Tear",
+   "codigo": "AM6131L",
+   "region": "great-desert",
+   "pasos": [
+    "Desde el campamento Abandoned Overpass ve al sur hasta la Solar Tower.",
+    "Encima de un contenedor detrás de ella."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-lagrimas",
+    "wand-gd"
+   ],
+   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+  }
+ ]
+}

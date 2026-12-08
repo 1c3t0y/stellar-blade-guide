@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-single/
+test-results/
+playwright-report/
+.vite/
+*.log
+.DS_Store
+
+# Progreso personal: nunca va al repositorio
+contexto/mi-progreso.json
+# El zip original trae mi-progreso.json dentro
+*.zip

@@ -1,0 +1,258 @@
+{
+ "$schema": "./schema/meta.schema.json",
+ "categorias": [
+  {
+   "id": "traje",
+   "nombre": "Trajes",
+   "singular": "Traje",
+   "prefijo": "s-",
+   "archivo": "trajes.json",
+   "acumula": true,
+   "color": "#c2185b",
+   "prioridad": 1,
+   "descripcion": "Nanotrajes de EVE: base, variantes NG+ y NG++, DLC, parches y colaboraciones. Una vez conseguido, el traje se queda en las partidas siguientes."
+  },
+  {
+   "id": "lata",
+   "nombre": "Latas",
+   "singular": "Lata",
+   "prefijo": "c-",
+   "archivo": "latas.json",
+   "acumula": true,
+   "color": "#e65100",
+   "prioridad": 2,
+   "descripcion": "49 latas. Las de partidas anteriores cuentan para el trofeo; se revisan en la máquina del refugio en Xion."
+  },
+  {
+   "id": "campamento",
+   "nombre": "Campamentos",
+   "singular": "Campamento",
+   "prefijo": "cp-",
+   "archivo": "campamentos.json",
+   "acumula": true,
+   "color": "#2e7d32",
+   "prioridad": 3,
+   "descripcion": "89 campamentos. Según el chat original, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas)."
+  },
+  {
+   "id": "beta-core",
+   "nombre": "Beta Cores",
+   "singular": "Beta Core",
+   "prefijo": "bc-",
+   "archivo": "beta-cores.json",
+   "acumula": false,
+   "color": "#1565c0",
+   "prioridad": 4,
+   "descripcion": "20 Beta Cores para mejorar la energía beta."
+  },
+  {
+   "id": "body-core",
+   "nombre": "Body Cores",
+   "singular": "Body Core",
+   "prefijo": "bd-",
+   "archivo": "body-cores.json",
+   "acumula": false,
+   "color": "#6a1b9a",
+   "prioridad": 5,
+   "descripcion": "20 Body Cores para mejorar la salud."
+  },
+  {
+   "id": "pez",
+   "nombre": "Peces",
+   "singular": "Pez",
+   "prefijo": "fi-",
+   "archivo": "peces.json",
+   "acumula": true,
+   "color": "#00838f",
+   "prioridad": 6,
+   "descripcion": "25 especies. La pesca se abre en el Great Desert."
+  },
+  {
+   "id": "lagrima",
+   "nombre": "Stellar Tears",
+   "singular": "Stellar Tear",
+   "prefijo": "e-",
+   "archivo": "lagrimas.json",
+   "acumula": false,
+   "color": "#4527a0",
+   "prioridad": 7,
+   "descripcion": "DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil."
+  },
+  {
+   "id": "bone-wrench",
+   "nombre": "Bone-Wrenches",
+   "singular": "Bone-Wrench",
+   "prefijo": "bw-",
+   "archivo": "bone-wrenches.json",
+   "acumula": false,
+   "color": "#ad1457",
+   "prioridad": 8,
+   "descripcion": "DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt."
+  },
+  {
+   "id": "mision",
+   "nombre": "Misiones secundarias",
+   "singular": "Misión",
+   "prefijo": "q-",
+   "archivo": "misiones.json",
+   "acumula": false,
+   "color": "#5d4037",
+   "prioridad": 9,
+   "descripcion": "Misiones secundarias: qué desbloquean y si suben la barra de Lily."
+  },
+  {
+   "id": "peticion",
+   "nombre": "Peticiones del tablón",
+   "singular": "Petición",
+   "prefijo": "r-",
+   "archivo": "peticiones.json",
+   "acumula": false,
+   "color": "#795548",
+   "prioridad": 10,
+   "descripcion": "Peticiones del tablón de Xion y de otros personajes."
+  },
+  {
+   "id": "contrasena",
+   "nombre": "Contraseñas",
+   "singular": "Contraseña",
+   "prefijo": "p-",
+   "archivo": "contrasenas.json",
+   "acumula": true,
+   "color": "#37474f",
+   "prioridad": 11,
+   "descripcion": "Contraseñas de cofres y puertas."
+  },
+  {
+   "id": "foto",
+   "nombre": "Retos de fotos",
+   "singular": "Foto",
+   "prefijo": "f-",
+   "archivo": "fotos.json",
+   "acumula": false,
+   "color": "#f9a825",
+   "prioridad": 12,
+   "descripcion": "4 retos del tablón de Xion con 31 selfies."
+  },
+  {
+   "id": "exospina",
+   "nombre": "Exospinas",
+   "singular": "Exospina",
+   "prefijo": "x-",
+   "archivo": "exospinas.json",
+   "acumula": false,
+   "color": "#00695c",
+   "prioridad": 13,
+   "descripcion": "12 exospinas (más variantes MK2 en NG+)."
+  },
+  {
+   "id": "modulo-tumbler",
+   "nombre": "Módulos del Tumbler",
+   "singular": "Módulo del Tumbler",
+   "prefijo": "mt-",
+   "archivo": "modulos-tumbler.json",
+   "acumula": false,
+   "color": "#827717",
+   "prioridad": 14,
+   "descripcion": "15 módulos de expansión del Tumbler."
+  },
+  {
+   "id": "modulo-dron",
+   "nombre": "Módulos del dron",
+   "singular": "Módulo del dron",
+   "prefijo": "md-",
+   "archivo": "modulos-dron.json",
+   "acumula": false,
+   "color": "#558b2f",
+   "prioridad": 15,
+   "descripcion": "25 módulos de mejora del dron."
+  },
+  {
+   "id": "nucleo",
+   "nombre": "Núcleos de arma",
+   "singular": "Núcleo de arma",
+   "prefijo": "na-",
+   "archivo": "nucleos.json",
+   "acumula": false,
+   "color": "#bf360c",
+   "prioridad": 16,
+   "descripcion": "Weapon Cores y Damaged Weapon Cores."
+  },
+  {
+   "id": "equipo",
+   "nombre": "Equipo (Gear)",
+   "singular": "Equipo",
+   "prefijo": "g-",
+   "archivo": "equipo.json",
+   "acumula": false,
+   "color": "#4e342e",
+   "prioridad": 17,
+   "descripcion": "Equipo que las fuentes ubican en un punto concreto."
+  },
+  {
+   "id": "documento",
+   "nombre": "Documentos",
+   "singular": "Documento",
+   "prefijo": "d-",
+   "archivo": "documentos.json",
+   "acumula": true,
+   "color": "#455a64",
+   "prioridad": 18,
+   "descripcion": "Documentos del banco de datos. Suben la barra de Lily, según guías."
+  },
+  {
+   "id": "memory-stick",
+   "nombre": "Memory sticks",
+   "singular": "Memory stick",
+   "prefijo": "m-",
+   "archivo": "memory-sticks.json",
+   "acumula": true,
+   "color": "#546e7a",
+   "prioridad": 19,
+   "descripcion": "Memory sticks del banco de datos. Suben la barra de Lily, según guías."
+  },
+  {
+   "id": "naytiba",
+   "nombre": "Datos de Naytiba",
+   "singular": "Dato de Naytiba",
+   "prefijo": "n-",
+   "archivo": "naytiba.json",
+   "acumula": true,
+   "color": "#8d6e63",
+   "prioridad": 20,
+   "descripcion": "Información de cada Naytiba (trofeo Investigadora de Naytibos)."
+  },
+  {
+   "id": "caja",
+   "nombre": "Cajas",
+   "singular": "Caja",
+   "prefijo": "b-",
+   "archivo": "cajas.json",
+   "acumula": true,
+   "color": "#a1887f",
+   "prioridad": 21,
+   "descripcion": "Cajas de suministros (trofeo Cazacajas: 200)."
+  },
+  {
+   "id": "jefe",
+   "nombre": "Boss Challenge",
+   "singular": "Jefe",
+   "prefijo": "bo-",
+   "archivo": "boss-challenge.json",
+   "acumula": true,
+   "color": "#b71c1c",
+   "prioridad": 22,
+   "descripcion": "Los 19 jefes del modo Boss Challenge, con sus recompensas."
+  },
+  {
+   "id": "trofeo",
+   "nombre": "Trofeos",
+   "singular": "Trofeo",
+   "prefijo": "t-",
+   "archivo": "trofeos.json",
+   "acumula": true,
+   "color": "#ffb300",
+   "prioridad": 23,
+   "descripcion": "Los 45 trofeos: 43 del juego base y 2 de NG+."
+  }
+ ]
+}

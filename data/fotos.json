@@ -1,0 +1,508 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "foto",
+ "grupos": [
+  {
+   "id": "photography-club",
+   "nombre": "Photography Club",
+   "region": "xion",
+   "premio": "FourSeconds Everyday Wear"
+  },
+  {
+   "id": "cat-photo-exhibition",
+   "nombre": "Cat Photo Exhibition",
+   "region": "xion",
+   "premio": "Neurolink Skin"
+  },
+  {
+   "id": "like-butterflies",
+   "nombre": "Like Butterflies",
+   "region": "wasteland",
+   "premio": "FourSeconds Black Denim"
+  },
+  {
+   "id": "pisces",
+   "nombre": "Pisces",
+   "region": "great-desert",
+   "premio": "War Dress"
+  }
+ ],
+ "nota": "Peticiones del tablón de Xion. Photography Club abre las otras tres.",
+ "items": [
+  {
+   "id": "f-memory-square",
+   "nombre_en": "Memory Square",
+   "grupo": "photography-club",
+   "num": 1,
+   "region": "xion",
+   "pasos": [
+    "Selfie en Memory Square con la cámara.",
+    "Al entregarlo se abren los otros tres retos."
+   ],
+   "premio": "FourSeconds Everyday Wear",
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-vibrant-cat",
+   "nombre_en": "Vibrant Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 1,
+   "region": "xion",
+   "pasos": [
+    "Camino al Great Desert, al pie del primer tramo de escaleras."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-rare-cat",
+   "nombre_en": "Rare Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 2,
+   "region": "xion",
+   "pasos": [
+    "Bajando las escaleras al bar The Last Gulp, donde está Enya."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-flamboyant-cat",
+   "nombre_en": "Flamboyant Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 3,
+   "region": "xion",
+   "pasos": [
+    "En Memory Square, bajando la cornisa frente a Barry's."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-cute-cat",
+   "nombre_en": "Cute Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 4,
+   "region": "xion",
+   "pasos": [
+    "En el túnel justo al norte del tablón."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-graceful-cat",
+   "nombre_en": "Graceful Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 5,
+   "region": "xion",
+   "pasos": [
+    "Al oeste del Tetrapod: baja por la cuerda y la escalera.",
+    "Está junto a una cornisa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-precious-cat",
+   "nombre_en": "Precious Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 6,
+   "region": "xion",
+   "pasos": [
+    "En el callejón pasando la estética de Gwen, detrás de la tienda de Lyle."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-joyful-cat",
+   "nombre_en": "Joyful Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 7,
+   "region": "xion",
+   "pasos": [
+    "En el nivel de arriba, sobre Sisters' Junk."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-pure-cat",
+   "nombre_en": "Pure Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 8,
+   "region": "xion",
+   "pasos": [
+    "En el callejón frente a la tienda de Lyle."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-mysterious-cat",
+   "nombre_en": "Mysterious Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 9,
+   "region": "xion",
+   "pasos": [
+    "En la entrada de la cueva donde se pesca, camino al Wasteland."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-dreaming-cat",
+   "nombre_en": "Dreaming Cat",
+   "grupo": "cat-photo-exhibition",
+   "num": 10,
+   "region": "xion",
+   "pasos": [
+    "En la parte de atrás del refrigerador, junto al Tetrapod."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-xion"
+   ]
+  },
+  {
+   "id": "f-vibrant-butterfly",
+   "nombre_en": "Vibrant Butterfly",
+   "grupo": "like-butterflies",
+   "num": 1,
+   "region": "wasteland",
+   "pasos": [
+    "Lámina de metal dentro del barco de carga, al oeste de Western Great Canyon.",
+    "Súbete a los contenedores de enfrente para la selfie."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-rare-butterfly",
+   "nombre_en": "Rare Butterfly",
+   "grupo": "like-butterflies",
+   "num": 2,
+   "region": "wasteland",
+   "pasos": [
+    "Dentro de la Solar Tower, detrás de la terminal."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-flamboyant-butterfly",
+   "nombre_en": "Flamboyant Butterfly",
+   "grupo": "like-butterflies",
+   "num": 3,
+   "region": "wasteland",
+   "pasos": [
+    "Al noroeste de la Solar Tower: sube por la torre de radio al espectacular."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-cute-butterfly",
+   "nombre_en": "Cute Butterfly",
+   "grupo": "like-butterflies",
+   "num": 4,
+   "region": "wasteland",
+   "pasos": [
+    "Extremo norte del mapa, donde está la trampa de torretas, en el costado de una carga cubierta."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-graceful-butterfly",
+   "nombre_en": "Graceful Butterfly",
+   "grupo": "like-butterflies",
+   "num": 5,
+   "region": "wasteland",
+   "pasos": [
+    "Extremo este, del otro lado del edificio abandonado junto a la cabina telefónica."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-precious-butterfly",
+   "nombre_en": "Precious Butterfly",
+   "grupo": "like-butterflies",
+   "num": 6,
+   "region": "wasteland",
+   "pasos": [
+    "Al este de Central Scrap Plains, entre la chatarra, detrás de un panel con alambre de púas."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-joyful-butterfly",
+   "nombre_en": "Joyful Butterfly",
+   "grupo": "like-butterflies",
+   "num": 7,
+   "region": "wasteland",
+   "pasos": [
+    "Al final del tramo de correr por la pared, donde está el Body Core de la historia."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-pure-butterfly",
+   "nombre_en": "Pure Butterfly",
+   "grupo": "like-butterflies",
+   "num": 8,
+   "region": "wasteland",
+   "pasos": [
+    "Afuera de la reja de prisión, bajando a la Forbidden Zone, lado este del mapa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-mysterious-butterfly",
+   "nombre_en": "Mysterious Butterfly",
+   "grupo": "like-butterflies",
+   "num": 9,
+   "region": "wasteland",
+   "pasos": [
+    "Detrás del espectacular DG, al norte de Central Scrap Plains."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-dreaming-butterfly",
+   "nombre_en": "Dreaming Butterfly",
+   "grupo": "like-butterflies",
+   "num": 10,
+   "region": "wasteland",
+   "pasos": [
+    "Subiendo las escaleras, en el lado norte de la Wasteland Plant."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-wl"
+   ]
+  },
+  {
+   "id": "f-vibrant-fish",
+   "nombre_en": "Vibrant Fish",
+   "grupo": "pisces",
+   "num": 1,
+   "region": "great-desert",
+   "pasos": [
+    "Al sur de la cabaña de pesca de Clyde (Oasis), en el costado de un estante metálico."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-rare-fish",
+   "nombre_en": "Rare Fish",
+   "grupo": "pisces",
+   "num": 2,
+   "region": "great-desert",
+   "pasos": [
+    "Al sur de Clyde, en los andamios bajo la autopista: sube con una caja.",
+    "Está detrás de la caja de suministros de arriba."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-flamboyant-fish",
+   "nombre_en": "Flamboyant Fish",
+   "grupo": "pisces",
+   "num": 3,
+   "region": "great-desert",
+   "pasos": [
+    "Al suroeste del Tetrapod: trepa el muro oeste, cruza las plataformas y entra al cuarto escondido.",
+    "Arriba de la cama."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-cute-fish",
+   "nombre_en": "Cute Fish",
+   "grupo": "pisces",
+   "num": 4,
+   "region": "great-desert",
+   "pasos": [
+    "En un costado del Hypertube, detrás del campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-graceful-fish",
+   "nombre_en": "Graceful Fish",
+   "grupo": "pisces",
+   "num": 5,
+   "region": "great-desert",
+   "pasos": [
+    "Al norte del Hypertube, en el costado del barco encallado (arena del Behemoth)."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-precious-fish",
+   "nombre_en": "Precious Fish",
+   "grupo": "pisces",
+   "num": 6,
+   "region": "great-desert",
+   "pasos": [
+    "Al noroeste del campamento Abandoned Overpass (Solar Tower), en la pared del acantilado.",
+    "Lo cuida un Naytiba que escupe veneno."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-joyful-fish",
+   "nombre_en": "Joyful Fish",
+   "grupo": "pisces",
+   "num": 7,
+   "region": "great-desert",
+   "pasos": [
+    "Al este del campamento Debris-filled Entryway: parkour hasta las barras que se derrumban.",
+    "Arriba del edificio colapsado."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-pure-fish",
+   "nombre_en": "Pure Fish",
+   "grupo": "pisces",
+   "num": 8,
+   "region": "great-desert",
+   "pasos": [
+    "Al noroeste de Buried Ruins: edificio colapsado, sube por la cuerda y destruye al droide.",
+    "Junto a la ventana."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-mysterious-fish",
+   "nombre_en": "Mysterious Fish",
+   "grupo": "pisces",
+   "num": 9,
+   "region": "great-desert",
+   "pasos": [
+    "Debajo del campamento Crumbling Rooftop, al oeste de la Opera House: entra por el hueco a la izquierda del letrero Cinema.",
+    "Antes de la reja."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  },
+  {
+   "id": "f-dreaming-fish",
+   "nombre_en": "Dreaming Fish",
+   "grupo": "pisces",
+   "num": 10,
+   "region": "great-desert",
+   "pasos": [
+    "Al norte de la Opera House, en el acertijo de cajas 223: en la pared frente a los cuerpos."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-fotos",
+    "wand-gd"
+   ]
+  }
+ ]
+}

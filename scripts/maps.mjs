@@ -1,0 +1,118 @@
+// Genera los mapas esquemáticos maps/<region>.svg a partir de maps/spec/<region>.json y de los
+// campamentos de data/campamentos.json. Todo el dibujo es original: contornos y referencias trazados
+// a mano a partir de descripciones de texto, sin calcar mapas de otros sitios.
+// Uso: node scripts/maps.mjs
+import fs from 'node:fs';
+import path from 'node:path';
+
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+const SPEC_DIR = path.join(ROOT, 'maps', 'spec');
+const OUT_DIR = path.join(ROOT, 'maps');
+const S = 1000;
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const PALETA = {
+  arena: '#e9dcc0', ciudad: '#dcdde2', industrial: '#d6d8d0', subterraneo: '#cfd2d8', base: '#e3e1dc',
+};
+const CLASES = {
+  agua: { fill: '#9ccbe0', stroke: '#5f97b3', sw: 2 },
+  roca: { fill: '#c7b08b', stroke: '#8c7656', sw: 2 },
+  acantilado: { fill: '#b89c74', stroke: '#7b6446', sw: 3 },
+  ruinas: { fill: '#bfbcb5', stroke: '#7d7a73', sw: 2 },
+  edificio: { fill: '#a9a7a2', stroke: '#6b6964', sw: 2 },
+  duna: { fill: '#e2cfa6', stroke: '#c2aa7a', sw: 1.5 },
+  verde: { fill: '#b9cf9b', stroke: '#7f9a5f', sw: 1.5 },
+  zona: { fill: 'none', stroke: '#6e6a62', sw: 2, dash: '10 8' },
+  via: { fill: 'none', stroke: '#8f8a80', sw: 10, cap: 'round' },
+  tubo: { fill: 'none', stroke: '#5b7f99', sw: 9, cap: 'round' },
+  ruta: { fill: 'none', stroke: '#a8361a', sw: 6, cap: 'round', dash: '2 14' },
+  sala: { fill: '#c9ccd3', stroke: '#5e626c', sw: 2.5 },
+  pasillo: { fill: 'none', stroke: '#9ea2ab', sw: 26, cap: 'round' },
+  borde: { fill: 'none', stroke: '#4b4842', sw: 4 },
+  peligro: { fill: '#e8b9a8', stroke: '#a8361a', sw: 2 },
+};
+
+function shape(f) {
+  const st = CLASES[f.clase] || CLASES.zona;
+  const attrs = `fill="${st.fill}" stroke="${st.stroke}" stroke-width="${st.sw}"${st.dash ? ` stroke-dasharray="${st.dash}"` : ''}${st.cap ? ` stroke-linecap="${st.cap}" stroke-linejoin="round"` : ' stroke-linejoin="round"'}`;
+  switch (f.tipo) {
+    case 'poly': return `<polygon points="${f.puntos.map((p) => p.join(',')).join(' ')}" ${attrs}/>`;
+    case 'linea': return `<polyline points="${f.puntos.map((p) => p.join(',')).join(' ')}" ${attrs.replace(/fill="[^"]*"/, 'fill="none"')}/>`;
+    case 'elipse': return `<ellipse cx="${f.cx}" cy="${f.cy}" rx="${f.rx}" ry="${f.ry}" ${attrs}/>`;
+    case 'rect': return `<rect x="${f.x}" y="${f.y}" width="${f.w}" height="${f.h}" rx="${f.r || 6}" ${attrs}/>`;
+    case 'path': return `<path d="${f.d}" ${attrs}/>`;
+    default: return '';
+  }
+}
+
+function label(x, y, text, { size = 18, weight = 600, color = '#1d1b18', italic = false, anchor = 'middle' } = {}) {
+  return `<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${italic ? ' font-style="italic"' : ''} paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">${esc(text)}</text>`;
+}
+
+function grid() {
+  const out = ['<g stroke="#000" stroke-opacity=".08" stroke-width="1">'];
+  for (let i = 100; i < S; i += 100) out.push(`<line x1="${i}" y1="0" x2="${i}" y2="${S}"/><line x1="0" y1="${i}" x2="${S}" y2="${i}"/>`);
+  out.push('</g><g font-size="14" fill="#000" fill-opacity=".45" font-weight="600">');
+  const L = 'ABCDEFGHIJ';
+  for (let i = 0; i < 10; i++) {
+    out.push(`<text x="${i * 100 + 50}" y="16" text-anchor="middle">${L[i]}</text>`);
+    out.push(`<text x="6" y="${i * 100 + 55}">${i + 1}</text>`);
+  }
+  out.push('</g>');
+  return out.join('');
+}
+
+function campGlyph(x, y) {
+  return `<path d="M${x - 11} ${y + 8} L${x} ${y - 11} L${x + 11} ${y + 8} Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>`;
+}
+
+function build(spec, camps) {
+  const parts = [];
+  parts.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">`);
+  parts.push(`<title>${esc(spec.titulo)}: esquema no oficial</title>`);
+  parts.push(`<rect width="${S}" height="${S}" fill="${PALETA[spec.fondo] || PALETA.base}"/>`);
+  parts.push(grid());
+  for (const f of spec.formas || []) parts.push(shape(f));
+  for (const f of spec.formas || []) {
+    if (f.etiqueta) {
+      const [x, y] = f.etiqueta_pos || centroid(f);
+      parts.push(label(x, y, f.etiqueta, { size: f.etiqueta_size || 16, weight: 600, italic: true, color: '#3b3730' }));
+    }
+  }
+  for (const r of spec.referencias || []) {
+    parts.push(`<circle cx="${r.x}" cy="${r.y}" r="5" fill="#3b3730"/>`);
+    parts.push(label(r.x, r.y - 10, r.en, { size: r.size || 17, weight: 700 }));
+    if (r.es && r.es !== r.en) parts.push(label(r.x, r.y + 20, r.es, { size: 13, weight: 500, color: '#4a463f' }));
+  }
+  for (const c of camps) {
+    const { x, y } = c.pos;
+    parts.push(campGlyph(x, y));
+    const anchor = x > 820 ? 'end' : x < 180 ? 'start' : 'middle';
+    const lx = anchor === 'end' ? x - 14 : anchor === 'start' ? x + 14 : x;
+    parts.push(label(lx, y + 27, c.nombre_en.replace(/ (Supply|Legion) Camp$/, ''), { size: 14, weight: 600, color: '#1f4d22', anchor }));
+  }
+  // Rosa de los vientos y leyenda
+  parts.push(`<g transform="translate(950 70)"><circle r="30" fill="#fff" fill-opacity=".8" stroke="#3b3730"/><path d="M0 -24 L8 4 L0 -2 L-8 4 Z" fill="#a8361a"/><text y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#3b3730">N</text></g>`);
+  parts.push(label(500, 985, `${spec.titulo} · esquema aproximado, no oficial`, { size: 15, weight: 600, color: '#3b3730' }));
+  parts.push('</svg>');
+  return parts.join('\n');
+}
+
+function centroid(f) {
+  if (f.tipo === 'elipse') return [f.cx, f.cy];
+  if (f.tipo === 'rect') return [f.x + f.w / 2, f.y + f.h / 2];
+  const pts = f.puntos || [[500, 500]];
+  return [Math.round(pts.reduce((a, p) => a + p[0], 0) / pts.length), Math.round(pts.reduce((a, p) => a + p[1], 0) / pts.length)];
+}
+
+const campsFile = path.join(ROOT, 'data', 'campamentos.json');
+const allCamps = fs.existsSync(campsFile) ? JSON.parse(fs.readFileSync(campsFile, 'utf8')).items : [];
+let n = 0;
+for (const f of fs.readdirSync(SPEC_DIR).filter((x) => x.endsWith('.json'))) {
+  const spec = JSON.parse(fs.readFileSync(path.join(SPEC_DIR, f), 'utf8'));
+  const camps = allCamps.filter((c) => c.region === spec.region && c.pos);
+  fs.writeFileSync(path.join(OUT_DIR, spec.region + '.svg'), build(spec, camps) + '\n');
+  n++;
+}
+console.log(`Mapas generados: ${n}`);

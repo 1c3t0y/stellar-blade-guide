@@ -1,0 +1,115 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "meta.schema.json",
+  "title": "Archivos de apoyo: regiones, categorías, fuentes y mecánicas",
+  "definitions": {
+    "regiones": {
+      "type": "object",
+      "required": ["regiones"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "regiones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "nombre", "orden", "tipo"],
+            "properties": {
+              "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+              "nombre": { "type": "string" },
+              "corto": { "type": "string" },
+              "orden": { "type": "integer" },
+              "tipo": { "enum": ["lineal", "abierta"] },
+              "mapa_en_juego": { "type": "boolean" },
+              "descripcion": { "type": "string" },
+              "mapa": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "categorias": {
+      "type": "object",
+      "required": ["categorias"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "categorias": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "nombre", "singular", "prefijo", "archivo", "acumula", "color", "prioridad"],
+            "properties": {
+              "id": { "type": "string" },
+              "nombre": { "type": "string" },
+              "singular": { "type": "string" },
+              "prefijo": { "type": "string", "pattern": "^[a-z]+-$" },
+              "archivo": { "type": "string" },
+              "acumula": { "type": "boolean" },
+              "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" },
+              "prioridad": { "type": "integer" },
+              "descripcion": { "type": "string" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "fuentes": {
+      "type": "object",
+      "required": ["fuentes"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "fuentes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "nombre", "url"],
+            "properties": {
+              "id": { "type": "string" },
+              "nombre": { "type": "string" },
+              "url": { "type": "string", "pattern": "^https://" }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "mecanicas": {
+      "type": "object",
+      "required": ["secciones"],
+      "properties": {
+        "$schema": { "type": "string" },
+        "secciones": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "titulo", "fuentes"],
+            "properties": {
+              "id": { "type": "string" },
+              "titulo": { "type": "string" },
+              "region": { "type": "string" },
+              "resumen": { "type": "string" },
+              "puntos": { "type": "array", "items": { "type": "string" } },
+              "discrepancia": { "type": "string" },
+              "fuentes": { "type": "array", "items": { "type": "string" }, "minItems": 1 }
+            },
+            "additionalProperties": false
+          }
+        },
+        "spoilers": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["termino", "region"],
+            "properties": { "termino": { "type": "string" }, "region": { "type": "string" } },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

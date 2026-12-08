@@ -1,0 +1,160 @@
+{
+ "$schema": "./schema/meta.schema.json",
+ "fuentes": [
+  {
+   "id": "ppx-colec",
+   "nombre": "PowerPyx: todos los coleccionables",
+   "url": "https://www.powerpyx.com/stellar-blade-all-collectible-locations/"
+  },
+  {
+   "id": "ppx-trofeos",
+   "nombre": "PowerPyx: guía de trofeos",
+   "url": "https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/"
+  },
+  {
+   "id": "ppx-latas",
+   "nombre": "PowerPyx: las 49 latas",
+   "url": "https://www.powerpyx.com/stellar-blade-all-can-locations/"
+  },
+  {
+   "id": "ppx-trajes",
+   "nombre": "PowerPyx: nanotrajes",
+   "url": "https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/"
+  },
+  {
+   "id": "ppx-peces",
+   "nombre": "PowerPyx: peces",
+   "url": "https://www.powerpyx.com/stellar-blade-all-fish-locations/"
+  },
+  {
+   "id": "ppx-exospinas",
+   "nombre": "PowerPyx: exospinas",
+   "url": "https://www.powerpyx.com/stellar-blade-all-exospine-locations/"
+  },
+  {
+   "id": "ppx-misiones",
+   "nombre": "PowerPyx: misiones secundarias",
+   "url": "https://www.powerpyx.com/stellar-blade-all-side-quests-walkthrough/"
+  },
+  {
+   "id": "ppx-tablon",
+   "nombre": "PowerPyx: peticiones del tablón",
+   "url": "https://www.powerpyx.com/stellar-blade-bulletin-board-requests-guide/"
+  },
+  {
+   "id": "ppx-e7",
+   "nombre": "PowerPyx: Eidos 7",
+   "url": "https://www.powerpyx.com/stellar-blade-eidos-7-collectible-locations/"
+  },
+  {
+   "id": "ppx-xion",
+   "nombre": "PowerPyx: Xion",
+   "url": "https://www.powerpyx.com/stellar-blade-xion-city-collectible-locations/"
+  },
+  {
+   "id": "ppx-wl",
+   "nombre": "PowerPyx: Wasteland",
+   "url": "https://www.powerpyx.com/stellar-blade-wasteland-collectible-locations/"
+  },
+  {
+   "id": "ppx-al",
+   "nombre": "PowerPyx: Altess Levoire",
+   "url": "https://www.powerpyx.com/stellar-blade-altess-levoire-collectible-locations/"
+  },
+  {
+   "id": "ppx-m11",
+   "nombre": "PowerPyx: Matrix 11",
+   "url": "https://www.powerpyx.com/stellar-blade-matrix-11-collectible-locations/"
+  },
+  {
+   "id": "ppx-gd",
+   "nombre": "PowerPyx: Great Desert",
+   "url": "https://www.powerpyx.com/stellar-blade-great-desert-collectible-locations/"
+  },
+  {
+   "id": "ppx-abl",
+   "nombre": "PowerPyx: Abyss Levoire",
+   "url": "https://www.powerpyx.com/stellar-blade-abyss-levoire-collectible-locations/"
+  },
+  {
+   "id": "ppx-e9",
+   "nombre": "PowerPyx: Eidos 9",
+   "url": "https://www.powerpyx.com/stellar-blade-eidos-9-collectible-locations/"
+  },
+  {
+   "id": "ppx-s4",
+   "nombre": "PowerPyx: Spire 4",
+   "url": "https://www.powerpyx.com/stellar-blade-spire-4-collectible-locations/"
+  },
+  {
+   "id": "wand-gd",
+   "nombre": "Wand: checklist del Great Desert",
+   "url": "https://wand.com/maps/stellar-blade/great-desert/checklist"
+  },
+  {
+   "id": "wand-wl",
+   "nombre": "Wand: checklist de Wasteland",
+   "url": "https://wand.com/maps/stellar-blade/wasteland/checklist"
+  },
+  {
+   "id": "wand-xion",
+   "nombre": "Wand: checklist de Xion",
+   "url": "https://wand.com/maps/stellar-blade/xion/checklist"
+  },
+  {
+   "id": "wand-lagrimas",
+   "nombre": "Wand: Stellar Tears (DLC)",
+   "url": "https://wand.com/maps/stellar-blade/great-desert/checklist/additional-contents/stellar-tears-dlc"
+  },
+  {
+   "id": "wand-fotos",
+   "nombre": "Wand: fotos",
+   "url": "https://wand.com/maps/stellar-blade/great-desert/checklist/collectibles/photos"
+  },
+  {
+   "id": "wand-contrasenas",
+   "nombre": "Wand: contraseñas",
+   "url": "https://wand.com/maps/stellar-blade/great-desert/checklist/data-bank/passcodes"
+  },
+  {
+   "id": "g8-trajes",
+   "nombre": "Game8: trajes y nanotrajes",
+   "url": "https://game8.co/games/Stellar-Blade/archives/451475"
+  },
+  {
+   "id": "g8-campamentos",
+   "nombre": "Game8: campamentos",
+   "url": "https://game8.co/games/Stellar-Blade/archives/451556"
+  },
+  {
+   "id": "g8-latas",
+   "nombre": "Game8: latas",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452309"
+  },
+  {
+   "id": "gr-trajes",
+   "nombre": "Game Rant: todos los trajes",
+   "url": "https://gamerant.com/stellar-blade-all-outfits-costumes-nano-suits-eve-lily-adam-drone/"
+  },
+  {
+   "id": "steam-iron",
+   "nombre": "Steam, guía de Iron: trajes nuevos y NG++",
+   "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955"
+  },
+  {
+   "id": "ath-bayo",
+   "nombre": "AllThings.How: colaboración Bayonetta",
+   "url": "https://allthings.how/stellar-blade-bayonetta-collaboration-all-four-couture-bullet-outfits/"
+  },
+  {
+   "id": "ps-gd",
+   "nombre": "Push Square: recorrido del Great Desert",
+   "url": "https://www.pushsquare.com/guides/stellar-blade-great-desert-walkthrough-cans-design-patterns-beta-cores-body-cores-exospines-passcodes-camps"
+  },
+  {
+   "id": "eliteguias",
+   "nombre": "Eliteguías: trofeos en español",
+   "url": "https://www.eliteguias.com/trucos/s/stellar-blade.php"
+  }
+ ]
+}
