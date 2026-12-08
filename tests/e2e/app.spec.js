@@ -83,3 +83,13 @@ test('manifest con íconos propios', async ({ request }) => {
   expect(m.display).toBe('standalone');
   expect(m.icons.some((i) => i.sizes === '512x512' && i.purpose === 'maskable')).toBeTruthy();
 });
+
+test('partidas: elegir el tipo cambia el nombre y se guarda solo', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mas]');
+  await page.getByLabel('Tipo de partida').first().selectOption('ngp');
+  await expect(page.getByLabel('Nombre')).toHaveValue('NG+');
+  await page.reload();
+  await expect(page.getByLabel('Nombre')).toHaveValue('NG+');
+  await expect(page.locator('#perfil')).toContainText('NG+');
+});

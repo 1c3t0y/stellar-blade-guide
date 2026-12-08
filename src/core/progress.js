@@ -48,6 +48,8 @@ export function normalizeState(raw) {
         checked: cleanChecked(p.checked),
       }));
     if (!perfiles.length) return emptyState();
+    // Antes, al cambiar el tipo, el nombre se quedaba en "Primera partida".
+    for (const p of perfiles) if (p.nombre === PARTIDAS.ng && p.partida !== 'ng') p.nombre = PARTIDAS[p.partida];
     const activo = perfiles.some((p) => p.id === raw.perfilActivo) ? raw.perfilActivo : perfiles[0].id;
     // La guía siempre escribe `checked` igual al de la partida activa. Si llega distinto, alguien lo editó por
     // fuera (por ejemplo, Claude al marcar algo desde un chat): esa edición manda.
@@ -205,7 +207,11 @@ export class Progress {
     const p = this.state.perfiles.find((x) => x.id === id);
     if (!p) return;
     if (nombre && nombre.trim()) p.nombre = nombre.trim().slice(0, 60);
-    if (partida && PARTIDAS[partida]) p.partida = partida;
+    if (partida && PARTIDAS[partida]) {
+      // El nombre sigue al tipo mientras el jugador no lo haya personalizado.
+      if (Object.values(PARTIDAS).includes(p.nombre)) p.nombre = PARTIDAS[partida];
+      p.partida = partida;
+    }
     this.emit('perfil');
   }
 

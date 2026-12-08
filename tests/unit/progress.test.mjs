@@ -67,3 +67,16 @@ test('setMany acepta alias y reporta desconocidos', () => {
   assert.deepEqual(r.cambiados, ['t-tecnica-minuciosa']);
   assert.deepEqual(r.desconocidos, ['no-existe']);
 });
+
+test('el nombre de la partida sigue al tipo, salvo que el jugador lo haya personalizado', () => {
+  const p = new Progress(catalog, emptyState());
+  p.updateProfile('p1', { partida: 'ngp' });
+  assert.equal(p.active.nombre, 'NG+');
+  p.updateProfile('p1', { nombre: 'Mi vuelta' });
+  p.updateProfile('p1', { partida: 'ngpp' });
+  assert.equal(p.active.nombre, 'Mi vuelta');
+  // Estado guardado antes de este cambio: tipo NG+ con el nombre viejo.
+  const viejo = new Progress(catalog, { perfiles: [{ id: 'p1', nombre: 'Primera partida', partida: 'ngp', checked: { 'c-pixie': true } }], perfilActivo: 'p1' });
+  assert.equal(viejo.active.nombre, 'NG+');
+  assert.ok(viejo.isDone('c-pixie'));
+});

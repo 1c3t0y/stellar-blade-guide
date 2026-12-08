@@ -36,18 +36,26 @@ function renderProfiles() {
   const p = app.progress;
   const destino = root.querySelector('#imp-destino');
   if (destino) destino.textContent = p.active.nombre;
-  clear(sec).append(h('h2', null, 'Partidas'), h('p', { class: 'small muted' }, t('perfil.ayuda')));
+  clear(sec).append(h('h2', null, 'Partidas'), h('p', { class: 'small' }, 'Los cambios se guardan solos.'), h('p', { class: 'small muted' }, t('perfil.ayuda')));
   const ul = h('ul', { class: 'profiles' });
   p.perfiles.forEach((pf, i) => {
     const activo = pf.id === p.active.id;
-    const nombre = h('input', { type: 'text', value: pf.nombre, 'aria-label': `Nombre de la partida ${i + 1}`, maxlength: '60' });
-    nombre.addEventListener('change', () => p.updateProfile(pf.id, { nombre: nombre.value }));
-    const tipo = h('select', { 'aria-label': t('perfil.tipo') }, Object.entries(PARTIDAS).map(([k, v]) => h('option', { value: k }, v)));
+    const nombre = h('input', { type: 'text', value: pf.nombre, maxlength: '60' });
+    nombre.id = `pf-nombre-${i}`;
+    nombre.addEventListener('change', () => { p.updateProfile(pf.id, { nombre: nombre.value }); toast('Partida guardada.'); });
+    const tipo = h('select', null, Object.entries(PARTIDAS).map(([k, v]) => h('option', { value: k }, v)));
     tipo.value = pf.partida;
-    tipo.addEventListener('change', () => p.updateProfile(pf.id, { partida: tipo.value }));
+    tipo.id = `pf-tipo-${i}`;
+    tipo.addEventListener('change', () => {
+      p.updateProfile(pf.id, { partida: tipo.value });
+      root.querySelector(`#pf-tipo-${i}`)?.focus({ preventScroll: true }); // la tarjeta se vuelve a pintar
+      toast('Partida guardada.');
+    });
     const n = Object.keys(pf.checked).length;
     ul.append(h('li', { class: 'profile' + (activo ? ' active' : '') },
-      h('div', { class: 'row two' }, nombre, tipo),
+      h('div', { class: 'row two' },
+        h('label', { class: 'field' }, h('span', null, 'Nombre'), nombre),
+        h('label', { class: 'field' }, h('span', null, t('perfil.tipo')), tipo)),
       h('div', { class: 'row-btns' },
         activo ? h('span', { class: 'badge ok' }, 'Activa') : h('button', { type: 'button', class: 'btn small', onclick: () => p.setActive(pf.id) }, 'Usar esta'),
         h('span', { class: 'muted small' }, `${n} marcas propias`),
