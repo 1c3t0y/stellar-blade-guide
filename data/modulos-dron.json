@@ -1,0 +1,85 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "modulo-dron",
+ "items": [
+  {
+   "id": "md-gd-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Lo suelta el robot detrás del muro de cajas, junto al carro de Scavenger 388's Plea."
+   ],
+   "pos": {
+    "x": 752,
+    "y": 560,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-gd-4",
+   "nombre_en": "Drone Upgrade Module (no listado por PowerPyx)",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "En las ruinas al este del campamento Twin Rocks (el mismo edificio del documento Ark-tech pioneers): desde la roca de afuera, sube hasta arriba y déjate caer."
+   ],
+   "pos": {
+    "x": 470,
+    "y": 150,
+    "precision": "aprox"
+   },
+   "discrepancia": "PowerPyx cuenta 3 módulos del dron en el desierto; Game8 lista 4 y un comentario de PowerPyx señala uno más en este edificio, cerca de la caja que se rompe en la cornisa de la entrada.",
+   "fuentes": [
+    "g8-gd",
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-gd-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Lo suelta el robot que da vueltas alrededor de la estatua del ángel, al oeste del campamento Twin Rocks."
+   ],
+   "pos": {
+    "x": 320,
+    "y": 125,
+    "precision": "aprox"
+   },
+   "num": 2,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "md-gd-3",
+   "nombre_en": "Drone Upgrade Module #3",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "Encima del hipertubo, cerca del campamento Abyss Levoire Entrance."
+   ],
+   "pos": {
+    "x": 600,
+    "y": 195,
+    "precision": "aprox"
+   },
+   "num": 3,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

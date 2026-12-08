@@ -1,0 +1,1122 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "memory-stick",
+ "items": [
+  {
+   "id": "m-the-last-theorem-of-an-unknown",
+   "nombre_en": "The Last Theorem of an Unknown",
+   "region": "great-desert",
+   "campamento": "cp-matrix-11-supply-camp",
+   "pasos": [
+    "A la derecha de la entrada de Matrix 11, dentro de uno de los cubículos del baño."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-246-s-recollection",
+   "nombre_en": "Citizen 246's Recollection",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Sube al edificio roto que está detrás del campamento.",
+    "El cuerpo está en lo más alto."
+   ],
+   "pos": {
+    "x": 350,
+    "y": 575,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-galaxy-alan-s-lament",
+   "nombre_en": "Galaxy Alan's Lament",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "En el cuarto escondido detrás de la reja de los robots de mantenimiento (junto a la caja #2)."
+   ],
+   "pos": {
+    "x": 250,
+    "y": 630,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-82-s-memory",
+   "nombre_en": "Sentinel 82's Memory",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "En un cuerpo junto a un hueco entre las rocas, al sur del punto de viaje rápido."
+   ],
+   "pos": {
+    "x": 360,
+    "y": 800,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-109-s-resolution",
+   "nombre_en": "Citizen 109's Resolution",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "Dentro del mismo hueco entre las rocas que Sentinel 82's Memory."
+   ],
+   "pos": {
+    "x": 368,
+    "y": 806,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-206-s-memory",
+   "nombre_en": "Citizen 206's Memory",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "En un cuerpo detrás del hueco de la caja #6 (el de las tablas)."
+   ],
+   "pos": {
+    "x": 418,
+    "y": 848,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-emil-s-lament",
+   "nombre_en": "Emil's Lament",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "En un cuerpo junto a la pared de roca del sur, cerca de la entrada a Xion."
+   ],
+   "pos": {
+    "x": 380,
+    "y": 925,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-15-s-plea",
+   "nombre_en": "Sentinel 15's Plea",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "Debajo del puente roto, recargado en un pilar."
+   ],
+   "pos": {
+    "x": 520,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lament-of-the-isolated",
+   "nombre_en": "Lament of the Isolated",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "En un cuerpo dentro del mismo edificio que la contraseña μηζεεγ (detrás de cajas que se rompen)."
+   ],
+   "pos": {
+    "x": 580,
+    "y": 695,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-failed-sentinel-s-lament",
+   "nombre_en": "Failed Sentinel's Lament",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Sube por las cornisas amarillas del mismo edificio: el cuerpo está hasta arriba."
+   ],
+   "pos": {
+    "x": 585,
+    "y": 688,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-218-s-memory",
+   "nombre_en": "Citizen 218's Memory",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Frente al autobús junto al puente roto."
+   ],
+   "pos": {
+    "x": 600,
+    "y": 745,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-58-s-advice",
+   "nombre_en": "Sentinel 58's Advice",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Junto a los escombros del puente, cerca del campamento."
+   ],
+   "pos": {
+    "x": 628,
+    "y": 718,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-whiir-whiir",
+   "nombre_en": "Whiir Whiir",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Al final de la calle del campamento Abandoned Overpass, detrás de un carro rojo (cerca de un robot que se reinicia)."
+   ],
+   "pos": {
+    "x": 710,
+    "y": 728,
+    "precision": "aprox"
+   },
+   "notas": "PowerPyx no lo incluye en su lista (le falta el memory stick #40); lo confirman Game8 y varios comentarios.",
+   "lily": true,
+   "fuentes": [
+    "g8-gd",
+    "ppx-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-teddy-s-memory",
+   "nombre_en": "Teddy's Memory",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Junto a un poste en la parte de atrás de la Solar Tower, entre las rocas al sureste."
+   ],
+   "pos": {
+    "x": 690,
+    "y": 925,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-words-spoken-embracing-death-with-a-smile",
+   "nombre_en": "Words Spoken: Embracing Death with a Smile",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Desde la caja #17, entra por el hueco al siguiente túnel y cruza las barras: es el primer cuerpo."
+   ],
+   "pos": {
+    "x": 812,
+    "y": 850,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-words-spoken-finding-peace-before-death",
+   "nombre_en": "Words Spoken: Finding Peace Before Death",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Déjate caer: el cuerpo está frente a la puerta."
+   ],
+   "pos": {
+    "x": 816,
+    "y": 860,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-jerome-s-faith",
+   "nombre_en": "Jerome's Faith",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Sube por el puente: el cuerpo está recargado en un carro, en el extremo sur del Collapsed Overpass."
+   ],
+   "pos": {
+    "x": 828,
+    "y": 905,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-41-s-memory",
+   "nombre_en": "Sentinel 41's Memory",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Desde la caja #25, súbete al autobús y cruza las barras hasta la azotea."
+   ],
+   "pos": {
+    "x": 680,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-404-s-advice",
+   "nombre_en": "Scavenger 404's Advice",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Debajo del letrero gigante de Daily Grind."
+   ],
+   "pos": {
+    "x": 850,
+    "y": 605,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-388-s-plea",
+   "nombre_en": "Scavenger 388's Plea",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Recargado en un carro en la entrada sur de las Buried Ruins, con varios enemigos."
+   ],
+   "pos": {
+    "x": 745,
+    "y": 555,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-360-s-complaint",
+   "nombre_en": "Citizen 360's Complaint",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En un cuerpo bajo un poste de luz, cerca del campamento West of Buried Ruins."
+   ],
+   "pos": {
+    "x": 650,
+    "y": 490,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-july-s-memory",
+   "nombre_en": "July's Memory",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
+   ],
+   "pos": {
+    "x": 610,
+    "y": 520,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A Treasure with a Name"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-may-s-memory",
+   "nombre_en": "May's Memory",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
+   ],
+   "pos": {
+    "x": 616,
+    "y": 520,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A Treasure with a Name"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-august-s-memory",
+   "nombre_en": "August's Memory",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
+   ],
+   "pos": {
+    "x": 622,
+    "y": 520,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A Treasure with a Name"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-laughter-of-the-isolated",
+   "nombre_en": "Laughter of the Isolated",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En la planta baja de las ruinas al sur del campamento West of Buried Ruins, cuidado por 2 Guard Turrets y un Tentacle."
+   ],
+   "pos": {
+    "x": 645,
+    "y": 520,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-46-s-memory",
+   "nombre_en": "Sentinel 46's Memory",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En un cuerpo sobre los escombros al oeste del campamento North of Buried Ruins."
+   ],
+   "pos": {
+    "x": 720,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-so-s-resolution",
+   "nombre_en": "So's Resolution",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 775,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-raan-s-testament",
+   "nombre_en": "Raan's Testament",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 781,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-mel-s-faith",
+   "nombre_en": "Mel's Faith",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 787,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lune-s-last-words",
+   "nombre_en": "Lune's Last Words",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 775,
+    "y": 446,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-ryu-s-rage",
+   "nombre_en": "Ryu's Rage",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 781,
+    "y": 446,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-yo-s-mutterings",
+   "nombre_en": "Yo's Mutterings",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Acepta la misión An Eye for an Eye, a Tooth for a Tooth.",
+    "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
+   ],
+   "pos": {
+    "x": 787,
+    "y": 446,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-438-s-plea",
+   "nombre_en": "Scavenger 438's Plea",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Justo debajo del campamento Crumbling Rooftop: en el edificio roto detrás de la máquina expendedora de Johnson's Highball Ginger."
+   ],
+   "pos": {
+    "x": 750,
+    "y": 450,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-39-s-resolution",
+   "nombre_en": "Sentinel 39's Resolution",
+   "region": "great-desert",
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pasos": [
+    "En un cuerpo en el callejón de atrás, junto a la caja #44."
+   ],
+   "pos": {
+    "x": 668,
+    "y": 336,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-477-s-plea",
+   "nombre_en": "Sentinel 477's Plea",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "En un cuerpo recargado en el autobús, al norte de las Buried Ruins."
+   ],
+   "pos": {
+    "x": 835,
+    "y": 330,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-luther-s-revelation",
+   "nombre_en": "Luther's Revelation",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "Dispara al blanco para bajar la cuerda y sube a la azotea.",
+    "Toca la primera caja de fusibles: empieza un contador y tienes que tocar las otras 2 antes de que acabe (barras, cornisas amarillas y un salto largo).",
+    "El cuerpo está junto a la última caja de fusibles."
+   ],
+   "pos": {
+    "x": 920,
+    "y": 410,
+    "precision": "aprox"
+   },
+   "notas": "Un comentario de PowerPyx dice que para que aparezca hay que completar antes la misión Taboo (si no, Luther no muere).",
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-harry-s-recollection",
+   "nombre_en": "Harry's Recollection",
+   "region": "great-desert",
+   "campamento": "cp-oasis-supply-camp",
+   "pasos": [
+    "Recargado en una roca al oeste (suroeste) del Oasis."
+   ],
+   "pos": {
+    "x": 390,
+    "y": 460,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-55-s-decision",
+   "nombre_en": "Sentinel 55's Decision",
+   "region": "great-desert",
+   "campamento": "cp-oasis-supply-camp",
+   "pasos": [
+    "En medio de las dunas cerca del Oasis (Game8: al noroeste)."
+   ],
+   "pos": {
+    "x": 380,
+    "y": 330,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-390-s-memory",
+   "nombre_en": "Scavenger 390's Memory",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-supply-camp",
+   "pasos": [
+    "En el piso más alto de un edificio roto junto a una roca gigante.",
+    "Para llegar, salta desde el borde marcado en amarillo con doble salto y dash."
+   ],
+   "pos": {
+    "x": 300,
+    "y": 390,
+    "precision": "aprox"
+   },
+   "discrepancia": "Las descripciones no coinciden: un comentario de PowerPyx lo pone al noroeste del Tetrapod, entre dos tramos grandes de túnel roto; otro, entre el Opera House y un campamento; Game8, encima del edificio al final del hipertubo enterrado.",
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-naomi-s-testament",
+   "nombre_en": "Naomi's Testament",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Recargado en un edificio roto, al noreste del desierto."
+   ],
+   "pos": {
+    "x": 850,
+    "y": 175,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-71-s-resignation",
+   "nombre_en": "Sentinel 71's Resignation",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "En un cuerpo dentro de un edificio derrumbado al noreste."
+   ],
+   "pos": {
+    "x": 860,
+    "y": 190,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-95-s-regret",
+   "nombre_en": "Sentinel 95's Regret",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "En un cuerpo junto a unas cajas, al norte de la entrada de Abyss Levoire."
+   ],
+   "pos": {
+    "x": 545,
+    "y": 175,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-173-s-lament",
+   "nombre_en": "Scavenger 173's Lament",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Dentro del edificio roto frente a las rocas, junto al bloque naranja (detrás del contenedor naranja grande)."
+   ],
+   "pos": {
+    "x": 385,
+    "y": 145,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-779-s-consolation",
+   "nombre_en": "Citizen 779's Consolation",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "En un cuerpo cerca del campamento Great Desert Outskirts."
+   ],
+   "pos": {
+    "x": 100,
+    "y": 555,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-103-s-memory",
+   "nombre_en": "Scavenger 103's Memory",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "En un cuerpo bajo una roca junto a unos árboles. Al acercarte entras en una tormenta de arena que te frena: sigue avanzando."
+   ],
+   "pos": {
+    "x": 120,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "discrepancia": "PowerPyx lo pone en su ruta entre Great Desert Outskirts y la zona del Behemoth (oeste); Game8 lo ubica bajo un árbol en el extremo noreste del desierto. El punto del mapa sigue a PowerPyx.",
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-exile-s-resolution",
+   "nombre_en": "Exile's Resolution",
+   "region": "great-desert",
+   "campamento": "cp-hypertube-legion-camp",
+   "pasos": [
+    "Sobre un contenedor de carga cerca de la entrada del hipertubo."
+   ],
+   "pos": {
+    "x": 200,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-echo-s-lament",
+   "nombre_en": "Echo's Lament",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Acepta la misión A United People Cannot be Defeated; lo recoges durante el objetivo, en la estatua."
+   ],
+   "pos": {
+    "x": 232,
+    "y": 575,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A United People Cannot be Defeated"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-believer-s-screams",
+   "nombre_en": "Believer's Screams",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "En un cuerpo recargado en la estatua gigante, al este del campamento Great Desert Outskirts."
+   ],
+   "pos": {
+    "x": 222,
+    "y": 552,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-we-must-find-them",
+   "nombre_en": "We Must Find Them",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "En otro cuerpo recargado en la misma estatua gigante."
+   ],
+   "pos": {
+    "x": 226,
+    "y": 548,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-rambling-of-the-ascended",
+   "nombre_en": "Rambling of the Ascended",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "En el camino hacia la salida de la cueva."
+   ],
+   "pos": {
+    "x": 775,
+    "y": 175,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lament-of-the-fearful",
+   "nombre_en": "Lament of the Fearful",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "También en el camino hacia la salida de la cueva."
+   ],
+   "pos": {
+    "x": 780,
+    "y": 182,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-i-felt-it",
+   "nombre_en": "I Felt It",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "Acepta la misión Let There be Light Again; está en un cuerpo encima del hipertubo cerca de Abyss Levoire."
+   ],
+   "pos": {
+    "x": 610,
+    "y": 200,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "Let There be Light Again"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

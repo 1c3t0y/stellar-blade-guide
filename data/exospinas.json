@@ -1,0 +1,42 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "exospina",
+ "items": [
+  {
+   "id": "x-recovery-type-exospine",
+   "nombre_en": "Recovery-Type Exospine",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Dentro de la caja #14, al final del puente del campamento Abandoned Overpass."
+   ],
+   "pos": {
+    "x": 702,
+    "y": 740,
+    "precision": "aprox"
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "x-suppression-type-exospine",
+   "nombre_en": "Suppression-Type Exospine",
+   "region": "great-desert",
+   "campamento": "cp-hypertube-legion-camp",
+   "pasos": [
+    "Dentro de la caja #64, en la plataforma de metal cerca de la estatua gigante."
+   ],
+   "pos": {
+    "x": 263,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  }
+ ]
+}

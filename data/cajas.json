@@ -1,0 +1,1490 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "caja",
+ "items": [
+  {
+   "id": "b-gd-01",
+   "nombre_en": "Supply Box #1",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Ve al muro del suroeste del Tetrapod, donde trabajan los robots de mantenimiento.",
+    "Agárrate de la cornisa que te sube hasta los robots y salta de uno a otro.",
+    "La lata Nectar Cranberry está en esta caja."
+   ],
+   "pos": {
+    "x": 265,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "premio": "Lata Nectar Cranberry",
+   "relacion": [
+    "c-nectar-cranberry"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-02",
+   "nombre_en": "Supply Box #2",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Desde la caja anterior, salta al siguiente robot de mantenimiento hasta una cornisa con reja.",
+    "Abre la reja: adentro está la caja."
+   ],
+   "pos": {
+    "x": 255,
+    "y": 625,
+    "precision": "aprox"
+   },
+   "num": 2,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-03",
+   "nombre_en": "Supply Box #3",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Baja la colina desde la zona de los robots.",
+    "La cuidan 2 Lesser Lurkers y al abrirla aparece un Lurker: prepárate para pelear."
+   ],
+   "pos": {
+    "x": 300,
+    "y": 680,
+    "precision": "aprox"
+   },
+   "num": 3,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-04",
+   "nombre_en": "Supply Box #4",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "Dentro del hueco entre las rocas, junto a Citizen 109's Resolution."
+   ],
+   "pos": {
+    "x": 372,
+    "y": 812,
+    "precision": "aprox"
+   },
+   "num": 4,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-05",
+   "nombre_en": "Supply Box #5",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "Detrás de las rocas junto al punto de viaje rápido.",
+    "Al intentar abrirla salen varios Creepers."
+   ],
+   "pos": {
+    "x": 340,
+    "y": 770,
+    "precision": "aprox"
+   },
+   "num": 5,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-06",
+   "nombre_en": "Supply Box #6",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "En un hueco entre las rocas tapado con tablas.",
+    "Empuja el barril explosivo de al lado hasta las tablas y hazlo estallar."
+   ],
+   "pos": {
+    "x": 410,
+    "y": 840,
+    "precision": "aprox"
+   },
+   "num": 6,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-07",
+   "nombre_en": "Supply Box #7",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "A mitad del desierto, protegida por Lurkers y Mutated Creepers."
+   ],
+   "pos": {
+    "x": 440,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "num": 7,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-08",
+   "nombre_en": "Supply Box #8",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "Desde el Body Core #1, déjate caer: la caja está abajo."
+   ],
+   "pos": {
+    "x": 500,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "num": 8,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-09",
+   "nombre_en": "Supply Box #9",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "En el edificio roto detrás del campamento.",
+    "Dispara al blanco que flota en el cielo para bajar una cuerda (más fácil), o salta desde la parte alta de la arena.",
+    "Se abre con un acertijo de flechas."
+   ],
+   "pos": {
+    "x": 455,
+    "y": 605,
+    "precision": "aprox"
+   },
+   "num": 9,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-10",
+   "nombre_en": "Supply Box #10",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "Debajo del puente roto, sobre una plataforma de metal.",
+    "Lleva la caja naranja al pilar para subir por las cornisas amarillas."
+   ],
+   "pos": {
+    "x": 530,
+    "y": 695,
+    "precision": "aprox"
+   },
+   "num": 10,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-11",
+   "nombre_en": "Supply Box #11",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "Contra una roca, con unos cuantos enemigos alrededor."
+   ],
+   "pos": {
+    "x": 560,
+    "y": 660,
+    "precision": "aprox"
+   },
+   "num": 11,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-12",
+   "nombre_en": "Supply Box #12",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Detrás del espectacular de Petlos Plaza."
+   ],
+   "pos": {
+    "x": 530,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "num": 12,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-13",
+   "nombre_en": "Supply Box #13",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Hasta arriba del mismo edificio, junto a Failed Sentinel's Lament."
+   ],
+   "pos": {
+    "x": 588,
+    "y": 684,
+    "precision": "aprox"
+   },
+   "num": 13,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-14",
+   "nombre_en": "Supply Box #14",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Al final del puente del campamento Abandoned Overpass.",
+    "Trae la exospina Recovery-Type."
+   ],
+   "pos": {
+    "x": 700,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "num": 14,
+   "premio": "Exospina Recovery-Type",
+   "relacion": [
+    "x-recovery-type-exospine"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-15",
+   "nombre_en": "Supply Box #15",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Encima de la Solar Tower."
+   ],
+   "pos": {
+    "x": 645,
+    "y": 870,
+    "precision": "aprox"
+   },
+   "num": 15,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-16",
+   "nombre_en": "Supply Box #16",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Encima de la Solar Tower, en la pasarela de enfrente: salta desde el barandal a los robots de mantenimiento.",
+    "Pide la contraseña μηζεεγ."
+   ],
+   "pos": {
+    "x": 655,
+    "y": 868,
+    "precision": "aprox"
+   },
+   "num": 16,
+   "contrasena": "μηζεεγ",
+   "relacion": [
+    "p-gd-2"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-17",
+   "nombre_en": "Supply Box #17",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Desde el campamento, cruza el puente roto: la caja está en el túnel del final."
+   ],
+   "pos": {
+    "x": 805,
+    "y": 830,
+    "precision": "aprox"
+   },
+   "num": 17,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-18",
+   "nombre_en": "Supply Box #18",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "En el segundo puente roto, a la izquierda del autobús, justo después de la barra que se desliza."
+   ],
+   "pos": {
+    "x": 820,
+    "y": 885,
+    "precision": "aprox"
+   },
+   "num": 18,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-19",
+   "nombre_en": "Supply Box #19",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Sigue por el segundo puente roto: pasando los 2 Old Droids, junto al bloque naranja."
+   ],
+   "pos": {
+    "x": 835,
+    "y": 915,
+    "precision": "aprox"
+   },
+   "num": 19,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-20",
+   "nombre_en": "Supply Box #20",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Junto a la torre caída, cerca del campamento Way to the Solar Tower."
+   ],
+   "pos": {
+    "x": 760,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "num": 20,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-21",
+   "nombre_en": "Supply Box #21",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Encima del acantilado donde está el Lesser Behemoth."
+   ],
+   "pos": {
+    "x": 905,
+    "y": 800,
+    "precision": "aprox"
+   },
+   "num": 21,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-22",
+   "nombre_en": "Supply Box #22",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Siguiendo el borde del acantilado desde la caja #21.",
+    "Al tocarla aparecen 5 blancos a lo lejos: dispárales a todos."
+   ],
+   "pos": {
+    "x": 930,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "num": 22,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-23",
+   "nombre_en": "Supply Box #23",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Desde el campamento, entra al edificio roto a la derecha del camino con reja y sube al siguiente piso.",
+    "Se abre con un acertijo de flechas."
+   ],
+   "pos": {
+    "x": 745,
+    "y": 575,
+    "precision": "aprox"
+   },
+   "num": 23,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-24",
+   "nombre_en": "Supply Box #24",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Pasa la reja y entra al primer edificio roto de la izquierda.",
+    "En el altar hay una cajita con Chapter of Trial 3."
+   ],
+   "pos": {
+    "x": 740,
+    "y": 545,
+    "precision": "aprox"
+   },
+   "num": 24,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-25",
+   "nombre_en": "Supply Box #25",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Por el callejón de los Naytibas de piedra."
+   ],
+   "pos": {
+    "x": 690,
+    "y": 545,
+    "precision": "aprox"
+   },
+   "num": 25,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-26",
+   "nombre_en": "Supply Box #26",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Encima del puente roto: dispara a los barriles explosivos junto al autobús para tirarlo y poder subir."
+   ],
+   "pos": {
+    "x": 790,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "num": 26,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-27",
+   "nombre_en": "Supply Box #27",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Junto al letrero gigante de Daily Grind."
+   ],
+   "pos": {
+    "x": 845,
+    "y": 600,
+    "precision": "aprox"
+   },
+   "num": 27,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-28",
+   "nombre_en": "Supply Box #28",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Dentro del mismo edificio roto que el Body Core #2."
+   ],
+   "pos": {
+    "x": 868,
+    "y": 648,
+    "precision": "aprox"
+   },
+   "num": 28,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-29",
+   "nombre_en": "Supply Box #29",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Al fondo de la zona de edificios rotos: mueve la caja naranja, sube por las cornisas amarillas y cruza las barras hasta la azotea."
+   ],
+   "pos": {
+    "x": 890,
+    "y": 660,
+    "precision": "aprox"
+   },
+   "num": 29,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-30",
+   "nombre_en": "Supply Box #30",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Sigue las barras desde el módulo del Tumbler y salta a la azotea de la izquierda.",
+    "Trae el traje Black Wave."
+   ],
+   "pos": {
+    "x": 905,
+    "y": 625,
+    "precision": "aprox"
+   },
+   "num": 30,
+   "premio": "Traje Black Wave",
+   "relacion": [
+    "s-base-black-wave"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-31",
+   "nombre_en": "Supply Box #31",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Entra a la cueva en la pared del acantilado (si no la ves, rodea el acantilado pegado a la pared): te emboscan 2 Lurkers.",
+    "Después, lleva la caja naranja a las cornisas amarillas y sube hasta arriba."
+   ],
+   "pos": {
+    "x": 915,
+    "y": 720,
+    "precision": "aprox"
+   },
+   "num": 31,
+   "premio": "Lata Johnson's Highball Lemon",
+   "relacion": [
+    "c-johnson-s-highball-lemon"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-32",
+   "nombre_en": "Supply Box #32",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Junto al pozo de arenas movedizas, con un Lurker y Creepers."
+   ],
+   "pos": {
+    "x": 760,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "num": 32,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-33",
+   "nombre_en": "Supply Box #33",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Acepta primero la petición Precious Treasure en el tablón de Xion; esta caja se abre durante la misión.",
+    "Trae el traje Blue Monsoon."
+   ],
+   "pos": {
+    "x": 770,
+    "y": 610,
+    "precision": "aprox"
+   },
+   "num": 33,
+   "premio": "Traje Blue Monsoon",
+   "requisitos": {
+    "mision": [
+     "Precious Treasure"
+    ]
+   },
+   "relacion": [
+    "s-base-blue-monsoon"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-34",
+   "nombre_en": "Supply Box #34",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Dentro del edificio roto junto a S2RV1C2-99991's Data."
+   ],
+   "pos": {
+    "x": 665,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "num": 34,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-35",
+   "nombre_en": "Supply Box #35",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Dentro de la zona cercada junto al campamento."
+   ],
+   "pos": {
+    "x": 630,
+    "y": 455,
+    "precision": "aprox"
+   },
+   "num": 35,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-36",
+   "nombre_en": "Supply Box #36",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Al oeste del campamento, junto a las luces del camino y el letrero \"Road Closed\".",
+    "En el suelo brilla un punto, como una lata, por donde pasa un Lurker de ida y vuelta.",
+    "Pon una Smart Mine en ese punto: cuando el Lurker la pisa, sale la caja con la lata (y unos enemigos)."
+   ],
+   "pos": {
+    "x": 690,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "num": 36,
+   "premio": "Lata Starwell",
+   "requisitos": {
+    "otros": [
+     "Smart Mine"
+    ]
+   },
+   "relacion": [
+    "c-starwell"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-37",
+   "nombre_en": "Supply Box #37",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Dentro de un edificio roto, tapada por cajas explosivas."
+   ],
+   "pos": {
+    "x": 705,
+    "y": 335,
+    "precision": "aprox"
+   },
+   "num": 37,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-38",
+   "nombre_en": "Supply Box #38",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Sube al autobús escolar, trepa la escalera hasta la azotea y salta a la siguiente."
+   ],
+   "pos": {
+    "x": 715,
+    "y": 320,
+    "precision": "aprox"
+   },
+   "num": 38,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-39",
+   "nombre_en": "Supply Box #39",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Salta a la azotea siguiente: la caja está junto a las cajas azules."
+   ],
+   "pos": {
+    "x": 722,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "num": 39,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-40",
+   "nombre_en": "Supply Box #40",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Desde las cajas anteriores, mueve la caja naranja bajo el lado derecho del subibaja y úsalo para alcanzar la barra del edificio siguiente.",
+    "Baja un nivel y cruza con cuidado los láseres hasta la caja con la lata."
+   ],
+   "pos": {
+    "x": 728,
+    "y": 332,
+    "precision": "aprox"
+   },
+   "num": 40,
+   "premio": "Lata Potential Frost",
+   "discrepancia": "Algunos jugadores reportan en los comentarios de PowerPyx que la caja #40 no aparece; uno cree que se movió dentro del edificio camino a la caja #42.",
+   "relacion": [
+    "c-potential-frost"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-41",
+   "nombre_en": "Supply Box #41",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Desde el campamento Crumbling Rooftop, déjate caer al edificio de al lado."
+   ],
+   "pos": {
+    "x": 770,
+    "y": 430,
+    "precision": "aprox"
+   },
+   "num": 41,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-42",
+   "nombre_en": "Supply Box #42",
+   "region": "great-desert",
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pasos": [
+    "Detrás de una pared de láseres: el láser del centro se apaga cada pocos segundos, pásalo en ese momento."
+   ],
+   "pos": {
+    "x": 715,
+    "y": 390,
+    "precision": "aprox"
+   },
+   "num": 42,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-43",
+   "nombre_en": "Supply Box #43",
+   "region": "great-desert",
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pasos": [
+    "Sube por el andamio para entrar al edificio roto: la caja está nada más entrar."
+   ],
+   "pos": {
+    "x": 680,
+    "y": 345,
+    "precision": "aprox"
+   },
+   "num": 43,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-44",
+   "nombre_en": "Supply Box #44",
+   "region": "great-desert",
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pasos": [
+    "Dentro, empuja la caja naranja hasta la cornisa amarilla y sal al callejón de atrás: ahí está la caja con la lata."
+   ],
+   "pos": {
+    "x": 672,
+    "y": 340,
+    "precision": "aprox"
+   },
+   "num": 44,
+   "premio": "Lata Liquid Nuclear",
+   "relacion": [
+    "c-liquid-nuclear"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-45",
+   "nombre_en": "Supply Box #45",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "Sigue el callejón desde el campamento y empuja la caja naranja hasta los láseres para taparlos.",
+    "Con los láseres bloqueados, abre la caja."
+   ],
+   "pos": {
+    "x": 870,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "num": 45,
+   "premio": "Lata Mountain Sparkle Everest",
+   "relacion": [
+    "c-mountain-sparkle-everest"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-46",
+   "nombre_en": "Supply Box #46",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Justo al lado de la cúpula gigante (Opera House)."
+   ],
+   "pos": {
+    "x": 812,
+    "y": 345,
+    "precision": "aprox"
+   },
+   "num": 46,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-47",
+   "nombre_en": "Supply Box #47",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Dentro de un edificio roto al sureste del campamento North of Buried Ruins.",
+    "Pide la contraseña ηηαμμδ."
+   ],
+   "pos": {
+    "x": 790,
+    "y": 330,
+    "precision": "aprox"
+   },
+   "num": 47,
+   "contrasena": "ηηαμμδ",
+   "relacion": [
+    "p-gd-4"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-48",
+   "nombre_en": "Supply Box #48",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "A la izquierda del estacionamiento: mueve los carritos de basura a las plataformas hasta que todos los podios estén en verde; se abre una reja."
+   ],
+   "pos": {
+    "x": 880,
+    "y": 290,
+    "precision": "aprox"
+   },
+   "num": 48,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-49",
+   "nombre_en": "Supply Box #49",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "Detrás de la misma reja que la caja #48; una de las dos trae la lata The Haven Milk Tea."
+   ],
+   "pos": {
+    "x": 884,
+    "y": 284,
+    "precision": "aprox"
+   },
+   "num": 49,
+   "premio": "Lata The Haven Milk Tea",
+   "relacion": [
+    "c-the-haven-milk-tea"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-50",
+   "nombre_en": "Supply Box #50",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "Al final del camino que sale de la zona de edificios en ruinas."
+   ],
+   "pos": {
+    "x": 935,
+    "y": 360,
+    "precision": "aprox"
+   },
+   "num": 50,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-51",
+   "nombre_en": "Supply Box #51",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "Después del reto de los fusibles, baja por la escalera: la reja de abajo ya se abre y adentro está la caja con la lata."
+   ],
+   "pos": {
+    "x": 915,
+    "y": 425,
+    "precision": "aprox"
+   },
+   "num": 51,
+   "premio": "Lata Cryo the Malt",
+   "relacion": [
+    "c-cryo-the-malt"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-52",
+   "nombre_en": "Supply Box #52",
+   "region": "great-desert",
+   "campamento": "cp-oasis-supply-camp",
+   "pasos": [
+    "Junto a una de las rocas grandes al sur del Oasis, al lado de la máquina expendedora de Nectar Grape."
+   ],
+   "pos": {
+    "x": 445,
+    "y": 505,
+    "precision": "aprox"
+   },
+   "num": 52,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-53",
+   "nombre_en": "Supply Box #53",
+   "region": "great-desert",
+   "campamento": "cp-oasis-supply-camp",
+   "pasos": [
+    "Cofre cerrado dentro del agua, cerca del campamento Oasis.",
+    "Pide la contraseña λλλλαθ (cuarto de los robots de mantenimiento, junto al Tetrapod).",
+    "Trae el traje Cybernetic Bondage (y en NG+ y NG++ sus variantes)."
+   ],
+   "pos": {
+    "x": 455,
+    "y": 375,
+    "precision": "aprox"
+   },
+   "num": 53,
+   "premio": "Traje Cybernetic Bondage",
+   "contrasena": "λλλλαθ",
+   "discrepancia": "PowerPyx lo pone en el agua cerca del campamento Oasis; Game8 dice al oeste del campamento y el chat original decía al noroeste del Oasis.",
+   "relacion": [
+    "p-gd-1",
+    "s-base-cybernetic-bondage"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-54",
+   "nombre_en": "Supply Box #54",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Junto a los restos del barco, cuidada por 2 Old Droids."
+   ],
+   "pos": {
+    "x": 215,
+    "y": 270,
+    "precision": "aprox"
+   },
+   "num": 54,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-55",
+   "nombre_en": "Supply Box #55",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-supply-camp",
+   "pasos": [
+    "Desde el Tetrapod ve al oeste y sube por las cornisas amarillas del acantilado.",
+    "Mira hacia las barras, dispara al blanco para soltar una cuerda y cruza hasta lo más alto del acantilado."
+   ],
+   "pos": {
+    "x": 265,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "num": 55,
+   "premio": "Lata Milky Pop Zero",
+   "relacion": [
+    "c-milky-pop-zero"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-56",
+   "nombre_en": "Supply Box #56",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Junto al robot de la contraseña: dispara al blanco cerca de las cuerdas y balancéate para entrar a la zona con reja.",
+    "Ábrela con λβιιδα."
+   ],
+   "pos": {
+    "x": 780,
+    "y": 255,
+    "precision": "aprox"
+   },
+   "num": 56,
+   "contrasena": "λβιιδα",
+   "relacion": [
+    "p-gd-5"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-57",
+   "nombre_en": "Supply Box #57",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "En la azotea del edificio junto al campamento. Al tocarla llegan drones con barriles explosivos: destrúyelos todos para que se abra."
+   ],
+   "pos": {
+    "x": 810,
+    "y": 190,
+    "precision": "aprox"
+   },
+   "num": 57,
+   "premio": "Lata Liquid Fire",
+   "relacion": [
+    "c-liquid-fire"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-58",
+   "nombre_en": "Supply Box #58",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "En el segundo piso de un edificio roto al noreste; sube saltando por los escombros.",
+    "En la misma caja está Chapter of Trial 2."
+   ],
+   "pos": {
+    "x": 870,
+    "y": 160,
+    "precision": "aprox"
+   },
+   "num": 58,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-59",
+   "nombre_en": "Supply Box #59",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "En el mismo edificio, sube por las otras cornisas amarillas hasta el último piso."
+   ],
+   "pos": {
+    "x": 484,
+    "y": 162,
+    "precision": "aprox"
+   },
+   "num": 59,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-60",
+   "nombre_en": "Supply Box #60",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Dispara al barril explosivo junto a Scavenger 173's Lament para liberar la caja naranja y llévala a los escombros para subir.",
+    "Sigue las cornisas amarillas y cruza las barras hasta la caja.",
+    "Trae el traje Daily Sailor."
+   ],
+   "pos": {
+    "x": 375,
+    "y": 150,
+    "precision": "aprox"
+   },
+   "num": 60,
+   "premio": "Traje Daily Sailor",
+   "relacion": [
+    "s-base-daily-sailor"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-61",
+   "nombre_en": "Supply Box #61",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Caja a mitad del desierto: al tocarla aparecen 3 blancos; dispárales en el orden en que aparecen."
+   ],
+   "pos": {
+    "x": 270,
+    "y": 330,
+    "precision": "aprox"
+   },
+   "num": 61,
+   "premio": "Lata Cryo Café Mocha",
+   "relacion": [
+    "c-cryo-cafe-mocha"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-62",
+   "nombre_en": "Supply Box #62",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "En el andamio junto a la estatua gigante."
+   ],
+   "pos": {
+    "x": 240,
+    "y": 545,
+    "precision": "aprox"
+   },
+   "num": 62,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-63",
+   "nombre_en": "Supply Box #63",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Detrás de la estatua gigante. Se abre con la contraseña λλλλλλ del documento Third Road."
+   ],
+   "pos": {
+    "x": 230,
+    "y": 580,
+    "precision": "aprox"
+   },
+   "num": 63,
+   "contrasena": "λλλλλλ",
+   "relacion": [
+    "d-third-road"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-64",
+   "nombre_en": "Supply Box #64",
+   "region": "great-desert",
+   "campamento": "cp-hypertube-legion-camp",
+   "pasos": [
+    "En la plataforma de metal, con muchos enemigos.",
+    "Trae la exospina Suppression-Type."
+   ],
+   "pos": {
+    "x": 260,
+    "y": 610,
+    "precision": "aprox"
+   },
+   "num": 64,
+   "premio": "Exospina Suppression-Type",
+   "relacion": [
+    "x-suppression-type-exospine"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-65",
+   "nombre_en": "Supply Box #65",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "Al llegar al agua, la caja está debajo de ti."
+   ],
+   "pos": {
+    "x": 770,
+    "y": 160,
+    "precision": "aprox"
+   },
+   "num": 65,
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-66",
+   "nombre_en": "Supply Box #66",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "Sal del agua: en el altar del camino sin salida hay una caja con Chapter of Trial 4."
+   ],
+   "pos": {
+    "x": 755,
+    "y": 150,
+    "precision": "aprox"
+   },
+   "num": 66,
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-67",
+   "nombre_en": "Supply Box #67",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "Sigue el hipertubo hasta su extremo (súbete por el lado oeste): la caja con la lata está al final."
+   ],
+   "pos": {
+    "x": 735,
+    "y": 250,
+    "precision": "aprox"
+   },
+   "num": 67,
+   "premio": "Lata The Haven Earl Grey",
+   "relacion": [
+    "c-the-haven-earl-grey"
+   ],
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-x1",
+   "nombre_en": "Supply Box (no listada, junto al hipertubo)",
+   "region": "great-desert",
+   "campamento": "cp-hypertube-legion-camp",
+   "pasos": [
+    "A la izquierda del hipertubo, en un acantilado que mira hacia el desierto."
+   ],
+   "pos": {
+    "x": 180,
+    "y": 600,
+    "precision": "aprox"
+   },
+   "discrepancia": "No está en la lista de PowerPyx; la reportan dos comentarios de esa página.",
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-x2",
+   "nombre_en": "Supply Box (no listada, azotea del Abaddon)",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Desde la azotea donde se pelea contra el Abaddon, ve al borde junto al letrero grande: abajo se ve otra azotea con una caja dorada; déjate caer."
+   ],
+   "pos": {
+    "x": 795,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "discrepancia": "No está en la lista de PowerPyx; la reporta un comentario de esa página.",
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-gd-x3",
+   "nombre_en": "Supply Box (no listada, al norte del Tetrapod)",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-supply-camp",
+   "pasos": [
+    "Caja azul en la zona rocosa más al norte de las dos que hay cerca del Tetrapod."
+   ],
+   "pos": {
+    "x": 360,
+    "y": 400,
+    "precision": "aprox"
+   },
+   "discrepancia": "No está en la lista de PowerPyx; la reporta un comentario de esa página.",
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  }
+ ]
+}

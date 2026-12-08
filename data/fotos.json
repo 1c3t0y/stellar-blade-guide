@@ -355,13 +355,20 @@
    "num": 1,
    "region": "great-desert",
    "pasos": [
-    "Al sur de la cabaña de pesca de Clyde (Oasis), en el costado de un estante metálico."
+    "Al sur de la cabaña de pesca de Clyde (Oasis): en el costado de un estante metálico bajo el techo de tela triangular."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 565,
+    "y": 470,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-rare-fish",
@@ -370,14 +377,22 @@
    "num": 2,
    "region": "great-desert",
    "pasos": [
-    "Al sur de Clyde, en los andamios bajo la autopista: sube con una caja.",
-    "Está detrás de la caja de suministros de arriba."
+    "Desde el Oasis ve directo al sur, hacia el paso elevado roto.",
+    "Junto a una roca hay un contenedor naranja: muévelo a la derecha del andamio y trepa por las barras.",
+    "El pez está detrás de la caja de arriba."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pos": {
+    "x": 540,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-flamboyant-fish",
@@ -386,14 +401,21 @@
    "num": 3,
    "region": "great-desert",
    "pasos": [
-    "Al suroeste del Tetrapod: trepa el muro oeste, cruza las plataformas y entra al cuarto escondido.",
-    "Arriba de la cama."
+    "Desde el Tetrapod ve al suroeste hasta el muro donde trabajan los robots de mantenimiento.",
+    "Sube a la cornisa mecánica y salta de robot en robot hasta el cuarto escondido: el pez está arriba de la cama."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pos": {
+    "x": 262,
+    "y": 622,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-cute-fish",
@@ -402,13 +424,20 @@
    "num": 4,
    "region": "great-desert",
    "pasos": [
-    "En un costado del Hypertube, detrás del campamento."
+    "Desde el Tetrapod ve al oeste hasta el hipertubo y rodéalo cerca de la entrada: el pez está en un costado del tubo."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-hypertube-legion-camp",
+   "pos": {
+    "x": 198,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-graceful-fish",
@@ -417,13 +446,21 @@
    "num": 5,
    "region": "great-desert",
    "pasos": [
-    "Al norte del Hypertube, en el costado del barco encallado (arena del Behemoth)."
+    "En el barco encallado (arena del Behemoth), al noroeste del pez del hipertubo.",
+    "Ve a la parte de atrás del barco y rodéalo: está en un costado."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pos": {
+    "x": 175,
+    "y": 250,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-precious-fish",
@@ -432,14 +469,21 @@
    "num": 6,
    "region": "great-desert",
    "pasos": [
-    "Al noroeste del campamento Abandoned Overpass (Solar Tower), en la pared del acantilado.",
-    "Lo cuida un Naytiba que escupe veneno."
+    "Al noroeste de la Solar Tower (y del campamento Abandoned Overpass): en la pared del acantilado, en lo alto de la loma.",
+    "Lo cuida un Naytiba verde que escupe veneno: mátalo antes de tomar la foto."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pos": {
+    "x": 590,
+    "y": 805,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-joyful-fish",
@@ -448,14 +492,21 @@
    "num": 7,
    "region": "great-desert",
    "pasos": [
-    "Al este del campamento Debris-filled Entryway: parkour hasta las barras que se derrumban.",
-    "Arriba del edificio colapsado."
+    "Al este del campamento Debris-filled Entryway: busca la caja naranja sobre una azotea, súbete y salta a la cornisa.",
+    "Balancéate en las barras hasta la escalera amarilla, sube la rampa y cruza a la azotea del edificio derrumbado: el pez está junto a la ventana."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 885,
+    "y": 630,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-pure-fish",
@@ -464,14 +515,21 @@
    "num": 8,
    "region": "great-desert",
    "pasos": [
-    "Al noroeste de Buried Ruins: edificio colapsado, sube por la cuerda y destruye al droide.",
-    "Junto a la ventana."
+    "Frente al campamento North of Buried Ruins, al sur: entra al edificio derrumbado y sube por la cuerda amarilla.",
+    "Elimina al droide que espera arriba: el pez está en la pared frente al cuerpo, junto a la ventana."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pos": {
+    "x": 745,
+    "y": 335,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-mysterious-fish",
@@ -480,14 +538,21 @@
    "num": 9,
    "region": "great-desert",
    "pasos": [
-    "Debajo del campamento Crumbling Rooftop, al oeste de la Opera House: entra por el hueco a la izquierda del letrero Cinema.",
-    "Antes de la reja."
+    "Debajo del campamento Crumbling Rooftop, al oeste del Opera House: busca el letrero \"Cinema\".",
+    "Entra por el hueco a la izquierda del letrero y gira a la derecha: está en la pared, antes de la reja."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pos": {
+    "x": 795,
+    "y": 402,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   },
   {
    "id": "f-dreaming-fish",
@@ -496,13 +561,21 @@
    "num": 10,
    "region": "great-desert",
    "pasos": [
-    "Al norte de la Opera House, en el acertijo de cajas 223: en la pared frente a los cuerpos."
+    "Al norte del Opera House, afuera del acertijo de las cajas numeradas (223).",
+    "Junto a un cuerpo con bolsas de basura blancas: el pez está pintado en el contenedor verde pequeño de la derecha."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-fotos",
+    "dexerto-pisces",
     "wand-gd"
-   ]
+   ],
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pos": {
+    "x": 836,
+    "y": 320,
+    "precision": "aprox"
+   },
+   "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
   }
  ]
 }

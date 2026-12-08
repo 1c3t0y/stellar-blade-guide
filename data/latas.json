@@ -93,15 +93,23 @@
    "num": 6,
    "region": "great-desert",
    "pasos": [
-    "Dispara a la caja casi enterrada junto al Lesser Lurker."
+    "A mitad del desierto, al sur, junto a un Lesser Lurker: hay una caja casi enterrada en la arena.",
+    "Dispárale a la caja y la lata sale volando."
    ],
    "verificado": true,
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pos": {
+    "x": 425,
+    "y": 790,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-milky-pop",
@@ -130,9 +138,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-great-desert-supply-camp",
+   "pos": {
+    "x": 262,
+    "y": 436,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-55"
+   ]
   },
   {
    "id": "c-the-machinetta-americano",
@@ -228,9 +246,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pos": {
+    "x": 272,
+    "y": 326,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-61"
+   ]
   },
   {
    "id": "c-the-haven-earl-grey",
@@ -244,9 +272,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 738,
+    "y": 246,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-67"
+   ]
   },
   {
    "id": "c-the-haven-milk-tea",
@@ -260,9 +298,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pos": {
+    "x": 886,
+    "y": 280,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-49"
+   ]
   },
   {
    "id": "c-the-haven-green-tea",
@@ -360,15 +408,22 @@
    "num": 22,
    "region": "great-desert",
    "pasos": [
-    "Máquina junto a una roca grande cerca del Oasis."
+    "Máquina expendedora junto a una roca grande, al sur del Oasis."
    ],
    "verificado": true,
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 448,
+    "y": 500,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-nectar-apple",
@@ -397,9 +452,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pos": {
+    "x": 262,
+    "y": 612,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-01"
+   ]
   },
   {
    "id": "c-elixir-carrot",
@@ -480,15 +545,22 @@
    "num": 29,
    "region": "great-desert",
    "pasos": [
-    "Estacionamiento: cajas naranjas en los lugares 12, 2 y 13."
+    "En el estacionamiento cerca de la cúpula (Opera House): pon las 3 cajas naranjas en los lugares 12, 2 y 13."
    ],
    "verificado": true,
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pos": {
+    "x": 895,
+    "y": 300,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-liquid-fire",
@@ -502,9 +574,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pos": {
+    "x": 812,
+    "y": 186,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-57"
+   ]
   },
   {
    "id": "c-liquid-lightning",
@@ -534,9 +616,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pos": {
+    "x": 670,
+    "y": 343,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-44"
+   ]
   },
   {
    "id": "c-potential-blast",
@@ -582,9 +674,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pos": {
+    "x": 730,
+    "y": 336,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-40"
+   ]
   },
   {
    "id": "c-dionysus-c",
@@ -623,15 +725,27 @@
    "num": 38,
    "region": "great-desert",
    "pasos": [
-    "Al oeste del campamento Crumbling Rooftop, letrero Road Closed: pon una Smart Mine donde parpadea."
+    "Al oeste del campamento (PowerPyx dice \"Buried Ruins camp\"; el chat original, Crumbling Rooftop), junto al letrero \"Road Closed\".",
+    "Pon una Smart Mine en el punto del suelo que parpadea; cuando el Lurker la pisa sale la caja con la lata."
    ],
-   "verificado": true,
+   "verificado": false,
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pos": {
+    "x": 692,
+    "y": 432,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-36"
+   ],
+   "discrepancia": "PowerPyx la ubica al oeste del campamento \"Buried Ruins\"; el chat original, al oeste de Crumbling Rooftop. Ambos campamentos están juntos en las Buried Ruins."
   },
   {
    "id": "c-mountain-sparkle-mont-blanc",
@@ -661,9 +775,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pos": {
+    "x": 873,
+    "y": 504,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-45"
+   ]
   },
   {
    "id": "c-mountain-sparkle-halla",
@@ -714,9 +838,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pos": {
+    "x": 913,
+    "y": 428,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-51"
+   ]
   },
   {
    "id": "c-bayern-hefe-weissbier",
@@ -793,9 +927,19 @@
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 918,
+    "y": 715,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-31"
+   ]
   },
   {
    "id": "c-johnson-s-highball-ginger",
@@ -803,15 +947,22 @@
    "num": 49,
    "region": "great-desert",
    "pasos": [
-    "Máquina junto al campamento Buried Ruins."
+    "Justo debajo del campamento Crumbling Rooftop: déjate caer y usa la máquina expendedora."
    ],
    "verificado": true,
    "fuentes": [
     "ppx-latas",
     "ppx-gd",
-    "wand-gd"
+    "wand-gd",
+    "g8-gd"
    ],
-   "lily": true
+   "lily": true,
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pos": {
+    "x": 752,
+    "y": 445,
+    "precision": "aprox"
+   }
   }
  ]
 }

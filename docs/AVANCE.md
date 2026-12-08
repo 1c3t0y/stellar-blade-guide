@@ -16,7 +16,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 | Fase | Contenido | Estado |
 |---|---|---|
 | 1 | Esqueleto: Vite + JS sin framework, Leaflet 1.9.4, PWA (manifest + service worker), build de un solo archivo, perfiles, guardado local, importar/exportar, datos que ya existían (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos, trofeos) | hecha |
-| 2 | Great Desert completo: 20 campamentos, 67 cajas, 52 memory sticks, 19 documentos, 5 contraseñas, 16 latas, cores, módulos, trajes, 7 Stellar Tears, 10 fotos de Pisces, pesca del Oasis, esquema SVG del desierto, "Cerca de mí" | pendiente |
+| 2 | Great Desert completo: 20 campamentos, 67 cajas, 52 memory sticks, 19 documentos, 5 contraseñas, 16 latas, cores, módulos, trajes, 7 Stellar Tears, 10 fotos de Pisces, pesca del Oasis, esquema SVG del desierto, "Cerca de mí" | hecha |
 | 3 | Asistente con Claude: kit `claude/` (instrucciones de proyecto y del asistente, `npm run build:claude`), botón "Llevar a Claude", panel "Pregúntale a la guía" con `sample` y herramientas | pendiente |
 | 4 | Resto de regiones y categorías: Eidos 7, Xion, Wasteland, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9, Spire 4 y zona final; pesca, misiones, peticiones, DLC (Emil, Volt, Scarlet), Boss Challenge | pendiente |
 | 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | pendiente |
@@ -65,23 +65,23 @@ Además de los coleccionables, la guía cubre estas categorías, que no dependen
 <!-- AVANCE:INICIO -->
 Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
-| Región | Trajes | Latas | Stellar Tears | Retos de fotos | Trofeos | Total |
-|---|---|---|---|---|---|---|
-| Eidos 7 | 9 / 0 / 9 | 3 / 0 / 0 | · | · | 4 / 0 / 4 | 16 / 0 / 13 |
-| Xion | 33 / 0 / 31 | 8 / 0 / 8 | · | 11 / 0 / 0 | · | 52 / 0 / 39 |
-| Wasteland | 21 / 0 / 21 | 15 / 0 / 15 | 8 / 0 / 0 | 10 / 0 / 0 | 1 / 0 / 1 | 55 / 0 / 37 |
-| Altess Levoire | · | · | · | · | 1 / 0 / 1 | 1 / 0 / 1 |
-| Matrix 11 | 10 / 0 / 9 | 3 / 0 / 0 | · | · | 3 / 0 / 3 | 16 / 0 / 12 |
-| Great Desert | 16 / 0 / 14 | 16 / 0 / 16 | 7 / 0 / 0 | 10 / 0 / 0 | 2 / 0 / 2 | 51 / 0 / 32 |
-| Abyss Levoire | 3 / 0 / 3 | · | · | · | 1 / 0 / 1 | 4 / 0 / 4 |
-| Eidos 9 | 9 / 0 / 9 | · | · | · | · | 9 / 0 / 9 |
-| Spire 4 | 8 / 0 / 8 | 4 / 0 / 0 | · | · | 3 / 0 / 3 | 15 / 0 / 11 |
-| Zona final | · | · | · | · | 4 / 0 / 4 | 4 / 0 / 4 |
-| General (sin región) | 21 / 0 / 16 | · | · | · | 26 / 0 / 26 | 47 / 0 / 42 |
-| **Total** | **130 / 0 / 120** | **49 / 0 / 39** | **15 / 0 / 0** | **31 / 0 / 0** | **45 / 0 / 45** | **270 / 0 / 204** |
+| Región | Trajes | Latas | Campamentos | Beta Cores | Body Cores | Peces | Stellar Tears | Contraseñas | Retos de fotos | Exospinas | Módulos del Tumbler | Módulos del dron | Núcleos de arma | Documentos | Memory sticks | Datos de Naytiba | Cajas | Trofeos | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Eidos 7 | 9 / 0 / 9 | 3 / 0 / 0 | · | · | · | 2 / 0 / 2 | · | · | · | · | · | · | · | · | · | · | · | 4 / 0 / 4 | 18 / 0 / 15 |
+| Xion | 33 / 0 / 31 | 8 / 0 / 8 | · | · | · | 8 / 0 / 7 | · | · | 11 / 0 / 0 | · | · | · | · | · | · | · | · | · | 60 / 0 / 46 |
+| Wasteland | 21 / 0 / 21 | 15 / 0 / 15 | · | · | · | 4 / 0 / 3 | 8 / 0 / 0 | · | 10 / 0 / 0 | · | · | · | · | · | · | · | · | 1 / 0 / 1 | 59 / 0 / 40 |
+| Altess Levoire | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 0 / 1 | 1 / 0 / 1 |
+| Matrix 11 | 10 / 0 / 9 | 3 / 0 / 0 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 3 / 0 / 3 | 16 / 0 / 12 |
+| Great Desert | 16 / 14 / 14 | 16 / 16 / 15 | 20 / 19 / 19 | 3 / 3 / 2 | 3 / 3 / 3 | 11 / 11 / 9 | 7 / 7 / 7 | 5 / 5 / 4 | 10 / 10 / 10 | 2 / 2 / 0 | 1 / 1 / 1 | 4 / 4 / 2 | 3 / 3 / 0 | 19 / 18 / 17 | 52 / 51 / 50 | 4 / 4 / 4 | 70 / 70 / 0 | 2 / 0 / 2 | 248 / 241 / 159 |
+| Abyss Levoire | 3 / 0 / 3 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 1 / 0 / 1 | 4 / 0 / 4 |
+| Eidos 9 | 9 / 0 / 9 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 9 / 0 / 9 |
+| Spire 4 | 8 / 0 / 8 | 4 / 0 / 0 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 3 / 0 / 3 | 15 / 0 / 11 |
+| Zona final | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 4 / 0 / 4 | 4 / 0 / 4 |
+| General (sin región) | 21 / 0 / 16 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 26 / 0 / 26 | 47 / 0 / 42 |
+| **Total** | **130 / 14 / 120** | **49 / 16 / 38** | **20 / 19 / 19** | **3 / 3 / 2** | **3 / 3 / 3** | **25 / 11 / 21** | **15 / 7 / 7** | **5 / 5 / 4** | **31 / 10 / 10** | **2 / 2 / 0** | **1 / 1 / 1** | **4 / 4 / 2** | **3 / 3 / 0** | **19 / 18 / 17** | **52 / 51 / 50** | **4 / 4 / 4** | **70 / 70 / 0** | **45 / 0 / 45** | **481 / 241 / 343** |
 
-- Objetos con fuentes que no coinciden (campo `discrepancia`): 8.
-- Objetos sin verificar (una sola fuente o sin cruce): 66.
+- Objetos con fuentes que no coinciden (campo `discrepancia`): 22.
+- Objetos sin verificar (una sola fuente o sin cruce): 138.
 <!-- AVANCE:FIN -->
 
 ## Decisiones
@@ -93,4 +93,5 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 ## Bitácora
 
 - 2026-12-07: lectura del contexto, inventario y plan.
+- 2026-12-07: fase 2. Great Desert completo (campamentos con nombre deducido cruzando PowerPyx y Game8; 3 cajas y 1 módulo del dron que PowerPyx no lista, marcados como discrepancia), 25 peces, esquema SVG propio y "Cerca de mí". La entrada a Matrix 11 queda sin punto: ninguna fuente de texto dice dónde está.
 - 2026-12-07: fase 1. Migración de los datos del Banco de datos de EVE (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos) y lista completa de 45 trofeos con alias para los IDs viejos. Importar el formato anterior: sin perder marcas. Pruebas: 5 unitarias y 12 en navegador (390 px y escritorio, sin errores en consola, sin peticiones externas, PWA sin conexión).

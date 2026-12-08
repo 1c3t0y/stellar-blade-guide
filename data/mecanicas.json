@@ -1,0 +1,43 @@
+{
+ "$schema": "./schema/meta.schema.json",
+ "secciones": [
+  {
+   "id": "great-desert",
+   "titulo": "Great Desert: lo que hay que saber",
+   "region": "great-desert",
+   "resumen": "Segunda zona abierta. El juego no trae mapa de esta región, así que el esquema de esta guía es el mapa.",
+   "puntos": [
+    "La primera vez que llegas (camino a Matrix 11) solo puedes recorrer una parte pequeña; el resto se abre al terminar Matrix 11.",
+    "Para activar los campamentos hay que completar la misión Reboot!!!, que empieza al tocar el primero. Los que toques antes se activan solos al terminarla.",
+    "Todo lo del desierto se puede perder después del segundo punto de no retorno (al terminar Spire 4 y hablar con Lily).",
+    "Se llega con el Tetrapod (hablando con Adam) o con el elevador del lado norte de Xion; cada camino te deja en un punto distinto.",
+    "PowerPyx cuenta 199 coleccionables; la suma de sus categorías da 202, y en sus comentarios hay cajas y un módulo del dron que no están en la lista. La guía los incluye marcados como \"Las fuentes no coinciden\"."
+   ],
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ]
+  },
+  {
+   "id": "pesca",
+   "titulo": "Pesca y premios de Clyde",
+   "resumen": "La pesca se abre con la misión Looking Glass en el Oasis del Great Desert. Clyde vende cebos y mejoras a cambio de puntos de pesca.",
+   "puntos": [
+    "Cebos: Small Shrimp (peces pequeños), Wriggling Insect (medianos), Fish Slice (grandes), Special Bait (gigantes) y Fantastic Bait (jumbo, solo con este cebo; se abre con la petición Where Is The Fantastic Bait). Strange Bait sube la probabilidad de sacar cajas y objetos.",
+    "Mejoras de pesca en la tienda de Clyde: Fishing Data (200 puntos), Advanced Fishing Data (600) y Fantastic Fishing Data (1,200). Best Fishing Data es premio de la petición A Gift for a Fishing Maniac. Si una no aparece, pesca más y vuelve.",
+    "Conviene activar en accesibilidad \"Fishing Controls Replacement\": basta con mantener presionado en lugar de presionar muchas veces.",
+    "Trofeo Pescadora solitaria: 20 de las 25 especies.",
+    "Ocean Maid: premio de Clyde por las 25 especies. En NG+ hay que completar otra vez Looking Glass para que Clyde te hable.",
+    "Wave Diver Bikini: patrón en la tienda de Clyde por 1,500 puntos de pesca; se fabrica en un campamento.",
+    "Tidal Maid: se pesca como caja en el Oasis con Strange Bait. El chat original indicaba llevar puesto Ocean Maid; la guía de Steam de Iron dice que podría no hacer falta."
+   ],
+   "discrepancia": "PowerPyx y Game8 no coinciden en dónde se pescan algunas especies (Footballfish, Pacific Bluefin Tuna, Pirarucu, Porcupinefish). Cada pez lo indica en su ficha.",
+   "fuentes": [
+    "ppx-peces",
+    "g8-pesca",
+    "steam-iron"
+   ]
+  }
+ ],
+ "spoilers": []
+}

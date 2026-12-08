@@ -1,0 +1,437 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "documento",
+ "items": [
+  {
+   "id": "d-great-desert-crossing-exploration-team-advertisement",
+   "nombre_en": "Great Desert Crossing Exploration Team Advertisement",
+   "region": "great-desert",
+   "campamento": "cp-matrix-11-supply-camp",
+   "pasos": [
+    "Al aterrizar camino a Matrix 11: está en el suelo junto al teléfono del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-the-xion-4",
+   "nombre_en": "The Xion #4",
+   "region": "great-desert",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pasos": [
+    "Lo suelta el robot escondido detrás de las rocas, al suroeste del desierto."
+   ],
+   "pos": {
+    "x": 250,
+    "y": 850,
+    "precision": "aprox"
+   },
+   "num": 4,
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-notes-on-eve-protocol-4",
+   "nombre_en": "Notes on EVE Protocol 4",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Junto a los escombros a la izquierda del campamento Abandoned Overpass."
+   ],
+   "pos": {
+    "x": 610,
+    "y": 720,
+    "precision": "aprox"
+   },
+   "discrepancia": "Varios jugadores dicen en los comentarios de PowerPyx que solo aparece después de recoger las tres notas anteriores (Notes on EVE Protocol 1 a 3); PowerPyx no lo confirma.",
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-s2rv1c2-875687-s-data",
+   "nombre_en": "S2RV1C2-875687's Data",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En el robot amarillo descompuesto dentro de un edificio roto, junto a un muro que se rompe disparando al barril rojo."
+   ],
+   "pos": {
+    "x": 700,
+    "y": 610,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-truth-article-4",
+   "nombre_en": "THE TRUTH, Article 4",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Dentro del puesto de periódicos junto al campamento South of Buried Ruins."
+   ],
+   "pos": {
+    "x": 725,
+    "y": 582,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-trial-3",
+   "nombre_en": "Chapter of Trial 3",
+   "region": "great-desert",
+   "campamento": "cp-south-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En la cajita del altar del primer edificio roto a la izquierda pasando la reja (caja #24).",
+    "Game8 lo ubica en un edificio cerca del Collapsed Overpass al que se entra disparando a un barril explosivo atorado en la pared."
+   ],
+   "pos": {
+    "x": 738,
+    "y": 540,
+    "precision": "aprox"
+   },
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "relacion": [
+    "s-base-la-vie-en-rose"
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-s2rv1c2-99991-s-data",
+   "nombre_en": "S2RV1C2-99991's Data",
+   "region": "great-desert",
+   "campamento": "cp-west-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En el robot de mantenimiento descompuesto, cerca del campamento West of Buried Ruins."
+   ],
+   "pos": {
+    "x": 655,
+    "y": 495,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-truth-article-6",
+   "nombre_en": "THE TRUTH, Article 6",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "En el puesto de periódicos junto a la cúpula gigante (Opera House)."
+   ],
+   "pos": {
+    "x": 815,
+    "y": 350,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-i-heard-it",
+   "nombre_en": "I Heard It",
+   "region": "great-desert",
+   "campamento": "cp-oasis-supply-camp",
+   "pasos": [
+    "Acepta en Xion la misión Let There be Light Again; está en el cuerpo de Felix durante la misión."
+   ],
+   "pos": {
+    "x": 520,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "Let There be Light Again"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-trial-2",
+   "nombre_en": "Chapter of Trial 2",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "En el segundo piso del edificio roto del noreste, en la caja #58."
+   ],
+   "pos": {
+    "x": 872,
+    "y": 155,
+    "precision": "aprox"
+   },
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "relacion": [
+    "s-base-la-vie-en-rose"
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-ark-tech-pioneers-developing-the-green-land",
+   "nombre_en": "Ark-tech pioneers developing the green land!",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "En un cuerpo en el segundo piso de un edificio roto; entra saltando desde el acantilado de al lado."
+   ],
+   "pos": {
+    "x": 480,
+    "y": 170,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-i-saw-it",
+   "nombre_en": "I Saw It",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-supply-camp",
+   "pasos": [
+    "Acepta la misión Let There be Light Again; está en la cápsula caída a mitad del desierto."
+   ],
+   "pos": {
+    "x": 420,
+    "y": 640,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "Let There be Light Again"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-third-road",
+   "nombre_en": "Third Road",
+   "region": "great-desert",
+   "campamento": "cp-hypertube-legion-camp",
+   "pasos": [
+    "Sobre el mismo contenedor de carga cerca del hipertubo.",
+    "Da la contraseña λλλλλλ para la caja #63, detrás de la estatua."
+   ],
+   "pos": {
+    "x": 205,
+    "y": 695,
+    "precision": "aprox"
+   },
+   "contrasena": "λλλλλλ",
+   "relacion": [
+    "b-gd-63"
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-plastic-hearts-vol-4",
+   "nombre_en": "Plastic Hearts, Vol. 4",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Lo suelta el robot junto a la estatua gigante del oeste (al este del campamento Great Desert Outskirts)."
+   ],
+   "pos": {
+    "x": 225,
+    "y": 560,
+    "precision": "aprox"
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-truth-of-the-cradle",
+   "nombre_en": "Truth of the Cradle",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Durante la misión A United People Cannot be Defeated, en la estatua gigante."
+   ],
+   "pos": {
+    "x": 236,
+    "y": 578,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A United People Cannot be Defeated"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-truth-under-the-city-of-xion",
+   "nombre_en": "The Truth Under The City Of Xion",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-outskirts-supply-camp",
+   "pasos": [
+    "Durante la misión A United People Cannot be Defeated, en la estatua gigante."
+   ],
+   "pos": {
+    "x": 238,
+    "y": 584,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "A United People Cannot be Defeated"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-orca-aerospace-company-hypertube-system",
+   "nombre_en": "Orca Aerospace Company Hypertube System",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "En un cuerpo dentro del agua, en la cueva al final del hipertubo."
+   ],
+   "pos": {
+    "x": 765,
+    "y": 155,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-trial-4",
+   "nombre_en": "Chapter of Trial 4",
+   "region": "great-desert",
+   "campamento": "cp-underground-secret-passage-legion-camp",
+   "pasos": [
+    "Entra por el hipertubo (se abre con la misión King of the Tunnel).",
+    "En la caja del altar de la cueva (caja #66)."
+   ],
+   "pos": {
+    "x": 752,
+    "y": 146,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "King of the Tunnel"
+    ]
+   },
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "relacion": [
+    "s-base-la-vie-en-rose"
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-damaged-legacy",
+   "nombre_en": "Damaged Legacy",
+   "region": "great-desert",
+   "campamento": "cp-abyss-levoire-entrance-supply-camp",
+   "pasos": [
+    "Durante la misión Let There be Light Again, junto al cuerpo de Felix encima del hipertubo cerca de Abyss Levoire."
+   ],
+   "pos": {
+    "x": 615,
+    "y": 205,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "Let There be Light Again"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

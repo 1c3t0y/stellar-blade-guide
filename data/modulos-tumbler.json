@@ -1,0 +1,27 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "modulo-tumbler",
+ "items": [
+  {
+   "id": "mt-gd-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "Desde la caja #29, cruza la rampa y usa las barras para llegar al edificio del robot: él lo suelta.",
+    "Está en lo más profundo de las ruinas al este de Debris-filled Entryway."
+   ],
+   "pos": {
+    "x": 900,
+    "y": 640,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

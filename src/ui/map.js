@@ -48,6 +48,9 @@ export function initMap(el) {
     attributionControl: false, maxBounds: BOUNDS.pad(0.25), maxBoundsViscosity: 0.8,
   });
   map.fitBounds(BOUNDS);
+  const zoomClass = () => { mapEl.dataset.zoom = map.getZoom() < -0.75 ? 'lejos' : map.getZoom() < 0.5 ? 'medio' : 'cerca'; };
+  map.on('zoomend', zoomClass);
+  zoomClass();
   markersLayer = L.layerGroup().addTo(map);
   pinsLayer = L.layerGroup().addTo(map);
   highlightLayer = L.layerGroup().addTo(map);
@@ -129,9 +132,15 @@ async function loadBackground() {
   } catch { /* sin fondo */ }
 }
 
+// Por defecto, solo las categorías prioritarias (trajes, latas, campamentos, cores, peces, lágrimas...).
+// Cajas, memory sticks, documentos y datos de Naytiba se activan en "Qué mostrar".
+export function defaultCapas() {
+  return app.catalog.categorias.filter((c) => c.prioridad <= 16).map((c) => c.id);
+}
 function visibleCats() {
   const capas = app.ui.mapa.capas;
-  return capas && capas.length ? new Set(capas) : null;
+  if (capas === 'todas') return null;
+  return new Set(Array.isArray(capas) && capas.length ? capas : defaultCapas());
 }
 
 function iconFor(it, done, pos) {
@@ -264,6 +273,14 @@ export function showItems({ ids }) {
     map.invalidateSize();
     if (currentRegion !== region) await setRegion(region);
     highlightLayer.clearLayers();
+    // Si la categoría está oculta en "Qué mostrar", agrega el punto de todos modos.
+    for (const { it, pos } of sameRegion) {
+      if (markerById.has(it.id)) continue;
+      const m = L.marker(toLL(pos), { icon: iconFor(it, app.progress.isDone(it.id), pos), title: plainName(it), alt: plainName(it), keyboard: true });
+      m.on('click', () => openPopup(it, m));
+      m.addTo(markersLayer);
+      markerById.set(it.id, m);
+    }
     for (const { pos } of sameRegion) {
       L.marker(toLL(pos), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin pulse"></span>', iconSize: [44, 44], iconAnchor: [22, 22] }), interactive: false, keyboard: false }).addTo(highlightLayer);
     }
@@ -280,13 +297,18 @@ export function showItems({ ids }) {
 function fillCapas(panel) {
   const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id && i.pos));
   const sel = visibleCats();
-  clear(panel).append(h('fieldset', null, h('legend', null, t('mapa.capas')),
+  const quick = (val) => () => { app.ui.mapa.capas = val; app.saveUI(); drawMarkers(); fillCapas(panel); };
+  clear(panel).append(h('div', { class: 'row-btns' },
+    h('button', { type: 'button', class: 'btn small', onclick: quick(null) }, 'Prioritarias'),
+    h('button', { type: 'button', class: 'btn small', onclick: quick('todas') }, 'Todas'),
+    h('button', { type: 'button', class: 'btn small', onclick: quick(['campamento']) }, 'Solo campamentos')),
+  h('fieldset', null, h('legend', null, t('mapa.capas')),
     h('div', { class: 'capas' }, cats.map((c) => {
       const cb = h('input', { type: 'checkbox', value: c.id });
       cb.checked = !sel || sel.has(c.id);
       cb.addEventListener('change', () => {
         const all = [...panel.querySelectorAll('input[type=checkbox]')].filter((x) => x.checked).map((x) => x.value);
-        app.ui.mapa.capas = all.length === cats.length ? null : all;
+        app.ui.mapa.capas = all.length === cats.length ? 'todas' : all;
         app.saveUI();
         drawMarkers();
       });

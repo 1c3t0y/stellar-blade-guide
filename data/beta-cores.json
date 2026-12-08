@@ -1,0 +1,66 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "beta-core",
+ "items": [
+  {
+   "id": "bc-gd-1",
+   "nombre_en": "Beta Core #1",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Mueve el bloque naranja junto a la caja #19 y salta las barricadas azules.",
+    "El Beta Core está en un cuerpo al final del paso elevado."
+   ],
+   "pos": {
+    "x": 842,
+    "y": 925,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "bc-gd-2",
+   "nombre_en": "Beta Core #2",
+   "region": "great-desert",
+   "campamento": "cp-buried-ruins-outskirts-supply-camp",
+   "pasos": [
+    "En un cuerpo dentro del edificio roto, junto al generador verde."
+   ],
+   "pos": {
+    "x": 690,
+    "y": 385,
+    "precision": "aprox"
+   },
+   "num": 2,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-gd-3",
+   "nombre_en": "Beta Core #3",
+   "region": "great-desert",
+   "campamento": "cp-great-desert-supply-camp",
+   "pasos": [
+    "Desde la caja #55, déjate caer por el borde sureste del acantilado: el Beta Core está en un cuerpo."
+   ],
+   "pos": {
+    "x": 285,
+    "y": 460,
+    "precision": "aprox"
+   },
+   "num": 3,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

@@ -105,9 +105,8 @@
    "region": "great-desert",
    "obtencion": "cofre",
    "pasos": [
-    "Great Desert, sureste: al este del campamento Debris-filled Entryway (al sur de Buried Ruins).",
-    "Mueve la caja amarilla para trepar al edificio roto.",
-    "El cofre está arriba."
+    "Sureste del desierto, en las ruinas al este del campamento Debris-filled Entryway (al sur de las Buried Ruins).",
+    "Mueve la caja naranja y sube por las cornisas amarillas; cruza las barras, el módulo del Tumbler y salta a la azotea de la izquierda: es la caja #30."
    ],
    "requisitos": {
     "partida": "cualquiera"
@@ -116,7 +115,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 905,
+    "y": 625,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-30"
    ]
   },
   {
@@ -137,7 +146,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 770,
+    "y": 610,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-33"
    ]
   },
   {
@@ -171,7 +190,8 @@
    "region": "great-desert",
    "obtencion": "cofre",
    "pasos": [
-    "Great Desert, cofre con contraseña al noroeste del Oasis."
+    "Cofre sumergido en el Oasis, cerca del campamento Oasis (caja #53).",
+    "Contraseña λλλλαθ: la consigues en el cuarto escondido de los robots de mantenimiento, al suroeste del Tetrapod."
    ],
    "requisitos": {
     "partida": "cualquiera"
@@ -180,8 +200,19 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
-   ]
+    "ppx-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 455,
+    "y": 375,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-53"
+   ],
+   "contrasena": "λλλλαθ"
   },
   {
    "id": "s-base-cybernetic-dress",
@@ -318,7 +349,8 @@
    "region": "great-desert",
    "obtencion": "cofre",
    "pasos": [
-    "Great Desert, edificio en ruinas al norte del barco varado."
+    "En el edificio roto frente a las rocas del campamento Twin Rocks (el chat original lo describía al norte del barco varado).",
+    "Libera la caja naranja disparando al barril, sube por los escombros, las cornisas amarillas y las barras: es la caja #60."
    ],
    "requisitos": {
     "partida": "cualquiera"
@@ -327,7 +359,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pos": {
+    "x": 375,
+    "y": 150,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-60"
    ]
   },
   {
@@ -488,7 +530,8 @@
    "region": "great-desert",
    "obtencion": "tienda",
    "pasos": [
-    "Premio de Clyde por los 25 peces."
+    "Habla con Clyde en su cabaña del Oasis cuando tengas las 25 especies de peces.",
+    "En NG+ primero tienes que completar otra vez la misión Looking Glass para que Clyde te hable."
    ],
    "requisitos": {
     "partida": "cualquiera"
@@ -502,7 +545,13 @@
     "wand-gd",
     "wand-wl",
     "wand-xion"
-   ]
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 560,
+    "y": 430,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-orca-engineer",
@@ -950,7 +999,17 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 455,
+    "y": 375,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-53"
    ]
   },
   {
@@ -1034,7 +1093,17 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pos": {
+    "x": 375,
+    "y": 150,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-60"
    ]
   },
   {
@@ -1607,7 +1676,17 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 770,
+    "y": 610,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-33"
    ]
   },
   {
@@ -1628,7 +1707,17 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "ppx-gd"
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 905,
+    "y": 625,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-30"
    ]
   },
   {
@@ -1752,7 +1841,17 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "ppx-gd"
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 455,
+    "y": 375,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-53"
    ]
   },
   {
@@ -2018,7 +2117,17 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "ppx-gd"
+   ],
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pos": {
+    "x": 905,
+    "y": 625,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-gd-30"
    ]
   },
   {
@@ -2496,7 +2605,13 @@
     "gr-trajes",
     "steam-iron"
    ],
-   "discrepancia": "La guía de Steam de Iron dice que hay rumores de que no hace falta llevar puesto Ocean Maid y un comentario dice que salió de una caja resistente (sturdy box), no de la caja vieja."
+   "discrepancia": "La guía de Steam de Iron dice que hay rumores de que no hace falta llevar puesto Ocean Maid y un comentario dice que salió de una caja resistente (sturdy box), no de la caja vieja.",
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 500,
+    "y": 420,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-wandering-swordfighter",
@@ -2559,7 +2674,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 560,
+    "y": 430,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-wave-oblique-monokini",
@@ -2579,7 +2700,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 560,
+    "y": 430,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-white-kunoichi",

@@ -1,0 +1,428 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "campamento",
+ "items": [
+  {
+   "id": "cp-matrix-11-supply-camp",
+   "nombre_en": "Matrix 11 Supply Camp",
+   "region": "great-desert",
+   "num": 1,
+   "zona": "Junto a la entrada de Matrix 11.",
+   "pasos": [
+    "Es donde llegas al desierto la primera vez, camino a Matrix 11. Tiene teléfono para viaje rápido."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-gd",
+    "wand-gd"
+   ],
+   "notas": "Sin punto en el mapa: las fuentes de texto consultadas no dicen en qué parte del desierto está la entrada a Matrix 11. Si la ubicas, corrígela en el modo edición y exporta la sugerencia."
+  },
+  {
+   "id": "cp-great-desert-supply-camp",
+   "nombre_en": "Great Desert Supply Camp",
+   "region": "great-desert",
+   "num": 2,
+   "zona": "Centro-oeste, cerca del Tetrapod.",
+   "pasos": [
+    "Es donde aterrizas con el Tetrapod al volver al desierto después de Matrix 11."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 350,
+    "y": 470,
+    "precision": "aprox"
+   },
+   "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
+  },
+  {
+   "id": "cp-northern-great-desert-legion-camp",
+   "nombre_en": "Northern Great Desert Legion Camp",
+   "region": "great-desert",
+   "num": 3,
+   "zona": "Centro-oeste, un poco al sur del Great Desert Supply Camp.",
+   "pasos": [
+    "Frente al edificio roto que está junto al Tetrapod."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 365,
+    "y": 550,
+    "precision": "aprox"
+   },
+   "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
+  },
+  {
+   "id": "cp-exile-s-passage-supply-camp",
+   "nombre_en": "Exile's Passage Supply Camp",
+   "region": "great-desert",
+   "num": 4,
+   "zona": "Sur, en el paso estrecho hacia Xion.",
+   "pasos": [
+    "Junto a la entrada que lleva a Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 310,
+    "y": 880,
+    "precision": "aprox"
+   },
+   "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
+  },
+  {
+   "id": "cp-central-great-desert-supply-camp",
+   "nombre_en": "Central Great Desert Supply Camp",
+   "region": "great-desert",
+   "num": 5,
+   "zona": "Al sur del Oasis, un poco al sur del centro del mapa.",
+   "pasos": [
+    "Está encima de un edificio roto: empuja la caja naranja para poder subir."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 480,
+    "y": 590,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abandoned-overpass-supply-camp",
+   "nombre_en": "Abandoned Overpass Supply Camp",
+   "region": "great-desert",
+   "num": 6,
+   "zona": "Sureste, encima del paso elevado roto.",
+   "pasos": [
+    "Sobre el puente roto (Abandoned Overpass)."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 620,
+    "y": 725,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-way-to-the-solar-tower-supply-camp",
+   "nombre_en": "Way to the Solar Tower Supply Camp",
+   "region": "great-desert",
+   "num": 7,
+   "zona": "Sureste, justo al este de Abandoned Overpass.",
+   "pasos": [
+    "Junto a los dos puentes rotos, de camino a la Solar Tower."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 780,
+    "y": 735,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-south-of-buried-ruins-legion-camp",
+   "nombre_en": "South of Buried Ruins Legion Camp",
+   "region": "great-desert",
+   "num": 8,
+   "zona": "Al sur de las Buried Ruins.",
+   "pasos": [
+    "Al lado de un puesto de periódicos, frente al camino con reja."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 720,
+    "y": 590,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-debris-filled-entryway-supply-camp",
+   "nombre_en": "Debris-filled Entryway Supply Camp",
+   "region": "great-desert",
+   "num": 9,
+   "zona": "Sureste, en la calle entre dos estacionamientos.",
+   "pasos": [
+    "A mitad del camino entre los dos estacionamientos."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 820,
+    "y": 645,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "s-base-black-wave"
+   ]
+  },
+  {
+   "id": "cp-west-of-buried-ruins-legion-camp",
+   "nombre_en": "West of Buried Ruins Legion Camp",
+   "region": "great-desert",
+   "num": 10,
+   "zona": "Al oeste de las Buried Ruins.",
+   "pasos": [
+    "Afuera de la zona cercada, junto a los edificios rotos."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 640,
+    "y": 470,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-crumbling-rooftop-legion-camp",
+   "nombre_en": "Crumbling Rooftop Legion Camp",
+   "region": "great-desert",
+   "num": 11,
+   "zona": "En lo alto de las Buried Ruins, al oeste del Opera House.",
+   "pasos": [
+    "En la azotea del edificio de enfrente de donde se pelea contra el Abaddon de la misión An Eye for an Eye, a Tooth for a Tooth."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 760,
+    "y": 420,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-buried-ruins-outskirts-supply-camp",
+   "nombre_en": "Buried Ruins Outskirts Supply Camp",
+   "region": "great-desert",
+   "num": 12,
+   "zona": "Esquina noroeste de las Buried Ruins.",
+   "pasos": [
+    "En la esquina de arriba a la izquierda de la zona de edificios en ruinas, cerca de la reja."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 700,
+    "y": 370,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-middle-path-between-ruins-legion-camp",
+   "nombre_en": "Middle Path between Ruins Legion Camp",
+   "region": "great-desert",
+   "num": 13,
+   "zona": "Este de las Buried Ruins.",
+   "pasos": [
+    "Desde Buried Ruins Outskirts, cruza la reja y baja por el camino de la derecha."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 850,
+    "y": 470,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-oasis-supply-camp",
+   "nombre_en": "Oasis Supply Camp",
+   "region": "great-desert",
+   "num": 14,
+   "zona": "Orilla norte del Oasis, cerca del centro del mapa.",
+   "pasos": [
+    "En la orilla norte del Oasis. Clyde pesca en este mismo lago."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 470,
+    "y": 345,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-north-of-buried-ruins-legion-camp",
+   "nombre_en": "North of Buried Ruins Legion Camp",
+   "region": "great-desert",
+   "num": 15,
+   "zona": "Al norte de las Buried Ruins.",
+   "pasos": [
+    "Al norte de las Buried Ruins, cerca del letrero morado de neón."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 760,
+    "y": 300,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-underground-secret-passage-legion-camp",
+   "nombre_en": "Underground Secret Passage Legion Camp",
+   "region": "great-desert",
+   "num": 16,
+   "zona": "Al norte de Buried Ruins Outskirts; aquí sales de la cueva del hipertubo.",
+   "pasos": [
+    "Afuera del edificio Smiths. Si vienes de la cueva del hipertubo, sube la cuerda, abre la reja y el campamento queda a tu derecha."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 790,
+    "y": 215,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abyss-levoire-entrance-supply-camp",
+   "nombre_en": "Abyss Levoire Entrance Supply Camp",
+   "region": "great-desert",
+   "num": 17,
+   "zona": "Norte, al norte del Oasis, junto a la entrada de Abyss Levoire.",
+   "pasos": [
+    "Junto a la entrada de Abyss Levoire."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 530,
+    "y": 205,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-twin-rocks-supply-camp",
+   "nombre_en": "Twin Rocks Supply Camp",
+   "region": "great-desert",
+   "num": 18,
+   "zona": "El campamento más al norte, un poco al noroeste del Oasis.",
+   "pasos": [
+    "Frente a las dos rocas grandes."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 420,
+    "y": 120,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-great-desert-outskirts-supply-camp",
+   "nombre_en": "Great Desert Outskirts Supply Camp",
+   "region": "great-desert",
+   "num": 19,
+   "zona": "Oeste, un poco al noroeste del Hypertube Legion Camp.",
+   "pasos": [
+    "Junto a una roca grande con el letrero del campamento enfrente."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 90,
+    "y": 540,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-hypertube-legion-camp",
+   "nombre_en": "Hypertube Legion Camp",
+   "region": "great-desert",
+   "num": 20,
+   "zona": "Suroeste, junto a la entrada del hipertubo.",
+   "pasos": [
+    "Justo al lado de la entrada del hipertubo."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-gd",
+    "g8-campamentos",
+    "wand-gd"
+   ],
+   "pos": {
+    "x": 215,
+    "y": 650,
+    "precision": "aprox"
+   }
+  }
+ ],
+ "nota": "num = número del campamento en la lista de PowerPyx de su región."
+}

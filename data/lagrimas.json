@@ -130,14 +130,21 @@
    "codigo": "AN1632R",
    "region": "great-desert",
    "pasos": [
-    "Al oeste del campamento Twin Rocks: junto a la estatua del ángel, entre Naytibas petrificados."
+    "Al oeste del campamento Twin Rocks, junto a la estatua del ángel.",
+    "Está al pie de la estatua, entre Naytibas petrificados y tentáculos: límpialos primero."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pos": {
+    "x": 322,
+    "y": 132,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-af8742f",
@@ -145,14 +152,21 @@
    "codigo": "AF8742F",
    "region": "great-desert",
    "pasos": [
-    "Sur del desierto: entre tres Naytibas petrificados, junto a unas cajas."
+    "Sur del desierto: desde el punto de viaje rápido del suroeste ve al noreste.",
+    "Busca un grupo de Naytibas de piedra junto a unas cajas: la lágrima está en medio."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-exile-s-passage-supply-camp",
+   "pos": {
+    "x": 385,
+    "y": 755,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-ab3459d",
@@ -160,14 +174,20 @@
    "codigo": "AB3459D",
    "region": "great-desert",
    "pasos": [
-    "Lado oeste del Oasis: al pie de una palmera grande."
+    "Lado oeste del Oasis, al pie de una palmera grande (del lado contrario a la cabaña de pesca de Clyde)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-oasis-supply-camp",
+   "pos": {
+    "x": 388,
+    "y": 425,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-aj9235h",
@@ -175,14 +195,21 @@
    "codigo": "AJ9235H",
    "region": "great-desert",
    "pasos": [
-    "Edificio en ruinas al suroeste del Tetrapod: en el piso más alto."
+    "Edificio en ruinas junto al campamento Northern Great Desert (al suroeste del Tetrapod).",
+    "Trepa por dentro con las cajas y los agarres hasta la plataforma más alta: la lágrima está en la orilla."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pos": {
+    "x": 335,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-a02489j",
@@ -190,15 +217,21 @@
    "codigo": "A02489J",
    "region": "great-desert",
    "pasos": [
-    "Junto al campamento North of Buried Ruins: sube al edificio del letrero morado de neón.",
-    "Sobre cajas grises en la azotea del subibaja."
+    "Junto al campamento North of Buried Ruins (o al norte de Crumbling Rooftop): edificio con letrero morado y un autobús chocado.",
+    "Sube por el autobús y sigue las azoteas: está sobre las cajas grises más altas, en la azotea del subibaja."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pos": {
+    "x": 742,
+    "y": 280,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-an5409p",
@@ -206,15 +239,21 @@
    "codigo": "AN5409P",
    "region": "great-desert",
    "pasos": [
-    "Teatro enterrado junto a North of Buried Ruins: baja con los drones.",
-    "Entre las butacas frente al escenario."
+    "Dentro del Opera House (la cúpula, un teatro enterrado).",
+    "Baja usando los robots que te van bajando y la cornisa; abajo, entre las butacas frente al escenario."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pos": {
+    "x": 838,
+    "y": 368,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-am6131l",
@@ -223,14 +262,20 @@
    "region": "great-desert",
    "pasos": [
     "Desde el campamento Abandoned Overpass ve al sur hasta la Solar Tower.",
-    "Encima de un contenedor detrás de ella."
+    "Pasando la reja, sobre una pila de contenedores azules contra la pared (detrás de la torre)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pos": {
+    "x": 662,
+    "y": 905,
+    "precision": "aprox"
+   }
   }
  ]
 }

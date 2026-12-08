@@ -50,6 +50,31 @@ function label(x, y, text, { size = 18, weight = 600, color = '#1d1b18', italic 
   return `<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${italic ? ' font-style="italic"' : ''} paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">${esc(text)}</text>`;
 }
 
+// Colocación de etiquetas sin encimarse: prueba abajo, arriba, derecha e izquierda del punto.
+let placed = [];
+function box(x, y, w, h, anchor) {
+  const x0 = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : x;
+  return { x0, y0: y - h, x1: x0 + w, y1: y + 4 };
+}
+const hit = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+function placeLabel(x, y, text, opts = {}, sub = null) {
+  const size = opts.size || 16;
+  const w = Math.max(text.length, sub ? sub.length * 0.8 : 0) * size * 0.56;
+  const h = size + (sub ? 16 : 0);
+  const cands = [[0, 26, 'middle'], [0, -14 - (sub ? 16 : 0), 'middle'], [16, 6, 'start'], [-16, 6, 'end'], [0, 44, 'middle'], [0, -32 - (sub ? 16 : 0), 'middle']];
+  let pick = cands[0];
+  for (const c of cands) {
+    const b = box(x + c[0], y + c[1], w, h, c[2]);
+    if (b.x0 < 4 || b.x1 > 996) continue;
+    if (!placed.some((p) => hit(p, b))) { pick = c; break; }
+  }
+  const [dx, dy, anchor] = pick;
+  placed.push(box(x + dx, y + dy, w, h, anchor));
+  let out = label(x + dx, y + dy, text, { ...opts, anchor });
+  if (sub) out += label(x + dx, y + dy + 16, sub, { size: 12, weight: 500, color: '#4a463f', anchor });
+  return out;
+}
+
 function grid() {
   const out = ['<g stroke="#000" stroke-opacity=".08" stroke-width="1">'];
   for (let i = 100; i < S; i += 100) out.push(`<line x1="${i}" y1="0" x2="${i}" y2="${S}"/><line x1="0" y1="${i}" x2="${S}" y2="${i}"/>`);
@@ -74,23 +99,24 @@ function build(spec, camps) {
   parts.push(`<rect width="${S}" height="${S}" fill="${PALETA[spec.fondo] || PALETA.base}"/>`);
   parts.push(grid());
   for (const f of spec.formas || []) parts.push(shape(f));
+  placed = [];
   for (const f of spec.formas || []) {
     if (f.etiqueta) {
       const [x, y] = f.etiqueta_pos || centroid(f);
-      parts.push(label(x, y, f.etiqueta, { size: f.etiqueta_size || 16, weight: 600, italic: true, color: '#3b3730' }));
+      const size = f.etiqueta_size || 16;
+      parts.push(label(x, y, f.etiqueta, { size, weight: 600, italic: true, color: '#3b3730' }));
+      placed.push(box(x, y, f.etiqueta.length * size * 0.56, size, 'middle'));
     }
   }
-  for (const r of spec.referencias || []) {
-    parts.push(`<circle cx="${r.x}" cy="${r.y}" r="5" fill="#3b3730"/>`);
-    parts.push(label(r.x, r.y - 10, r.en, { size: r.size || 17, weight: 700 }));
-    if (r.es && r.es !== r.en) parts.push(label(r.x, r.y + 20, r.es, { size: 13, weight: 500, color: '#4a463f' }));
-  }
+  const marks = [];
+  for (const c of camps) { marks.push(campGlyph(c.pos.x, c.pos.y)); placed.push(box(c.pos.x, c.pos.y + 10, 24, 22, 'middle')); }
+  for (const r of spec.referencias || []) { marks.push(`<circle cx="${r.x}" cy="${r.y}" r="5" fill="#3b3730"/>`); placed.push(box(r.x, r.y + 6, 12, 12, 'middle')); }
+  parts.push(...marks);
   for (const c of camps) {
-    const { x, y } = c.pos;
-    parts.push(campGlyph(x, y));
-    const anchor = x > 820 ? 'end' : x < 180 ? 'start' : 'middle';
-    const lx = anchor === 'end' ? x - 14 : anchor === 'start' ? x + 14 : x;
-    parts.push(label(lx, y + 27, c.nombre_en.replace(/ (Supply|Legion) Camp$/, ''), { size: 14, weight: 600, color: '#1f4d22', anchor }));
+    parts.push(placeLabel(c.pos.x, c.pos.y, c.nombre_en.replace(/ (Supply|Legion) Camp$/, ''), { size: 14, weight: 600, color: '#1f4d22' }));
+  }
+  for (const r of spec.referencias || []) {
+    parts.push(placeLabel(r.x, r.y, r.en, { size: r.size || 16, weight: 700 }, r.es && r.es !== r.en ? r.es : null));
   }
   // Rosa de los vientos y leyenda
   parts.push(`<g transform="translate(950 70)"><circle r="30" fill="#fff" fill-opacity=".8" stroke="#3b3730"/><path d="M0 -24 L8 4 L0 -2 L-8 4 Z" fill="#a8361a"/><text y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#3b3730">N</text></g>`);

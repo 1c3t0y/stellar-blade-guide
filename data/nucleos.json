@@ -1,0 +1,73 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "nucleo",
+ "items": [
+  {
+   "id": "na-gd-1",
+   "nombre_en": "Damaged Weapon Core #1",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Lo suelta el Stalker que aparece al entrar a la zona de la Solar Tower."
+   ],
+   "pos": {
+    "x": 640,
+    "y": 850,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-gd-2",
+   "nombre_en": "Damaged Weapon Core #2",
+   "region": "great-desert",
+   "campamento": "cp-crumbling-rooftop-legion-camp",
+   "pasos": [
+    "Lo suelta el Abaddon de la misión An Eye for an Eye, a Tooth for a Tooth, en la azotea de las ruinas."
+   ],
+   "pos": {
+    "x": 790,
+    "y": 450,
+    "precision": "aprox"
+   },
+   "num": 2,
+   "requisitos": {
+    "mision": [
+     "An Eye for an Eye, a Tooth for a Tooth"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-gd-3",
+   "nombre_en": "Damaged Weapon Core #3",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Acepta en Xion la misión Encounter y ve a la zona en forma de ojo de la esquina noroeste: ahí aparece el Behemoth, que lo suelta."
+   ],
+   "pos": {
+    "x": 165,
+    "y": 225,
+    "precision": "aprox"
+   },
+   "num": 3,
+   "requisitos": {
+    "mision": [
+     "Encounter"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  }
+ ]
+}

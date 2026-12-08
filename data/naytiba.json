@@ -1,0 +1,87 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "naytiba",
+ "items": [
+  {
+   "id": "n-lesser-lurker",
+   "nombre_en": "Lesser Lurker",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Escanéalo o derrótalo en la colina al sur del Tetrapod, junto a la caja #3."
+   ],
+   "pos": {
+    "x": 305,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-lurker",
+   "nombre_en": "Lurker",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Aparece al abrir la caja #3, al sur del Tetrapod. Derrótalo para registrarlo."
+   ],
+   "pos": {
+    "x": 295,
+    "y": 695,
+    "precision": "aprox"
+   },
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-lesser-behemoth",
+   "nombre_en": "Lesser Behemoth",
+   "region": "great-desert",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
+   "pasos": [
+    "Escanéalo o derrótalo en el acantilado al este de Way to the Solar Tower (caja #21)."
+   ],
+   "pos": {
+    "x": 912,
+    "y": 810,
+    "precision": "aprox"
+   },
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-behemoth",
+   "nombre_en": "Behemoth",
+   "region": "great-desert",
+   "campamento": "cp-twin-rocks-supply-camp",
+   "pasos": [
+    "Jefe opcional de la misión Encounter, en la zona en forma de ojo de la esquina noroeste."
+   ],
+   "pos": {
+    "x": 170,
+    "y": 235,
+    "precision": "aprox"
+   },
+   "requisitos": {
+    "mision": [
+     "Encounter"
+    ]
+   },
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

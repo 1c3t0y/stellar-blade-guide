@@ -1,0 +1,67 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "body-core",
+ "items": [
+  {
+   "id": "bd-gd-1",
+   "nombre_en": "Body Core #1",
+   "region": "great-desert",
+   "campamento": "cp-central-great-desert-supply-camp",
+   "pasos": [
+    "Desde el campamento Central Great Desert, sigue las cornisas amarillas del edificio.",
+    "El Body Core está en un cuerpo al final."
+   ],
+   "pos": {
+    "x": 505,
+    "y": 600,
+    "precision": "aprox"
+   },
+   "num": 1,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "bd-gd-2",
+   "nombre_en": "Body Core #2",
+   "region": "great-desert",
+   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "pasos": [
+    "En un cuerpo dentro del edificio roto, en las ruinas al este del campamento Debris-filled Entryway."
+   ],
+   "pos": {
+    "x": 865,
+    "y": 640,
+    "precision": "aprox"
+   },
+   "num": 2,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "bd-gd-3",
+   "nombre_en": "Body Core #3",
+   "region": "great-desert",
+   "campamento": "cp-middle-path-between-ruins-legion-camp",
+   "pasos": [
+    "En un cuerpo al final del camino que pasa el estacionamiento."
+   ],
+   "pos": {
+    "x": 925,
+    "y": 330,
+    "precision": "aprox"
+   },
+   "num": 3,
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}

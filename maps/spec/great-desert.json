@@ -2,23 +2,702 @@
  "region": "great-desert",
  "titulo": "Great Desert",
  "fondo": "arena",
+ "notas": "Esquema propio, dibujado a mano a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda, Dexerto y el chat original). No es el mapa del juego ni calca otros mapas. La entrada a Matrix 11 no está dibujada porque las fuentes de texto no dicen dónde está.",
  "formas": [
   {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1000
+    ],
+    [
+     0,
+     1000
+    ],
+    [
+     0,
+     960
+    ],
+    [
+     260,
+     975
+    ],
+    [
+     420,
+     950
+    ],
+    [
+     560,
+     975
+    ],
+    [
+     760,
+     960
+    ],
+    [
+     960,
+     980
+    ],
+    [
+     975,
+     700
+    ],
+    [
+     955,
+     520
+    ],
+    [
+     975,
+     300
+    ],
+    [
+     950,
+     60
+    ],
+    [
+     700,
+     30
+    ],
+    [
+     470,
+     40
+    ],
+    [
+     250,
+     30
+    ],
+    [
+     40,
+     60
+    ],
+    [
+     30,
+     300
+    ],
+    [
+     50,
+     520
+    ],
+    [
+     25,
+     760
+    ],
+    [
+     40,
+     960
+    ],
+    [
+     0,
+     960
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "duna",
+   "cx": 300,
+   "cy": 760,
+   "rx": 120,
+   "ry": 50
+  },
+  {
+   "tipo": "elipse",
+   "clase": "duna",
+   "cx": 560,
+   "cy": 560,
+   "rx": 90,
+   "ry": 35
+  },
+  {
+   "tipo": "elipse",
+   "clase": "duna",
+   "cx": 330,
+   "cy": 300,
+   "rx": 110,
+   "ry": 45
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "etiqueta": "Buried Ruins",
+   "etiqueta_pos": [
+    690,
+    272
+   ],
+   "etiqueta_size": 22,
+   "puntos": [
+    [
+     610,
+     250
+    ],
+    [
+     730,
+     230
+    ],
+    [
+     900,
+     240
+    ],
+    [
+     950,
+     300
+    ],
+    [
+     955,
+     560
+    ],
+    [
+     870,
+     600
+    ],
+    [
+     760,
+     610
+    ],
+    [
+     650,
+     560
+    ],
+    [
+     610,
+     450
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "puntos": [
+    [
+     740,
+     590
+    ],
+    [
+     960,
+     580
+    ],
+    [
+     960,
+     720
+    ],
+    [
+     860,
+     700
+    ],
+    [
+     760,
+     690
+    ]
+   ]
+  },
+  {
    "tipo": "rect",
-   "x": 40,
-   "y": 40,
-   "w": 920,
-   "h": 920,
-   "r": 20,
-   "clase": "zona"
+   "clase": "edificio",
+   "x": 860,
+   "y": 262,
+   "w": 75,
+   "h": 50,
+   "etiqueta": "Parking",
+   "etiqueta_pos": [
+    897,
+    258
+   ],
+   "etiqueta_size": 13
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 740,
+   "y": 615,
+   "w": 50,
+   "h": 40
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 860,
+   "y": 655,
+   "w": 55,
+   "h": 40
+  },
+  {
+   "tipo": "elipse",
+   "clase": "edificio",
+   "cx": 840,
+   "cy": 365,
+   "rx": 38,
+   "ry": 34
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 775,
+   "y": 120,
+   "w": 50,
+   "h": 36,
+   "etiqueta": "Smiths",
+   "etiqueta_pos": [
+    800,
+    114
+   ],
+   "etiqueta_size": 13
+  },
+  {
+   "tipo": "elipse",
+   "clase": "agua",
+   "cx": 470,
+   "cy": 425,
+   "rx": 88,
+   "ry": 56,
+   "etiqueta": "Oasis",
+   "etiqueta_pos": [
+    470,
+    430
+   ],
+   "etiqueta_size": 22
+  },
+  {
+   "tipo": "elipse",
+   "clase": "verde",
+   "cx": 388,
+   "cy": 410,
+   "rx": 16,
+   "ry": 12
+  },
+  {
+   "tipo": "elipse",
+   "clase": "verde",
+   "cx": 392,
+   "cy": 440,
+   "rx": 12,
+   "ry": 10
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 548,
+   "y": 428,
+   "w": 26,
+   "h": 20
+  },
+  {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     225,
+     405
+    ],
+    [
+     300,
+     395
+    ],
+    [
+     310,
+     445
+    ],
+    [
+     280,
+     480
+    ],
+    [
+     230,
+     470
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     230,
+     600
+    ],
+    [
+     300,
+     592
+    ],
+    [
+     292,
+     640
+    ],
+    [
+     240,
+     648
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "roca",
+   "cx": 432,
+   "cy": 78,
+   "rx": 22,
+   "ry": 18
+  },
+  {
+   "tipo": "elipse",
+   "clase": "roca",
+   "cx": 468,
+   "cy": 88,
+   "rx": 20,
+   "ry": 16
+  },
+  {
+   "tipo": "elipse",
+   "clase": "zona",
+   "cx": 170,
+   "cy": 238,
+   "rx": 78,
+   "ry": 50,
+   "etiqueta": "Barco encallado (arena del Behemoth)",
+   "etiqueta_pos": [
+    170,
+    180
+   ],
+   "etiqueta_size": 13
+  },
+  {
+   "tipo": "poly",
+   "clase": "edificio",
+   "puntos": [
+    [
+     120,
+     230
+    ],
+    [
+     205,
+     215
+    ],
+    [
+     225,
+     240
+    ],
+    [
+     140,
+     255
+    ]
+   ]
+  },
+  {
+   "tipo": "linea",
+   "clase": "tubo",
+   "puntos": [
+    [
+     205,
+     640
+    ],
+    [
+     150,
+     505
+    ],
+    [
+     172,
+     335
+    ],
+    [
+     268,
+     232
+    ],
+    [
+     420,
+     206
+    ],
+    [
+     560,
+     196
+    ],
+    [
+     690,
+     225
+    ],
+    [
+     742,
+     252
+    ]
+   ]
+  },
+  {
+   "tipo": "linea",
+   "clase": "via",
+   "puntos": [
+    [
+     430,
+     700
+    ],
+    [
+     560,
+     720
+    ],
+    [
+     720,
+     736
+    ]
+   ]
+  },
+  {
+   "tipo": "linea",
+   "clase": "via",
+   "puntos": [
+    [
+     790,
+     745
+    ],
+    [
+     806,
+     840
+    ],
+    [
+     836,
+     928
+    ]
+   ]
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 630,
+   "y": 855,
+   "w": 40,
+   "h": 40
+  },
+  {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     880,
+     770
+    ],
+    [
+     960,
+     760
+    ],
+    [
+     965,
+     840
+    ],
+    [
+     900,
+     845
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "peligro",
+   "cx": 760,
+   "cy": 692,
+   "rx": 28,
+   "ry": 16
+  },
+  {
+   "tipo": "poly",
+   "clase": "roca",
+   "puntos": [
+    [
+     330,
+     790
+    ],
+    [
+     380,
+     780
+    ],
+    [
+     400,
+     820
+    ],
+    [
+     360,
+     840
+    ],
+    [
+     325,
+     825
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "roca",
+   "puntos": [
+    [
+     220,
+     830
+    ],
+    [
+     280,
+     825
+    ],
+    [
+     290,
+     870
+    ],
+    [
+     235,
+     880
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "puntos": [
+    [
+     300,
+     140
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     400,
+     175
+    ],
+    [
+     320,
+     190
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "puntos": [
+    [
+     455,
+     150
+    ],
+    [
+     520,
+     145
+    ],
+    [
+     525,
+     185
+    ],
+    [
+     462,
+     190
+    ]
+   ]
   }
  ],
  "referencias": [
   {
-   "x": 500,
-   "y": 480,
-   "en": "Esquema en construcción",
-   "es": "Pronto: contornos, referencias y campamentos"
+   "x": 395,
+   "y": 508,
+   "en": "Tetrapod",
+   "es": "Nave de EVE"
+  },
+  {
+   "x": 840,
+   "y": 365,
+   "en": "Opera House",
+   "es": "Teatro (cúpula)"
+  },
+  {
+   "x": 560,
+   "y": 455,
+   "en": "Clyde",
+   "es": "Pesca y tienda",
+   "size": 14
+  },
+  {
+   "x": 172,
+   "y": 335,
+   "en": "Hypertube",
+   "es": "Hipertubo",
+   "size": 15
+  },
+  {
+   "x": 650,
+   "y": 875,
+   "en": "Solar Tower",
+   "es": "Torre solar",
+   "size": 15
+  },
+  {
+   "x": 806,
+   "y": 840,
+   "en": "Collapsed Overpass",
+   "es": "",
+   "size": 13
+  },
+  {
+   "x": 550,
+   "y": 150,
+   "en": "Abyss Levoire",
+   "es": "Entrada",
+   "size": 15
+  },
+  {
+   "x": 318,
+   "y": 118,
+   "en": "Angel statue",
+   "es": "Estatua del ángel",
+   "size": 13
+  },
+  {
+   "x": 235,
+   "y": 565,
+   "en": "Giant statue",
+   "es": "Estatua gigante",
+   "size": 13
+  },
+  {
+   "x": 265,
+   "y": 625,
+   "en": "Maintenance robots",
+   "es": "Muro de los robots",
+   "size": 12
+  },
+  {
+   "x": 450,
+   "y": 95,
+   "en": "Twin Rocks",
+   "es": "",
+   "size": 14
+  },
+  {
+   "x": 300,
+   "y": 945,
+   "en": "Xion",
+   "es": "Entrada a Xion",
+   "size": 15
+  },
+  {
+   "x": 760,
+   "y": 692,
+   "en": "Quicksand",
+   "es": "Arenas movedizas",
+   "size": 12
+  },
+  {
+   "x": 530,
+   "y": 765,
+   "en": "Petlos Plaza",
+   "es": "Espectacular",
+   "size": 12
+  },
+  {
+   "x": 920,
+   "y": 800,
+   "en": "Lesser Behemoth",
+   "es": "Acantilado",
+   "size": 12
   }
  ]
 }

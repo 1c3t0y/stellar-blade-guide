@@ -1,0 +1,123 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "contrasena",
+ "items": [
+  {
+   "id": "p-gd-1",
+   "nombre_en": "Passcode λλλλαθ",
+   "region": "great-desert",
+   "campamento": "cp-northern-great-desert-legion-camp",
+   "pasos": [
+    "Se consigue en el mismo cuarto escondido de los robots de mantenimiento.",
+    "Abre el cofre sumergido del Oasis (caja #53), donde está Cybernetic Bondage."
+   ],
+   "pos": {
+    "x": 258,
+    "y": 632,
+    "precision": "aprox"
+   },
+   "contrasena": "λλλλαθ",
+   "relacion": [
+    "b-gd-53",
+    "s-base-cybernetic-bondage"
+   ],
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "p-gd-2",
+   "nombre_en": "Passcode μηζεεγ",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "Dentro del edificio roto detrás de la reja, al noroeste del campamento Abandoned Overpass: lo suelta el robot.",
+    "Abre una de las cajas de lo alto de la Solar Tower (caja #16)."
+   ],
+   "pos": {
+    "x": 575,
+    "y": 700,
+    "precision": "aprox"
+   },
+   "contrasena": "μηζεεγ",
+   "relacion": [
+    "b-gd-16"
+   ],
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "p-gd-3",
+   "nombre_en": "Passcode ηαεδγγ",
+   "region": "great-desert",
+   "campamento": "cp-abandoned-overpass-supply-camp",
+   "pasos": [
+    "En el mismo lugar que Teddy's Memory, detrás de la Solar Tower.",
+    "Abre la reja cerrada de Xion junto a las escaleras que bajan a Sisters' Junk."
+   ],
+   "pos": {
+    "x": 694,
+    "y": 930,
+    "precision": "aprox"
+   },
+   "contrasena": "ηαεδγγ",
+   "fuentes": [
+    "ppx-gd"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-gd-4",
+   "nombre_en": "Passcode ηηαμμδ",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Lo suelta un robot en la parte baja de la cúpula gigante (Opera House).",
+    "Abre la caja #47, en un edificio roto al sureste del campamento North of Buried Ruins."
+   ],
+   "pos": {
+    "x": 840,
+    "y": 372,
+    "precision": "aprox"
+   },
+   "contrasena": "ηηαμμδ",
+   "relacion": [
+    "b-gd-47"
+   ],
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "p-gd-5",
+   "nombre_en": "Passcode λβιιδα",
+   "region": "great-desert",
+   "campamento": "cp-north-of-buried-ruins-legion-camp",
+   "pasos": [
+    "Lo suelta el robot al norte del campamento North of Buried Ruins.",
+    "Abre la caja #56."
+   ],
+   "pos": {
+    "x": 765,
+    "y": 265,
+    "precision": "aprox"
+   },
+   "contrasena": "λβιιδα",
+   "relacion": [
+    "b-gd-56"
+   ],
+   "fuentes": [
+    "ppx-gd",
+    "g8-gd"
+   ],
+   "verificado": true
+  }
+ ]
+}
