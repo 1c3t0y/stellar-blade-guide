@@ -10,7 +10,7 @@ for (const tema of ['claro', 'oscuro']) {
     await page.click('.tabs button[data-view=mas]');
     await page.selectOption('#tema-sel', tema);
     const fallas = [];
-    for (const v of ['lista', 'cerca', 'progreso', 'mas', 'mapa']) {
+    for (const v of ['claude', 'lista', 'cerca', 'progreso', 'mas', 'mapa']) {
       await page.click(`.tabs button[data-view=${v}]`);
       if (v === 'cerca') {
         await page.selectOption('#c-region', 'great-desert');

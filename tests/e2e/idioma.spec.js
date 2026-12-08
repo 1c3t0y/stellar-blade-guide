@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { SINGLE, watch } from './helpers.js';
 
-const VISTAS = ['lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VISTAS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 // Spanish letters or words that never appear in the English interface.
 const ESPANOL = /[áéíóúñ¿¡]|\b(de|la|el|los|las|una?|con|sin|para|en|del|por|al|junto|listad[oa])\b/i;
 // Fine in English: proper names, the button that offers Spanish and Spanish names quoted in a note.
@@ -84,7 +84,7 @@ test('in English, the views, the entries and the map have no Spanish left', asyn
 test('AA accessibility in English', async ({ page }) => {
   await page.goto(SINGLE);
   await page.click('#idioma');
-  for (const v of ['lista', 'cerca', 'progreso', 'mas']) {
+  for (const v of ['claude', 'lista', 'cerca', 'progreso', 'mas']) {
     await page.click(`.tabs button[data-view=${v}]`);
     const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
     expect(r.violations.map((x) => x.id)).toEqual([]);

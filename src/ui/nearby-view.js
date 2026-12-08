@@ -112,6 +112,7 @@ export function renderNearby(panel, res, { region, enMapa }) {
   }
   panel.append(h('h3', null, t('mapa.cerca.resultado', { n: res.total })), h('p', { class: 'muted small' }, t('mapa.cerca.desde', { lugar })));
   if (!res.items.length) { panel.append(h('p', { class: 'empty' }, t('mapa.cerca.nada'))); return; }
+  panel.append(h('button', { type: 'button', class: 'btn wide near-claude', onclick: () => app.emit('preguntar', t('sug.rutacerca')) }, '✦ ' + t('claude.ruta')));
   const ul = h('ol', { class: 'near-list' });
   for (const { it, d, dir, pos } of res.items) {
     const cat = catOf(it);

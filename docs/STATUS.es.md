@@ -110,6 +110,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 ## Bitácora
 
+- 2026-12-08: pestaña Claude, la primera. Como artifact, la guía abre ahí, con el chat, dónde estás y preguntas sugeridas; en la web tiene "Llevar a Claude" y la guía sigue abriendo en la lista. Las fichas y "Cerca" tienen un botón para preguntarle a Claude. Corregido: el primer "Ver en el mapa" no acercaba el mapa al punto.
 - 2026-12-08: las instrucciones ponen primero el uso en Claude (proyecto y artifact); el navegador y la app instalada quedan después, como otras formas de usar la guía.
 - 2026-12-08: la guía en inglés. Botón ES / EN, 1,657 textos de los datos traducidos (`npm run validate` falla si falta alguno), el asistente y "Llevar a Claude" en el idioma elegido, y los archivos de conocimiento para proyectos de Claude también en inglés (`claude/knowledge/`).
 - 2026-12-08: la licencia del código cambia de MIT a GPL-3.0-or-later. Los datos siguen con CC BY 4.0.

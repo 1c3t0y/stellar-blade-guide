@@ -46,9 +46,9 @@ El progreso se guarda en tu cuenta, en `data/users/<tu id>/progress`.
 
 - **En el chat del proyecto:** di dónde estás o qué acabas de conseguir: *"Estoy en el Oasis del Great Desert, ¿qué me falta cerca?"*. Comparte el enlace del artifact para que Claude revise tu progreso y marque lo que consigas.
 - **Si ese chat no puede abrir el artifact:** en la guía, elige dónde estás en "Cerca" o en el mapa, toca **Llevar a Claude**, luego **Solo copiar**, y pega el texto en el chat del proyecto. Trae tu partida, dónde estás y lo que te falta cerca, con sus IDs.
-- **Dentro del artifact:** toca **Pregúntale a la guía**. La primera vez, Claude te pide permiso, y cuenta para el uso de tu plan. Este asistente no tiene búsqueda web: responde con los datos de la guía y tu progreso, y te pide confirmación antes de guardar cualquier cambio.
+- **Dentro del artifact:** la guía abre en la pestaña **Claude**. Elige dónde estás y toca una de las preguntas sugeridas o escribe la tuya. También puedes preguntar desde las otras pestañas con **Pregúntale a la guía**, desde la ficha de un objeto o desde "Cerca". La primera vez, Claude te pide permiso, y cuenta para el uso de tu plan. Este asistente no tiene búsqueda web: responde con los datos de la guía y tu progreso, y te pide confirmación antes de guardar cualquier cambio.
 
-**Sin preparar nada:** en cualquier versión de la guía, **Llevar a Claude → Copiar y abrir Claude** abre un chat nuevo con ese texto (dentro del artifact, después toca **Abrir Claude**). Si el chat aparece vacío, pégalo, que ya quedó copiado.
+**Sin preparar nada:** en cualquier versión de la guía, **Llevar a Claude → Copiar y abrir Claude** (en la web, está en la pestaña **Claude**) abre un chat nuevo con ese texto (dentro del artifact, después toca **Abrir Claude**). Si el chat aparece vacío, pégalo, que ya quedó copiado.
 
 ## Qué cubre
 

@@ -94,6 +94,13 @@ function fill(id) {
   } else {
     actions.append(h('span', { class: 'muted small' }, t('item.sinpunto')));
   }
+  if (vis && !st.done) {
+    actions.append(h('button', { type: 'button', class: 'btn', id: 'dlg-claude-btn', onclick: () => {
+      lastFocus = null; // the focus goes to the question, not back to the list
+      dlg.close();
+      app.emit('preguntar', t('sug.objeto', { nombre: plainName(it), id: it.id }));
+    } }, '✦ ' + t('claude.boton')));
+  }
   body.push(actions);
 
   body.push(h('h3', null, t('item.fuentes')), h('ul', { class: 'sources' },

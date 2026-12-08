@@ -60,8 +60,9 @@ function build() {
 
   map = L.map(mapEl, {
     crs: L.CRS.Simple, minZoom: -2, maxZoom: 3, zoomSnap: 0.25, zoomDelta: 0.5,
-    attributionControl: false, maxBounds: BOUNDS.pad(0.6), maxBoundsViscosity: 0.8, fadeAnimation: false,
+    attributionControl: false, zoomControl: false, maxBounds: BOUNDS.pad(0.6), maxBoundsViscosity: 0.8, fadeAnimation: false,
   });
+  L.control.zoom({ position: 'bottomleft' }).addTo(map); // at the top it covered the popups on a phone
   map.fitBounds(BOUNDS);
   const zoomClass = () => { mapEl.dataset.zoom = map.getZoom() < -0.75 ? 'lejos' : map.getZoom() < 0.5 ? 'medio' : 'cerca'; };
   map.on('zoomend', zoomClass);
@@ -100,7 +101,7 @@ export function mapShown() {
   if (!map) return;
   setTimeout(() => {
     map.invalidateSize();
-    if (!fitted) { map.fitBounds(BOUNDS); fitted = true; }
+    if (!fitted) { map.fitBounds(BOUNDS, { animate: false }); fitted = true; }
   }, 30);
 }
 
@@ -330,16 +331,26 @@ export function updateNearby() {
 }
 
 /** Centers the map and highlights those points. Used by "Ver en el mapa" and the assistant (mostrar_en_mapa). */
-export function showItems({ ids, lugar }) {
+/** The requested items that have a visible point, limited to the first one's region. */
+function located({ ids, lugar }) {
   const items = ids.map((id) => app.catalog.BY_ID.get(app.catalog.resolve(id))).filter(Boolean);
   // A fish is shown at the requested spot, in the open region if it's also found there, or at its best spot.
   const posOf = (it) => (lugar && it.lugares ? effectivePos({ lugares: it.lugares.filter((l) => l.id === lugar) }, app.puntos.mover, app.catalog) : null)
     || (it.lugares && effectivePos(it, app.puntos.mover, app.catalog, currentRegion))
     || effectivePos(it, app.puntos.mover, app.catalog);
   const withPos = items.map((it) => ({ it, pos: posOf(it) })).filter((x) => x.pos && app.visible(x.it)).map((x) => ({ ...x, region: x.pos.region || x.it.region }));
-  if (!withPos.length) return { mostrados: 0 };
-  const region = withPos[0].region;
-  const sameRegion = withPos.filter((x) => x.region === region);
+  const region = withPos[0]?.region;
+  return { region, sameRegion: withPos.filter((x) => x.region === region) };
+}
+
+export function countItems(sel) {
+  const { region, sameRegion } = located(sel);
+  return { mostrados: sameRegion.length, region };
+}
+
+export function showItems(sel) {
+  const { region, sameRegion } = located(sel);
+  if (!sameRegion.length) return { mostrados: 0 };
   const run = async () => {
     map.invalidateSize();
     if (currentRegion !== region) await setRegion(region);
@@ -356,8 +367,9 @@ export function showItems({ ids, lugar }) {
     for (const { pos } of sameRegion) {
       L.marker(toLL(pos), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin pulse"></span>', iconSize: [44, 44], iconAnchor: [22, 22] }), interactive: false, keyboard: false }).addTo(highlightLayer);
     }
-    if (sameRegion.length === 1) map.setView(toLL(sameRegion[0].pos), 1.5);
-    else map.fitBounds(L.latLngBounds(sameRegion.map((x) => toLL(x.pos))).pad(0.3));
+    // No animation: Leaflet ignores a move requested while another zoom is still animating.
+    if (sameRegion.length === 1) map.setView(toLL(sameRegion[0].pos), 1.5, { animate: false });
+    else map.fitBounds(L.latLngBounds(sameRegion.map((x) => toLL(x.pos))).pad(0.3), { animate: false });
     const first = sameRegion[0];
     const m = markerById.get(first.pos.lugar || first.it.id);
     if (m && first.pos.lugar) openSpot(app.catalog.LUGAR.get(first.pos.lugar), m, sameRegion.map((x) => x.it.id));

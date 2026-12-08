@@ -39,9 +39,14 @@ export function remove(key) {
   try { localStorage.removeItem(key); } catch { /* nothing to do */ }
 }
 
+// Last open tab, only for this session (it survives a reload, not a new visit).
+export function sessionGet(key) { try { return sessionStorage.getItem(key); } catch { return null; } }
+export function sessionSet(key, value) { try { sessionStorage.setItem(key, value); } catch { /* nothing to do */ } }
+
 export const KEYS = {
   progreso: 'sbg.progreso.v1',
   ui: 'sbg.ui.v1',
   puntos: 'sbg.puntos.v1',
   sync: 'sbg.sync.v1',
+  vista: 'sbg.vista',
 };

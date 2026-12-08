@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { SINGLE, PAGES, ROOT, watch } from './helpers.js';
 
-const VISTAS = ['lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VISTAS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 
 for (const [nombre, url] of [['un solo archivo', SINGLE], ['GitHub Pages', PAGES]]) {
   test(`${nombre}: every view loads with no errors or external requests`, async ({ page }) => {

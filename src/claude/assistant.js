@@ -4,7 +4,8 @@
 //  - await sample(input, { tools, onText, signal, modelTier, cache:false }) → { text, truncated }.
 //  - sample has no memory: every call carries the instructions, the short history and the context.
 //  - Errors { code }: not_granted → hide the panel; rate_limited → wait and tell the player; never retry in a loop.
-//  - The first call asks for consent: it only happens when the player taps "Enviar" (Send).
+//  - The first call asks for consent: it only happens when the player taps "Enviar" (Send) or a suggested question.
+// There is one panel: part of the page in the Claude tab, floating over the other tabs.
 import { app } from '../app.js';
 import { h, t, clear, toast } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
@@ -12,13 +13,15 @@ import { profileName } from '../core/progress.js';
 import { createTools } from '../core/tools.js';
 import { effectivePos } from '../core/nearby.js';
 import { plainName } from '../ui/common.js';
-import { showItems } from '../ui/map.js';
+import { showItems, countItems } from '../ui/map.js';
 import INSTRUCCIONES_ES from '../../claude/ASSISTANT-INSTRUCTIONS.es.md?raw';
 import INSTRUCCIONES_EN from '../../claude/ASSISTANT-INSTRUCTIONS.md?raw';
 
 const HISTORIAL = 8; // previous messages sent with each call
 let sample = null;
-let panel, log, input, sendBtn, stopBtn, status, confirmBox;
+let panel, log, input, sendBtn, stopBtn, status, confirmBox, welcome;
+let abierto = false; // the floating panel is open
+let sugerido = ''; // last question the guide wrote in the box
 let history = [];
 let busy = false;
 let controller = null;
@@ -35,22 +38,55 @@ export async function initAssistant() {
   if (!sample || typeof sample !== 'function') return;
   buildPanel();
   app.on('idioma', buildPanel);
-  const btn = document.getElementById('btn-preguntar');
-  btn.hidden = false;
-  btn.addEventListener('click', () => toggle(true));
+  app.on('vista', place);
+  document.getElementById('btn-preguntar').addEventListener('click', () => toggle(true));
+  setAvailable(true);
+}
+
+export const hayAsistente = () => !!sample;
+
+// One Claude button at a time: the panel already includes "Llevar a Claude".
+function setAvailable(si) {
+  document.getElementById('btn-preguntar').hidden = !si;
+  document.getElementById('btn-llevar').hidden = si;
+  document.body.classList.toggle('con-chat', si);
+  place();
+}
+
+const enPestana = () => app.ui.vista === 'claude';
+
+function place() {
+  if (enPestana()) abierto = false;
+  const host = enPestana() && sample ? document.getElementById('claude-chat') : document.body;
+  if (panel.parentElement !== host) host.append(panel);
+  panel.classList.toggle('docked', enPestana());
+  panel.hidden = !sample || !(enPestana() || abierto);
+  document.getElementById('btn-preguntar').setAttribute('aria-expanded', String(abierto));
+  log.scrollTop = log.scrollHeight;
+}
+
+/** Leaves a question written in the box; the player sends it. A draft of theirs is kept. */
+export function preguntar(texto) {
+  const propio = input.value.trim() && input.value !== sugerido ? input.value.trimEnd() + '\n' : '';
+  input.value = propio + texto;
+  sugerido = input.value;
+  toggle(true);
+}
+
+function verEnMapa(ids) {
+  abierto = window.matchMedia('(min-width: 900px)').matches; // on a phone the panel would cover the map
+  app.emit('mostrar', { ids });
 }
 
 function toggle(open) {
-  panel.hidden = !open;
-  document.getElementById('btn-preguntar').setAttribute('aria-expanded', String(open));
+  abierto = open;
+  place();
   if (open) input.focus();
 }
 
 function hideForever(msg) {
-  if (panel) panel.hidden = true;
-  const btn = document.getElementById('btn-preguntar');
-  if (btn) btn.hidden = true;
   sample = null;
+  setAvailable(false);
   if (msg) toast(msg);
 }
 
@@ -70,16 +106,21 @@ function buildPanel() {
   sendBtn = h('button', { type: 'submit', class: 'btn primary' }, t('asist.enviar'));
   stopBtn = h('button', { type: 'button', class: 'btn', hidden: true, onclick: () => controller?.abort() }, t('asist.detener'));
   status = h('p', { class: 'small muted', 'aria-live': 'polite' });
-  const form = h('form', { class: 'ask' }, input, h('div', { class: 'row-btns' }, sendBtn, stopBtn,
-    h('button', { type: 'button', class: 'btn small', onclick: () => app.emit('llevar-a-claude', input.value) }, '↗ ' + t('claude.llevar'))));
+  const form = h('form', { class: 'ask' }, input, sendBtn, stopBtn);
   form.addEventListener('submit', (e) => { e.preventDefault(); send(); });
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
+  welcome = h('div', { class: 'welcome' },
+    h('p', { class: 'small muted' }, t('asist.ayuda')),
+    h('div', { class: 'sugs', role: 'group', 'aria-label': t('sug.titulo') },
+      ['sug.cerca', 'sug.ruta', 'sug.perder', 'sug.consegui'].map((k) => h('button', { type: 'button', class: 'btn small', onclick: () => {
+        if (k === 'sug.consegui') preguntar(t(k).replace('…', ' ')); else send(t(k));
+      } }, t(k)))));
+  welcome.hidden = log.childElementCount > 0;
   clear(panel).append(
     h('div', { class: 'assistant-head' }, h('strong', null, '✦ ' + t('claude.preguntar')),
+      h('button', { type: 'button', class: 'btn small', onclick: () => app.emit('llevar-a-claude', input.value) }, '↗ ' + t('claude.llevar')),
       h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('asist.cerrar'), onclick: () => toggle(false) }, '✕')),
-    h('p', { class: 'small muted' }, t('asist.ayuda')),
-    log, confirmBox, form, status);
-  if (first) panel.hidden = true;
+    welcome, log, confirmBox, form, status);
   setBusy(busy);
 }
 
@@ -100,6 +141,7 @@ function contexto() {
 function addMsg(role, text) {
   const el = h('div', { class: 'msg msg-' + role });
   el.textContent = text;
+  welcome.hidden = true;
   log.append(el);
   log.scrollTop = log.scrollHeight;
   return el;
@@ -119,7 +161,7 @@ export function renderAnswer(el, text) {
     const it = app.catalog.BY_ID.get(id);
     const hasPos = !!effectivePos(it, app.puntos.mover, app.catalog);
     if (hasPos && app.visible(it)) {
-      el.append(h('button', { type: 'button', class: 'id-btn', 'data-id': id, title: t('item.vernombre', { nombre: plainName(it) }), onclick: () => app.emit('mostrar', { ids: [id] }) }, '📍 ' + m[1]));
+      el.append(h('button', { type: 'button', class: 'id-btn', 'data-id': id, title: t('item.vernombre', { nombre: plainName(it) }), onclick: () => verEnMapa([id]) }, '📍 ' + m[1]));
     } else {
       el.append(document.createTextNode(m[1]));
     }
@@ -140,6 +182,7 @@ function askConfirm(ids, value) {
       h('div', { class: 'row-btns' },
         h('button', { type: 'button', class: 'btn primary', id: 'asist-confirmar', onclick: () => done(true) }, t(value ? 'asist.simarcar' : 'asist.siquitar')),
         h('button', { type: 'button', class: 'btn', id: 'asist-cancelar', onclick: () => done(false) }, t('comun.no'))));
+    if (panel.hidden) toggle(true); // the player went to another tab
     confirmBox.hidden = false;
     confirmBox.querySelector('#asist-confirmar').focus();
   });
@@ -147,19 +190,20 @@ function askConfirm(ids, value) {
 
 function setBusy(b) {
   busy = b;
-  sendBtn.disabled = b;
+  sendBtn.hidden = b;
   stopBtn.hidden = !b;
   input.disabled = b;
 }
 
-async function send() {
-  const text = input.value.trim();
+async function send(sugerencia) {
+  const text = sugerencia || input.value.trim();
   if (!text || busy || !sample) return;
   if (Date.now() < cooldownUntil) {
     status.textContent = t('asist.espera', { n: Math.ceil((cooldownUntil - Date.now()) / 1000) });
     return;
   }
-  input.value = '';
+  if (!sugerencia) input.value = '';
+  const enMapa = new Set(); // points Claude wants to show while the player is reading the chat
   addMsg('user', text);
   const bubble = addMsg('bot', '…');
   setBusy(true);
@@ -171,7 +215,11 @@ async function send() {
     overrides: () => app.puntos.mover,
     visible: (it) => app.visible(it),
     confirm: askConfirm,
-    show: (ids) => { app.emit('ir', 'mapa'); return showItems({ ids }); },
+    show: (ids) => {
+      if (abierto) { app.emit('ir', 'mapa'); return showItems({ ids }); }
+      for (const id of ids) enMapa.add(id);
+      return countItems({ ids });
+    },
   });
   const messages = [
     { role: 'user', content: (lang() === 'en' ? INSTRUCCIONES_EN : INSTRUCCIONES_ES) + '\n\n' + contexto() },
@@ -189,6 +237,8 @@ async function send() {
     });
     const answer = (res && typeof res.text === 'string' ? res.text : '').trim() || t('asist.sinrespuesta');
     renderAnswer(bubble, answer + (res?.truncated ? '\n\n' + t('asist.cortada') : ''));
+    const { mostrados } = countItems({ ids: [...enMapa] });
+    if (mostrados) bubble.append(h('button', { type: 'button', class: 'btn small ver-mapa', onclick: () => verEnMapa([...enMapa]) }, `📍 ${t('item.vermapa')} (${mostrados})`));
     history.push({ role: 'user', content: text }, { role: 'assistant', content: answer });
     status.textContent = '';
   } catch (e) {
@@ -197,6 +247,7 @@ async function send() {
       bubble.textContent = t('asist.detenido');
       status.textContent = '';
     } else if (code === 'not_granted') {
+      app.emit('sin-asistente', text);
       hideForever(t('asist.sinpermiso'));
     } else if (code === 'rate_limited') {
       cooldownUntil = Date.now() + 30_000;

@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import AxeBuilder from '@axe-core/playwright';
 import { SINGLE, PAGES, watch } from './helpers.js';
 
 // Simulates the Claude artifact runtime: claude.use("sample" | "db" | "user").
@@ -51,8 +52,7 @@ test('assistant with a simulated sample: tools, confirmation, map and ID buttons
   const w = watch(page);
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   await page.goto(SINGLE);
-  await expect(page.locator('#btn-preguntar')).toBeVisible();
-  await page.click('#btn-preguntar');
+  await expect(page.locator('#view-claude #asistente')).toBeVisible(); // inside Claude, the guide opens in the chat
   await page.fill('#asistente textarea', 'Estoy junto al teatro, ¿qué me falta?');
   await page.getByRole('button', { name: 'Enviar' }).click();
   // The marcar tool waits for the player's confirmation.
@@ -69,9 +69,12 @@ test('assistant with a simulated sample: tools, confirmation, map and ID buttons
   expect(r.r3.ok).toBe(true);
   expect(r.r2.items.length).toBeGreaterThan(0);
   expect(r.r4.mostrados).toBe(1);
-  // mostrar_en_mapa opened the map at the point
+  // mostrar_en_mapa doesn't take the player out of the chat: it leaves a button
+  await expect(page.locator('#view-claude')).toBeVisible();
+  await page.click('.ver-mapa');
   await expect(page.locator('#view-mapa')).toBeVisible();
   await expect(page.locator('.pin.pulse').first()).toBeVisible();
+  await expect(page.locator('#leaflet')).toHaveAttribute('data-zoom', 'cerca'); // zoomed in on the point
   // marcar saved the progress and it synced with db at data/users/<uid>/progress
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
   expect(stored.perfiles[0].checked['c-starwell']).toBe(true);
@@ -84,7 +87,8 @@ test('assistant with a simulated sample: tools, confirmation, map and ID buttons
   expect(calls[0].tieneSignal).toBe(true);
   expect(calls[0].tools).toEqual(['buscar', 'pendientes_cerca', 'progreso', 'marcar', 'desmarcar', 'mostrar_en_mapa']);
   expect(calls[0].ultimo).toBe('Estoy junto al teatro, ¿qué me falta?');
-  // The ID button centers the map
+  // The ID button centers the map; the conversation is still in the Claude tab
+  await page.click('.tabs button[data-view=claude]');
   await page.click('#asistente .id-btn[data-id="c-starwell"]');
   await expect(page.locator('.leaflet-popup')).toContainText('Starwell');
   expect(w.errors).toEqual([]);
@@ -93,7 +97,6 @@ test('assistant with a simulated sample: tools, confirmation, map and ID buttons
 test('if the player says "No", nothing gets marked', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   await page.goto(SINGLE);
-  await page.click('#btn-preguntar');
   await page.fill('#asistente textarea', 'Ya tengo Starwell');
   await page.getByRole('button', { name: 'Enviar' }).click();
   await page.click('#asist-cancelar');
@@ -107,16 +110,15 @@ test('if the player says "No", nothing gets marked', async ({ page }) => {
 test('not_granted hides the panel; rate_limited warns and does not retry', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'not_granted' });
   await page.goto(SINGLE);
-  await page.click('#btn-preguntar');
   await page.fill('#asistente textarea', 'hola');
   await page.getByRole('button', { name: 'Enviar' }).click();
   await expect(page.locator('#asistente')).toBeHidden();
   await expect(page.locator('#btn-preguntar')).toBeHidden();
+  await expect(page.locator('#cl-pregunta')).toHaveValue('hola'); // "Llevar a Claude" takes over, with the question
 
   const p2 = await page.context().newPage();
   await p2.addInitScript(mockClaude(), { mode: 'rate_limited' });
   await p2.goto(SINGLE);
-  await p2.click('#btn-preguntar');
   await p2.fill('#asistente textarea', 'hola');
   await p2.getByRole('button', { name: 'Enviar' }).click();
   await expect(p2.locator('#asistente .msg.msg-bot')).toContainText('esperar');
@@ -171,6 +173,7 @@ test('account: opening the guide writes nothing and loads what is saved; respect
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   const cuenta = await conCuenta(page, CUENTA);
   await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=lista]');
   await expect(page.locator('#perfil')).toContainText('NG+');
   expect(await marcas(page)).toEqual(['c-pixie', 'p-koi']);
   await page.waitForTimeout(1000);
@@ -192,6 +195,7 @@ test('account: opening the guide writes nothing and loads what is saved; respect
 test('account: without a server answer nothing is written', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'sin-red' });
   await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=lista]');
   await page.fill('#f-q', 'Koi');
   await page.locator('#cb-p-koi').click();
   await page.waitForTimeout(1200);
@@ -202,7 +206,6 @@ test('account: without a server answer nothing is written', async ({ page }) => 
 test('switching language keeps the conversation and the draft, and the assistant answers in English', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'rate_limited' });
   await page.goto(SINGLE);
-  await page.click('#btn-preguntar');
   await page.fill('#asistente textarea', '¿Qué sigue?');
   await page.getByRole('button', { name: 'Enviar' }).click();
   await expect(page.locator('.msg-bot')).toContainText('Claude pidió esperar');
@@ -213,4 +216,82 @@ test('switching language keeps the conversation and the draft, and the assistant
   await expect(page.locator('#asistente textarea')).toHaveValue('my draft');
   await page.getByRole('button', { name: 'Send' }).click();
   await expect(page.locator('#asistente')).toContainText('Claude asked to wait. Try again in');
+});
+
+test('Claude tab in an artifact: suggestions, start tab, place and floating panel', async ({ page, isMobile, viewport }) => {
+  const w = watch(page);
+  const telefono = isMobile || viewport.width < 900;
+  await page.addInitScript(mockClaude(), { mode: 'ok' });
+  await page.goto(SINGLE);
+  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
+  expect(r.violations.map((x) => x.id)).toEqual([]);
+  expect(await page.evaluate(() => window.__calls.length)).toBe(0); // nothing is asked until the player taps
+  // "Acabo de conseguir…" only fills the box; the other suggestions are sent.
+  await page.getByRole('button', { name: 'Acabo de conseguir…' }).click();
+  await expect(page.locator('#asistente textarea')).toHaveValue('Acabo de conseguir ');
+  expect(await page.evaluate(() => window.__calls.length)).toBe(0);
+  await page.getByRole('button', { name: '¿Qué me falta cerca de donde estoy?' }).click();
+  await expect(page.locator('.welcome')).toBeHidden();
+  // A change waiting for confirmation is still there after going to another tab.
+  await expect(page.locator('#asist-confirmar')).toBeVisible();
+  await page.click('.tabs button[data-view=lista]');
+  await expect(page.locator('#asistente')).toBeHidden();
+  await page.click('#btn-preguntar');
+  await page.click('#asist-cancelar');
+  await expect(page.locator('.msg-bot')).toContainText('Listo');
+  expect(await page.evaluate(() => window.__calls.length)).toBe(1);
+  // The place chosen in the Claude tab is the one in "Cerca".
+  await page.getByRole('button', { name: 'Cerrar el asistente' }).click();
+  await page.click('.tabs button[data-view=claude]');
+  await page.selectOption('#cl-camp', 'cp-oasis-supply-camp');
+  await page.click('.tabs button[data-view=cerca]');
+  await expect(page.locator('#c-camp')).toHaveValue('cp-oasis-supply-camp');
+  // Questions from "Cerca" and from an entry are written in the box, not sent.
+  await page.getByRole('button', { name: 'Pedirle una ruta a Claude' }).click();
+  await expect(page.locator('#asistente textarea')).toHaveValue(/Arma una ruta con lo que me falta cerca de aquí\.$/);
+  await page.fill('#asistente textarea', '');
+  await page.getByRole('button', { name: 'Cerrar el asistente' }).click();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Starwell');
+  await page.locator('[data-open="c-starwell"]').click();
+  await page.click('#dlg-claude-btn');
+  await expect(page.locator('#detalle')).toBeHidden();
+  await expect(page.locator('#asistente textarea')).toHaveValue(/Starwell.*\(c-starwell\)/);
+  await expect(page.locator('#asistente textarea')).toBeFocused();
+  expect(await page.evaluate(() => window.__calls.length)).toBe(1);
+  // On a phone, going to a point closes the panel so the map can be seen; on a computer they share the screen.
+  await page.locator('#asistente .id-btn[data-id="c-starwell"]').click();
+  await expect(page.locator('#view-mapa')).toBeVisible();
+  if (telefono) await expect(page.locator('#asistente')).toBeHidden(); else await expect(page.locator('#asistente')).toBeVisible();
+  // A reload stays in the same tab; a new visit starts in Claude.
+  await page.reload();
+  await expect(page.locator('#view-mapa')).toBeVisible();
+  await page.evaluate(() => sessionStorage.clear());
+  await page.reload();
+  await expect(page.locator('#view-claude')).toBeVisible();
+  expect(w.errors).toEqual([]);
+});
+
+test('Claude tab on the web: opens in the list; the tab has "Llevar a Claude" with the chosen place', async ({ page, context }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto(PAGES);
+  await expect(page.locator('#view-lista')).toBeVisible();
+  await page.click('.tabs button[data-view=claude]');
+  await expect(page.locator('#asistente')).toBeHidden();
+  await expect(page.locator('#btn-llevar')).toBeHidden(); // the tab already has it
+  await page.getByRole('button', { name: '¿Qué me falta cerca de donde estoy?' }).click();
+  await page.selectOption('#cl-region', 'great-desert');
+  await page.selectOption('#cl-camp', 'cp-oasis-supply-camp');
+  await expect(page.locator('#cl-pregunta')).toHaveValue('¿Qué me falta cerca de donde estoy?');
+  await page.click('#cl-copiar');
+  await expect(page.locator('#claude-llevar [role=status]')).toContainText('Texto copiado');
+  const clip = await page.evaluate(() => navigator.clipboard.readText());
+  expect(clip).toContain('en el campamento Oasis Supply Camp');
+  expect(clip).toContain('¿Qué me falta cerca de donde estoy?');
+  // From an entry, the question goes to the dialog.
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Starwell');
+  await page.locator('[data-open="c-starwell"]').click();
+  await page.click('#dlg-claude-btn');
+  await expect(page.locator('#hc-pregunta')).toHaveValue(/Starwell.*\(c-starwell\)/);
 });

@@ -46,9 +46,9 @@ Progress is saved in your account, at `data/users/<your id>/progress`.
 
 - **In the project's chat:** say where you are or what you just got: *"I'm at the Oasis in the Great Desert, what am I missing nearby?"*. Share the artifact's link so Claude can check your progress and mark what you collect.
 - **If that chat can't open the artifact:** in the guide, choose where you are in "Nearby" or on the map, tap **Take it to Claude**, then **Copy only**, and paste the text into the project's chat. It has your playthrough, where you are and what you're missing nearby, with its IDs.
-- **Inside the artifact:** tap **Ask the guide**. The first time, Claude asks for your permission, and it counts toward your plan's usage. This assistant has no web search: it answers from the guide's data and your progress, and asks for confirmation before saving any change.
+- **Inside the artifact:** the guide opens in the **Claude** tab. Choose where you are and tap one of the suggested questions or write your own. You can also ask from any other tab with **Ask the guide**, from an item's entry or from "Nearby". The first time, Claude asks for your permission, and it counts toward your plan's usage. This assistant has no web search: it answers from the guide's data and your progress, and asks for confirmation before saving any change.
 
-**No setup:** in any version of the guide, **Take it to Claude → Copy and open Claude** opens a new chat with that text (inside the artifact, you then tap **Open Claude**). If the chat shows up empty, paste it; it's already copied.
+**No setup:** in any version of the guide, **Take it to Claude → Copy and open Claude** (on the web, it's in the **Claude** tab) opens a new chat with that text (inside the artifact, you then tap **Open Claude**). If the chat shows up empty, paste it; it's already copied.
 
 ## What it covers
 

@@ -1,6 +1,7 @@
 import './styles.css';
 import { app } from './app.js';
-import { h, t, clear } from './lib/dom.js';
+import { h, t, clear, enArtifact } from './lib/dom.js';
+import { sessionGet, sessionSet, KEYS } from './lib/storage.js';
 import { lang } from './i18n/index.js';
 import { profileName } from './core/progress.js';
 import { initList, render as renderList } from './ui/list.js';
@@ -12,17 +13,19 @@ import { initSettings, render as renderSettings, applyTheme } from './ui/setting
 import { initClaude } from './claude/index.js';
 import { connectCloud } from './cloud.js';
 
-const VIEWS = ['lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VIEWS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 
 function setView(v, { focus = false } = {}) {
   if (!VIEWS.includes(v)) v = 'lista';
   app.ui.vista = v;
   app.saveUI();
+  sessionSet(KEYS.vista, v);
   for (const id of VIEWS) document.getElementById('view-' + id).hidden = id !== v;
   for (const b of document.querySelectorAll('.tabs button')) {
     if (b.dataset.view === v) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
   }
   document.body.dataset.view = v;
+  app.emit('vista', v);
   if (v === 'lista') renderList();
   if (v === 'mapa') mapShown();
   if (v === 'cerca') refreshNearbyView();
@@ -73,7 +76,9 @@ function start() {
 
   initClaude();
   app.on('idioma', () => { translatePage(); setView(app.ui.vista); }); // after every view has rebuilt itself
-  setView(app.ui.vista || 'lista');
+  // Inside Claude, each visit starts in the Claude tab; a reload stays where the player was.
+  // On the web, where Claude can't answer in the page, it opens the last tab.
+  setView(enArtifact() ? sessionGet(KEYS.vista) || 'claude' : app.ui.vista);
   connectCloud();
 
   if (import.meta.env.MODE !== 'single' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
