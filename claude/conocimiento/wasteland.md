@@ -121,16 +121,16 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `p-wl-4` Xion Locker Passcode · camp. Bus Stop · El primero está en un cuerpo en la orilla del acantilado; el segundo pide la petición Looking for My Brother. Ahí mismo está la contraseña del casillero de Xion. · Req.: misión: Looking for my Brother · Contraseña: αζαζαζ · [sin verificar] · mapa 893,435 · [ppx-wl]
 
 ## Retos de fotos (10)
-- `f-vibrant-butterfly` Vibrant Butterfly · Lámina de metal dentro del barco de carga, al oeste de Western Great Canyon. Súbete a los contenedores de enfrente para la selfie. · [sin verificar] · mapa 112,772 · [wand-fotos, wand-wl]
-- `f-rare-butterfly` Rare Butterfly · Dentro de la Solar Tower, detrás de la terminal. · [sin verificar] · mapa 106,432 · [wand-fotos, wand-wl]
-- `f-flamboyant-butterfly` Flamboyant Butterfly · Al noroeste de la Solar Tower: sube por la torre de radio al espectacular. · [sin verificar] · mapa 90,350 · [wand-fotos, wand-wl]
-- `f-cute-butterfly` Cute Butterfly · Extremo norte del mapa, donde está la trampa de torretas, en el costado de una carga cubierta. · [sin verificar] · mapa 572,78 · [wand-fotos, wand-wl]
-- `f-graceful-butterfly` Graceful Butterfly · Extremo este, del otro lado del edificio abandonado junto a la cabina telefónica. · [sin verificar] · mapa 950,330 · [wand-fotos, wand-wl]
-- `f-precious-butterfly` Precious Butterfly · Al este de Central Scrap Plains, entre la chatarra, detrás de un panel con alambre de púas. · [sin verificar] · mapa 620,335 · [wand-fotos, wand-wl]
-- `f-joyful-butterfly` Joyful Butterfly · Al final del tramo de correr por la pared, donde está el Body Core de la historia. · [sin verificar] · mapa 735,482 · [wand-fotos, wand-wl]
-- `f-pure-butterfly` Pure Butterfly · Afuera de la reja de prisión, bajando a la Forbidden Zone, lado este del mapa. · [sin verificar] · mapa 905,452 · [wand-fotos, wand-wl]
-- `f-mysterious-butterfly` Mysterious Butterfly · Detrás del espectacular DG, al norte de Central Scrap Plains. · [sin verificar] · mapa 540,282 · [wand-fotos, wand-wl]
-- `f-dreaming-butterfly` Dreaming Butterfly · Subiendo las escaleras, en el lado norte de la Wasteland Plant. · [sin verificar] · mapa 862,610 · [wand-fotos, wand-wl]
+- `f-vibrant-butterfly` Vibrant Butterfly · Lámina de metal dentro del barco de carga, al oeste de Western Great Canyon. Súbete a los contenedores de enfrente para la selfie. · mapa 112,772 · [wand-fotos, wand-wl, silic-fotos]
+- `f-rare-butterfly` Rare Butterfly · Dentro de la Solar Tower, detrás de la terminal. · mapa 106,432 · [wand-fotos, wand-wl, silic-fotos]
+- `f-flamboyant-butterfly` Flamboyant Butterfly · Al noroeste de la Solar Tower: sube por la torre de radio al espectacular. · mapa 90,350 · [wand-fotos, wand-wl, silic-fotos]
+- `f-cute-butterfly` Cute Butterfly · Extremo norte del mapa, donde está la trampa de torretas, en el costado de una carga cubierta. · mapa 572,78 · [wand-fotos, wand-wl, silic-fotos]
+- `f-graceful-butterfly` Graceful Butterfly · Extremo este, del otro lado del edificio abandonado junto a la cabina telefónica. · mapa 950,330 · [wand-fotos, wand-wl, silic-fotos]
+- `f-precious-butterfly` Precious Butterfly · Al este de Central Scrap Plains, entre la chatarra, detrás de un panel con alambre de púas. · mapa 620,335 · [wand-fotos, wand-wl, silic-fotos]
+- `f-joyful-butterfly` Joyful Butterfly · Al final del tramo de correr por la pared, donde está el Body Core de la historia. · mapa 735,482 · [wand-fotos, wand-wl, silic-fotos]
+- `f-pure-butterfly` Pure Butterfly · Afuera de la reja de prisión, bajando a la Forbidden Zone, lado este del mapa. · mapa 905,452 · [wand-fotos, wand-wl, silic-fotos]
+- `f-mysterious-butterfly` Mysterious Butterfly · Detrás del espectacular DG, al norte de Central Scrap Plains. · mapa 540,282 · [wand-fotos, wand-wl, silic-fotos]
+- `f-dreaming-butterfly` Dreaming Butterfly · Subiendo las escaleras, en el lado norte de la Wasteland Plant. · mapa 862,610 · [wand-fotos, wand-wl, silic-fotos]
 
 ## Exospinas (3)
 - `x-impact-type-exospine` Impact-Type Exospine · camp. Barren Land · Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type. · [sin verificar] · mapa 289,403 · [ppx-wl, ppx-exospinas]
@@ -308,6 +308,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-tablon: https://www.powerpyx.com/stellar-blade-bulletin-board-requests-guide/
 - g8-peticiones: https://game8.co/games/Stellar-Blade/archives/452081
 - wand-fotos: https://wand.com/maps/stellar-blade/great-desert/checklist/collectibles/photos
+- silic-fotos: https://www.siliconera.com/how-to-complete-the-photo-requests-for-new-outfits-in-stellar-blade/
 - ppx-exospinas: https://www.powerpyx.com/stellar-blade-all-exospine-locations/
 - ppx-trofeos: https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/
 - eliteguias: https://www.eliteguias.com/trucos/s/stellar-blade.php

@@ -94,16 +94,16 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 
 ## Retos de fotos (11)
 - `f-memory-square` Memory Square · Selfie en Memory Square con la cámara. Al entregarlo se abren los otros tres retos. · Premio: FourSeconds Everyday Wear · [sin verificar] · mapa 420,330 · [wand-fotos, wand-xion]
-- `f-vibrant-cat` Vibrant Cat · Camino al Great Desert, al pie del primer tramo de escaleras. · [sin verificar] · mapa 600,110 · [wand-fotos, wand-xion]
-- `f-rare-cat` Rare Cat · Bajando las escaleras al bar The Last Gulp, donde está Enya. · [sin verificar] · mapa 655,445 · [wand-fotos, wand-xion]
-- `f-flamboyant-cat` Flamboyant Cat · En Memory Square, bajando la cornisa frente a Barry's. · [sin verificar] · mapa 432,348 · [wand-fotos, wand-xion]
-- `f-cute-cat` Cute Cat · En el túnel justo al norte del tablón. · [sin verificar] · mapa 470,485 · [wand-fotos, wand-xion]
-- `f-graceful-cat` Graceful Cat · Al oeste del Tetrapod: baja por la cuerda y la escalera. Está junto a una cornisa. · [sin verificar] · mapa 95,850 · [wand-fotos, wand-xion]
-- `f-precious-cat` Precious Cat · En el callejón pasando la estética de Gwen, detrás de la tienda de Lyle. · [sin verificar] · mapa 505,660 · [wand-fotos, wand-xion]
-- `f-joyful-cat` Joyful Cat · En el nivel de arriba, sobre Sisters' Junk. · [sin verificar] · mapa 645,482 · [wand-fotos, wand-xion]
-- `f-pure-cat` Pure Cat · En el callejón frente a la tienda de Lyle. · [sin verificar] · mapa 450,628 · [wand-fotos, wand-xion]
-- `f-mysterious-cat` Mysterious Cat · En la entrada de la cueva donde se pesca, camino al Wasteland. · [sin verificar] · mapa 212,912 · [wand-fotos, wand-xion]
-- `f-dreaming-cat` Dreaming Cat · En la parte de atrás del refrigerador, junto al Tetrapod. · [sin verificar] · mapa 130,878 · [wand-fotos, wand-xion]
+- `f-vibrant-cat` Vibrant Cat · Camino al Great Desert, al pie del primer tramo de escaleras. · mapa 600,110 · [wand-fotos, wand-xion, silic-fotos]
+- `f-rare-cat` Rare Cat · Bajando las escaleras al bar The Last Gulp, donde está Enya. · mapa 655,445 · [wand-fotos, wand-xion, silic-fotos]
+- `f-flamboyant-cat` Flamboyant Cat · En Memory Square, bajando la cornisa frente a Barry's. · mapa 432,348 · [wand-fotos, wand-xion, silic-fotos]
+- `f-cute-cat` Cute Cat · En el túnel justo al norte del tablón. · mapa 470,485 · [wand-fotos, wand-xion, silic-fotos]
+- `f-graceful-cat` Graceful Cat · Al oeste del Tetrapod: baja por la cuerda y la escalera. Está junto a una cornisa. · mapa 95,850 · [wand-fotos, wand-xion, silic-fotos]
+- `f-precious-cat` Precious Cat · En el callejón pasando la estética de Gwen, detrás de la tienda de Lyle. · mapa 505,660 · [wand-fotos, wand-xion, silic-fotos]
+- `f-joyful-cat` Joyful Cat · En el nivel de arriba, sobre Sisters' Junk. · mapa 645,482 · [wand-fotos, wand-xion, silic-fotos]
+- `f-pure-cat` Pure Cat · En el callejón frente a la tienda de Lyle. · mapa 450,628 · [wand-fotos, wand-xion, silic-fotos]
+- `f-mysterious-cat` Mysterious Cat · En la entrada de la cueva donde se pesca, camino al Wasteland. · mapa 212,912 · [wand-fotos, wand-xion, silic-fotos]
+- `f-dreaming-cat` Dreaming Cat · En la parte de atrás del refrigerador, junto al Tetrapod. · mapa 130,878 · [wand-fotos, wand-xion, silic-fotos]
 
 ## Documentos (48)
 - `d-notes-on-eve-protocol-1` Notes on EVE Protocol 1 · En el barandal izquierdo del puente al salir del refugio. · Lily+ · mapa 302,720 · [ppx-xion, g8-xion]
@@ -195,3 +195,4 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-tablon: https://www.powerpyx.com/stellar-blade-bulletin-board-requests-guide/
 - g8-peticiones: https://game8.co/games/Stellar-Blade/archives/452081
 - wand-fotos: https://wand.com/maps/stellar-blade/great-desert/checklist/collectibles/photos
+- silic-fotos: https://www.siliconera.com/how-to-complete-the-photo-requests-for-new-outfits-in-stellar-blade/

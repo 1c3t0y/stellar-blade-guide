@@ -1,0 +1,63 @@
+# Valida los datos, corre las pruebas y publica la guía en GitHub Pages.
+# También deja el index.html de un solo archivo (para el artifact de Claude) como artefacto descargable.
+name: Validar y publicar
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validar datos
+        run: npm run validate
+      - name: Pruebas unitarias
+        run: npm test
+      - name: Builds
+        run: |
+          npm run build
+          npm run build:single
+          npm run build:claude
+      - name: Pruebas en navegador
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+      - name: Guardar index.html de un solo archivo
+        uses: actions/upload-artifact@v4
+        with:
+          name: guia-un-solo-archivo
+          path: dist-single/index.html
+      - name: Preparar Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publicar:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

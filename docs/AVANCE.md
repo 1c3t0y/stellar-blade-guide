@@ -20,7 +20,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 | 3 | Asistente con Claude: kit `claude/` (instrucciones de proyecto y del asistente, `npm run build:claude`), botón "Llevar a Claude", panel "Pregúntale a la guía" con `sample` y herramientas | hecha |
 | 4 | Resto de regiones y categorías: Eidos 7, Xion, Wasteland, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9, Spire 4 y zona final; pesca, misiones, peticiones, DLC (Emil, Volt, Scarlet), Boss Challenge | hecha (Boss Challenge parcial) |
 | 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | hecha |
-| 6 | Pulido: accesibilidad, rendimiento, README, licencias, GitHub Actions, pruebas | pendiente |
+| 6 | Pulido: accesibilidad, rendimiento, README, licencias, GitHub Actions, pruebas | hecha |
 
 Al cerrar cada fase: prueba en navegador a 390 px y en escritorio sin errores en consola, `npm run validate`, importación de `contexto/mi-progreso.json` y prueba del asistente con un `sample` simulado.
 
@@ -58,7 +58,7 @@ Además de los coleccionables, la guía cubre estas categorías, que no dependen
 | Retos de fotos | 4 retos, 31 fotos | Xion (1 + 10), Wasteland (10), Great Desert (10) |
 | Misiones secundarias y peticiones | 35 misiones, 27 peticiones + Strange Signal | Qué desbloquean y si suben la barra de Lily |
 | Barra de Lily | 1 mecánica | Qué la sube y cómo saber el porcentaje |
-| Equipo (Gear) | parcial | Solo el que las fuentes ubican en un punto concreto |
+| Equipo (Gear) | no cubierto | Las fuentes consultadas no ubican el equipo en puntos concretos; queda fuera por ahora |
 
 ## Estado de los datos
 
@@ -68,8 +68,8 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 | Región | Trajes | Latas | Campamentos | Beta Cores | Body Cores | Peces | Stellar Tears | Bone-Wrenches | Misiones secundarias | Peticiones del tablón | Contraseñas | Retos de fotos | Exospinas | Módulos del Tumbler | Módulos del dron | Núcleos de arma | Documentos | Memory sticks | Datos de Naytiba | Cajas | Boss Challenge | Trofeos | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Eidos 7 | 9 / 6 / 9 | 3 / 3 / 3 | 14 / 14 / 0 | 5 / 5 / 0 | 5 / 5 / 0 | 2 / 2 / 2 | · | · | 5 / 0 / 5 | 4 / 2 / 4 | 6 / 6 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 7 / 6 / 6 | 34 / 34 / 33 | 15 / 15 / 14 | 43 / 43 / 0 | · | 4 / 0 / 4 | 169 / 154 / 80 |
-| Xion | 34 / 26 / 32 | 8 / 7 / 8 | · | · | 1 / 0 / 0 | 8 / 8 / 7 | · | · | 12 / 1 / 12 | 8 / 6 / 8 | 1 / 1 / 0 | 11 / 11 / 0 | · | · | · | · | 48 / 44 / 27 | 5 / 0 / 0 | · | 10 / 10 / 0 | · | · | 146 / 114 / 94 |
-| Wasteland | 21 / 16 / 21 | 15 / 13 / 15 | 11 / 11 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 4 / 4 / 3 | 8 / 8 / 8 | 5 / 5 / 5 | 9 / 5 / 9 | 8 / 5 / 8 | 4 / 4 / 0 | 10 / 10 / 0 | 3 / 3 / 0 | 1 / 1 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 15 / 12 / 11 | 37 / 36 / 36 | 13 / 13 / 12 | 59 / 56 / 0 | · | 1 / 0 / 1 | 238 / 216 / 129 |
+| Xion | 34 / 26 / 32 | 8 / 7 / 8 | · | · | 1 / 0 / 0 | 8 / 8 / 7 | · | · | 12 / 1 / 12 | 8 / 6 / 8 | 1 / 1 / 0 | 11 / 11 / 10 | · | · | · | · | 48 / 44 / 27 | 5 / 0 / 0 | · | 10 / 10 / 0 | · | · | 146 / 114 / 104 |
+| Wasteland | 21 / 16 / 21 | 15 / 13 / 15 | 11 / 11 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 4 / 4 / 3 | 8 / 8 / 8 | 5 / 5 / 5 | 9 / 5 / 9 | 8 / 5 / 8 | 4 / 4 / 0 | 10 / 10 / 10 | 3 / 3 / 0 | 1 / 1 / 0 | 4 / 4 / 0 | 3 / 3 / 0 | 15 / 12 / 11 | 37 / 36 / 36 | 13 / 13 / 12 | 59 / 56 / 0 | · | 1 / 0 / 1 | 238 / 216 / 139 |
 | Altess Levoire | · | · | 5 / 5 / 0 | · | · | · | · | · | · | · | 1 / 1 / 0 | · | · | 1 / 1 / 0 | 2 / 2 / 0 | 1 / 1 / 0 | 6 / 6 / 0 | · | 2 / 2 / 0 | 7 / 7 / 0 | · | 1 / 0 / 1 | 26 / 25 / 1 |
 | Matrix 11 | 10 / 7 / 9 | 3 / 3 / 3 | 11 / 11 / 0 | 4 / 4 / 0 | 4 / 4 / 0 | · | · | · | · | 3 / 1 / 2 | 4 / 4 / 0 | · | 3 / 3 / 0 | 4 / 4 / 0 | 6 / 6 / 0 | 3 / 3 / 0 | 6 / 6 / 5 | 23 / 23 / 18 | 10 / 10 / 10 | 41 / 41 / 0 | · | 3 / 0 / 3 | 138 / 130 / 50 |
 | Great Desert | 16 / 15 / 14 | 16 / 16 / 15 | 20 / 19 / 19 | 3 / 3 / 2 | 3 / 3 / 3 | 11 / 11 / 9 | 7 / 7 / 7 | · | 9 / 7 / 9 | 5 / 4 / 5 | 5 / 5 / 4 | 10 / 10 / 10 | 2 / 2 / 0 | 1 / 1 / 1 | 4 / 4 / 2 | 3 / 3 / 0 | 19 / 18 / 17 | 52 / 51 / 50 | 4 / 4 / 4 | 70 / 70 / 0 | · | 2 / 0 / 2 | 262 / 253 / 173 |
@@ -78,10 +78,10 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 | Spire 4 | 8 / 6 / 8 | 4 / 4 / 4 | 13 / 13 / 0 | 4 / 4 / 0 | 4 / 4 / 0 | · | · | · | · | · | 2 / 2 / 0 | · | 1 / 1 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 3 / 3 / 0 | 2 / 2 / 0 | 28 / 28 / 0 | 13 / 13 / 9 | 39 / 39 / 0 | · | 3 / 0 / 3 | 130 / 125 / 24 |
 | Zona final | · | · | 2 / 0 / 0 | · | · | · | · | · | · | · | · | · | · | · | · | 2 / 0 / 0 | · | · | 6 / 0 / 3 | · | · | 4 / 0 / 4 | 14 / 0 / 7 |
 | General (sin región) | 20 / 0 / 15 | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | · | 4 / 0 / 3 | 26 / 0 / 26 | 50 / 0 / 44 |
-| **Total** | **130 / 82 / 120** | **49 / 46 / 48** | **89 / 86 / 19** | **20 / 20 / 2** | **20 / 19 / 3** | **25 / 25 / 21** | **15 / 15 / 15** | **5 / 5 / 5** | **35 / 13 / 35** | **28 / 18 / 27** | **23 / 23 / 4** | **31 / 31 / 10** | **12 / 12 / 0** | **15 / 15 / 1** | **26 / 26 / 2** | **20 / 18 / 0** | **112 / 103 / 74** | **186 / 179 / 143** | **64 / 58 / 53** | **305 / 302 / 0** | **4 / 0 / 3** | **45 / 0 / 45** | **1259 / 1096 / 630** |
+| **Total** | **130 / 82 / 120** | **49 / 46 / 48** | **89 / 86 / 19** | **20 / 20 / 2** | **20 / 19 / 3** | **25 / 25 / 21** | **15 / 15 / 15** | **5 / 5 / 5** | **35 / 13 / 35** | **28 / 18 / 27** | **23 / 23 / 4** | **31 / 31 / 30** | **12 / 12 / 0** | **15 / 15 / 1** | **26 / 26 / 2** | **20 / 18 / 0** | **112 / 103 / 74** | **186 / 179 / 143** | **64 / 58 / 53** | **305 / 302 / 0** | **4 / 0 / 3** | **45 / 0 / 45** | **1259 / 1096 / 650** |
 
 - Objetos con fuentes que no coinciden (campo `discrepancia`): 27.
-- Objetos sin verificar (una sola fuente o sin cruce): 629.
+- Objetos sin verificar (una sola fuente o sin cruce): 609.
 <!-- AVANCE:FIN -->
 
 ## Decisiones
@@ -90,9 +90,22 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba el chat original ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que `mi-progreso.json` se importe sin perder marcas.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
 
+## Qué quedó sin verificar o pendiente
+
+- **Cajas (≈300), núcleos de arma, la mayoría de módulos, cores y exospinas:** solo PowerPyx los describe uno por uno. Tienen fuente y punto, pero se muestran como "sin verificar".
+- **Campamentos de las regiones lineales** (Eidos 7, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9 y Spire 4): las fuentes no dan su nombre en el juego, así que van con el número de PowerPyx ("Eidos 7 Camp #3"). En el Great Desert y en Wasteland sí tienen nombre (cruce de PowerPyx, Game8 y Wand). En el desierto, los números 2, 3 y 4 podrían estar intercambiados; en Wasteland, los números 1 y 2.
+- **Nombres de trofeos en español latinoamericano:** sin verificar. Se usa el nombre de España (Eliteguías) y el del chat original queda como alternativo.
+- **`nombre_es_oficial` de los trajes:** viene de la versión anterior de esta guía y no se pudo comprobar contra el juego.
+- **Boss Challenge:** ninguna fuente legible da la lista completa de los 19 jefes; la guía lista los retos con premio verificado y una lista parcial de jefes.
+- **Códigos de las Stellar Tears:** la ubicación está verificada con Sportskeeda, pero el código de cada una solo viene de la versión anterior de esta guía.
+- **Sin punto en el mapa:** la entrada a Matrix 11 en el Great Desert, el BAR 99 y la biblioteca de Eidos 7 (el BAR 99 se ubicó después con la guía de peticiones), la Villa de Wasteland y lo de la zona final. Ninguna fuente de texto dice dónde están.
+- **Misiones sin detalle:** First Customer, Angel of Death, I Won't Forget You, Stubbornness, Fallen Angel y Siren's Song solo aparecen en listas; la guía dice dónde se aceptan, pero no su recompensa.
+- **Todas las posiciones son aproximadas:** se colocaron a mano a partir de descripciones de texto. La forma de mejorarlas es el modo edición y el envío de correcciones.
+
 ## Bitácora
 
 - 2026-12-07: lectura del contexto, inventario y plan.
+- 2026-12-07: fase 6. README en español (instalación en iPhone y Android, uso con Claude, artifact, correcciones, fuentes y aviso legal), licencias MIT y CC BY 4.0, flujo de GitHub Actions (validación, pruebas y publicación en Pages), plantilla de issue y revisión de accesibilidad con axe (0 fallas WCAG A/AA en tema claro y oscuro). Gatos y mariposas, cruzados con Siliconera.
 - 2026-12-07: fase 5. Modo sin spoilers probado (regiones, jefes, finales y textos), índice en Progreso y registro de la barra de Lily por partida (el juego no deja consultarla). Los textos públicos ya no mencionan "el chat": dicen "la versión anterior de esta guía".
 - 2026-12-07: fase 4. Todas las regiones con los coleccionables de PowerPyx (los conteos por categoría cuadran con su desglose: 89 campamentos, 112 documentos, 186 memory sticks, 23 contraseñas, 20 + 20 cores, 15 módulos del Tumbler, 12 exospinas). 35 misiones, 28 peticiones, 5 misiones de NIKKE, retos del Boss Challenge y mecánicas. Las 49 latas, cruzadas con Game8. Pendiente: la lista completa de los 19 jefes del Boss Challenge (ninguna fuente legible la trae) y los nombres en el juego de los campamentos de las regiones lineales.
 - 2026-12-07: fase 3. Herramientas del asistente (buscar, pendientes_cerca, progreso, marcar, desmarcar, mostrar_en_mapa) con confirmación antes de guardar; "Llevar a Claude" con texto de hasta 14,000 caracteres; kit `claude/` con conocimiento generado. Probado con un `sample` simulado: llamadas a herramientas, confirmación, mapa, IDs como botones, `not_granted`, `rate_limited` y página sin `claude.use`.

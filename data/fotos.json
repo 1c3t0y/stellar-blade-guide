@@ -60,10 +60,11 @@
    "pasos": [
     "Camino al Great Desert, al pie del primer tramo de escaleras."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 600,
@@ -80,10 +81,11 @@
    "pasos": [
     "Bajando las escaleras al bar The Last Gulp, donde está Enya."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 655,
@@ -100,10 +102,11 @@
    "pasos": [
     "En Memory Square, bajando la cornisa frente a Barry's."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 432,
@@ -120,10 +123,11 @@
    "pasos": [
     "En el túnel justo al norte del tablón."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 470,
@@ -141,10 +145,11 @@
     "Al oeste del Tetrapod: baja por la cuerda y la escalera.",
     "Está junto a una cornisa."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 95,
@@ -161,10 +166,11 @@
    "pasos": [
     "En el callejón pasando la estética de Gwen, detrás de la tienda de Lyle."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 505,
@@ -181,10 +187,11 @@
    "pasos": [
     "En el nivel de arriba, sobre Sisters' Junk."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 645,
@@ -201,10 +208,11 @@
    "pasos": [
     "En el callejón frente a la tienda de Lyle."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 450,
@@ -221,10 +229,11 @@
    "pasos": [
     "En la entrada de la cueva donde se pesca, camino al Wasteland."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 212,
@@ -241,10 +250,11 @@
    "pasos": [
     "En la parte de atrás del refrigerador, junto al Tetrapod."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-xion"
+    "wand-xion",
+    "silic-fotos"
    ],
    "pos": {
     "x": 130,
@@ -262,10 +272,11 @@
     "Lámina de metal dentro del barco de carga, al oeste de Western Great Canyon.",
     "Súbete a los contenedores de enfrente para la selfie."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 112,
@@ -282,10 +293,11 @@
    "pasos": [
     "Dentro de la Solar Tower, detrás de la terminal."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 106,
@@ -302,10 +314,11 @@
    "pasos": [
     "Al noroeste de la Solar Tower: sube por la torre de radio al espectacular."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 90,
@@ -322,10 +335,11 @@
    "pasos": [
     "Extremo norte del mapa, donde está la trampa de torretas, en el costado de una carga cubierta."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 572,
@@ -342,10 +356,11 @@
    "pasos": [
     "Extremo este, del otro lado del edificio abandonado junto a la cabina telefónica."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 950,
@@ -362,10 +377,11 @@
    "pasos": [
     "Al este de Central Scrap Plains, entre la chatarra, detrás de un panel con alambre de púas."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 620,
@@ -382,10 +398,11 @@
    "pasos": [
     "Al final del tramo de correr por la pared, donde está el Body Core de la historia."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 735,
@@ -402,10 +419,11 @@
    "pasos": [
     "Afuera de la reja de prisión, bajando a la Forbidden Zone, lado este del mapa."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 905,
@@ -422,10 +440,11 @@
    "pasos": [
     "Detrás del espectacular DG, al norte de Central Scrap Plains."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 540,
@@ -442,10 +461,11 @@
    "pasos": [
     "Subiendo las escaleras, en el lado norte de la Wasteland Plant."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "wand-fotos",
-    "wand-wl"
+    "wand-wl",
+    "silic-fotos"
    ],
    "pos": {
     "x": 862,

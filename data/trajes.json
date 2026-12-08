@@ -158,7 +158,8 @@
    "region": "great-desert",
    "obtencion": "mision",
    "pasos": [
-    "Petición Precious Treasure."
+    "Acepta en el tablón de Xion la petición Precious Treasure (se abre al completar Where's the Item).",
+    "En el Collapsed Overpass del Great Desert (llega por el norte), tira el autobús disparando a los barriles de su izquierda y sube: la segunda caja del puente trae el traje."
    ],
    "requisitos": {
     "partida": "cualquiera"
@@ -177,7 +178,8 @@
     "precision": "aprox"
    },
    "relacion": [
-    "b-gd-33"
+    "b-gd-33",
+    "r-precious-treasure"
    ]
   },
   {
@@ -2091,7 +2093,8 @@
     "precision": "aprox"
    },
    "relacion": [
-    "b-gd-33"
+    "b-gd-33",
+    "r-precious-treasure"
    ]
   },
   {
