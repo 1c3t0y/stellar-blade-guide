@@ -6,12 +6,15 @@
 //  - Errors { code }: not_granted → hide the panel; rate_limited → wait and tell the player; never retry in a loop.
 //  - The first call asks for consent: it only happens when the player taps "Enviar" (Send).
 import { app } from '../app.js';
-import { h, clear, toast } from '../lib/dom.js';
+import { h, t, clear, toast } from '../lib/dom.js';
+import { lang } from '../i18n/index.js';
+import { profileName } from '../core/progress.js';
 import { createTools } from '../core/tools.js';
 import { effectivePos } from '../core/nearby.js';
 import { plainName } from '../ui/common.js';
 import { showItems } from '../ui/map.js';
-import INSTRUCCIONES from '../../claude/INSTRUCCIONES-ASISTENTE.md?raw';
+import INSTRUCCIONES_ES from '../../claude/ASSISTANT-INSTRUCTIONS.es.md?raw';
+import INSTRUCCIONES_EN from '../../claude/ASSISTANT-INSTRUCTIONS.md?raw';
 
 const HISTORIAL = 8; // previous messages sent with each call
 let sample = null;
@@ -31,6 +34,7 @@ export async function initAssistant() {
   }
   if (!sample || typeof sample !== 'function') return;
   buildPanel();
+  app.on('idioma', buildPanel);
   const btn = document.getElementById('btn-preguntar');
   btn.hidden = false;
   btn.addEventListener('click', () => toggle(true));
@@ -50,39 +54,46 @@ function hideForever(msg) {
   if (msg) toast(msg);
 }
 
+// Also runs when the language changes: the conversation, the draft and a pending confirmation stay.
 function buildPanel() {
+  const first = !panel;
+  const draft = input?.value || '';
   panel = document.getElementById('asistente');
-  log = h('div', { class: 'msgs', role: 'log', 'aria-live': 'polite', 'aria-label': 'Conversación' });
-  input = h('textarea', { rows: '2', placeholder: 'Ej.: Estoy junto al teatro, ¿qué me falta aquí?', 'aria-label': 'Tu mensaje' });
-  sendBtn = h('button', { type: 'submit', class: 'btn primary' }, 'Enviar');
-  stopBtn = h('button', { type: 'button', class: 'btn', hidden: true, onclick: () => controller?.abort() }, 'Detener');
+  if (first) {
+    log = h('div', { class: 'msgs', role: 'log', 'aria-live': 'polite' });
+    confirmBox = h('div', { class: 'confirm', hidden: true, role: 'alertdialog' });
+  }
+  log.setAttribute('aria-label', t('asist.conversacion'));
+  confirmBox.setAttribute('aria-label', t('asist.confirmar'));
+  input = h('textarea', { rows: '2', placeholder: t('asist.ph'), 'aria-label': t('asist.mensaje') });
+  input.value = draft;
+  sendBtn = h('button', { type: 'submit', class: 'btn primary' }, t('asist.enviar'));
+  stopBtn = h('button', { type: 'button', class: 'btn', hidden: true, onclick: () => controller?.abort() }, t('asist.detener'));
   status = h('p', { class: 'small muted', 'aria-live': 'polite' });
-  confirmBox = h('div', { class: 'confirm', hidden: true, role: 'alertdialog', 'aria-label': 'Confirmar cambio' });
   const form = h('form', { class: 'ask' }, input, h('div', { class: 'row-btns' }, sendBtn, stopBtn,
-    h('button', { type: 'button', class: 'btn small', onclick: () => app.emit('llevar-a-claude', input.value) }, '↗ Llevar a Claude')));
+    h('button', { type: 'button', class: 'btn small', onclick: () => app.emit('llevar-a-claude', input.value) }, '↗ ' + t('claude.llevar'))));
   form.addEventListener('submit', (e) => { e.preventDefault(); send(); });
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); send(); } });
   clear(panel).append(
-    h('div', { class: 'assistant-head' }, h('strong', null, '✦ Pregúntale a la guía'),
-      h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Cerrar el asistente', onclick: () => toggle(false) }, '✕')),
-    h('p', { class: 'small muted' }, 'Responde con los datos de la guía y tu progreso (sin búsqueda web). La primera vez Claude te pedirá permiso.'),
+    h('div', { class: 'assistant-head' }, h('strong', null, '✦ ' + t('claude.preguntar')),
+      h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('asist.cerrar'), onclick: () => toggle(false) }, '✕')),
+    h('p', { class: 'small muted' }, t('asist.ayuda')),
     log, confirmBox, form, status);
-  panel.hidden = true;
+  if (first) panel.hidden = true;
+  setBusy(busy);
 }
 
 function contexto() {
   const c = app.ui.cerca;
   const reg = app.catalog.REG.get(app.ui.vista === 'mapa' ? app.ui.mapa.region : c.region);
-  const lines = ['Contexto actual de la guía (no lo leas al jugador):'];
-  lines.push(`- Partida activa: ${app.progress.active.nombre} (${app.progress.active.partida}).`);
-  if (reg) lines.push(`- Región que está viendo: ${reg.nombre}.`);
-  if (c.campamento && c.region === reg?.id) lines.push(`- Eligió el campamento: ${app.catalog.BY_ID.get(c.campamento)?.nombre_en}.`);
-  else if (c.origen && c.region === reg?.id) lines.push(`- Tocó el mapa en el punto x=${c.origen.x}, y=${c.origen.y}.`);
-  if (app.ui.spoiler != null) {
-    const vis = app.catalog.regiones.filter((r) => app.regionVisible(r.id)).map((r) => r.nombre);
-    lines.push(`- Modo sin spoilers: solo conoce estas regiones: ${vis.join(', ')}. No nombres jefes, regiones ni finales posteriores.`);
-  }
-  lines.push(`- Regiones de la guía: ${app.catalog.regiones.filter((r) => app.regionVisible(r.id)).map((r) => r.nombre).join(', ')}.`);
+  const lines = [t('ctx.titulo')];
+  lines.push(t('ctx.partida', { nombre: profileName(app.progress.active), tipo: app.progress.active.partida }));
+  if (reg) lines.push(t('ctx.region', { region: reg.nombre }));
+  if (c.campamento && c.region === reg?.id) lines.push(t('ctx.campamento', { camp: app.catalog.BY_ID.get(c.campamento)?.nombre_en }));
+  else if (c.origen && c.region === reg?.id) lines.push(t('ctx.punto', c.origen));
+  const regiones = app.catalog.regiones.filter((r) => app.regionVisible(r.id)).map((r) => r.nombre).join(', ');
+  if (app.ui.spoiler != null) lines.push(t('ctx.spoilers', { regiones }));
+  lines.push(t('ctx.regiones', { regiones }));
   return lines.join('\n');
 }
 
@@ -108,7 +119,7 @@ export function renderAnswer(el, text) {
     const it = app.catalog.BY_ID.get(id);
     const hasPos = !!effectivePos(it, app.puntos.mover, app.catalog);
     if (hasPos && app.visible(it)) {
-      el.append(h('button', { type: 'button', class: 'id-btn', 'data-id': id, title: `Ver ${plainName(it)} en el mapa`, onclick: () => app.emit('mostrar', { ids: [id] }) }, '📍 ' + m[1]));
+      el.append(h('button', { type: 'button', class: 'id-btn', 'data-id': id, title: t('item.vernombre', { nombre: plainName(it) }), onclick: () => app.emit('mostrar', { ids: [id] }) }, '📍 ' + m[1]));
     } else {
       el.append(document.createTextNode(m[1]));
     }
@@ -124,11 +135,11 @@ function askConfirm(ids, value) {
     const names = ids.map((id) => plainName(app.catalog.BY_ID.get(id)));
     const done = (ok) => { confirmBox.hidden = true; clear(confirmBox); resolve(ok); };
     clear(confirmBox).append(
-      h('p', null, h('strong', null, value ? 'El asistente quiere marcar como conseguido:' : 'El asistente quiere quitar la marca de:')),
+      h('p', null, h('strong', null, t(value ? 'asist.quieremarcar' : 'asist.quierequitar'))),
       h('ul', null, names.map((n) => h('li', null, n))),
       h('div', { class: 'row-btns' },
-        h('button', { type: 'button', class: 'btn primary', id: 'asist-confirmar', onclick: () => done(true) }, value ? 'Sí, marcar' : 'Sí, quitar'),
-        h('button', { type: 'button', class: 'btn', id: 'asist-cancelar', onclick: () => done(false) }, 'No')));
+        h('button', { type: 'button', class: 'btn primary', id: 'asist-confirmar', onclick: () => done(true) }, t(value ? 'asist.simarcar' : 'asist.siquitar')),
+        h('button', { type: 'button', class: 'btn', id: 'asist-cancelar', onclick: () => done(false) }, t('comun.no'))));
     confirmBox.hidden = false;
     confirmBox.querySelector('#asist-confirmar').focus();
   });
@@ -145,14 +156,14 @@ async function send() {
   const text = input.value.trim();
   if (!text || busy || !sample) return;
   if (Date.now() < cooldownUntil) {
-    status.textContent = `Claude pidió esperar. Intenta de nuevo en ${Math.ceil((cooldownUntil - Date.now()) / 1000)} s.`;
+    status.textContent = t('asist.espera', { n: Math.ceil((cooldownUntil - Date.now()) / 1000) });
     return;
   }
   input.value = '';
   addMsg('user', text);
   const bubble = addMsg('bot', '…');
   setBusy(true);
-  status.textContent = 'Pensando…';
+  status.textContent = t('asist.pensando');
   controller = new AbortController();
   const tools = createTools({
     catalog: app.catalog,
@@ -163,8 +174,8 @@ async function send() {
     show: (ids) => { app.emit('ir', 'mapa'); return showItems({ ids }); },
   });
   const messages = [
-    { role: 'user', content: INSTRUCCIONES + '\n\n' + contexto() },
-    { role: 'assistant', content: 'Entendido. Usaré las herramientas de la guía antes de responder.' },
+    { role: 'user', content: (lang() === 'en' ? INSTRUCCIONES_EN : INSTRUCCIONES_ES) + '\n\n' + contexto() },
+    { role: 'assistant', content: t('asist.entendido') },
     ...history.slice(-HISTORIAL),
     { role: 'user', content: text },
   ];
@@ -176,23 +187,23 @@ async function send() {
       signal: controller.signal,
       onText: ({ text: partial }) => { if (typeof partial === 'string') bubble.textContent = partial; },
     });
-    const answer = (res && typeof res.text === 'string' ? res.text : '').trim() || '(Sin respuesta.)';
-    renderAnswer(bubble, answer + (res?.truncated ? '\n\n(La respuesta se cortó.)' : ''));
+    const answer = (res && typeof res.text === 'string' ? res.text : '').trim() || t('asist.sinrespuesta');
+    renderAnswer(bubble, answer + (res?.truncated ? '\n\n' + t('asist.cortada') : ''));
     history.push({ role: 'user', content: text }, { role: 'assistant', content: answer });
     status.textContent = '';
   } catch (e) {
     const code = e && e.code;
     if (controller.signal.aborted) {
-      bubble.textContent = '(Detenido.)';
+      bubble.textContent = t('asist.detenido');
       status.textContent = '';
     } else if (code === 'not_granted') {
-      hideForever('El asistente no tiene permiso en esta cuenta; se ocultó. Puedes usar "Llevar a Claude".');
+      hideForever(t('asist.sinpermiso'));
     } else if (code === 'rate_limited') {
       cooldownUntil = Date.now() + 30_000;
-      bubble.textContent = 'Claude pidió esperar un momento. Vuelve a intentar en unos 30 segundos.';
-      status.textContent = 'Límite de uso alcanzado por ahora.';
+      bubble.textContent = t('asist.limite');
+      status.textContent = t('asist.limite.estado');
     } else {
-      bubble.textContent = 'No pude obtener respuesta: ' + String((e && e.message) || e).slice(0, 200) + '. Puedes intentar de nuevo o usar "Llevar a Claude".';
+      bubble.textContent = t('asist.error', { msg: String((e && e.message) || e).slice(0, 200) });
       status.textContent = '';
     }
   } finally {

@@ -52,7 +52,7 @@ async function flush() {
   let failed = false;
   try {
     const snap = await ref.get();
-    if (snap.metadata?.fromCache) throw new Error('sin respuesta del servidor');
+    if (snap.metadata?.fromCache) throw new Error('no answer from the server');
     const falta = absorb(snap);
     dirty = false;
     if (falta) {

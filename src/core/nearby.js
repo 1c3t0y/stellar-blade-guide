@@ -1,5 +1,6 @@
 // "Near me": pending items sorted by distance on the region's schematic.
 // Schematic coordinates: 1000 x 1000 grid, origin at the top left, north up.
+import { t } from '../i18n/index.js';
 
 /**
  * An item's point on the schematic. Fish have no point of their own: they use their fishing spot in the
@@ -24,22 +25,26 @@ export function effectivePos(it, overrides, catalog, region) {
   return null;
 }
 
-const DIRS = ['norte', 'noreste', 'este', 'sureste', 'sur', 'suroeste', 'oeste', 'noroeste'];
+const DIRS = ['n', 'ne', 'e', 'se', 's', 'so', 'o', 'no'];
 
+/** Compass code from one point to another, or 'aqui' (here) if they are together. */
 export function direction(from, to) {
   const dx = to.x - from.x;
   const dy = from.y - to.y; // the schematic's y grows southward
-  if (Math.hypot(dx, dy) < 15) return 'aquí';
+  if (Math.hypot(dx, dy) < 15) return 'aqui';
   const ang = (Math.atan2(dx, dy) * 180) / Math.PI; // 0 = north, 90 = east
   return DIRS[Math.round(((ang + 360) % 360) / 45) % 8];
 }
 
+/** "al norte", "aquí"... */
+export function directionLabel(dir) { return t('dir.' + dir); }
+
 export function distanceLabel(d) {
-  if (d < 25) return 'aquí mismo';
-  if (d < 80) return 'muy cerca';
-  if (d < 200) return 'cerca';
-  if (d < 400) return 'a media distancia';
-  return 'lejos';
+  if (d < 25) return t('dist.aqui');
+  if (d < 80) return t('dist.muycerca');
+  if (d < 200) return t('dist.cerca');
+  if (d < 400) return t('dist.media');
+  return t('dist.lejos');
 }
 
 /**
@@ -59,7 +64,7 @@ export function nearby(catalog, progress, opts) {
     const c = catalog.BY_ID.get(opts.campamento);
     if (c) origen = effectivePos(c, overrides, catalog);
   }
-  if (!origen) throw new Error('Falta el punto de partida: toca el mapa o elige un campamento.');
+  if (!origen) throw new Error('No starting point: needs a map point or a camp.');
   const out = [];
   for (const it of catalog.items) {
     if (!catalog.inRegion(it, region)) continue;

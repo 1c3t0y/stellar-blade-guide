@@ -1,11 +1,6 @@
-import strings from '../i18n/es.js';
+import { t } from '../i18n/index.js';
 
-/** Interface string with {variable} replacement. */
-export function t(key, vars) {
-  let s = strings[key] ?? key;
-  if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
-  return s;
-}
+export { t };
 
 /**
  * Creates elements safely: text always goes in as textContent, never as HTML.
@@ -73,7 +68,7 @@ export function enArtifact() { return !!window.claude && typeof window.claude.us
  * Asks inside the page (in an artifact, confirm and prompt don't exist).
  * Returns true or false depending on the button, the text if one was requested, or null if closed without choosing.
  */
-export function ask({ texto, si = 'Sí', no = 'Cancelar', campo = false, peligro = false }) {
+export function ask({ texto, si = t('comun.si'), no = t('comun.cancelar'), campo = false, peligro = false }) {
   return new Promise((resolve) => {
     const input = campo ? h('input', { type: 'text', maxlength: '300', 'aria-label': texto }) : null;
     const dlg = h('dialog', { class: 'sheet ask', 'aria-label': texto });
@@ -98,7 +93,7 @@ export async function download(filename, text, type = 'application/json') {
       const d = await window.claude.use('downloads');
       if (d) { await d.save({ filename, data: new Blob([text], { type }) }); return true; }
     } catch { /* the player declined or it failed: fall back to copying */ }
-    toast((await copyText(text)) ? 'No se descargó; lo copié para que lo pegues donde quieras.' : 'No se pudo descargar ni copiar.', { error: true });
+    toast((await copyText(text)) ? t('comun.nodescargado') : t('comun.nocopiado'), { error: true });
     return false;
   }
   const url = URL.createObjectURL(new Blob([text], { type }));

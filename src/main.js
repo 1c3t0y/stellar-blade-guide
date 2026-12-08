@@ -1,6 +1,8 @@
 import './styles.css';
 import { app } from './app.js';
-import { h, clear } from './lib/dom.js';
+import { h, t, clear } from './lib/dom.js';
+import { lang } from './i18n/index.js';
+import { profileName } from './core/progress.js';
 import { initList, render as renderList } from './ui/list.js';
 import { initDetail } from './ui/detail.js';
 import { initMap, mapShown, showItems, updateNearby, startNearbyOnMap } from './ui/map.js';
@@ -32,12 +34,22 @@ function setView(v, { focus = false } = {}) {
 
 function fillProfiles() {
   const sel = document.getElementById('perfil');
-  clear(sel).append(...app.progress.perfiles.map((p) => h('option', { value: p.id }, p.nombre)));
+  clear(sel).append(...app.progress.perfiles.map((p) => h('option', { value: p.id }, profileName(p))));
   sel.value = app.progress.active.id;
+}
+
+/** Texts that live in index.html: data-t (text) and data-t-label (aria-label). */
+function translatePage() {
+  document.documentElement.lang = lang();
+  document.title = t('app.documento');
+  for (const el of document.querySelectorAll('[data-t]')) el.textContent = t(el.dataset.t);
+  for (const el of document.querySelectorAll('[data-t-label]')) el.setAttribute('aria-label', t(el.dataset.tLabel));
+  fillProfiles();
 }
 
 function start() {
   applyTheme();
+  translatePage();
   initDetail();
   initList(document.getElementById('view-lista'));
   initMap(document.getElementById('view-mapa'));
@@ -52,7 +64,7 @@ function start() {
   const perfilSel = document.getElementById('perfil');
   perfilSel.addEventListener('change', () => app.progress.setActive(perfilSel.value));
   app.on('progreso', fillProfiles);
-  fillProfiles();
+  document.getElementById('idioma').addEventListener('click', () => app.setIdioma(lang() === 'es' ? 'en' : 'es'));
 
   app.on('ir', (v) => setView(v));
   app.on('mostrar', (sel) => { setView('mapa'); showItems(sel); });
@@ -60,6 +72,7 @@ function start() {
   app.on('cerca-cambio', () => updateNearby());
 
   initClaude();
+  app.on('idioma', () => { translatePage(); setView(app.ui.vista); }); // after every view has rebuilt itself
   setView(app.ui.vista || 'lista');
   connectCloud();
 

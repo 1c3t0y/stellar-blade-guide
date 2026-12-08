@@ -3,6 +3,7 @@ import { h, t, clear } from '../lib/dom.js';
 import { plain } from '../core/slug.js';
 import { nameNodes, itemBadges, progressBar, counter, plainName } from './common.js';
 import { openDetail } from './detail.js';
+import { profileName } from '../core/progress.js';
 
 const PAGE = 120;
 let shown = PAGE;
@@ -10,6 +11,13 @@ let root;
 
 export function initList(el) {
   root = el;
+  app.on('progreso', () => { if (app.ui.vista === 'lista') render(); });
+  app.on('spoiler', () => { fillSelects(); render(); });
+  app.on('idioma', build);
+  build();
+}
+
+function build() {
   const f = app.ui.filtro;
   const regionSel = h('select', { id: 'f-region', 'aria-label': t('filtro.region') });
   const catSel = h('select', { id: 'f-cat', 'aria-label': t('filtro.categoria') });
@@ -29,7 +37,7 @@ export function initList(el) {
   const chips = h('div', { class: 'cat-chips', role: 'group', 'aria-label': t('filtro.categoria') });
   const summary = h('div', { class: 'list-summary', 'aria-live': 'polite' });
   const list = h('div', { class: 'list', id: 'lista-items' });
-  root.append(filters, chips, summary, list);
+  root.replaceChildren(root.querySelector('h2'), filters, chips, summary, list);
 
   const upd = () => { shown = PAGE; app.saveUI(); render(); };
   q.addEventListener('input', () => { f.q = q.value; upd(); });
@@ -57,8 +65,6 @@ export function initList(el) {
     if (open) openDetail(open.dataset.open);
   });
 
-  app.on('progreso', () => { if (app.ui.vista === 'lista') render(); });
-  app.on('spoiler', () => { fillSelects(); render(); });
   fillSelects();
   render();
 }
@@ -68,7 +74,7 @@ function fillSelects() {
   const regionSel = root.querySelector('#f-region');
   const catSel = root.querySelector('#f-cat');
   clear(regionSel).append(h('option', { value: '' }, t('filtro.region.todas')),
-    h('option', { value: 'global' }, 'General (sin región)'),
+    h('option', { value: 'global' }, t('region.general.filtro')),
     ...app.catalog.regiones.map((r) => h('option', { value: r.id }, app.regionName(r.id))));
   regionSel.value = f.region || '';
   const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id));
@@ -111,12 +117,12 @@ export function render() {
 
   const summary = root.querySelector('.list-summary');
   clear(summary).append(
-    h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' conseguidos', ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null),
-    progressBar(done, total, `${done} de ${total} conseguidos`),
+    h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos'), ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null),
+    progressBar(done, total, t('lista.resumen', { n: done, total })),
   );
 
   if (app.progress.perfiles.every((p) => !Object.keys(p.checked).length)) {
-    summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir', 'mas') }, '📂 ¿Ya llevas progreso? Impórtalo'));
+    summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir', 'mas') }, '📂 ' + t('lista.importar')));
   }
 
   const list = root.querySelector('#lista-items');
@@ -160,13 +166,13 @@ function row(it) {
   const disp = app.disponible(it);
   const cb = h('input', { type: 'checkbox', 'data-id': it.id, id: 'cb-' + it.id, 'aria-label': t('item.marcar', { nombre: plainName(it) }) });
   cb.checked = st.done;
-  if (st.done && !st.own) { cb.disabled = true; cb.title = t('perfil.heredado', { perfil: st.desde?.nombre }); }
+  if (st.done && !st.own) { cb.disabled = true; cb.title = t('perfil.heredado', { perfil: profileName(st.desde) }); }
   return h('li', { class: 'item' + (st.done ? ' done' : '') + (disp ? '' : ' unavailable') },
     h('span', { class: 'check' }, cb),
-    h('button', { type: 'button', class: 'item-body', 'data-open': it.id, 'aria-label': `Detalles de ${plainName(it)}` },
+    h('button', { type: 'button', class: 'item-body', 'data-open': it.id, 'aria-label': t('item.detallesde', { nombre: plainName(it) }) },
       h('span', { class: 'names' }, nameNodes(it)),
       h('span', { class: 'meta' }, itemBadges(it),
-        st.done && !st.own ? h('span', { class: 'badge inh' }, t('perfil.heredado', { perfil: st.desde?.nombre })) : null,
+        st.done && !st.own ? h('span', { class: 'badge inh' }, t('perfil.heredado', { perfil: profileName(st.desde) })) : null,
         !disp ? h('span', { class: 'badge ng' }, t('item.nodisponible')) : null),
       it.pasos?.length && app.visible(it) ? h('span', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),
   );

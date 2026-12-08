@@ -1,6 +1,8 @@
 // Generates the schematic maps maps/<region>.svg from maps/spec/<region>.json and the camps in
 // data/campamentos.json. All the artwork is original: outlines and landmarks drawn by hand from
 // text descriptions, without tracing maps from other sites.
+// The text is in Spanish. In English the app drops the lines with class "es" and translates the rest with
+// data/i18n/en.json (see mapSvg in src/data.js), piece by piece between " · ".
 // Usage: node scripts/maps.mjs
 import fs from 'node:fs';
 import path from 'node:path';
@@ -46,8 +48,8 @@ function shape(f) {
   }
 }
 
-function label(x, y, text, { size = 18, weight = 600, color = '#1d1b18', italic = false, anchor = 'middle' } = {}) {
-  return `<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${italic ? ' font-style="italic"' : ''} paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">${esc(text)}</text>`;
+function label(x, y, text, { size = 18, weight = 600, color = '#1d1b18', italic = false, anchor = 'middle', cls = '' } = {}) {
+  return `<text${cls ? ` class="${cls}"` : ''} x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${italic ? ' font-style="italic"' : ''} paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">${esc(text)}</text>`;
 }
 
 // Label placement without overlaps: tries below, above, right and left of the point.
@@ -71,7 +73,7 @@ function placeLabel(x, y, text, opts = {}, sub = null) {
   const [dx, dy, anchor] = pick;
   placed.push(box(x + dx, y + dy, w, h, anchor));
   let out = label(x + dx, y + dy, text, { ...opts, anchor });
-  if (sub) out += label(x + dx, y + dy + 16, sub, { size: 12, weight: 500, color: '#4a463f', anchor });
+  if (sub) out += label(x + dx, y + dy + 16, sub, { size: 12, weight: 500, color: '#4a463f', anchor, cls: 'es' });
   return out;
 }
 
@@ -95,7 +97,7 @@ function campGlyph(x, y) {
 function build(spec, camps) {
   const parts = [];
   parts.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">`);
-  parts.push(`<title>${esc(spec.titulo)}: esquema no oficial</title>`);
+  parts.push(`<title>${esc(spec.titulo)} · esquema no oficial</title>`);
   parts.push(`<rect width="${S}" height="${S}" fill="${PALETA[spec.fondo] || PALETA.base}"/>`);
   parts.push(grid());
   for (const f of spec.formas || []) parts.push(shape(f));

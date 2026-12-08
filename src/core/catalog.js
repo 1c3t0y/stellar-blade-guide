@@ -4,10 +4,35 @@ import { plain } from './slug.js';
 
 export const PARTIDAS = ['ng', 'ngp', 'ngpp', 'ng3'];
 
+// Fields of data/*.json with text for the player, written in Spanish. data/i18n/<lang>.json translates them.
+const TEXTO = new Set(['pasos', 'notas', 'puntos', 'perdible', 'discrepancia', 'premio', 'descripcion', 'nota', 'resumen', 'zona',
+  'otros', 'como', 'habilidad', 'titulo', 'carnada', 'mision', 'singular', 'nombre', 'etiqueta', 'tipo']);
+
+/** Copy of a JSON document with `fn` applied to every text field. */
+export function mapTexts(doc, fn, key) {
+  if (Array.isArray(doc)) return doc.map((x) => mapTexts(x, fn, key));
+  if (doc && typeof doc === 'object') {
+    const out = {};
+    for (const [k, v] of Object.entries(doc)) {
+      if (k === 'tipo' && typeof v === 'string') { out.tipo = v; out.tipo_txt = fn(v); } // `tipo` is also a style class
+      else out[k] = mapTexts(v, fn, k);
+    }
+    return out;
+  }
+  return typeof doc === 'string' && TEXTO.has(key) ? fn(doc) : doc;
+}
+
 /**
- * @param {Record<string, any>} files  file name -> JSON content
+ * @param {Record<string, any>} raw  file name -> JSON content
+ * @param {Record<string, string>} [dict]  Spanish -> another language (data/i18n/en.json). Without it, Spanish.
+ *
+ * Every item and fishing spot gets `nombre` (the name to show) and items also `nombre2` (the second line, or '').
+ * In Spanish: the English name, as in the game, with the Spanish one below (trophies the other way round).
+ * In another language: only the English name.
  */
-export function buildCatalog(files) {
+export function buildCatalog(raw, dict) {
+  const files = {};
+  for (const [name, doc] of Object.entries(raw)) files[name] = mapTexts(doc, dict ? (s) => dict[s] ?? s : (s) => s);
   const get = (name) => {
     const key = Object.keys(files).find((k) => k.endsWith('/' + name) || k === name);
     return key ? files[key] : null;
@@ -16,7 +41,7 @@ export function buildCatalog(files) {
   const categorias = get('categorias.json').categorias;
   const fuentes = get('fuentes.json').fuentes;
   const mecanicas = get('mecanicas.json') || null;
-  const lugares = get('lugares-pesca.json')?.lugares || [];
+  const lugares = (get('lugares-pesca.json')?.lugares || []).map((l) => ({ ...l, nombre: dict ? l.nombre_en : l.nombre_es }));
 
   const REG = new Map(regiones.map((r) => [r.id, r]));
   const CAT = new Map(categorias.map((c) => [c.id, c]));
@@ -30,10 +55,14 @@ export function buildCatalog(files) {
   for (const [name, doc] of Object.entries(files)) {
     if (!doc || typeof doc !== 'object' || !doc.categoria || !Array.isArray(doc.items)) continue;
     const cat = CAT.get(doc.categoria);
-    if (!cat) throw new Error(`Categoría desconocida en ${name}: ${doc.categoria}`);
+    if (!cat) throw new Error(`Unknown category in ${name}: ${doc.categoria}`);
     if (doc.grupos) GRUPOS.set(doc.categoria, doc.grupos);
     for (const raw of doc.items) {
       const it = { ...raw, cat: doc.categoria };
+      const en = it.nombre_en || it.nombre_es || it.id;
+      const es = it.nombre_es || en;
+      [it.nombre, it.nombre2] = dict ? [en, ''] : it.cat === 'trofeo' ? [es, en] : [en, es];
+      if (it.nombre2 === it.nombre) it.nombre2 = '';
       if (it.pos && !it.pos.precision) it.pos = { ...it.pos, precision: 'aprox' };
       it._q = plain([it.id, it.nombre_en, it.nombre_es, it.nombre_es_latam, it.codigo, it.zona,
         (it.pasos || []).join(' '), it.contrasena, it.premio, it.carnada,
@@ -72,11 +101,9 @@ export function buildCatalog(files) {
   };
 }
 
-/** Display name: English as in the game, with the Spanish next to it if it exists and differs. */
-export function displayName(it) {
-  const en = it.nombre_en || it.nombre_es || it.id;
-  const es = it.nombre_es && it.nombre_es !== en ? it.nombre_es : '';
-  return { en, es };
+/** Name on one line: "Black Wave (Ola negra)". Trophies only use their main name. */
+export function fullName(it) {
+  return it.nombre2 && it.cat !== 'trofeo' ? `${it.nombre} (${it.nombre2})` : it.nombre;
 }
 
 /** Does the item exist in a playthrough of this type? */

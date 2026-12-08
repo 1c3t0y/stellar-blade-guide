@@ -1,10 +1,11 @@
 // npm run validate
 // Checks the data: JSON schema, unique IDs (and aliases that don't clash), correct prefix per category,
-// valid region, at least one source with an https URL, coordinates inside the map (0-1000) and references
-// to camps that exist.
+// valid region, at least one source with an https URL, coordinates inside the map (0-1000), references
+// to camps that exist and an English translation (data/i18n/en.json) for every text.
 import fs from 'node:fs';
 import path from 'node:path';
 import Ajv from 'ajv';
+import { mapTexts } from '../src/core/catalog.js';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DATA = path.join(ROOT, 'data');
@@ -108,9 +109,22 @@ if (fs.existsSync(path.join(DATA, 'mecanicas.json'))) {
 }
 for (const f of fuentes) if (!usedFuentes.has(f.id)) warn(`fuentes.json: source ${f.id} is not used`);
 
+// English: every text in data/ and in the maps must be in the dictionary, even if it is the same in both languages.
+const en = read('i18n/en.json');
+const usados = new Set(['ruta', 'esquema no oficial', 'esquema aproximado, no oficial']); // written by scripts/maps.mjs
+for (const file of fs.readdirSync(DATA).filter((f) => f.endsWith('.json'))) mapTexts(read(file), (s) => { usados.add(s); return s; });
+const SPEC = path.join(ROOT, 'maps', 'spec');
+for (const f of fs.readdirSync(SPEC)) {
+  const spec = JSON.parse(fs.readFileSync(path.join(SPEC, f), 'utf8'));
+  for (const s of spec.titulo.split(' · ')) usados.add(s);
+  for (const x of spec.formas || []) if (x.etiqueta && !/^[A-Z][a-z]+( [A-Z][a-z]+)*$/.test(x.etiqueta)) usados.add(x.etiqueta); // in-game names stay as they are
+}
+for (const s of usados) if (!en[s]) err(`i18n/en.json: missing translation of "${s}"`);
+for (const s of Object.keys(en)) if (!usados.has(s)) err(`i18n/en.json: nothing uses "${s}" any more`);
+
 const conPos = all.filter((i) => i.pos || i.lugares).length;
 const verif = all.filter((i) => i.verificado).length;
-console.log(`Items: ${all.length} · with location: ${conPos} · verified: ${verif} · aliases: ${aliases.size} · sources: ${fuentes.length}`);
+console.log(`Items: ${all.length} · with location: ${conPos} · verified: ${verif} · aliases: ${aliases.size} · sources: ${fuentes.length} · texts in English: ${Object.keys(en).length}`);
 if (warnings.length) console.log(`Warnings (${warnings.length}):\n  ` + warnings.slice(0, 30).join('\n  ') + (warnings.length > 30 ? `\n  … and ${warnings.length - 30} more` : ''));
 if (errors.length) {
   console.error(`\nErrors (${errors.length}):\n  ` + errors.join('\n  '));

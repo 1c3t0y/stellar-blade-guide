@@ -6,13 +6,18 @@
 //  - "acumula" (carries over): categories with `acumula: true` (cans, camps, outfits, data bank, fish...).
 //    Anything marked in an earlier playthrough counts in the following ones.
 //  - "partida" (playthrough): the rest (cores, modules, requests, photos...). Each profile keeps its own count.
+import { t } from '../i18n/index.js';
 
+// Default playthrough names. They are saved as they are, in any language; profileName shows them translated.
 export const PARTIDAS = {
   ng: 'Primera partida',
   ngp: 'NG+',
   ngpp: 'NG++',
   ng3: 'NG+++',
 };
+
+/** A playthrough's name to show: the default one follows the interface language. */
+export function profileName(p) { return p?.nombre === PARTIDAS.ng ? t('perfil.primera') : p?.nombre; }
 
 const CUENTA = new Set(['trofeo', 'jefe']);
 
@@ -210,7 +215,7 @@ export class Progress {
    * Old IDs are translated through the aliases; unknown ones are kept so nothing is lost.
    */
   importData(obj, { reemplazarTodo = false } = {}) {
-    if (!obj || typeof obj !== 'object') throw new Error('El archivo no tiene el formato esperado.');
+    if (!obj || typeof obj !== 'object') throw new Error(t('error.formato'));
     if (Array.isArray(obj.perfiles) && reemplazarTodo) {
       this.state = this.load(obj);
       this.emit('import');
@@ -218,7 +223,7 @@ export class Progress {
     }
     const src = obj.checked && typeof obj.checked === 'object' ? obj.checked
       : (Array.isArray(obj.perfiles) ? (obj.perfiles.find((p) => p.id === obj.perfilActivo) || obj.perfiles[0] || {}).checked : null);
-    if (!src || typeof src !== 'object') throw new Error('No encontré la clave "checked" en el archivo.');
+    if (!src || typeof src !== 'object') throw new Error(t('error.checked'));
     const { checked, alias, desconocidos } = this.translate(src);
     let nuevos = 0;
     for (const id of Object.keys(checked)) {
@@ -266,7 +271,7 @@ export class Progress {
   updateProfile(id, { nombre, partida }) {
     const p = this.state.perfiles.find((x) => x.id === id);
     if (!p) return;
-    if (nombre && nombre.trim()) p.nombre = nombre.trim().slice(0, 60);
+    if (nombre && nombre.trim()) p.nombre = nombre.trim() === t('perfil.primera') ? PARTIDAS.ng : nombre.trim().slice(0, 60);
     if (partida && PARTIDAS[partida]) {
       // The name follows the type as long as the player hasn't customized it.
       if (Object.values(PARTIDAS).includes(p.nombre)) p.nombre = PARTIDAS[partida];

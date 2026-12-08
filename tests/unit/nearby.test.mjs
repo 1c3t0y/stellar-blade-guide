@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { loadCatalog } from './helpers.mjs';
 import { Progress, emptyState } from '../../src/core/progress.js';
-import { nearby, direction, nearestCamp, effectivePos } from '../../src/core/nearby.js';
+import { nearby, direction, directionLabel, nearestCamp, effectivePos } from '../../src/core/nearby.js';
 
 const catalog = loadCatalog();
 
@@ -38,9 +38,10 @@ test('by camp: Underground Secret Passage has Liquid Fire next to it (hypertube 
 });
 
 test('directions and closest camp', () => {
-  assert.equal(direction({ x: 500, y: 500 }, { x: 500, y: 300 }), 'norte');
-  assert.equal(direction({ x: 500, y: 500 }, { x: 700, y: 700 }), 'sureste');
-  assert.equal(direction({ x: 500, y: 500 }, { x: 505, y: 505 }), 'aquí');
+  assert.equal(direction({ x: 500, y: 500 }, { x: 500, y: 300 }), 'n');
+  assert.equal(direction({ x: 500, y: 500 }, { x: 700, y: 700 }), 'se');
+  assert.equal(direction({ x: 500, y: 500 }, { x: 505, y: 505 }), 'aqui');
+  assert.equal(directionLabel('se'), 'al sureste');
   const c = nearestCamp(catalog, 'great-desert', { x: 470, y: 340 });
   assert.equal(c.c.id, 'cp-oasis-supply-camp');
 });

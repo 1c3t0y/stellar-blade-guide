@@ -9,7 +9,7 @@ export default defineConfig({
   timeout: 30_000,
   fullyParallel: false,
   reporter: [['list']],
-  use: { browserName: 'chromium' },
+  use: { browserName: 'chromium', locale: 'es-MX' },
   webServer: {
     command: 'npx vite preview --port 4173 --strictPort',
     url: 'http://localhost:4173/',

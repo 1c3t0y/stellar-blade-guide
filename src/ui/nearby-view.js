@@ -1,7 +1,7 @@
 // "Near me": the player picks a camp or taps the map and sees what's missing, sorted by distance.
 import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
-import { nearby, distanceLabel, nearestCamp } from '../core/nearby.js';
+import { nearby, distanceLabel, directionLabel, nearestCamp } from '../core/nearby.js';
 import { plainName, catOf } from './common.js';
 import { openDetail } from './detail.js';
 
@@ -9,13 +9,20 @@ let root;
 
 export function initNearbyView(el) {
   root = el;
+  app.on('progreso', () => { if (app.ui.vista === 'cerca') renderResults(); });
+  app.on('spoiler', fill);
+  app.on('idioma', build);
+  build();
+}
+
+function build() {
   const regSel = h('select', { id: 'c-region', 'aria-label': t('filtro.region') });
   const campSel = h('select', { id: 'c-camp', 'aria-label': t('mapa.cerca.campamento') });
-  const pick = h('button', { type: 'button', class: 'btn primary', id: 'c-pick' }, '📍 Tocar en el mapa');
-  const chips = h('div', { class: 'cat-chips', id: 'c-cats', role: 'group', 'aria-label': 'Categorías a buscar' });
+  const pick = h('button', { type: 'button', class: 'btn primary', id: 'c-pick' }, '📍 ' + t('cerca.tocar'));
+  const chips = h('div', { class: 'cat-chips', id: 'c-cats', role: 'group', 'aria-label': t('cerca.categorias') });
   const results = h('section', { class: 'near-panel', id: 'c-results', 'aria-live': 'polite' });
-  root.append(
-    h('p', { class: 'lead' }, 'Dime dónde estás y te digo lo que te falta alrededor, del más cercano al más lejano.'),
+  root.replaceChildren(root.querySelector('h2'),
+    h('p', { class: 'lead' }, t('cerca.intro')),
     h('div', { class: 'filters' },
       h('label', { class: 'field' }, h('span', null, t('filtro.region')), regSel),
       h('label', { class: 'field' }, h('span', null, t('mapa.cerca.campamento')), campSel),
@@ -42,8 +49,6 @@ export function initNearbyView(el) {
     app.saveUI();
     fill();
   });
-  app.on('progreso', () => { if (app.ui.vista === 'cerca') renderResults(); });
-  app.on('spoiler', fill);
   fill();
 }
 
@@ -58,7 +63,7 @@ function fill() {
   regSel.value = c.region;
   const campSel = root.querySelector('#c-camp');
   const camps = app.catalog.camps(c.region).filter((x) => app.visible(x));
-  clear(campSel).append(h('option', { value: '' }, camps.length ? t('mapa.cerca.elige') : 'Esta región aún no tiene campamentos cargados'),
+  clear(campSel).append(h('option', { value: '' }, camps.length ? t('mapa.cerca.elige') : t('cerca.sincampamentos')),
     ...camps.map((x) => h('option', { value: x.id }, x.nombre_en)));
   campSel.value = c.campamento || '';
   const chips = root.querySelector('#c-cats');
@@ -88,7 +93,7 @@ export function renderNearby(panel, res, { region, enMapa }) {
   clear(panel);
   const c = app.ui.cerca;
   if (!res) {
-    panel.append(h('p', { class: 'muted' }, enMapa ? t('mapa.cerca.ayuda') : 'Elige un campamento o toca el mapa para empezar.'));
+    panel.append(h('p', { class: 'muted' }, enMapa ? t('mapa.cerca.ayuda') : t('cerca.empezar')));
     if (enMapa) {
       const camps = app.catalog.camps(region).filter((x) => app.visible(x));
       if (camps.length) {
@@ -100,10 +105,10 @@ export function renderNearby(panel, res, { region, enMapa }) {
     return;
   }
   let lugar;
-  if (c.campamento) lugar = 'el campamento ' + (app.catalog.BY_ID.get(c.campamento)?.nombre_en || '');
+  if (c.campamento) lugar = t('cerca.campamento', { camp: app.catalog.BY_ID.get(c.campamento)?.nombre_en });
   else {
     const n = nearestCamp(app.catalog, region, res.origen, app.puntos.mover);
-    lugar = n ? t('mapa.cerca.punto', { camp: n.c.nombre_en }) : 'el punto que tocaste';
+    lugar = n ? t('mapa.cerca.punto', { camp: n.c.nombre_en }) : t('cerca.punto');
   }
   panel.append(h('h3', null, t('mapa.cerca.resultado', { n: res.total })), h('p', { class: 'muted small' }, t('mapa.cerca.desde', { lugar })));
   if (!res.items.length) { panel.append(h('p', { class: 'empty' }, t('mapa.cerca.nada'))); return; }
@@ -118,13 +123,13 @@ export function renderNearby(panel, res, { region, enMapa }) {
         h('button', { type: 'button', class: 'linklike', onclick: () => openDetail(it.id) }, plainName(it)),
         h('div', { class: 'meta' },
           h('span', { class: 'chip-cat', style: { '--c': cat.color } }, cat.singular),
-          h('span', { class: 'badge' }, `${distanceLabel(d)} · ${dir === 'aquí' ? 'aquí' : 'al ' + dir}`),
-          pos.viaCampamento ? h('span', { class: 'badge warn' }, 'junto al campamento') : null,
+          h('span', { class: 'badge' }, `${distanceLabel(d)} · ${directionLabel(dir)}`),
+          pos.viaCampamento ? h('span', { class: 'badge warn' }, t('cerca.junto')) : null,
           !it.verificado ? h('span', { class: 'badge warn' }, t('item.sinverificar')) : null),
-        pos.lugar ? h('p', { class: 'how' }, `${app.catalog.LUGAR.get(pos.lugar).nombre_es} · ${it.carnada}`)
+        pos.lugar ? h('p', { class: 'how' }, `${app.catalog.LUGAR.get(pos.lugar).nombre} · ${it.carnada}`)
           : it.pasos?.[0] ? h('p', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),
-      h('button', { type: 'button', class: 'btn small', 'aria-label': `Ver ${plainName(it)} en el mapa`, onclick: () => app.emit('mostrar', { ids: [it.id], lugar: pos.lugar }) }, '📍')));
+      h('button', { type: 'button', class: 'btn small', 'aria-label': t('item.vernombre', { nombre: plainName(it) }), onclick: () => app.emit('mostrar', { ids: [it.id], lugar: pos.lugar }) }, '📍')));
   }
   panel.append(ul);
-  if (res.total > res.items.length) panel.append(h('p', { class: 'muted small' }, `Y ${res.total - res.items.length} más, más lejos.`));
+  if (res.total > res.items.length) panel.append(h('p', { class: 'muted small' }, t('cerca.mas', { n: res.total - res.items.length })));
 }

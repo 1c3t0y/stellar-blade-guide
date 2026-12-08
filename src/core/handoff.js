@@ -1,18 +1,12 @@
 // Text for "Llevar a Claude" (Take it to Claude): the playthrough, where the player is, what's missing nearby
 // with its IDs, a progress summary and their question. Kept under ~14,000 characters.
-import { nearby, distanceLabel, nearestCamp } from './nearby.js';
-import { displayName } from './catalog.js';
+import { nearby, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
+import { fullName } from './catalog.js';
+import { PARTIDAS, profileName } from './progress.js';
+import { t } from '../i18n/index.js';
 
 export const MAX_CHARS = 14000;
 export const CLAUDE_URL = 'https://claude.ai/new';
-
-function nombre(it) {
-  const { en, es } = displayName(it);
-  if (it.cat === 'trofeo') return it.nombre_es;
-  return es ? `${en} (${es})` : en;
-}
-
-const PARTIDA = { ng: 'primera partida', ngp: 'NG+', ngpp: 'NG++', ng3: 'NG+++' };
 
 /**
  * @param {object} o
@@ -30,11 +24,11 @@ export function buildHandoffText(o) {
   const visible = o.visible || (() => true);
   const reg = o.region ? catalog.REG.get(o.region) : null;
   const lines = [];
-  lines.push('Hola, Claude. Uso la "Guía 100% Stellar Blade" (guía de fans, no oficial) y quiero que me ayudes a seguir hacia el 100%.');
+  lines.push(t('txt.hola'));
   lines.push('');
-  lines.push('## Mi partida');
-  lines.push(`- Perfil: ${progress.active.nombre} (${PARTIDA[progress.active.partida] || progress.active.partida})`);
-  if (reg) lines.push(`- Región: ${reg.nombre}`);
+  lines.push(t('txt.partida'));
+  lines.push(t('txt.perfil', { nombre: profileName(progress.active), tipo: profileName({ nombre: PARTIDAS[progress.active.partida] }) }));
+  if (reg) lines.push(t('txt.region', { region: reg.nombre }));
   let res = null;
   if (reg && (o.origen || o.campamento)) {
     try {
@@ -42,22 +36,22 @@ export function buildHandoffText(o) {
     } catch { res = null; }
     if (o.campamento) {
       const c = catalog.BY_ID.get(o.campamento);
-      lines.push(`- Dónde estoy: en el campamento ${c ? c.nombre_en : o.campamento}`);
+      lines.push(t('txt.encamp', { camp: c ? c.nombre_en : o.campamento }));
     } else if (o.origen) {
       const n = nearestCamp(catalog, reg.id, o.origen, o.overrides);
-      lines.push(`- Dónde estoy: punto ${o.origen.x},${o.origen.y} del esquema de la guía (cuadrícula 1000x1000, norte arriba)${n ? `, cerca del campamento ${n.c.nombre_en}` : ''}`);
+      lines.push(t('txt.enpunto', o.origen) + (n ? t('txt.cercade', { camp: n.c.nombre_en }) : ''));
     }
   }
   lines.push('');
   if (res && res.items.length) {
-    lines.push(`## Lo que me falta cerca (${res.total} con punto en esta región; los más cercanos primero)`);
+    lines.push(t('txt.cerca', { n: res.total }));
     for (const { it, d, dir } of res.items) {
       const cat = catalog.CAT.get(it.cat).singular;
-      lines.push(`- ${it.id} · ${nombre(it)} · ${cat} · ${distanceLabel(d)}${dir !== 'aquí' ? `, al ${dir}` : ''}${it.verificado ? '' : ' · sin verificar'}`);
+      lines.push(`- ${it.id} · ${fullName(it)} · ${cat} · ${distanceLabel(d)}${dir !== 'aqui' ? `, ${directionLabel(dir)}` : ''}${it.verificado ? '' : ' · ' + t('txt.sinverificar')}`);
     }
     lines.push('');
   }
-  lines.push('## Resumen de mi progreso (perfil activo)');
+  lines.push(t('txt.resumen'));
   const items = catalog.items.filter(visible);
   for (const c of catalog.categorias) {
     const arr = items.filter((i) => i.cat === c.id);
@@ -71,25 +65,22 @@ export function buildHandoffText(o) {
       .sort((a, b) => prio.indexOf(a.cat) - prio.indexOf(b.cat)).slice(0, 30);
     if (pend.length) {
       lines.push('');
-      lines.push(`## Pendientes prioritarios en ${reg.nombre}`);
-      for (const it of pend) lines.push(`- ${it.id} · ${nombre(it)} · ${catalog.CAT.get(it.cat).singular}`);
+      lines.push(t('txt.pendientes', { region: reg.nombre }));
+      for (const it of pend) lines.push(`- ${it.id} · ${fullName(it)} · ${catalog.CAT.get(it.cat).singular}`);
     }
   }
   lines.push('');
-  lines.push('## Mi pregunta');
-  lines.push((o.pregunta || '').trim() || '¿Qué sigue desde donde estoy?');
+  lines.push(t('txt.pregunta'));
+  lines.push((o.pregunta || '').trim() || t('txt.quesigue'));
   lines.push('');
-  lines.push('## Cómo quiero que me respondas');
-  lines.push('- En español, claro y en pasos. Los nombres de objetos, lugares y campamentos en inglés, como en el juego.');
-  lines.push('- Empieza por lo pendiente más cercano y revisa todo lo de la zona antes de mandarme a otra.');
-  lines.push('- Dame una referencia visual (mapa interactivo o imagen) y avísame de puntos de no retorno, variantes NG+ y conflictos con la barra de Lily.');
-  lines.push('- Si las fuentes no coinciden, dímelo. Usa los IDs de la lista cuando hables de un objeto, para que pueda marcarlo en la guía.');
+  lines.push(t('txt.como'));
+  for (let i = 1; i <= 4; i++) lines.push(t('txt.como.' + i));
   let text = lines.join('\n');
 
   // If it fits, add the IDs already marked (guide format) so Claude doesn't ask about what's already done.
   const ids = Object.keys(progress.active.checked);
   if (ids.length) {
-    const head = '\n\n## IDs que ya tengo marcados en este perfil\n';
+    const head = `\n\n${t('txt.ids')}\n`;
     const room = MAX_CHARS - text.length - head.length - 40;
     if (room > 200) {
       let list = '';
@@ -99,7 +90,7 @@ export function buildHandoffText(o) {
         list += (n ? ', ' : '') + id;
         n++;
       }
-      text += head + list + (n < ids.length ? ` … (y ${ids.length - n} más)` : '');
+      text += head + list + (n < ids.length ? t('txt.ymas', { n: ids.length - n }) : '');
     }
   }
   if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS - 1) + '…';
@@ -110,6 +101,5 @@ export function buildHandoffText(o) {
 export function claudeUrl(text, maxUrl = 12000) {
   const full = `${CLAUDE_URL}?q=${encodeURIComponent(text)}`;
   if (full.length <= maxUrl) return { url: full, completo: true };
-  const nota = 'Pega aquí (Ctrl+V o mantener presionado → Pegar) el texto que copié desde la Guía 100% Stellar Blade.';
-  return { url: `${CLAUDE_URL}?q=${encodeURIComponent(nota)}`, completo: false };
+  return { url: `${CLAUDE_URL}?q=${encodeURIComponent(t('txt.nota'))}`, completo: false };
 }

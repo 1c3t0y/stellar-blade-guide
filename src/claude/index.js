@@ -3,8 +3,9 @@
 //    missing nearby and their question; copies it and opens claude.ai/new?q=...
 //  - "Pregúntale a la guía" (only as an artifact, with the `sample` capability).
 import { app } from '../app.js';
-import { h, clear, toast, copyText, enArtifact } from '../lib/dom.js';
+import { h, t, clear, toast, copyText, enArtifact } from '../lib/dom.js';
 import { buildHandoffText, claudeUrl, MAX_CHARS } from '../core/handoff.js';
+import { lang } from '../i18n/index.js';
 import { initAssistant } from './assistant.js';
 
 export function initClaude() {
@@ -23,20 +24,20 @@ function currentPlace() {
 export function openHandoff(preguntaInicial = '') {
   const dlg = document.getElementById('dlg-claude');
   const place = currentPlace();
-  const regSel = h('select', { id: 'hc-region', 'aria-label': 'Región' },
+  const regSel = h('select', { id: 'hc-region', 'aria-label': t('item.region') },
     app.catalog.regiones.filter((r) => app.regionVisible(r.id)).map((r) => h('option', { value: r.id }, r.nombre)));
   regSel.value = place.region;
-  const campSel = h('select', { id: 'hc-camp', 'aria-label': 'Campamento' });
+  const campSel = h('select', { id: 'hc-camp', 'aria-label': t('llevar.campamento') });
   const fillCamps = () => {
     const camps = app.catalog.camps(regSel.value).filter((x) => app.visible(x) && x.pos);
-    clear(campSel).append(h('option', { value: '' }, place.origen && regSel.value === place.region ? 'El punto que toqué en el mapa' : 'Sin campamento'),
+    clear(campSel).append(h('option', { value: '' }, place.origen && regSel.value === place.region ? t('llevar.punto') : t('llevar.sincampamento')),
       ...camps.map((x) => h('option', { value: x.id }, x.nombre_en)));
     campSel.value = regSel.value === place.region ? (place.campamento || '') : '';
   };
   fillCamps();
-  const q = h('textarea', { id: 'hc-pregunta', rows: '3', placeholder: 'Por ejemplo: ¿qué sigue desde aquí?', 'aria-label': 'Tu pregunta' });
+  const q = h('textarea', { id: 'hc-pregunta', rows: '3', placeholder: t('llevar.pregunta.ph'), 'aria-label': t('llevar.pregunta') });
   q.value = preguntaInicial;
-  const preview = h('textarea', { id: 'hc-texto', rows: '8', readonly: true, 'aria-label': 'Texto que se lleva a Claude' });
+  const preview = h('textarea', { id: 'hc-texto', rows: '8', readonly: true, 'aria-label': t('llevar.texto') });
   const info = h('p', { class: 'small muted', 'aria-live': 'polite' });
   const build = () => {
     const origen = !campSel.value && regSel.value === place.region ? place.origen : null;
@@ -46,7 +47,7 @@ export function openHandoff(preguntaInicial = '') {
       pregunta: q.value, visible: (it) => app.visible(it), overrides: app.puntos.mover,
     });
     preview.value = text;
-    info.textContent = `${text.length.toLocaleString('es')} de ${MAX_CHARS.toLocaleString('es')} caracteres.`;
+    info.textContent = t('llevar.caracteres', { n: text.length.toLocaleString(lang()), max: MAX_CHARS.toLocaleString(lang()) });
     return text;
   };
   regSel.addEventListener('change', () => { fillCamps(); build(); });
@@ -60,33 +61,31 @@ export function openHandoff(preguntaInicial = '') {
       preview.focus();
       preview.select();
     }
-    let msg = copied ? 'Texto copiado al portapapeles. ' : 'No pude copiar automáticamente: el texto quedó seleccionado; cópialo tú. ';
+    let msg = t(copied ? 'llevar.copiado' : 'llevar.nocopiado') + ' ';
     if (abrir) {
       const { url, completo } = claudeUrl(text);
       // An artifact can't open windows: the player taps the link.
       const abierto = !enArtifact();
       if (abierto) { try { window.open(url, '_blank', 'noopener'); } catch { /* the link remains */ } }
-      msg += !abierto ? 'Toca "Abrir Claude" y, si el chat aparece vacío, pega el texto.' : completo
-        ? 'Se abrió Claude con el texto. Si el chat aparece vacío, pégalo tú (Ctrl+V, o mantener presionado → Pegar).'
-        : 'El texto es largo para la dirección web: se abrió Claude con una nota y tú pegas el texto completo (Ctrl+V, o mantener presionado → Pegar).';
-      clear(result).append(msg, ' ', h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, abierto ? 'Abrir de nuevo' : 'Abrir Claude'));
+      msg += t(!abierto ? 'llevar.toca' : completo ? 'llevar.abierto' : 'llevar.largo');
+      clear(result).append(msg, ' ', h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, t(abierto ? 'llevar.denuevo' : 'llevar.abrir')));
     } else {
-      clear(result).append(msg + 'Pégalo en un chat o proyecto de Claude.');
+      clear(result).append(msg + t('llevar.pegalo'));
     }
     result.hidden = false;
-    toast(copied ? 'Texto copiado.' : 'Cópialo a mano.');
+    toast(t(copied ? 'llevar.toast' : 'llevar.toast.mano'));
   };
   clear(dlg).append(h('div', { class: 'dlg-body' },
-    h('div', { class: 'dlg-head' }, h('h2', null, 'Llevar a Claude'),
-      h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Cerrar', onclick: () => dlg.close() }, '✕')),
-    h('p', { class: 'small' }, 'Arma un texto con tu partida, dónde estás, lo que te falta cerca (con IDs) y tu pregunta, para seguir en un chat de Claude con búsqueda web.'),
-    h('div', { class: 'row two' }, h('label', { class: 'field' }, h('span', null, 'Región'), regSel), h('label', { class: 'field' }, h('span', null, 'Dónde estoy'), campSel)),
-    h('label', { class: 'field' }, h('span', null, 'Tu pregunta'), q),
+    h('div', { class: 'dlg-head' }, h('h2', null, t('claude.llevar')),
+      h('button', { type: 'button', class: 'icon-btn', 'aria-label': t('item.cerrar'), onclick: () => dlg.close() }, '✕')),
+    h('p', { class: 'small' }, t('llevar.intro')),
+    h('div', { class: 'row two' }, h('label', { class: 'field' }, h('span', null, t('item.region')), regSel), h('label', { class: 'field' }, h('span', null, t('llevar.donde')), campSel)),
+    h('label', { class: 'field' }, h('span', null, t('llevar.pregunta')), q),
     h('div', { class: 'row-btns' },
-      h('button', { type: 'button', class: 'btn primary', id: 'hc-abrir', onclick: () => go(true) }, 'Copiar y abrir Claude'),
-      h('button', { type: 'button', class: 'btn', id: 'hc-copiar', onclick: () => go(false) }, 'Solo copiar')),
+      h('button', { type: 'button', class: 'btn primary', id: 'hc-abrir', onclick: () => go(true) }, t('llevar.copiaryabrir')),
+      h('button', { type: 'button', class: 'btn', id: 'hc-copiar', onclick: () => go(false) }, t('llevar.solocopiar'))),
     result,
-    h('details', null, h('summary', null, 'Ver el texto'), preview, info),
+    h('details', null, h('summary', null, t('llevar.ver')), preview, info),
   ));
   build();
   if (!dlg.open) { if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', ''); }

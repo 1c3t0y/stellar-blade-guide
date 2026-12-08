@@ -1,5 +1,6 @@
 // Shared app state: catalog, progress, interface preferences, map corrections.
-import { catalog } from './data.js';
+import { catalog, localizeCatalog } from './data.js';
+import { t, lang, setLang, LANGS } from './i18n/index.js';
 import { Progress, emptyState } from './core/progress.js';
 import { availableIn } from './core/catalog.js';
 import { readJSON, writeJSON, KEYS, storageAvailable } from './lib/storage.js';
@@ -11,6 +12,7 @@ const UI_DEFAULT = {
   cerca: { region: 'great-desert', campamento: '', origen: null, cats: [] },
   spoiler: null, // null = no limit; number = order of the last visible region
   tema: 'auto',
+  idioma: null, // 'es' | 'en'; null = first visit, detected below
 };
 
 function loadUI() {
@@ -23,6 +25,14 @@ function loadUI() {
     mapa: { ...UI_DEFAULT.mapa, ...(saved.mapa || {}) },
     cerca: { ...UI_DEFAULT.cerca, ...(saved.cerca || {}) },
   };
+}
+
+// Language on the first visit: Spanish if this browser already had the guide (it used to be Spanish only) or is
+// set to Spanish; English otherwise. After that, whatever the player chose with the ES / EN button.
+const yaTenia = !!(readJSON(KEYS.ui, null) || readJSON(KEYS.progreso, null));
+function idiomaInicial(ui) {
+  if (LANGS.includes(ui.idioma)) return ui.idioma;
+  return yaTenia || /^es\b/i.test(navigator.language || 'es') ? 'es' : 'en';
 }
 
 export const app = {
@@ -48,6 +58,15 @@ export const app = {
   savePuntos() { writeJSON(KEYS.puntos, this.puntos); this.emit('puntos'); },
   setSaveStatus(s) { this.saveStatus = s; this.emit('guardado', s); },
 
+  // ---------- Language ----------
+  setIdioma(l) {
+    setLang(l);
+    this.ui.idioma = lang();
+    this.saveUI();
+    localizeCatalog();
+    this.emit('idioma');
+  },
+
   // ---------- Spoilers ----------
   regionVisible(regionId) {
     if (this.ui.spoiler == null || !regionId || regionId === 'global') return true;
@@ -60,10 +79,10 @@ export const app = {
     return true;
   },
   regionName(regionId) {
-    if (!regionId || regionId === 'global') return 'General';
+    if (!regionId || regionId === 'global') return t('region.general');
     const r = catalog.REG.get(regionId);
     if (!r) return regionId;
-    return this.regionVisible(regionId) ? r.nombre : `Región ${r.orden} (oculta)`;
+    return this.regionVisible(regionId) ? r.nombre : t('region.oculta', { n: r.orden });
   },
   /** Hides terms in a text that belong to regions past the chosen limit. */
   sinSpoilers(text) {
@@ -78,7 +97,7 @@ export const app = {
     for (const r of catalog.regiones) {
       if (this.regionVisible(r.id)) continue;
       const re = new RegExp(r.nombre.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
-      out = out.replace(re, `Región ${r.orden}`);
+      out = out.replace(re, t('region.numero', { n: r.orden }));
     }
     return out;
   },
@@ -87,6 +106,8 @@ export const app = {
 
   posOverride(id) { return this.puntos.mover[id] || null; },
 };
+
+app.setIdioma(idiomaInicial(app.ui));
 
 app.progress.onChange(() => {
   const ok = writeJSON(KEYS.progreso, app.progress.state);

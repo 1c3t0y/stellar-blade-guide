@@ -1431,7 +1431,8 @@
   },
   {
    "id": "b-gd-x1",
-   "nombre_en": "Supply Box (no listada, junto al hipertubo)",
+   "nombre_en": "Supply Box (unlisted, next to the Hypertube)",
+   "nombre_es": "Caja (no listada, junto al hipertubo)",
    "region": "great-desert",
    "campamento": "cp-hypertube-legion-camp",
    "pasos": [
@@ -1450,7 +1451,8 @@
   },
   {
    "id": "b-gd-x2",
-   "nombre_en": "Supply Box (no listada, azotea del Abaddon)",
+   "nombre_en": "Supply Box (unlisted, Abaddon rooftop)",
+   "nombre_es": "Caja (no listada, azotea del Abaddon)",
    "region": "great-desert",
    "campamento": "cp-crumbling-rooftop-legion-camp",
    "pasos": [
@@ -1469,7 +1471,8 @@
   },
   {
    "id": "b-gd-x3",
-   "nombre_en": "Supply Box (no listada, al norte del Tetrapod)",
+   "nombre_en": "Supply Box (unlisted, north of the Tetrapod)",
+   "nombre_es": "Caja (no listada, al norte del Tetrapod)",
    "region": "great-desert",
    "campamento": "cp-great-desert-supply-camp",
    "pasos": [

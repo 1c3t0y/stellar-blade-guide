@@ -2,6 +2,7 @@ import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
 import { nameNodes, itemBadges, plainName, catOf } from './common.js';
 import { effectivePos } from '../core/nearby.js';
+import { profileName } from '../core/progress.js';
 
 let dlg;
 
@@ -45,14 +46,14 @@ function fill(id) {
     h('button', { type: 'button', class: 'icon-btn dlg-close', 'aria-label': t('item.cerrar'), onclick: () => dlg.close() }, '✕')));
   body.push(h('div', { class: 'meta' }, itemBadges(it)));
   body.push(h('label', { class: 'toggle big-check' }, cb,
-    h('span', null, st.done ? (st.own ? 'Conseguido' : t('perfil.heredado', { perfil: st.desde?.nombre })) : 'Marcar como conseguido')));
+    h('span', null, st.done ? (st.own ? t('item.conseguido') : t('perfil.heredado', { perfil: profileName(st.desde) })) : t('item.marcarlo'))));
 
   if (!vis) {
-    body.push(h('p', { class: 'muted' }, t('item.oculto') + '. Cambia el modo sin spoilers en "Más" para verlo.'));
+    body.push(h('p', { class: 'muted' }, t('item.oculto.ayuda')));
   } else {
     const info = [];
     info.push(['item.region', app.regionName(it.region)]);
-    if (it.zona) info.push(['Zona', it.zona]);
+    if (it.zona) info.push(['item.zona', it.zona]);
     if (it.campamento) {
       const c = app.catalog.BY_ID.get(it.campamento);
       if (c) info.push(['item.campamento', c.nombre_en]);
@@ -65,11 +66,11 @@ function fill(id) {
     }
     if (it.lugares) {
       const ls = it.lugares.map((l) => ({ l: app.catalog.LUGAR.get(l.id), n: l.fuentes.length })).filter(({ l }) => app.regionVisible(l.region));
-      body.push(h('h3', null, 'Carnada'), h('p', null, it.carnada),
-        h('h3', null, 'Dónde se pesca'),
+      body.push(h('h3', null, t('item.carnada')), h('p', null, it.carnada),
+        h('h3', null, t('item.pesca')),
         h('ul', { class: 'fish-spots' }, ls.map(({ l, n }) => h('li', null,
-          h('button', { type: 'button', class: 'btn small', 'aria-label': `Ver ${l.nombre_es} en el mapa`, onclick: () => { dlg.close(); app.emit('mostrar', { ids: [it.id], lugar: l.id }); } }, '📍 ' + l.nombre_es),
-          h('span', { class: 'muted small' }, n === 1 ? 'lo dice 1 de 4 guías' : `lo dicen ${n} de 4 guías`)))));
+          h('button', { type: 'button', class: 'btn small', 'aria-label': t('item.vernombre', { nombre: l.nombre }), onclick: () => { dlg.close(); app.emit('mostrar', { ids: [it.id], lugar: l.id }); } }, '📍 ' + l.nombre),
+          h('span', { class: 'muted small' }, n === 1 ? t('item.guias.1') : t('item.guias', { n }))))));
     }
     const req = it.requisitos || {};
     const reqRows = [];

@@ -26,6 +26,21 @@ let fitted = false; // the first fit happens once the view is visible
 
 export function initMap(el) {
   root = el;
+  app.on('progreso', () => { if (currentRegion) drawMarkers(); if (mode === 'cerca') updateNearby(); });
+  app.on('puntos', () => { if (currentRegion) { drawMarkers(); drawPins(); } });
+  app.on('spoiler', () => { fillRegions(); if (currentRegion) drawMarkers(); });
+  app.on('idioma', () => {
+    const prev = mode;
+    map.remove();
+    schemaLayer = bgLayer = originMarker = null;
+    fitted = false;
+    build();
+    setMode(prev);
+  });
+  build();
+}
+
+function build() {
   const regSel = h('select', { id: 'm-region', 'aria-label': t('mapa.region') });
   const btnCerca = h('button', { type: 'button', class: 'btn', id: 'm-cerca', 'aria-pressed': 'false' }, '📍 ' + t('mapa.cerca'));
   const btnEdit = h('button', { type: 'button', class: 'btn', id: 'm-editar', 'aria-pressed': 'false' }, '✎ ' + t('mapa.editar'));
@@ -35,13 +50,13 @@ export function initMap(el) {
   const capasPanel = h('div', { class: 'panel', id: 'm-capas-panel', hidden: true });
   const fondoPanel = h('div', { class: 'panel', id: 'm-fondo-panel', hidden: true });
   const hint = h('p', { class: 'map-hint', 'aria-live': 'polite' });
-  const mapEl = h('div', { id: 'leaflet', class: 'map', role: 'application', 'aria-label': 'Mapa esquemático de la región' });
+  const mapEl = h('div', { id: 'leaflet', class: 'map', role: 'application', 'aria-label': t('mapa.aria') });
   const legend = h('div', { class: 'legend', 'aria-hidden': 'true' },
     h('span', null, h('i', { class: 'lg aprox' }), t('mapa.leyenda.aprox')),
     h('span', null, h('i', { class: 'lg conf' }), t('mapa.leyenda.confirmada')),
     h('span', null, h('i', { class: 'lg done' }), t('mapa.leyenda.hecho')));
   const nearPanel = h('section', { class: 'near-panel', id: 'm-near', hidden: true, 'aria-label': t('mapa.cerca') });
-  root.append(toolbar, capasPanel, fondoPanel, hint, mapEl, legend, nearPanel);
+  root.replaceChildren(root.querySelector('h2'), toolbar, capasPanel, fondoPanel, hint, mapEl, legend, nearPanel);
 
   map = L.map(mapEl, {
     crs: L.CRS.Simple, minZoom: -2, maxZoom: 3, zoomSnap: 0.25, zoomDelta: 0.5,
@@ -62,9 +77,6 @@ export function initMap(el) {
   btnFondo.addEventListener('click', () => togglePanel(btnFondo, fondoPanel));
   map.on('click', onMapClick);
 
-  app.on('progreso', () => { if (currentRegion) drawMarkers(); if (mode === 'cerca') updateNearby(); });
-  app.on('puntos', () => { if (currentRegion) { drawMarkers(); drawPins(); } });
-  app.on('spoiler', () => { fillRegions(); if (currentRegion) drawMarkers(); });
   fillRegions();
   setRegion(app.ui.mapa.region || 'great-desert');
 }
@@ -108,7 +120,7 @@ export async function setRegion(regionId) {
     } catch {
       schemaUrl = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     }
-    schemaLayer = L.imageOverlay(schemaUrl, BOUNDS, { opacity: app.ui.mapa.opacidad ?? 1, alt: `Esquema de ${app.catalog.REG.get(regionId)?.nombre}` }).addTo(map);
+    schemaLayer = L.imageOverlay(schemaUrl, BOUNDS, { opacity: app.ui.mapa.opacidad ?? 1, alt: t('mapa.esquema', { region: app.catalog.REG.get(regionId)?.nombre }) }).addTo(map);
     schemaLayer.bringToBack();
   }
   await loadBackground();
@@ -127,7 +139,7 @@ async function loadBackground() {
   if (!blob || region !== currentRegion) return;
   try {
     bgUrl = URL.createObjectURL(blob);
-    bgLayer = L.imageOverlay(bgUrl, BOUNDS, { opacity: 1, alt: 'Fondo propio' }).addTo(map);
+    bgLayer = L.imageOverlay(bgUrl, BOUNDS, { opacity: 1, alt: t('mapa.fondo') }).addTo(map);
     bgLayer.bringToBack();
   } catch { /* no background */ }
 }
@@ -167,7 +179,7 @@ function drawMarkers() {
       const p = fromLL(m.getLatLng());
       app.puntos.mover[it.id] = p;
       app.savePuntos();
-      toast(`Punto corregido: ${plainName(it)}`);
+      toast(t('mapa.corregido', { nombre: plainName(it) }));
     });
     m.addTo(markersLayer);
     markerById.set(it.id, m);
@@ -183,7 +195,7 @@ function drawSpots(force) {
     if (cats && !cats.has('pez') && l.id !== force) continue;
     const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
     const faltan = peces.filter((p) => !app.progress.isDone(p.id)).length;
-    const title = `Lugar de pesca: ${l.nombre_es} (${faltan ? `te faltan ${faltan}` : 'completo'})`;
+    const title = t(faltan ? 'mapa.pesca.faltan' : 'mapa.pesca.completo', { lugar: l.nombre, n: faltan });
     const fix = app.puntos.mover[l.id];
     const m = L.marker(toLL(fix || l.pos), {
       icon: L.divIcon({ className: 'pin-wrap', html: `<span class="pin spot aprox${faltan ? '' : ' done'}${fix ? ' fixed' : ''}"></span>`, iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -12] }),
@@ -193,7 +205,7 @@ function drawSpots(force) {
     m.on('dragend', () => {
       app.puntos.mover[l.id] = fromLL(m.getLatLng());
       app.savePuntos();
-      toast(`Punto corregido: ${l.nombre_es}`);
+      toast(t('mapa.corregido', { nombre: l.nombre }));
     });
     m.addTo(markersLayer);
     markerById.set(l.id, m);
@@ -203,7 +215,7 @@ function drawSpots(force) {
 function openSpot(l, m, resaltar = []) {
   const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
   const content = h('div', { class: 'popup spot-popup' },
-    h('strong', null, '🎣 ' + l.nombre_es),
+    h('strong', null, '🎣 ' + l.nombre),
     h('p', { class: 'small' }, app.sinSpoilers(l.como)),
     h('ul', null, peces.map((p) => {
       const st = app.progress.status(p.id);
@@ -221,7 +233,7 @@ function openSpot(l, m, resaltar = []) {
       });
       return h('li', { class: resaltar.includes(p.id) ? 'hit' : '' }, cb,
         h('button', { type: 'button', class: 'linklike', onclick: () => { m.closePopup(); openDetail(p.id); } }, p.nombre_en),
-        h('span', { class: 'muted small' }, p.carnada + (n === 1 ? ' · 1 sola guía' : '')));
+        h('span', { class: 'muted small' }, p.carnada + (n === 1 ? ' · ' + t('mapa.pesca.1guia') : '')));
     })));
   m.unbindPopup();
   // The list fits in the mobile map and doesn't end up under the zoom buttons.
@@ -240,9 +252,9 @@ function openPopup(it, m) {
     h('div', { class: 'muted small' }, `${catOf(it).singular} · ${pos.corregido ? t('item.corregida') : pos.precision === 'confirmada' ? t('item.confirmada') : t('item.aprox')}`),
     it.pasos?.[0] ? h('p', { class: 'small' }, app.sinSpoilers(it.pasos[0])) : null,
     h('div', { class: 'popup-actions' },
-      h('label', { class: 'toggle' }, cb, h('span', null, 'Conseguido')),
-      h('button', { type: 'button', class: 'btn small', onclick: () => { m.closePopup(); openDetail(it.id); } }, 'Detalles'),
-      mode === 'editar' && app.puntos.mover[it.id] ? h('button', { type: 'button', class: 'btn small', onclick: () => { delete app.puntos.mover[it.id]; app.savePuntos(); } }, 'Deshacer corrección') : null));
+      h('label', { class: 'toggle' }, cb, h('span', null, t('item.conseguido'))),
+      h('button', { type: 'button', class: 'btn small', onclick: () => { m.closePopup(); openDetail(it.id); } }, t('item.detalles')),
+      mode === 'editar' && app.puntos.mover[it.id] ? h('button', { type: 'button', class: 'btn small', onclick: () => { delete app.puntos.mover[it.id]; app.savePuntos(); } }, t('mapa.deshacer')) : null));
   m.unbindPopup();
   m.bindPopup(content, { maxWidth: 280, autoPanPadding: [20, 20] }).openPopup();
 }
@@ -250,9 +262,9 @@ function openPopup(it, m) {
 function drawPins() {
   pinsLayer.clearLayers();
   for (const p of app.puntos.pines.filter((x) => x.region === currentRegion)) {
-    const m = L.marker(toLL(p), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin user">★</span>', iconSize: [26, 26], iconAnchor: [13, 13] }), title: p.nota || 'Pin propio', keyboard: true, draggable: mode === 'editar' });
+    const m = L.marker(toLL(p), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin user">★</span>', iconSize: [26, 26], iconAnchor: [13, 13] }), title: p.nota || t('mapa.pin'), keyboard: true, draggable: mode === 'editar' });
     m.on('click', () => {
-      const content = h('div', { class: 'popup' }, h('strong', null, 'Pin propio'), h('p', null, p.nota || '(sin nota)'),
+      const content = h('div', { class: 'popup' }, h('strong', null, t('mapa.pin')), h('p', null, p.nota || t('mapa.pin.sinnota')),
         h('button', { type: 'button', class: 'btn small', onclick: () => { app.puntos.pines = app.puntos.pines.filter((x) => x !== p); app.savePuntos(); } }, t('mapa.pin.borrar')));
       m.unbindPopup();
       m.bindPopup(content).openPopup();
@@ -295,7 +307,7 @@ async function onMapClick(e) {
     updateNearby();
   } else if (mode === 'editar') {
     const region = currentRegion;
-    const nota = await ask({ texto: t('mapa.pin.nota'), si: 'Agregar pin', campo: true });
+    const nota = await ask({ texto: t('mapa.pin.nota'), si: t('mapa.pin.agregar'), campo: true });
     if (nota === null) return;
     app.puntos.pines.push({ id: 'pin-' + Date.now().toString(36), region, x: p.x, y: p.y, nota: nota.slice(0, 300) });
     app.savePuntos();
@@ -311,7 +323,7 @@ export function updateNearby() {
   if (c.region === currentRegion && (c.origen || c.campamento)) {
     try {
       res = nearby(app.catalog, app.progress, { region: currentRegion, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it), overrides: app.puntos.mover });
-      originMarker = L.marker(toLL(res.origen), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin me"></span>', iconSize: [30, 30], iconAnchor: [15, 15] }), title: 'Estás aquí', keyboard: false, interactive: false }).addTo(map);
+      originMarker = L.marker(toLL(res.origen), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin me"></span>', iconSize: [30, 30], iconAnchor: [15, 15] }), title: t('mapa.aqui'), keyboard: false, interactive: false }).addTo(map);
     } catch { res = null; }
   }
   renderNearby(panel, res, { region: currentRegion, enMapa: true });
@@ -361,9 +373,9 @@ function fillCapas(panel) {
   const sel = visibleCats();
   const quick = (val) => () => { app.ui.mapa.capas = val; app.saveUI(); drawMarkers(); fillCapas(panel); };
   clear(panel).append(h('div', { class: 'row-btns' },
-    h('button', { type: 'button', class: 'btn small', onclick: quick(null) }, 'Prioritarias'),
-    h('button', { type: 'button', class: 'btn small', onclick: quick('todas') }, 'Todas'),
-    h('button', { type: 'button', class: 'btn small', onclick: quick(['campamento']) }, 'Solo campamentos')),
+    h('button', { type: 'button', class: 'btn small', onclick: quick(null) }, t('mapa.capas.prio')),
+    h('button', { type: 'button', class: 'btn small', onclick: quick('todas') }, t('mapa.capas.todas')),
+    h('button', { type: 'button', class: 'btn small', onclick: quick(['campamento']) }, t('mapa.capas.camps'))),
   h('fieldset', null, h('legend', null, t('mapa.capas')),
     h('div', { class: 'capas' }, cats.map((c) => {
       const cb = h('input', { type: 'checkbox', value: c.id });
@@ -386,13 +398,13 @@ function fillFondo(panel) {
   file.addEventListener('change', async () => {
     const f = file.files && file.files[0];
     if (!f) return;
-    if (!f.type.startsWith('image/')) { toast('Elige una imagen.', { error: true }); return; }
+    if (!f.type.startsWith('image/')) { toast(t('mapa.fondo.imagen'), { error: true }); return; }
     const ok = await fondos.set(currentRegion, f);
-    if (!ok) { toast('Este navegador no deja guardar la imagen; se verá solo en esta sesión.', { error: true }); }
+    if (!ok) { toast(t('mapa.fondo.sesion'), { error: true }); }
     if (bgLayer) map.removeLayer(bgLayer);
     if (bgUrl) URL.revokeObjectURL(bgUrl);
     bgUrl = URL.createObjectURL(f);
-    bgLayer = L.imageOverlay(bgUrl, BOUNDS, { alt: 'Fondo propio' }).addTo(map);
+    bgLayer = L.imageOverlay(bgUrl, BOUNDS, { alt: t('mapa.fondo') }).addTo(map);
     bgLayer.bringToBack();
     if (app.ui.mapa.opacidad === 1) { op.value = '0.5'; op.dispatchEvent(new Event('input')); }
   });
@@ -405,12 +417,12 @@ function fillFondo(panel) {
     h('p', { class: 'small muted' }, t('mapa.fondo.ayuda')),
     h('label', { class: 'field' }, h('span', null, t('mapa.fondo.cargar')), file),
     h('label', { class: 'field' }, h('span', null, t('mapa.fondo.opacidad')), op),
-    h('button', { type: 'button', class: 'btn', onclick: async () => { await fondos.del(currentRegion); await loadBackground(); toast('Fondo quitado.'); } }, t('mapa.fondo.quitar')),
+    h('button', { type: 'button', class: 'btn', onclick: async () => { await fondos.del(currentRegion); await loadBackground(); toast(t('mapa.fondo.quitado')); } }, t('mapa.fondo.quitar')),
     h('hr'),
     h('p', { class: 'small' }, t('mapa.correcciones.n', { n: nMov, p: nPin })),
     h('div', { class: 'row-btns' },
       h('button', { type: 'button', class: 'btn', onclick: exportCorrections, disabled: !(nMov || nPin) }, t('mapa.correcciones.exportar')),
-      h('button', { type: 'button', class: 'btn danger', disabled: !(nMov || nPin), onclick: async () => { if (await ask({ texto: '¿Descartar todas las correcciones y pines de este dispositivo?', si: 'Descartar', peligro: true })) { app.puntos = { mover: {}, pines: [] }; app.savePuntos(); fillFondo(panel); } } }, t('mapa.correcciones.borrar'))),
+      h('button', { type: 'button', class: 'btn danger', disabled: !(nMov || nPin), onclick: async () => { if (await ask({ texto: t('mapa.correcciones.confirmar'), si: t('mapa.correcciones.descartar'), peligro: true })) { app.puntos = { mover: {}, pines: [] }; app.savePuntos(); fillFondo(panel); } } }, t('mapa.correcciones.borrar'))),
   );
 }
 
@@ -425,11 +437,11 @@ export function exportCorrections() {
     tipo: 'correcciones-mapa',
     version: 1,
     generado: new Date().toISOString(),
-    instrucciones: 'Abre un issue en el repositorio con este archivo adjunto. Explica qué comprobaste en el juego.',
+    instrucciones: t('mapa.correcciones.instrucciones'),
     puntos,
     pines: app.puntos.pines,
   };
-  download('correcciones-mapa.json', JSON.stringify(out, null, 2));
+  download(t('mapa.correcciones.archivo'), JSON.stringify(out, null, 2));
 }
 
 export function nearestCampName(region, p) {

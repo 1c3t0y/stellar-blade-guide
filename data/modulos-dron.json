@@ -23,7 +23,8 @@
   },
   {
    "id": "md-gd-4",
-   "nombre_en": "Drone Upgrade Module (no listado por PowerPyx)",
+   "nombre_en": "Drone Upgrade Module (not listed by PowerPyx)",
+   "nombre_es": "Módulo del dron (no listado por PowerPyx)",
    "region": "great-desert",
    "campamento": "cp-twin-rocks-supply-camp",
    "pasos": [

@@ -198,3 +198,19 @@ test('account: without a server answer nothing is written', async ({ page }) => 
   expect(await page.evaluate(() => window.__dbWrites.length)).toBe(0);
   expect(await marcas(page)).toEqual(['p-koi']);
 });
+
+test('switching language keeps the conversation and the draft, and the assistant answers in English', async ({ page }) => {
+  await page.addInitScript(mockClaude(), { mode: 'rate_limited' });
+  await page.goto(SINGLE);
+  await page.click('#btn-preguntar');
+  await page.fill('#asistente textarea', '¿Qué sigue?');
+  await page.getByRole('button', { name: 'Enviar' }).click();
+  await expect(page.locator('.msg-bot')).toContainText('Claude pidió esperar');
+  await page.fill('#asistente textarea', 'my draft');
+  await page.locator('#idioma').dispatchEvent('click');
+  await expect(page.locator('#asistente')).toBeVisible();
+  await expect(page.locator('.msg-user')).toHaveText('¿Qué sigue?');
+  await expect(page.locator('#asistente textarea')).toHaveValue('my draft');
+  await page.getByRole('button', { name: 'Send' }).click();
+  await expect(page.locator('#asistente')).toContainText('Claude asked to wait. Try again in');
+});

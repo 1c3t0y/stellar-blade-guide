@@ -1,16 +1,14 @@
 // Tools for the "Pregúntale a la guía" assistant. They are page functions the model can call through
 // `sample(..., { tools })`. They return small pieces of data (or throw) and never HTML.
 import { plain } from './slug.js';
-import { nearby, effectivePos, distanceLabel, nearestCamp } from './nearby.js';
-import { displayName } from './catalog.js';
+import { nearby, effectivePos, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
+import { profileName } from './progress.js';
+import { t } from '../i18n/index.js';
 
 const MAX = { buscar: 8, cerca: 12, pendientes: 20 };
 
-function nombre(it) {
-  const { en, es } = displayName(it);
-  if (it.cat === 'trofeo') return `${it.nombre_es} (${it.nombre_en})`;
-  return es ? `${en} (${es})` : en;
-}
+// Trophies go with both names: the player may use either.
+const nombre = (it) => (it.nombre2 ? `${it.nombre} (${it.nombre2})` : it.nombre);
 
 /**
  * @param {object} ctx
@@ -51,8 +49,8 @@ export function createTools(ctx) {
       id: it.id,
       nombre: nombre(it),
       categoria: catalog.CAT.get(it.cat).singular,
-      region: catalog.REG.get(it.region)?.nombre || 'General',
-      estado: st.done ? 'conseguido' : 'pendiente',
+      region: catalog.REG.get(it.region)?.nombre || t('region.general'),
+      estado: st.done ? t('tool.conseguido') : t('tool.pendiente'),
       como: (it.pasos || []).slice(0, 3),
       verificado: !!it.verificado,
       en_mapa: !!effectivePos(it, overrides(), catalog),
@@ -62,7 +60,7 @@ export function createTools(ctx) {
     if (it.carnada) out.carnada = it.carnada;
     if (it.lugares) {
       out.lugares = it.lugares.map((l) => ({ l: catalog.LUGAR.get(l.id), guias: l.fuentes.length }))
-        .filter(({ l }) => visible({ region: l.region })).map(({ l, guias }) => ({ lugar: l.nombre_es, guias }));
+        .filter(({ l }) => visible({ region: l.region })).map(({ l, guias }) => ({ lugar: l.nombre, guias }));
     }
     if (it.contrasena) out.contrasena = it.contrasena;
     if (it.premio) out.premio = it.premio;
@@ -76,19 +74,19 @@ export function createTools(ctx) {
   return [
     {
       name: 'buscar',
-      description: 'Busca objetos de la guía por nombre (inglés o español), código, contraseña o lugar. Devuelve ID, región, estado (conseguido/pendiente), cómo llegar, requisitos y fuentes. Úsala antes de marcar algo o para contestar dónde está una cosa.',
+      description: t('tool.buscar'),
       inputSchema: {
         type: 'object',
         properties: {
-          texto: { type: 'string', description: 'Lo que hay que buscar, por ejemplo "Black Wave", "Starwell", "Chapter of Trial".' },
-          region: { type: 'string', description: 'Opcional: región (por ejemplo "Great Desert").' },
-          categoria: { type: 'string', description: 'Opcional: categoría (traje, lata, campamento, beta-core, pez, lagrima, foto...).' },
+          texto: { type: 'string', description: t('tool.buscar.texto') },
+          region: { type: 'string', description: t('tool.buscar.region') },
+          categoria: { type: 'string', description: t('tool.buscar.categoria') },
         },
         required: ['texto'],
       },
       execute(input) {
         const words = plain(input?.texto || '').split(/\s+/).filter(Boolean);
-        if (!words.length) throw new Error('Falta el texto a buscar.');
+        if (!words.length) throw new Error(t('tool.buscar.falta'));
         const r = regionId(input.region);
         const c = catId(input.categoria);
         const hits = [];
@@ -107,36 +105,36 @@ export function createTools(ctx) {
     },
     {
       name: 'pendientes_cerca',
-      description: 'Lo que le falta al jugador cerca de un punto, ordenado por distancia. Pasa la región y un campamento (nombre o ID), o un punto x,y del esquema (0-1000, norte arriba). Úsala cuando el jugador diga dónde está o pregunte "¿qué sigue?".',
+      description: t('tool.cerca'),
       inputSchema: {
         type: 'object',
         properties: {
-          region: { type: 'string', description: 'Región, por ejemplo "Great Desert".' },
-          campamento: { type: 'string', description: 'Nombre o ID del campamento donde está el jugador.' },
+          region: { type: 'string', description: t('tool.cerca.region') },
+          campamento: { type: 'string', description: t('tool.cerca.campamento') },
           x: { type: 'number' },
           y: { type: 'number' },
-          categorias: { type: 'array', items: { type: 'string' }, description: 'Opcional: solo estas categorías.' },
+          categorias: { type: 'array', items: { type: 'string' }, description: t('tool.cerca.categorias') },
         },
         required: ['region'],
       },
       execute(input) {
         const r = regionId(input?.region);
-        if (!r) throw new Error(`Región desconocida: ${input?.region}. Regiones: ${catalog.regiones.map((x) => x.nombre).join(', ')}.`);
+        if (!r) throw new Error(t('tool.cerca.desconocida', { region: input?.region, regiones: catalog.regiones.map((x) => x.nombre).join(', ') }));
         let origen = null;
         let desde;
         const camp = findCamp(input.campamento, r);
         if (camp) {
           origen = effectivePos(camp, overrides(), catalog);
-          desde = `campamento ${camp.nombre_en}`;
-          if (!origen) throw new Error(`El campamento ${camp.nombre_en} no tiene punto en el mapa de la guía.`);
+          desde = t('tool.cerca.desde', { camp: camp.nombre_en });
+          if (!origen) throw new Error(t('tool.cerca.sinpunto', { camp: camp.nombre_en }));
         } else if (typeof input.x === 'number' && typeof input.y === 'number') {
           origen = { x: input.x, y: input.y };
           const n = nearestCamp(catalog, r, origen, overrides());
-          desde = n ? `punto ${Math.round(input.x)},${Math.round(input.y)} (cerca de ${n.c.nombre_en})` : `punto ${input.x},${input.y}`;
+          desde = t('tool.cerca.punto', { x: Math.round(input.x), y: Math.round(input.y) }) + (n ? t('tool.cerca.cercade', { camp: n.c.nombre_en }) : '');
         } else if (input.campamento) {
-          throw new Error(`No encontré el campamento "${input.campamento}" en ${catalog.REG.get(r).nombre}.`);
+          throw new Error(t('tool.cerca.nocamp', { camp: input.campamento, region: catalog.REG.get(r).nombre }));
         } else {
-          throw new Error('Falta dónde está el jugador: un campamento o un punto x,y.');
+          throw new Error(t('tool.cerca.falta'));
         }
         const cats = (input.categorias || []).map(catId).filter(Boolean);
         const res = nearby(catalog, progress, { region: r, origen, categorias: cats, visible, overrides: overrides(), limite: MAX.cerca });
@@ -145,8 +143,8 @@ export function createTools(ctx) {
           total_pendientes_con_punto: res.total,
           items: res.items.map(({ it, d, dir, pos }) => ({
             id: it.id, nombre: nombre(it), categoria: catalog.CAT.get(it.cat).singular,
-            distancia: distanceLabel(d), direccion: dir,
-            como: pos.lugar ? [`Pesca en: ${catalog.LUGAR.get(pos.lugar).nombre_es}, con ${it.carnada}.`] : (it.pasos || []).slice(0, 2),
+            distancia: distanceLabel(d), direccion: directionLabel(dir),
+            como: pos.lugar ? [t('tool.cerca.pesca', { lugar: catalog.LUGAR.get(pos.lugar).nombre, carnada: it.carnada })] : (it.pasos || []).slice(0, 2),
             ...(it.requisitos?.mision ? { requisitos: it.requisitos } : {}),
             verificado: !!it.verificado,
           })),
@@ -155,8 +153,8 @@ export function createTools(ctx) {
     },
     {
       name: 'progreso',
-      description: 'Conteos de lo conseguido por categoría (de toda la partida activa o de una región) y una lista de pendientes prioritarios. Úsala antes de responder para no preguntarle al jugador lo que ya está guardado.',
-      inputSchema: { type: 'object', properties: { region: { type: 'string', description: 'Opcional: una región.' } } },
+      description: t('tool.progreso'),
+      inputSchema: { type: 'object', properties: { region: { type: 'string', description: t('tool.progreso.region') } } },
       execute(input) {
         const r = regionId(input?.region);
         const items = catalog.items.filter((it) => visible(it) && (!r || catalog.inRegion(it, r)));
@@ -171,11 +169,11 @@ export function createTools(ctx) {
           .filter((i) => prioritarias.includes(i.cat) && !progress.isDone(i.id))
           .sort((a, b) => prioritarias.indexOf(a.cat) - prioritarias.indexOf(b.cat))
           .slice(0, MAX.pendientes)
-          .map((i) => ({ id: i.id, nombre: nombre(i), categoria: catalog.CAT.get(i.cat).singular, region: catalog.REG.get(i.region)?.nombre || 'General' }));
+          .map((i) => ({ id: i.id, nombre: nombre(i), categoria: catalog.CAT.get(i.cat).singular, region: catalog.REG.get(i.region)?.nombre || t('region.general') }));
         return {
-          perfil: progress.active.nombre,
+          perfil: profileName(progress.active),
           partida: progress.active.partida,
-          region: r ? catalog.REG.get(r).nombre : 'todas',
+          region: r ? catalog.REG.get(r).nombre : t('tool.todas'),
           conteos,
           pendientes_prioritarios: pendientes,
         };
@@ -183,7 +181,7 @@ export function createTools(ctx) {
     },
     {
       name: 'marcar',
-      description: 'Marca objetos como conseguidos en la partida activa. Pasa los IDs exactos (búscalos antes con "buscar"). La interfaz le pide confirmación al jugador antes de guardar.',
+      description: t('tool.marcar'),
       inputSchema: { type: 'object', properties: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'] },
       async execute(input) {
         return cambiar(input, true);
@@ -191,7 +189,7 @@ export function createTools(ctx) {
     },
     {
       name: 'desmarcar',
-      description: 'Quita la marca de conseguido a objetos de la partida activa (por ejemplo, si se marcó por error). La interfaz le pide confirmación al jugador.',
+      description: t('tool.desmarcar'),
       inputSchema: { type: 'object', properties: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'] },
       async execute(input) {
         return cambiar(input, false);
@@ -199,11 +197,11 @@ export function createTools(ctx) {
     },
     {
       name: 'mostrar_en_mapa',
-      description: 'Abre el mapa de la guía, lo centra y resalta esos objetos. Úsala en cada respuesta que mencione lugares concretos, para que el jugador vea el punto exacto.',
+      description: t('tool.mapa'),
       inputSchema: { type: 'object', properties: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'] },
       execute(input) {
         const ids = (input?.ids || []).map((x) => catalog.resolve(x)).filter(Boolean);
-        if (!ids.length) throw new Error('Ninguno de esos IDs existe en la guía.');
+        if (!ids.length) throw new Error(t('tool.ids'));
         const sinPunto = ids.filter((id) => !effectivePos(catalog.BY_ID.get(id), overrides(), catalog));
         const r = ctx.show(ids);
         return { ...r, sin_punto: sinPunto };
@@ -219,9 +217,9 @@ export function createTools(ctx) {
       const id = catalog.resolve(String(x));
       if (id) ids.push(id); else desconocidos.push(String(x));
     }
-    if (!ids.length) throw new Error(`Ninguno de esos IDs existe en la guía: ${desconocidos.join(', ')}`);
+    if (!ids.length) throw new Error(`${t('tool.ids')} ${desconocidos.join(', ')}`);
     const ok = await ctx.confirm(ids, value);
-    if (!ok) return { ok: false, motivo: 'El jugador no confirmó el cambio.', desconocidos };
+    if (!ok) return { ok: false, motivo: t('tool.noconfirmo'), desconocidos };
     const r = progress.setMany(ids, value);
     return { ok: true, cambiados: r.cambiados.map((id) => nombre(catalog.BY_ID.get(id))), ya_estaban: ids.length - r.cambiados.length, desconocidos };
   }

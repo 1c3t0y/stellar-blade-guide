@@ -73,9 +73,13 @@ h3 { font-size: 1.05rem; margin: 1.25rem 0 .5rem; }
 .logo { width: 36px; height: 36px; flex: none; }
 .brand h1 { font-size: 1rem; margin: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .disclaimer { margin: 0; font-size: .72rem; color: var(--muted); }
+.idioma { display: flex; flex-direction: column; flex: none; width: 36px; padding: 2px; gap: 2px; border: 1px solid var(--border); border-radius: 9px; background: var(--surface); color: var(--muted); font: inherit; font-size: .72rem; font-weight: 700; cursor: pointer; }
+.idioma span { display: grid; place-items: center; height: 20px; border-radius: 6px; }
+html[lang=es] .idioma span:first-child, html[lang=en] .idioma span:last-child { background: var(--text); color: var(--surface); }
 .perfil-sel { display: flex; flex-direction: column; font-size: .72rem; color: var(--muted); flex: none; }
 .perfil-sel select { width: 8.5rem; font-size: .85rem; padding: 6px 8px; }
-@media (max-width: 420px) { .brand h1 { font-size: .95rem; } .logo { width: 30px; height: 30px; } }
+/* On a phone the title and the notice need the room more than the logo does. */
+@media (max-width: 460px) { .brand h1 { font-size: .83rem; } .logo { display: none; } .perfil-sel select { width: 6.8rem; } }
 
 /* Tabs: bottom on mobile, top on desktop */
 .tabs {
@@ -86,7 +90,7 @@ h3 { font-size: 1.05rem; margin: 1.25rem 0 .5rem; }
   min-height: var(--tabs-h); border: 0; background: none; color: var(--muted); font: inherit; font-size: .78rem;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
 }
-.tabs button span { font-size: 1.25rem; line-height: 1; }
+.tabs button span[aria-hidden] { font-size: 1.25rem; line-height: 1; }
 .tabs button[aria-current="page"] { color: var(--accent); font-weight: 700; box-shadow: inset 0 3px 0 var(--accent); }
 
 main { padding: 12px 16px 24px; max-width: 1100px; margin: 0 auto; outline: none; }
