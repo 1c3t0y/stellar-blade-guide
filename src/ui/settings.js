@@ -1,5 +1,5 @@
 import { app } from '../app.js';
-import { h, t, clear, toast, download, copyText } from '../lib/dom.js';
+import { h, t, clear, toast, download, copyText, ask } from '../lib/dom.js';
 import { PARTIDAS } from '../core/progress.js';
 import { exportCorrections } from './map.js';
 
@@ -61,7 +61,7 @@ function renderProfiles() {
         h('span', { class: 'muted small' }, `${n} marcas propias`),
         h('button', { type: 'button', class: 'btn small', 'aria-label': 'Subir (partida anterior)', disabled: i === 0, onclick: () => p.moveProfile(pf.id, -1) }, '↑'),
         h('button', { type: 'button', class: 'btn small', 'aria-label': 'Bajar (partida posterior)', disabled: i === p.perfiles.length - 1, onclick: () => p.moveProfile(pf.id, 1) }, '↓'),
-        h('button', { type: 'button', class: 'btn small danger', disabled: p.perfiles.length <= 1, onclick: () => { if (window.confirm(t('perfil.borrar.confirmar', { nombre: pf.nombre }))) p.deleteProfile(pf.id); } }, t('perfil.borrar')))));
+        h('button', { type: 'button', class: 'btn small danger', disabled: p.perfiles.length <= 1, onclick: async () => { if (await ask({ texto: t('perfil.borrar.confirmar', { nombre: pf.nombre }), si: t('perfil.borrar'), peligro: true })) p.deleteProfile(pf.id); } }, t('perfil.borrar')))));
   });
   const nuevoTipo = h('select', { 'aria-label': t('perfil.tipo') }, Object.entries(PARTIDAS).map(([k, v]) => h('option', { value: k }, v)));
   const idx = Math.min(p.perfiles.length, 3);
@@ -76,11 +76,14 @@ function renderImport() {
   const ta = h('textarea', { id: 'imp-text', rows: '5', placeholder: '{"checked": {"c-starwell": true}}', 'aria-label': t('mas.importar.pegar') });
   const file = h('input', { type: 'file', accept: 'application/json,.json,text/plain', id: 'imp-file', 'aria-label': t('mas.importar.archivo') });
   const res = h('p', { class: 'small', 'aria-live': 'polite', id: 'imp-res' });
-  const doImport = (text) => {
+  const doImport = async (text) => {
     try {
       const obj = JSON.parse(text);
       let r;
-      if (Array.isArray(obj.perfiles) && window.confirm('El archivo es un respaldo con varias partidas. ¿Reemplazar todas tus partidas con él? (Cancelar = solo unir las marcas de su partida activa a la tuya.)')) {
+      const todo = Array.isArray(obj?.perfiles)
+        ? await ask({ texto: 'El archivo es un respaldo con todas tus partidas. ¿Reemplazo las que tienes aquí, o solo agrego sus marcas a tu partida activa?', si: 'Reemplazar todas', no: 'Solo agregar marcas' }) : false;
+      if (todo === null) return;
+      if (todo) {
         r = app.progress.importData(obj, { reemplazarTodo: true });
         res.textContent = t('mas.importar.respaldo', { n: r.perfiles });
       } else {
@@ -97,7 +100,7 @@ function renderImport() {
     const f = file.files && file.files[0];
     if (!f) return;
     if (f.size > 5_000_000) { res.textContent = 'El archivo es demasiado grande.'; return; }
-    doImport(await f.text());
+    await doImport(await f.text());
     file.value = ''; // permite elegir el mismo archivo otra vez
   });
   clear(sec).append(
@@ -165,10 +168,13 @@ function renderTheme() {
   clear(sec).append(h('h2', null, t('mas.tema')), h('label', { class: 'field' }, h('span', null, t('mas.tema')), sel));
 }
 
+let temaInicial;
 export function applyTheme() {
   const v = app.ui.tema;
+  if (temaInicial === undefined) temaInicial = document.documentElement.dataset.theme || '';
   if (v === 'claro') document.documentElement.dataset.theme = 'light';
   else if (v === 'oscuro') document.documentElement.dataset.theme = 'dark';
+  else if (temaInicial) document.documentElement.dataset.theme = temaInicial; // el que puso el visor de Claude
   else delete document.documentElement.dataset.theme;
 }
 

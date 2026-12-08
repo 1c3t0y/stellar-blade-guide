@@ -1,97 +1,102 @@
 // Sincronización con la cuenta de Claude cuando la guía corre como artifact.
-// Mismo patrón que banco-de-datos-eve.html: claude.use("db") + claude.use("user"),
-// documento data/users/<uid>/progress con {checked, updatedAt}. Además guarda las partidas.
-// Si window.claude.use no existe o devuelve null, el guardado es solo local.
+// Documento data/users/<uid>/progress: {checked, perfiles, perfilActivo, updatedAt}. `checked` es la partida
+// activa, en el formato del Banco de datos de EVE, y Claude puede editarlo desde un chat.
+//
+// Cada guardado es leer → combinar → escribir. Se combina contra lo último sincronizado en este dispositivo
+// (la "base"), así que las marcas y las desmarcas hechas en otro lado se respetan. Nunca se escribe sin una
+// respuesta real del servidor: un "no existe" que viene de la caché no significa que no haya nada guardado.
 import { app } from './app.js';
+import { merge3, sameState, hasMarks } from './core/progress.js';
+import { readJSON, writeJSON, KEYS } from './lib/storage.js';
 
 let ref = null;
+let uid = null;
+let base = null;
 let timer = null;
 let inflight = false;
 let dirty = false;
-let applyingRemote = false;
 
-function payload() {
-  const s = app.progress.state;
-  return {
-    checked: { ...app.progress.active.checked }, // compatible con el Banco de datos de EVE
-    perfiles: s.perfiles.map((p) => ({ id: p.id, nombre: p.nombre, partida: p.partida, checked: { ...p.checked } })),
-    perfilActivo: s.perfilActivo,
-    updatedAt: Date.now(),
-  };
+const clone = (s) => JSON.parse(JSON.stringify({ perfiles: s.perfiles, perfilActivo: s.perfilActivo }));
+
+function setBase(state) {
+  base = clone(state);
+  writeJSON(KEYS.sync, { uid, base });
 }
 
-function queueSave() {
-  if (!ref || applyingRemote) return;
-  dirty = true;
-  app.setSaveStatus('guardando');
+function schedule(ms) {
   clearTimeout(timer);
-  timer = setTimeout(flush, 700);
+  timer = setTimeout(flush, ms);
+}
+
+/** Combina lo guardado en la cuenta con lo de este dispositivo. Devuelve true si falta subir algo. */
+function absorb(snap) {
+  const data = snap.exists ? snap.data() || {} : null;
+  const local = app.progress.state;
+  if (!data) return hasMarks(local);
+  // Formato del Banco de datos de EVE ({checked}, sin partidas): va a la partida activa.
+  const banco = !data.perfiles;
+  const remote = banco
+    ? { ...clone(local), perfiles: clone(local).perfiles.map((p) => ({ ...p, checked: p.id === app.progress.active.id ? app.progress.translate(data.checked).checked : p.checked })) }
+    : app.progress.load(data);
+  const merged = merge3(banco ? null : base, remote, local);
+  if (!sameState(merged, local)) app.progress.replace(merged, 'nube');
+  setBase(remote);
+  return banco || !sameState(app.progress.state, remote);
 }
 
 async function flush() {
-  if (!ref || !dirty) return;
-  if (inflight) { clearTimeout(timer); timer = setTimeout(flush, 400); return; }
+  if (!ref || inflight) return;
   inflight = true;
-  dirty = false;
+  let failed = false;
   try {
-    await ref.set(payload());
-    app.setSaveStatus('nube');
+    const snap = await ref.get();
+    if (snap.metadata?.fromCache) throw new Error('sin respuesta del servidor');
+    const falta = absorb(snap);
+    dirty = false;
+    if (falta) {
+      const enviado = clone(app.progress.state);
+      await ref.set({ checked: { ...app.progress.active.checked }, ...enviado, updatedAt: Date.now() });
+      setBase(enviado);
+    }
+    if (!dirty) app.setSaveStatus('nube');
   } catch {
+    // Sin reintentos en bucle: se vuelve a intentar con el siguiente cambio o al recuperar la conexión.
+    failed = true;
+    dirty = true;
     app.setSaveStatus('error');
   } finally {
     inflight = false;
-    if (dirty) { clearTimeout(timer); timer = setTimeout(flush, 400); }
+    if (dirty && !failed) schedule(400);
   }
 }
 
-/** Une lo remoto con lo local sin perder marcas. */
-function mergeRemote(data) {
-  const remote = app.progress.load(data);
-  const local = app.progress.state;
-  const byId = new Map(local.perfiles.map((p) => [p.id, p]));
-  for (const rp of remote.perfiles) {
-    const lp = byId.get(rp.id);
-    // Formato del Banco de datos de EVE ({checked}, sin partidas): va a la partida activa.
-    if (!data.perfiles) Object.assign(app.progress.active.checked, rp.checked);
-    else if (lp) Object.assign(lp.checked, rp.checked);
-    else local.perfiles.push(rp);
-  }
-  if (data.perfiles && remote.perfilActivo) local.perfilActivo = remote.perfilActivo;
-  app.progress.replace(local, 'nube');
+function receive(snap) {
+  if (inflight || snap.metadata?.hasPendingWrites || snap.metadata?.fromCache) return;
+  if (absorb(snap) || dirty) schedule(700);
+  else app.setSaveStatus('nube');
 }
 
 export async function connectCloud() {
   const c = window.claude;
-  if (!c || typeof c.use !== 'function') { app.setSaveStatus('local'); return false; }
+  app.setSaveStatus('local');
+  if (!c || typeof c.use !== 'function') return false;
   try {
     const [db, user] = await Promise.all([c.use('db'), c.use('user')]);
-    if (!db || !user) { app.setSaveStatus('local'); return false; }
-    const uid = await user.id();
-    if (!uid) { app.setSaveStatus('local'); return false; }
+    uid = db && user ? await user.id() : null;
+    if (!uid) return false;
+    const saved = readJSON(KEYS.sync, null);
+    base = saved && saved.uid === uid ? saved.base : null;
     ref = db.doc('data/users/' + uid + '/progress');
-    const snap = await ref.get();
-    if (snap.exists) {
-      mergeRemote(snap.data() || {});
+    app.progress.onChange((reason) => {
+      if (reason === 'nube') return;
       dirty = true;
-      await flush();
-    } else {
-      dirty = true;
-      await flush();
-    }
-    ref.onSnapshot((s) => {
-      if (s.metadata?.hasPendingWrites || dirty || inflight || !s.exists) return;
-      const data = s.data() || {};
-      const next = app.progress.load(data.perfiles ? data : { checked: data.checked });
-      if (JSON.stringify(next.perfiles) === JSON.stringify(app.progress.state.perfiles)) return;
-      applyingRemote = true;
-      try {
-        if (data.perfiles) app.progress.replace(next, 'nube');
-        else mergeRemote(data);
-      } finally {
-        applyingRemote = false;
-      }
-    }, () => { /* sigue funcionando en local */ });
-    app.progress.onChange((reason) => { if (reason !== 'nube') queueSave(); });
+      app.setSaveStatus('guardando');
+      schedule(700);
+    });
+    await flush();
+    ref.onSnapshot(receive, () => { /* sigue funcionando en local */ });
+    window.addEventListener('online', () => { if (dirty) schedule(200); });
+    document.addEventListener('visibilitychange', () => { if (!document.hidden && dirty) schedule(200); });
     return true;
   } catch {
     ref = null;

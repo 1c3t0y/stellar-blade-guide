@@ -66,19 +66,48 @@ export function toast(msg, { error = false, ms = 3500 } = {}) {
   liveTimer = setTimeout(() => { el.hidden = true; }, ms);
 }
 
-export function download(filename, text, type = 'application/json') {
-  try {
-    const blob = new Blob([text], { type });
-    const url = URL.createObjectURL(blob);
-    const a = h('a', { download: filename });
-    a.href = url;
-    document.body.appendChild(a);
-    a.click();
-    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
-    return true;
-  } catch {
+/** ¿Corre como artifact de Claude? Ahí no funcionan confirm, prompt, window.open ni las descargas normales. */
+export function enArtifact() { return !!window.claude && typeof window.claude.use === 'function'; }
+
+/**
+ * Pregunta dentro de la página (en un artifact, confirm y prompt no existen).
+ * Devuelve true o false según el botón, el texto si se pidió, o null si se cerró sin elegir.
+ */
+export function ask({ texto, si = 'Sí', no = 'Cancelar', campo = false, peligro = false }) {
+  return new Promise((resolve) => {
+    const input = campo ? h('input', { type: 'text', maxlength: '300', 'aria-label': texto }) : null;
+    const dlg = h('dialog', { class: 'sheet ask', 'aria-label': texto });
+    let out = null;
+    const done = (v) => { out = v; dlg.close(); };
+    const form = h('form', { class: 'dlg-body' }, h('p', null, texto), input,
+      h('div', { class: 'row-btns' },
+        h('button', { type: 'submit', class: 'btn ' + (peligro ? 'danger' : 'primary') }, si),
+        h('button', { type: 'button', class: 'btn', onclick: () => done(campo ? null : false) }, no)));
+    form.addEventListener('submit', (e) => { e.preventDefault(); done(campo ? input.value : true); });
+    dlg.append(form);
+    dlg.addEventListener('close', () => { dlg.remove(); resolve(out); });
+    document.body.append(dlg);
+    dlg.showModal();
+    input?.focus();
+  });
+}
+
+export async function download(filename, text, type = 'application/json') {
+  if (enArtifact()) {
+    try {
+      const d = await window.claude.use('downloads');
+      if (d) { await d.save({ filename, data: new Blob([text], { type }) }); return true; }
+    } catch { /* el jugador dijo que no, o no se pudo: queda la copia */ }
+    toast((await copyText(text)) ? 'No se descargó; lo copié para que lo pegues donde quieras.' : 'No se pudo descargar ni copiar.', { error: true });
     return false;
   }
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = h('a', { download: filename });
+  a.href = url;
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1000);
+  return true;
 }
 
 export async function copyText(text) {

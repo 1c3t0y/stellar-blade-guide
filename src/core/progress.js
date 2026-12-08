@@ -65,6 +65,66 @@ export function normalizeState(raw) {
   return emptyState();
 }
 
+const sameChecked = (a, b) => {
+  const k = Object.keys(a);
+  return k.length === Object.keys(b).length && k.every((id) => b[id]);
+};
+
+export function hasMarks(s) { return s.perfiles.some((p) => Object.keys(p.checked).length > 0); }
+
+export function sameState(a, b) {
+  return a.perfilActivo === b.perfilActivo && a.perfiles.length === b.perfiles.length
+    && a.perfiles.every((p, i) => {
+      const q = b.perfiles[i];
+      return p.id === q.id && p.nombre === q.nombre && p.partida === q.partida && sameChecked(p.checked, q.checked);
+    });
+}
+
+/**
+ * Combina dos estados que partieron de `base`: a lo remoto le aplica lo que cambió en este dispositivo.
+ * Sin base (primera vez que se sincroniza), une las marcas de ambos y no quita ninguna.
+ */
+export function merge3(base, remote, local) {
+  const byId = (s) => new Map((s?.perfiles || []).map((p) => [p.id, p]));
+  const B = byId(base);
+  const R = byId(remote);
+  const L = byId(local);
+  const out = [];
+  for (const r of remote.perfiles) {
+    const l = L.get(r.id);
+    const b = B.get(r.id);
+    if (!l) {
+      // Borrada aquí: se respeta, salvo que en otro lado se le hayan hecho cambios.
+      if (!b || !sameChecked(b.checked, r.checked)) out.push({ ...r, checked: { ...r.checked } });
+      continue;
+    }
+    const antes = b?.checked || {};
+    const checked = { ...r.checked };
+    for (const id of Object.keys(l.checked)) if (!antes[id]) checked[id] = true;
+    for (const id of Object.keys(antes)) if (!l.checked[id]) delete checked[id];
+    out.push({
+      id: r.id,
+      nombre: b && l.nombre !== b.nombre ? l.nombre : r.nombre,
+      partida: b && l.partida !== b.partida ? l.partida : r.partida,
+      checked,
+    });
+  }
+  for (const l of local.perfiles) {
+    if (R.has(l.id)) continue;
+    const b = B.get(l.id);
+    // Nueva aquí (con marcas, si es la primera sincronización) o borrada en otro lado pero cambiada aquí.
+    if (b ? !sameChecked(b.checked, l.checked) : (base || Object.keys(l.checked).length)) out.push({ ...l, checked: { ...l.checked } });
+  }
+  if (!out.length) out.push(...local.perfiles);
+  const orden = (s) => s.perfiles.map((p) => p.id).join();
+  if (base && orden(base) !== orden(local)) {
+    const pos = (id) => { const i = local.perfiles.findIndex((p) => p.id === id); return i < 0 ? out.length : i; };
+    out.sort((a, b) => pos(a.id) - pos(b.id));
+  }
+  const quiere = base && local.perfilActivo !== base.perfilActivo ? local.perfilActivo : remote.perfilActivo;
+  return { version: 1, perfilActivo: out.some((p) => p.id === quiere) ? quiere : out[0].id, perfiles: out, updatedAt: Date.now() };
+}
+
 export class Progress {
   /**
    * @param {ReturnType<import('./catalog.js').buildCatalog>} catalog

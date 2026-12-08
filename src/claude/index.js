@@ -3,7 +3,7 @@
 //    falta cerca y su pregunta; lo copia y abre claude.ai/new?q=...
 //  - "Pregúntale a la guía" (solo como artifact, con la capacidad `sample`).
 import { app } from '../app.js';
-import { h, clear, toast, copyText } from '../lib/dom.js';
+import { h, clear, toast, copyText, enArtifact } from '../lib/dom.js';
 import { buildHandoffText, claudeUrl, MAX_CHARS } from '../core/handoff.js';
 import { initAssistant } from './assistant.js';
 
@@ -63,12 +63,13 @@ export function openHandoff(preguntaInicial = '') {
     let msg = copied ? 'Texto copiado al portapapeles. ' : 'No pude copiar automáticamente: el texto quedó seleccionado; cópialo tú. ';
     if (abrir) {
       const { url, completo } = claudeUrl(text);
-      let win = null;
-      try { win = window.open(url, '_blank', 'noopener'); } catch { win = null; }
-      msg += completo
+      // En un artifact no se pueden abrir ventanas: el jugador toca el enlace.
+      const abierto = !enArtifact();
+      if (abierto) { try { window.open(url, '_blank', 'noopener'); } catch { /* queda el enlace */ } }
+      msg += !abierto ? 'Toca "Abrir Claude" y, si el chat aparece vacío, pega el texto.' : completo
         ? 'Se abrió Claude con el texto. Si el chat aparece vacío, pégalo tú (Ctrl+V, o mantener presionado → Pegar).'
         : 'El texto es largo para la dirección web: se abrió Claude con una nota y tú pegas el texto completo (Ctrl+V, o mantener presionado → Pegar).';
-      clear(result).append(msg, ' ', h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, win ? 'Abrir de nuevo' : 'Abrir Claude'));
+      clear(result).append(msg, ' ', h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, abierto ? 'Abrir de nuevo' : 'Abrir Claude'));
     } else {
       clear(result).append(msg + 'Pégalo en un chat o proyecto de Claude.');
     }

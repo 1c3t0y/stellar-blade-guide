@@ -82,7 +82,7 @@ Los archivos de conocimiento se generan con `npm run build:claude` a partir de `
 La versión de un solo archivo (`dist-single/index.html`) no pide nada a internet y funciona como artifact de Claude:
 
 1. Descarga `index.html` de la sección Releases o de los artefactos del flujo de GitHub Actions, o genéralo con `npm run build:single`.
-2. Abre un chat en claude.ai, sube el archivo y pide: *"Publica este archivo como artifact con las capacidades `db`, `user` y `sample`."*
+2. Abre un chat en claude.ai, sube el archivo y pide: *"Publica este archivo como artifact con las capacidades `db`, `user`, `sample` y `downloads`."*
 3. Abre el artifact:
    - Tu progreso se guarda en tu cuenta, en `data/users/<tu id>/progress`, con el mismo formato que el Banco de datos de EVE.
    - Aparece el panel **Pregúntale a la guía**. La primera vez, Claude te pide permiso.

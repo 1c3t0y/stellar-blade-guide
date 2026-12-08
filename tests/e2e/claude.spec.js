@@ -6,12 +6,17 @@ function mockClaude(mode = 'ok') {
   return ({ mode }) => {
     window.__dbWrites = [];
     window.__calls = [];
+    // db en memoria: lo guardado sobrevive a una recarga, como en la cuenta.
+    const read = () => JSON.parse(sessionStorage.getItem('__doc') || 'null');
+    const snap = () => { const d = read(); return { exists: !!d, data: () => d, metadata: { fromCache: mode === 'sin-red', hasPendingWrites: false } }; };
+    const subs = [];
+    window.__remoto = (d) => { sessionStorage.setItem('__doc', JSON.stringify(d)); subs.forEach((f) => f(snap())); };
     const db = {
       doc(path) {
         return {
-          get: async () => ({ exists: false, data: () => null }),
-          set: async (v) => { window.__dbWrites.push({ path, v: JSON.parse(JSON.stringify(v)) }); },
-          onSnapshot: () => () => {},
+          get: async () => snap(),
+          set: async (v) => { window.__dbWrites.push({ path, v: JSON.parse(JSON.stringify(v)) }); window.__remoto(v); },
+          onSnapshot: (f) => { subs.push(f); return () => {}; },
         };
       },
     };
@@ -148,4 +153,37 @@ test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, c
   expect(clip).toContain('¿Hace falta algo antes de lanzarme por el tubo?');
   expect(clip.length).toBeLessThanOrEqual(14000);
   await expect(page.locator('#dlg-claude [role=status]')).toContainText('Texto copiado');
+});
+
+const CUENTA = { perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked: { 'p-koi': true, 'c-pixie': true } }], perfilActivo: 'p1', checked: { 'p-koi': true, 'c-pixie': true }, updatedAt: 1 };
+const marcas = (page) => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('sbg.progreso.v1')).perfiles[0].checked).sort());
+
+test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas y desmarcas de otro lado', async ({ page }) => {
+  await page.addInitScript(mockClaude(), { mode: 'ok' });
+  await page.addInitScript((d) => { if (!sessionStorage.getItem('__doc')) sessionStorage.setItem('__doc', JSON.stringify(d)); }, CUENTA);
+  await page.goto(SINGLE);
+  await expect(page.locator('#perfil')).toContainText('NG+');
+  expect(await marcas(page)).toEqual(['c-pixie', 'p-koi']);
+  await page.waitForTimeout(1000);
+  expect(await page.evaluate(() => window.__dbWrites.length)).toBe(0);
+  // Claude, desde un chat, quita una marca y pone otra en `checked`.
+  await page.evaluate((d) => window.__remoto({ ...d, checked: { 'p-koi': true, 'c-starwell': true } }), CUENTA);
+  await expect.poll(() => marcas(page)).toEqual(['c-starwell', 'p-koi']);
+  // Un cambio aquí conserva lo demás, y la desmarca de otro lado no revive al recargar.
+  await page.fill('#f-q', 'Koi');
+  await page.locator('#cb-p-koi').click();
+  await expect.poll(() => page.evaluate(() => window.__dbWrites.length)).toBe(1);
+  await page.reload();
+  await page.waitForTimeout(900);
+  expect(await marcas(page)).toEqual(['c-starwell']);
+});
+
+test('cuenta: sin respuesta del servidor no se escribe nada', async ({ page }) => {
+  await page.addInitScript(mockClaude(), { mode: 'sin-red' });
+  await page.goto(SINGLE);
+  await page.fill('#f-q', 'Koi');
+  await page.locator('#cb-p-koi').click();
+  await page.waitForTimeout(1200);
+  expect(await page.evaluate(() => window.__dbWrites.length)).toBe(0);
+  expect(await marcas(page)).toEqual(['p-koi']);
 });

@@ -2,7 +2,7 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { app } from '../app.js';
 import { mapSvg } from '../data.js';
-import { h, t, clear, toast, download } from '../lib/dom.js';
+import { h, t, clear, toast, download, ask } from '../lib/dom.js';
 import { fondos } from '../lib/idb.js';
 import { effectivePos, nearby, nearestCamp } from '../core/nearby.js';
 import { plainName, catOf } from './common.js';
@@ -287,16 +287,17 @@ function updateHint() {
   else hint.textContent = mapSvg(currentRegion) ? '' : t('mapa.sinesquema');
 }
 
-function onMapClick(e) {
+async function onMapClick(e) {
   const p = fromLL(e.latlng);
   if (mode === 'cerca') {
     app.ui.cerca = { ...app.ui.cerca, region: currentRegion, origen: p, campamento: '' };
     app.saveUI();
     updateNearby();
   } else if (mode === 'editar') {
-    const nota = window.prompt(t('mapa.pin.nota'), '');
+    const region = currentRegion;
+    const nota = await ask({ texto: t('mapa.pin.nota'), si: 'Agregar pin', campo: true });
     if (nota === null) return;
-    app.puntos.pines.push({ id: 'pin-' + Date.now().toString(36), region: currentRegion, x: p.x, y: p.y, nota: nota.slice(0, 300) });
+    app.puntos.pines.push({ id: 'pin-' + Date.now().toString(36), region, x: p.x, y: p.y, nota: nota.slice(0, 300) });
     app.savePuntos();
   }
 }
@@ -409,7 +410,7 @@ function fillFondo(panel) {
     h('p', { class: 'small' }, t('mapa.correcciones.n', { n: nMov, p: nPin })),
     h('div', { class: 'row-btns' },
       h('button', { type: 'button', class: 'btn', onclick: exportCorrections, disabled: !(nMov || nPin) }, t('mapa.correcciones.exportar')),
-      h('button', { type: 'button', class: 'btn danger', disabled: !(nMov || nPin), onclick: () => { if (window.confirm('¿Descartar todas las correcciones y pines de este dispositivo?')) { app.puntos = { mover: {}, pines: [] }; app.savePuntos(); fillFondo(panel); } } }, t('mapa.correcciones.borrar'))),
+      h('button', { type: 'button', class: 'btn danger', disabled: !(nMov || nPin), onclick: async () => { if (await ask({ texto: '¿Descartar todas las correcciones y pines de este dispositivo?', si: 'Descartar', peligro: true })) { app.puntos = { mover: {}, pines: [] }; app.savePuntos(); fillFondo(panel); } } }, t('mapa.correcciones.borrar'))),
   );
 }
 

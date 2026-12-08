@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadCatalog, readJSON, ROOT } from './helpers.mjs';
-import { Progress, emptyState, normalizeState } from '../../src/core/progress.js';
+import { Progress, emptyState, normalizeState, merge3 } from '../../src/core/progress.js';
 
 const catalog = loadCatalog();
 
@@ -79,4 +79,17 @@ test('el nombre de la partida sigue al tipo, salvo que el jugador lo haya person
   const viejo = new Progress(catalog, { perfiles: [{ id: 'p1', nombre: 'Primera partida', partida: 'ngp', checked: { 'c-pixie': true } }], perfilActivo: 'p1' });
   assert.equal(viejo.active.nombre, 'NG+');
   assert.ok(viejo.isDone('c-pixie'));
+});
+
+test('merge3: combina cambios de dos dispositivos y, la primera vez, une sin quitar', () => {
+  const st = (ids, extra = {}) => ({ perfilActivo: 'p1', perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked: Object.fromEntries(ids.map((i) => [i, true])), ...extra }] });
+  const ids = (s) => Object.keys(s.perfiles[0].checked).sort();
+  assert.deepEqual(ids(merge3(st(['a', 'b']), st(['b', 'r']), st(['a', 'l']))), ['l', 'r']); // quitaron a allá y b aquí
+  assert.deepEqual(ids(merge3(null, st(['a']), st(['b']))), ['a', 'b']);
+  assert.equal(merge3(st(['a']), st(['a']), st(['a'], { nombre: 'Mi vuelta' })).perfiles[0].nombre, 'Mi vuelta');
+  // Una partida nueva aquí se conserva; una vacía de fábrica no ensucia la cuenta.
+  const nueva = st(['a']); nueva.perfiles.push({ id: 'p2', nombre: 'NG++', partida: 'ngpp', checked: {} });
+  assert.equal(merge3(st(['a']), st(['a']), nueva).perfiles.length, 2);
+  const otra = st(['a']); otra.perfiles[0].id = 'px'; otra.perfilActivo = 'px';
+  assert.deepEqual(merge3(null, otra, emptyState()).perfiles.map((p) => p.id), ['px']);
 });

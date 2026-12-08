@@ -43,4 +43,5 @@ export const KEYS = {
   progreso: 'sbg.progreso.v1',
   ui: 'sbg.ui.v1',
   puntos: 'sbg.puntos.v1',
+  sync: 'sbg.sync.v1',
 };
