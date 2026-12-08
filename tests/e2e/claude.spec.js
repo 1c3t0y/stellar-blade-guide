@@ -146,8 +146,8 @@ test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, c
   await page.click('#btn-llevar');
   await page.fill('#hc-pregunta', '¿Hace falta algo antes de lanzarme por el tubo?');
   await page.click('#hc-abrir');
-  const opened = await page.evaluate(() => window.__opened);
-  expect(opened[0]).toMatch(/^https:\/\/claude\.ai\/new\?q=/);
+  // Primero copia y luego abre: hay que esperar.
+  await expect.poll(() => page.evaluate(() => window.__opened[0] || '')).toMatch(/^https:\/\/claude\.ai\/new\?q=/);
   const clip = await page.evaluate(() => navigator.clipboard.readText());
   expect(clip).toContain('Crumbling Rooftop');
   expect(clip).toContain('¿Hace falta algo antes de lanzarme por el tubo?');
