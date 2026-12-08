@@ -1,4 +1,4 @@
-// Puntos de no retorno, finales, barra de Lily y otras mecánicas (data/mecanicas.json).
+// Points of no return, endings, Lily's bar and other mechanics (data/mecanicas.json).
 import { app } from '../app.js';
 import { h } from '../lib/dom.js';
 

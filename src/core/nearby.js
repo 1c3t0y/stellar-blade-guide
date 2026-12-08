@@ -1,9 +1,9 @@
-// "Cerca de mí": lo pendiente ordenado por distancia sobre el esquema de la región.
-// Coordenadas del esquema: cuadrícula de 1000 x 1000, origen arriba a la izquierda, norte arriba.
+// "Near me": pending items sorted by distance on the region's schematic.
+// Schematic coordinates: 1000 x 1000 grid, origin at the top left, north up.
 
 /**
- * Punto de un objeto en el esquema. Los peces no tienen punto propio: usan el de su lugar de pesca en la
- * región pedida o, si no se pide ninguna, el del mejor lugar.
+ * An item's point on the schematic. Fish have no point of their own: they use their fishing spot in the
+ * requested region or, if none is requested, the best spot.
  */
 export function effectivePos(it, overrides, catalog, region) {
   if (it.lugares && catalog) {
@@ -28,9 +28,9 @@ const DIRS = ['norte', 'noreste', 'este', 'sureste', 'sur', 'suroeste', 'oeste',
 
 export function direction(from, to) {
   const dx = to.x - from.x;
-  const dy = from.y - to.y; // y del esquema crece hacia el sur
+  const dy = from.y - to.y; // the schematic's y grows southward
   if (Math.hypot(dx, dy) < 15) return 'aquí';
-  const ang = (Math.atan2(dx, dy) * 180) / Math.PI; // 0 = norte, 90 = este
+  const ang = (Math.atan2(dx, dy) * 180) / Math.PI; // 0 = north, 90 = east
   return DIRS[Math.round(((ang + 360) % 360) / 45) % 8];
 }
 
@@ -46,10 +46,10 @@ export function distanceLabel(d) {
  * @param {object} opts
  * @param {string} opts.region
  * @param {{x:number,y:number}} [opts.origen]
- * @param {string} [opts.campamento]  ID de campamento como origen
+ * @param {string} [opts.campamento]  camp ID used as the origin
  * @param {string[]} [opts.categorias]
  * @param {boolean} [opts.incluirHechos]
- * @param {(it:any)=>boolean} [opts.visible]  filtro extra (spoilers, partida)
+ * @param {(it:any)=>boolean} [opts.visible]  extra filter (spoilers, playthrough)
  * @param {number} [opts.limite]
  */
 export function nearby(catalog, progress, opts) {
@@ -67,7 +67,7 @@ export function nearby(catalog, progress, opts) {
     if (!incluirHechos && progress.isDone(it.id)) continue;
     if (visible && !visible(it)) continue;
     const dist = (p) => Math.hypot(p.x - origen.x, p.y - origen.y);
-    // Un pez puede tener dos lugares en la misma región: cuenta el más cercano.
+    // A fish can have two spots in the same region: the closest one counts.
     const pos = it.lugares
       ? it.lugares.filter((l) => catalog.LUGAR.get(l.id)?.region === region)
         .map((l) => effectivePos({ lugares: [l] }, overrides, catalog)).sort((a, b) => dist(a) - dist(b))[0]
@@ -80,7 +80,7 @@ export function nearby(catalog, progress, opts) {
   return { origen, items: out.slice(0, limite), total: out.length };
 }
 
-/** El campamento más cercano a un punto (para describir dónde está el jugador). */
+/** The camp closest to a point (to describe where the player is). */
 export function nearestCamp(catalog, region, p, overrides) {
   let best = null;
   for (const c of catalog.camps(region)) {

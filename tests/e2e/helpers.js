@@ -3,7 +3,7 @@ export const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname)
 export const SINGLE = 'file://' + path.join(ROOT, 'dist-single', 'index.html');
 export const PAGES = 'http://localhost:4173/';
 
-/** Junta errores de consola y peticiones a internet. */
+/** Collects console errors and requests to the internet. */
 export function watch(page) {
   const errors = [];
   const external = [];

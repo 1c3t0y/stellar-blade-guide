@@ -1,8 +1,8 @@
 {
-  "name": "stellar-blade-guia",
+  "name": "stellar-blade-guide",
   "version": "0.1.0",
   "private": true,
-  "description": "Guía interactiva no oficial para el 100% de Stellar Blade: checklists, mapas y asistente con Claude.",
+  "description": "Unofficial interactive guide to 100% Stellar Blade, in Spanish: checklists, maps and a Claude assistant.",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -12,7 +12,7 @@
     "build:claude": "node scripts/build-claude.mjs",
     "build:all": "npm run validate && npm run build && npm run build:single && npm run build:claude",
     "validate": "node scripts/validate.mjs",
-    "avance": "node scripts/avance.mjs",
+    "status": "node scripts/status.mjs",
     "icons": "node scripts/icons.mjs",
     "preview": "vite preview",
     "test": "node --test tests/unit/*.test.mjs",

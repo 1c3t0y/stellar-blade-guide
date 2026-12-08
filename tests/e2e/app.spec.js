@@ -6,7 +6,7 @@ import { SINGLE, PAGES, ROOT, watch } from './helpers.js';
 const VISTAS = ['lista', 'mapa', 'cerca', 'progreso', 'mas'];
 
 for (const [nombre, url] of [['un solo archivo', SINGLE], ['GitHub Pages', PAGES]]) {
-  test(`${nombre}: todas las vistas cargan sin errores ni peticiones externas`, async ({ page }) => {
+  test(`${nombre}: every view loads with no errors or external requests`, async ({ page }) => {
     const w = watch(page);
     await page.goto(url);
     await expect(page.locator('.disclaimer')).toContainText('Guía no oficial, sin relación con Shift Up ni Sony');
@@ -21,10 +21,10 @@ for (const [nombre, url] of [['un solo archivo', SINGLE], ['GitHub Pages', PAGES
   });
 }
 
-test('importar el progreso desde la interfaz marca lo correcto', async ({ page }) => {
+test('importing progress from the interface marks the right items', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
-  await page.click('#ir-importar'); // acceso desde la Lista cuando no hay marcas
+  await page.click('#ir-importar'); // shortcut from the List when nothing is marked
   await expect(page.locator('.file-btn')).toBeInViewport();
   await page.click('#imp-pegar summary');
   const legacy = fs.readFileSync(path.join(ROOT, 'tests/fixtures/progreso-legado.json'), 'utf8');
@@ -41,9 +41,9 @@ test('importar el progreso desde la interfaz marca lo correcto', async ({ page }
   expect(w.errors).toEqual([]);
 });
 
-test('importar contexto/mi-progreso.json (si existe) no pierde marcas', async ({ page }) => {
+test('importing contexto/mi-progreso.json (if present) loses no marks', async ({ page }) => {
   const file = path.join(ROOT, 'contexto/mi-progreso.json');
-  test.skip(!fs.existsSync(file), 'archivo personal no presente');
+  test.skip(!fs.existsSync(file), 'personal file not present');
   const mine = JSON.parse(fs.readFileSync(file, 'utf8'));
   const n = Object.keys(mine.checked).length;
   await page.goto(SINGLE);
@@ -63,7 +63,7 @@ test('importar contexto/mi-progreso.json (si existe) no pierde marcas', async ({
   }
 });
 
-test('la PWA funciona sin conexión después de la primera visita', async ({ page, context }) => {
+test('the PWA works offline after the first visit', async ({ page, context }) => {
   await page.goto(PAGES);
   await page.evaluate(async () => { await navigator.serviceWorker.ready; });
   await page.reload();
@@ -76,7 +76,7 @@ test('la PWA funciona sin conexión después de la primera visita', async ({ pag
   await context.setOffline(false);
 });
 
-test('manifest con íconos propios', async ({ request }) => {
+test('manifest with original icons', async ({ request }) => {
   const res = await request.get(PAGES + 'manifest.webmanifest');
   expect(res.ok()).toBeTruthy();
   const m = await res.json();
@@ -84,7 +84,7 @@ test('manifest con íconos propios', async ({ request }) => {
   expect(m.icons.some((i) => i.sizes === '512x512' && i.purpose === 'maskable')).toBeTruthy();
 });
 
-test('partidas: elegir el tipo cambia el nombre y se guarda solo', async ({ page }) => {
+test('playthroughs: choosing the type changes the name and saves by itself', async ({ page }) => {
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mas]');
   await page.getByLabel('Tipo de partida').first().selectOption('ngp');

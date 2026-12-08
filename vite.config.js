@@ -4,10 +4,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
-// Dos builds:
-//  - `vite build` (modo production): dist/ para GitHub Pages, con manifest y service worker (PWA sin conexión).
-//  - `vite build --mode single`: dist-single/index.html autocontenido para publicarlo como artifact de Claude.
-//    No lleva manifest, service worker ni ningún recurso externo.
+// Two builds:
+//  - `vite build` (production mode): dist/ for GitHub Pages, with manifest and service worker (offline PWA).
+//  - `vite build --mode single`: self-contained dist-single/index.html to publish as a Claude artifact.
+//    It has no manifest, no service worker and no external resources.
 
 const ICON_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#14161f"/><path d="M14 50 L44 14 L50 20 L20 50 Z" fill="#e8eaf2"/><path d="M12 52 L18 46 L22 50 L16 56 Z" fill="#ff8a5b"/><path d="M46 34 l2.5 6.5 L55 43 l-6.5 2.5 L46 52 l-2.5 -6.5 L37 43 l6.5 -2.5 Z" fill="#ff8a5b"/></svg>`;
 
@@ -56,7 +56,7 @@ function serviceWorker() {
         assets.push('./' + rel);
       }
       const version = hash.digest('hex').slice(0, 12);
-      const sw = `// Generado en el build. Guarda la app para usarla sin conexión.
+      const sw = `// Generated at build time. Stores the app for offline use.
 const CACHE = 'sbg-${version}';
 const ASSETS = ${JSON.stringify(assets)};
 self.addEventListener('install', (e) => {

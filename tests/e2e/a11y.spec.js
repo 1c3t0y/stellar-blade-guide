@@ -2,10 +2,10 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { SINGLE } from './helpers.js';
 
-// Revisión automática de accesibilidad (WCAG 2 A/AA, incluido contraste) en las vistas principales,
-// en tema claro y oscuro.
+// Automated accessibility check (WCAG 2 A/AA, contrast included) on the main views,
+// in light and dark themes.
 for (const tema of ['claro', 'oscuro']) {
-  test(`accesibilidad AA en tema ${tema}`, async ({ page }) => {
+  test(`AA accessibility in theme ${tema}`, async ({ page }) => {
     await page.goto(SINGLE);
     await page.click('.tabs button[data-view=mas]');
     await page.selectOption('#tema-sel', tema);

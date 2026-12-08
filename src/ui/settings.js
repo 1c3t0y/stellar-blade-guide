@@ -48,7 +48,7 @@ function renderProfiles() {
     tipo.id = `pf-tipo-${i}`;
     tipo.addEventListener('change', () => {
       p.updateProfile(pf.id, { partida: tipo.value });
-      root.querySelector(`#pf-tipo-${i}`)?.focus({ preventScroll: true }); // la tarjeta se vuelve a pintar
+      root.querySelector(`#pf-tipo-${i}`)?.focus({ preventScroll: true }); // the card gets re-rendered
       toast('Partida guardada.');
     });
     const n = Object.keys(pf.checked).length;
@@ -70,7 +70,7 @@ function renderProfiles() {
     h('button', { type: 'button', class: 'btn primary', onclick: () => { p.addProfile(PARTIDAS[nuevoTipo.value], nuevoTipo.value); toast('Partida creada.'); } }, '＋ ' + t('perfil.nuevo'))));
 }
 
-// Importar va en su propia tarjeta, hasta arriba: es lo primero que busca quien ya trae progreso.
+// Import gets its own card at the very top: it's the first thing people with existing progress look for.
 function renderImport() {
   const sec = root.querySelector('#sec-importar');
   const ta = h('textarea', { id: 'imp-text', rows: '5', placeholder: '{"checked": {"c-starwell": true}}', 'aria-label': t('mas.importar.pegar') });
@@ -101,7 +101,7 @@ function renderImport() {
     if (!f) return;
     if (f.size > 5_000_000) { res.textContent = 'El archivo es demasiado grande.'; return; }
     await doImport(await f.text());
-    file.value = ''; // permite elegir el mismo archivo otra vez
+    file.value = ''; // allows picking the same file again
   });
   clear(sec).append(
     h('h2', null, t('mas.importar')),
@@ -136,7 +136,7 @@ function renderStatus() {
 
 function renderSpoilers() {
   const sec = root.querySelector('#sec-spoilers');
-  // Con el modo activo, solo se nombra hasta la región siguiente a la elegida; las demás quedan ocultas.
+  // With the mode on, only regions up to the one after the chosen one are named; the rest stay hidden.
   const lim = app.ui.spoiler;
   const label = (r) => {
     if (lim == null || r.orden <= lim) return `Voy en ${r.nombre}`;
@@ -174,7 +174,7 @@ export function applyTheme() {
   if (temaInicial === undefined) temaInicial = document.documentElement.dataset.theme || '';
   if (v === 'claro') document.documentElement.dataset.theme = 'light';
   else if (v === 'oscuro') document.documentElement.dataset.theme = 'dark';
-  else if (temaInicial) document.documentElement.dataset.theme = temaInicial; // el que puso el visor de Claude
+  else if (temaInicial) document.documentElement.dataset.theme = temaInicial; // the one set by Claude's viewer
   else delete document.documentElement.dataset.theme;
 }
 

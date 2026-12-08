@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { SINGLE, watch } from './helpers.js';
 
-test('Cerca de mí por campamento lista pendientes y "Ver en el mapa" centra el punto', async ({ page }) => {
+test('Near me by camp lists pending items and "Ver en el mapa" centers the point', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=cerca]');
@@ -11,11 +11,11 @@ test('Cerca de mí por campamento lista pendientes y "Ver en el mapa" centra el 
   await expect(items.first()).toBeVisible();
   expect(await items.count()).toBeGreaterThan(10);
   await expect(page.locator('#c-results')).toContainText('Desde el campamento Crumbling Rooftop');
-  // Marcar desde la lista lo quita de pendientes
+  // Marking it from the list removes it from pending
   const first = await items.first().locator('.linklike').textContent();
   await items.first().locator('input[type=checkbox]').click();
   await expect(page.locator('#c-results .near-item').first().locator('.linklike')).not.toHaveText(first);
-  // Ver en el mapa
+  // See on the map
   await page.locator('#c-results .near-item').first().getByRole('button', { name: /en el mapa/ }).click();
   await expect(page.locator('#view-mapa')).toBeVisible();
   await expect(page.locator('.pin.pulse').first()).toBeVisible();
@@ -23,7 +23,7 @@ test('Cerca de mí por campamento lista pendientes y "Ver en el mapa" centra el 
   expect(w.errors).toEqual([]);
 });
 
-test('tocar el mapa en modo Cerca de mí calcula desde ese punto', async ({ page }) => {
+test('tapping the map in Near me mode measures from that point', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mapa]');
@@ -38,7 +38,7 @@ test('tocar el mapa en modo Cerca de mí calcula desde ese punto', async ({ page
   expect(w.errors).toEqual([]);
 });
 
-test('modo edición: arrastrar un punto guarda la corrección y se puede exportar', async ({ page }) => {
+test('edit mode: dragging a point saves the correction and it can be exported', async ({ page }) => {
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mapa]');
   await page.selectOption('#m-region', 'great-desert');

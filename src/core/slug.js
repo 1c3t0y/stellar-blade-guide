@@ -1,5 +1,5 @@
-// Esquema de IDs del CONTEXTO: minúsculas, sin acentos (NFD), todo lo que no sea [a-z0-9] se vuelve "-",
-// sin guiones al inicio ni al final.
+// ID scheme: lowercase, no accents (NFD), anything outside [a-z0-9] becomes "-",
+// with no leading or trailing hyphens.
 export function slug(s) {
   return String(s)
     .toLowerCase()
@@ -9,7 +9,7 @@ export function slug(s) {
     .replace(/^-+|-+$/g, '');
 }
 
-// Normaliza texto para búsquedas: sin acentos, minúsculas, apóstrofes unificados.
+// Normalizes text for searching: no accents, lowercase, unified apostrophes.
 export function plain(s) {
   return String(s || '')
     .toLowerCase()

@@ -1,19 +1,21 @@
-# Licencia de los datos
+# Data license
 
-Los datos de la Guía 100% Stellar Blade se publican bajo la licencia **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**. Cubre:
+**English** · [Español](LICENSE-DATA.es.md)
 
-- `data/`: textos, nombres, requisitos y puntos de los esquemas.
-- `maps/`: los esquemas SVG y sus especificaciones.
-- `claude/conocimiento/`: los archivos generados a partir de los datos.
+The data of the Stellar Blade 100% Guide is published under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** license. It covers:
 
-Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
+- `data/`: texts, names, requirements and schematic points.
+- `maps/`: the SVG schematics and their specifications.
+- `claude/conocimiento/`: the files generated from the data.
 
-Puedes compartir y adaptar los datos para cualquier fin, incluso comercial, siempre que:
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 
-- des crédito ("Guía 100% Stellar Blade, colaboradores"),
-- enlaces la licencia,
-- e indiques si hiciste cambios.
+You can share and adapt the data for any purpose, even commercially, as long as you:
 
-Los nombres de objetos, lugares y personajes del juego son de sus dueños y se citan solo para identificar cada cosa. Esta guía es no oficial y no tiene relación con Shift Up ni Sony.
+- give credit ("Stellar Blade 100% Guide, contributors"),
+- link to the license,
+- and indicate if you made changes.
 
-El código (todo lo demás) usa la licencia MIT: ver [LICENSE](LICENSE).
+The names of the game's items, places and characters belong to their owners and are mentioned only to identify each thing. This guide is unofficial and has no relation to Shift Up or Sony.
+
+The code (everything else) uses the MIT license: see [LICENSE](LICENSE).

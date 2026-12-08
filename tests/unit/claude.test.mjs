@@ -14,13 +14,13 @@ function setup({ confirm = true } = {}) {
   return { progress, T, shown, tools };
 }
 
-test('las herramientas tienen nombre, descripción, esquema y execute', () => {
+test('tools have a name, description, schema and execute', () => {
   const { tools } = setup();
   assert.deepEqual(tools.map((t) => t.name), ['buscar', 'pendientes_cerca', 'progreso', 'marcar', 'desmarcar', 'mostrar_en_mapa']);
   for (const t of tools) { assert.ok(t.description.length > 20); assert.equal(typeof t.execute, 'function'); assert.equal(t.inputSchema.type, 'object'); }
 });
 
-test('buscar encuentra por nombre y devuelve fuentes con URL', () => {
+test('buscar finds by name and returns sources with URLs', () => {
   const { T } = setup();
   const r = T.buscar.execute({ texto: 'Black Wave' });
   assert.equal(r.resultados[0].id, 's-base-black-wave');
@@ -29,7 +29,7 @@ test('buscar encuentra por nombre y devuelve fuentes con URL', () => {
   assert.throws(() => T.buscar.execute({ texto: '' }));
 });
 
-test('pendientes_cerca acepta nombre de campamento y región en texto', () => {
+test('pendientes_cerca accepts a camp name and a region as text', () => {
   const { T } = setup();
   const r = T.pendientes_cerca.execute({ region: 'Great Desert', campamento: 'Crumbling Rooftop' });
   assert.match(r.desde, /Crumbling Rooftop/);
@@ -39,7 +39,7 @@ test('pendientes_cerca acepta nombre de campamento y región en texto', () => {
   assert.ok(p.items.every((i) => i.categoria === 'Lata'));
 });
 
-test('marcar pide confirmación y respeta el "no"', async () => {
+test('marcar asks for confirmation and respects a "no"', async () => {
   const no = setup({ confirm: false });
   const r1 = await no.T.marcar.execute({ ids: ['c-starwell'] });
   assert.equal(r1.ok, false);
@@ -54,7 +54,7 @@ test('marcar pide confirmación y respeta el "no"', async () => {
   assert.equal(si.progress.isDone('c-starwell'), false);
 });
 
-test('progreso y mostrar_en_mapa', () => {
+test('progreso and mostrar_en_mapa', () => {
   const { T, shown } = setup();
   const r = T.progreso.execute({ region: 'Great Desert' });
   assert.match(r.conteos.Latas, /^0\/16$/);
@@ -64,7 +64,7 @@ test('progreso y mostrar_en_mapa', () => {
   assert.deepEqual(m.sin_punto, ['cp-matrix-11-supply-camp']);
 });
 
-test('el texto de "Llevar a Claude" trae partida, lugar, pendientes con IDs y pregunta, y no pasa de 14,000', () => {
+test('the "Llevar a Claude" text has playthrough, place, pending items with IDs and question, and stays under 14,000', () => {
   const progress = new Progress(catalog, emptyState());
   for (const it of catalog.items.slice(0, 300)) progress.set(it.id, true);
   const text = buildHandoffText({ catalog, progress, region: 'great-desert', campamento: 'cp-crumbling-rooftop-legion-camp', pregunta: '¿Qué sigue?' });

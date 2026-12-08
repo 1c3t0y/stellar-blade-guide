@@ -1,10 +1,10 @@
-// "Pregúntale a la guía": asistente dentro de la app, solo cuando corre como artifact de Claude con la
-// capacidad `sample`. Contrato del runtime:
-//  - const sample = await claude.use("sample") → null si no está disponible: el panel no aparece.
+// "Pregúntale a la guía" (Ask the guide): in-app assistant, only when running as a Claude artifact with the
+// `sample` capability. Runtime contract:
+//  - const sample = await claude.use("sample") → null if unavailable: the panel doesn't appear.
 //  - await sample(input, { tools, onText, signal, modelTier, cache:false }) → { text, truncated }.
-//  - sample no tiene memoria: en cada llamada van las instrucciones, el historial corto y el contexto.
-//  - Errores { code }: not_granted → ocultar el panel; rate_limited → esperar y avisar; nunca reintentar en bucle.
-//  - La primera llamada pide consentimiento: solo se hace cuando el jugador toca "Enviar".
+//  - sample has no memory: every call carries the instructions, the short history and the context.
+//  - Errors { code }: not_granted → hide the panel; rate_limited → wait and tell the player; never retry in a loop.
+//  - The first call asks for consent: it only happens when the player taps "Enviar" (Send).
 import { app } from '../app.js';
 import { h, clear, toast } from '../lib/dom.js';
 import { createTools } from '../core/tools.js';
@@ -13,7 +13,7 @@ import { plainName } from '../ui/common.js';
 import { showItems } from '../ui/map.js';
 import INSTRUCCIONES from '../../claude/INSTRUCCIONES-ASISTENTE.md?raw';
 
-const HISTORIAL = 8; // mensajes previos que se mandan en cada llamada
+const HISTORIAL = 8; // previous messages sent with each call
 let sample = null;
 let panel, log, input, sendBtn, stopBtn, status, confirmBox;
 let history = [];
@@ -23,7 +23,7 @@ let cooldownUntil = 0;
 
 export async function initAssistant() {
   const c = window.claude;
-  if (!c || typeof c.use !== 'function') return; // fuera de Claude: no hay asistente
+  if (!c || typeof c.use !== 'function') return; // outside Claude: no assistant
   try {
     sample = await c.use('sample');
   } catch {
@@ -94,7 +94,7 @@ function addMsg(role, text) {
   return el;
 }
 
-/** Convierte el texto de la respuesta en nodos: texto plano + botones "Ver en el mapa" para los IDs conocidos. */
+/** Turns the answer's text into nodes: plain text + "Ver en el mapa" (See on the map) buttons for known IDs. */
 export function renderAnswer(el, text) {
   clear(el);
   const re = /\b([a-z]{1,3}-[a-z0-9]+(?:-[a-z0-9]+)*)\b/g;

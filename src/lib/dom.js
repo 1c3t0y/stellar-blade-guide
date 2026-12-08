@@ -1,6 +1,6 @@
 import strings from '../i18n/es.js';
 
-/** Texto de la interfaz con reemplazo de {variables}. */
+/** Interface string with {variable} replacement. */
 export function t(key, vars) {
   let s = strings[key] ?? key;
   if (vars) s = s.replace(/\{(\w+)\}/g, (_, k) => (vars[k] ?? ''));
@@ -8,8 +8,8 @@ export function t(key, vars) {
 }
 
 /**
- * Crea elementos de forma segura: el texto siempre entra como textContent, nunca como HTML.
- * h('a', { href, class: 'x', onclick }, 'texto', otroNodo)
+ * Creates elements safely: text always goes in as textContent, never as HTML.
+ * h('a', { href, class: 'x', onclick }, 'text', anotherNode)
  */
 export function h(tag, attrs, ...children) {
   const el = document.createElement(tag);
@@ -42,7 +42,7 @@ function append(el, children) {
   }
 }
 
-/** Solo se enlazan URLs https:// (y rutas internas que empiezan con #). */
+/** Only https:// URLs (and internal paths starting with #) become links. */
 export function isSafeUrl(u) {
   return typeof u === 'string' && (/^https:\/\//i.test(u) || u.startsWith('#'));
 }
@@ -55,7 +55,7 @@ export function clear(el) {
 export function $(sel, root = document) { return root.querySelector(sel); }
 
 let liveTimer = null;
-/** Anuncia un mensaje corto a lectores de pantalla y lo muestra como aviso. */
+/** Announces a short message to screen readers and shows it as a toast. */
 export function toast(msg, { error = false, ms = 3500 } = {}) {
   const el = document.getElementById('toast');
   if (!el) return;
@@ -66,12 +66,12 @@ export function toast(msg, { error = false, ms = 3500 } = {}) {
   liveTimer = setTimeout(() => { el.hidden = true; }, ms);
 }
 
-/** ¿Corre como artifact de Claude? Ahí no funcionan confirm, prompt, window.open ni las descargas normales. */
+/** Running as a Claude artifact? confirm, prompt, window.open and normal downloads don't work there. */
 export function enArtifact() { return !!window.claude && typeof window.claude.use === 'function'; }
 
 /**
- * Pregunta dentro de la página (en un artifact, confirm y prompt no existen).
- * Devuelve true o false según el botón, el texto si se pidió, o null si se cerró sin elegir.
+ * Asks inside the page (in an artifact, confirm and prompt don't exist).
+ * Returns true or false depending on the button, the text if one was requested, or null if closed without choosing.
  */
 export function ask({ texto, si = 'Sí', no = 'Cancelar', campo = false, peligro = false }) {
   return new Promise((resolve) => {
@@ -97,7 +97,7 @@ export async function download(filename, text, type = 'application/json') {
     try {
       const d = await window.claude.use('downloads');
       if (d) { await d.save({ filename, data: new Blob([text], { type }) }); return true; }
-    } catch { /* el jugador dijo que no, o no se pudo: queda la copia */ }
+    } catch { /* the player declined or it failed: fall back to copying */ }
     toast((await copyText(text)) ? 'No se descargó; lo copié para que lo pegues donde quieras.' : 'No se pudo descargar ni copiar.', { error: true });
     return false;
   }
@@ -116,7 +116,7 @@ export async function copyText(text) {
       await navigator.clipboard.writeText(text);
       return true;
     }
-  } catch { /* sigue con el respaldo */ }
+  } catch { /* continue with the fallback */ }
   try {
     const ta = h('textarea', { 'aria-hidden': 'true', style: { position: 'fixed', top: '-1000px', opacity: '0' } });
     ta.value = text;

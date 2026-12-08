@@ -1,5 +1,5 @@
-// Herramientas del asistente "Pregúntale a la guía". Son funciones de la página que el modelo puede
-// llamar a través de `sample(..., { tools })`. Devuelven datos pequeños (o lanzan error) y nunca HTML.
+// Tools for the "Pregúntale a la guía" assistant. They are page functions the model can call through
+// `sample(..., { tools })`. They return small pieces of data (or throw) and never HTML.
 import { plain } from './slug.js';
 import { nearby, effectivePos, distanceLabel, nearestCamp } from './nearby.js';
 import { displayName } from './catalog.js';
@@ -18,8 +18,8 @@ function nombre(it) {
  * @param {any} ctx.progress
  * @param {() => Record<string,{x:number,y:number}>} [ctx.overrides]
  * @param {(it:any) => boolean} [ctx.visible]
- * @param {(ids:string[], value:boolean) => Promise<boolean>} ctx.confirm  pide confirmación al jugador
- * @param {(ids:string[]) => {mostrados:number, region?:string}} ctx.show  centra el mapa
+ * @param {(ids:string[], value:boolean) => Promise<boolean>} ctx.confirm  asks the player for confirmation
+ * @param {(ids:string[]) => {mostrados:number, region?:string}} ctx.show  centers the map
  */
 export function createTools(ctx) {
   const { catalog, progress } = ctx;
@@ -99,7 +99,7 @@ export function createTools(ctx) {
           if (!words.every((w) => it._q.includes(w))) continue;
           hits.push(it);
         }
-        // Coincidencia exacta de nombre primero.
+        // Exact name match first.
         const q = plain(input.texto);
         hits.sort((a, b) => (plain(b.nombre_en) === q) - (plain(a.nombre_en) === q));
         return { total: hits.length, resultados: hits.slice(0, MAX.buscar).map(resumen) };

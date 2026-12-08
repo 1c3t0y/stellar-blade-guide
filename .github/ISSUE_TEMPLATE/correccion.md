@@ -1,8 +1,8 @@
 ---
-name: Corrección de datos
+name: Corrección de datos (Español)
 about: Un objeto está mal ubicado, le falta información o tiene un error
 title: "Corrección: "
-labels: datos
+labels: data
 ---
 
 **ID del objeto** (aparece al final de su ficha, por ejemplo `c-starwell`):

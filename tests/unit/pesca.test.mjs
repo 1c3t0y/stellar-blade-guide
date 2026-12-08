@@ -7,7 +7,7 @@ import { nearby, effectivePos } from '../../src/core/nearby.js';
 const catalog = loadCatalog();
 const peces = catalog.items.filter((i) => i.cat === 'pez');
 
-test('25 peces con ID p-<slug>, carnada y lugar verificado; 7 lugares de pesca con peces', () => {
+test('25 fish with p-<slug> IDs, bait and a verified spot; 7 fishing spots with fish', () => {
   assert.equal(peces.length, 25);
   for (const p of peces) {
     assert.match(p.id, /^p-/);
@@ -18,14 +18,14 @@ test('25 peces con ID p-<slug>, carnada y lugar verificado; 7 lugares de pesca c
   for (const l of catalog.lugares) assert.ok(catalog.pecesEn(l.id).length > 0, l.id);
 });
 
-test('el progreso acepta p-<slug> y traduce los IDs viejos de peces y contraseñas', () => {
+test('progress accepts p-<slug> and translates the old fish and passcode IDs', () => {
   const p = new Progress(catalog, emptyState());
   const r = p.importData({ checked: { 'p-koi': true, 'fi-salmon': true, 'p-gold-fish': true, 'p-gd-1': true } });
   assert.deepEqual(r.desconocidos, []);
   for (const id of ['p-koi', 'p-salmon', 'p-goldfish', 'pw-gd-1']) assert.ok(p.active.checked[id], id);
 });
 
-test('un estado guardado con IDs viejos se traduce al cargar, no solo al importar', () => {
+test('a saved state with old IDs is translated on load, not only on import', () => {
   const viejo = { perfiles: [{ id: 'p1', partida: 'ng', checked: { 'fi-koi': true } }, { id: 'p2', partida: 'ngp', checked: { 't-tecnica-rigurosa': true } }], perfilActivo: 'p2' };
   const p = new Progress(catalog, viejo);
   assert.ok(p.isDone('p-koi') && p.isDone('t-tecnica-minuciosa'));
@@ -33,12 +33,12 @@ test('un estado guardado con IDs viejos se traduce al cargar, no solo al importa
   assert.ok(p.isDone('p-betta'));
 });
 
-test('si Claude edita `checked` en la cuenta, esa edición manda en la partida activa', () => {
+test('if Claude edits `checked` in the account, that edit wins in the active playthrough', () => {
   const p = new Progress(catalog, { perfiles: [{ id: 'p1', partida: 'ng', checked: { 'c-pixie': true } }], perfilActivo: 'p1', checked: { 'c-pixie': true, 'p-koi': true } });
   assert.ok(p.isDone('p-koi') && p.isDone('c-pixie'));
 });
 
-test('cada pez aparece cerca en todas las regiones donde se pesca, en el lugar más cercano', () => {
+test('each fish shows up nearby in every region where it is caught, at the closest spot', () => {
   const p = new Progress(catalog, emptyState());
   const koi = catalog.BY_ID.get('p-koi');
   for (const region of ['xion', 'wasteland', 'eidos-7']) assert.equal(effectivePos(koi, {}, catalog, region).region, region);
@@ -47,10 +47,10 @@ test('cada pez aparece cerca en todas las regiones donde se pesca, en el lugar m
   assert.equal(en({ x: 850, y: 660 }), 'lp-wasteland-planta');
 });
 
-test('cruza los peces de datos-banco-eve.json (si existe en este equipo)', (t) => {
+test('cross-checks the fish in datos-banco-eve.json (if present on this machine)', (t) => {
   let src;
-  try { src = readJSON('datos-banco-eve.json').peces; } catch { /* archivo local, fuera del repo */ }
-  if (!src) return t.skip('sin datos-banco-eve.json en este equipo');
+  try { src = readJSON('datos-banco-eve.json').peces; } catch { /* local file, outside the repo */ }
+  if (!src) return t.skip('no datos-banco-eve.json on this machine');
   const lista = Array.isArray(src) ? src : Object.values(src).find(Array.isArray);
   assert.equal(lista.length, 25);
   for (const x of lista) assert.ok(catalog.resolve(x.id), `ID sin equivalente: ${x.id}`);

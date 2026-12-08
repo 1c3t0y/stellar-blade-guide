@@ -98,7 +98,7 @@ export function render() {
   const { items, ocultosSpoiler } = filteredItems();
   const { done, total } = app.progress.counts(items);
 
-  // Chips de categoría con su conteo para la región filtrada.
+  // Category chips with their count for the filtered region.
   const chips = root.querySelector('.cat-chips');
   clear(chips);
   for (const c of app.catalog.categorias) {
@@ -125,7 +125,7 @@ export function render() {
   if (!items.length) { list.append(h('p', { class: 'empty' }, t('lista.vacia'))); return; }
   if (!visibles.length) { list.append(h('p', { class: 'empty' }, t('lista.todo'))); return; }
 
-  // Agrupa por región y categoría, con contador por grupo.
+  // Groups by region and category, with a counter per group.
   const groups = new Map();
   for (const it of visibles) {
     const key = (f.region || it.region) + '|' + it.cat;

@@ -1,5 +1,5 @@
-// localStorage con cada acceso envuelto en try/catch: en modo privado, en previsualizaciones o con
-// los datos del sitio bloqueados, puede fallar o lanzar error. La app sigue funcionando sin él.
+// localStorage with every access wrapped in try/catch: in private mode, in previews or with site
+// data blocked, it can fail or throw. The app keeps working without it.
 
 let available = null;
 
@@ -36,7 +36,7 @@ export function writeJSON(key, value) {
 }
 
 export function remove(key) {
-  try { localStorage.removeItem(key); } catch { /* nada */ }
+  try { localStorage.removeItem(key); } catch { /* nothing to do */ }
 }
 
 export const KEYS = {

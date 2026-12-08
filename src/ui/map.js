@@ -9,8 +9,8 @@ import { plainName, catOf } from './common.js';
 import { openDetail } from './detail.js';
 import { renderNearby } from './nearby-view.js';
 
-// En L.CRS.Simple las coordenadas van [y, x] con y hacia arriba. El esquema usa y hacia abajo (como SVG),
-// así que el punto {x, y} del esquema es [SIZE - y, x] en Leaflet.
+// In L.CRS.Simple coordinates are [y, x] with y pointing up. The schematic uses y pointing down (like SVG),
+// so the schematic point {x, y} is [SIZE - y, x] in Leaflet.
 export const SIZE = 1000;
 export const toLL = (p) => L.latLng(SIZE - p.y, p.x);
 export const fromLL = (ll) => ({ x: Math.round(Math.min(SIZE, Math.max(0, ll.lng))), y: Math.round(Math.min(SIZE, Math.max(0, SIZE - ll.lat))) });
@@ -22,7 +22,7 @@ let bgUrl = null;
 let mode = 'ver'; // 'ver' | 'cerca' | 'editar'
 let currentRegion = null;
 const markerById = new Map();
-let fitted = false; // el primer encuadre se hace cuando la vista ya es visible
+let fitted = false; // the first fit happens once the view is visible
 
 export function initMap(el) {
   root = el;
@@ -83,7 +83,7 @@ function fillRegions() {
   if (currentRegion && app.regionVisible(currentRegion)) sel.value = currentRegion;
 }
 
-/** Llamar cuando la vista del mapa se vuelve visible (Leaflet necesita medir el contenedor). */
+/** Call when the map view becomes visible (Leaflet needs to measure the container). */
 export function mapShown() {
   if (!map) return;
   setTimeout(() => {
@@ -129,11 +129,11 @@ async function loadBackground() {
     bgUrl = URL.createObjectURL(blob);
     bgLayer = L.imageOverlay(bgUrl, BOUNDS, { opacity: 1, alt: 'Fondo propio' }).addTo(map);
     bgLayer.bringToBack();
-  } catch { /* sin fondo */ }
+  } catch { /* no background */ }
 }
 
-// Por defecto, solo las categorías prioritarias (trajes, latas, campamentos, cores, peces, lágrimas...).
-// Cajas, memory sticks, documentos y datos de Naytiba se activan en "Qué mostrar".
+// By default, only the priority categories (outfits, cans, camps, cores, fish, tears...).
+// Crates, memory sticks, documents and Naytiba data are turned on in "Qué mostrar" (What to show).
 export function defaultCapas() {
   return app.catalog.categorias.filter((c) => c.prioridad <= 16).map((c) => c.id);
 }
@@ -156,7 +156,7 @@ function drawMarkers() {
   const cats = visibleCats();
   const editing = mode === 'editar';
   for (const it of app.catalog.items) {
-    if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // los peces van en su lugar de pesca
+    if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
     const pos = effectivePos(it, app.puntos.mover, app.catalog);
     if (!pos || pos.viaCampamento) continue;
@@ -175,7 +175,7 @@ function drawMarkers() {
   drawSpots();
 }
 
-// Lugares de pesca: un marcador por lugar, con sus peces, la carnada y la casilla de cada uno.
+// Fishing spots: one marker per spot, with its fish, the bait and a checkbox for each.
 function drawSpots(force) {
   const cats = visibleCats();
   for (const l of app.catalog.lugares) {
@@ -213,7 +213,7 @@ function openSpot(l, m, resaltar = []) {
       cb.disabled = st.done && !st.own;
       cb.dataset.pez = p.id;
       cb.addEventListener('change', () => {
-        app.progress.set(p.id, cb.checked); // redibuja los puntos y cierra la ventana: se vuelve a abrir
+        app.progress.set(p.id, cb.checked); // redraws the points and closes the popup: it gets reopened
         const again = markerById.get(l.id);
         if (!again) return;
         openSpot(l, again, resaltar);
@@ -224,7 +224,7 @@ function openSpot(l, m, resaltar = []) {
         h('span', { class: 'muted small' }, p.carnada + (n === 1 ? ' · 1 sola guía' : '')));
     })));
   m.unbindPopup();
-  // La lista cabe en el mapa del celular y no queda debajo de los botones de zoom.
+  // The list fits in the mobile map and doesn't end up under the zoom buttons.
   m.bindPopup(content, { maxWidth: 225, maxHeight: Math.max(170, Math.round(map.getSize().y * 0.45)), autoPanPaddingTopLeft: [60, 12], autoPanPaddingBottomRight: [12, 12] }).openPopup();
 }
 
@@ -262,7 +262,7 @@ function drawPins() {
   }
 }
 
-/** Abre el mapa en modo "Cerca de mí" (desde la pestaña Cerca o desde el asistente). */
+/** Opens the map in "Near me" mode (from the Cerca tab or from the assistant). */
 export async function startNearbyOnMap(region) {
   if (region && region !== currentRegion && app.regionVisible(region)) await setRegion(region);
   setMode('cerca');
@@ -302,7 +302,7 @@ async function onMapClick(e) {
   }
 }
 
-/** Recalcula y pinta "Cerca de mí" en el panel bajo el mapa. */
+/** Recalculates and renders "Near me" in the panel under the map. */
 export function updateNearby() {
   const panel = root.querySelector('#m-near');
   const c = app.ui.cerca;
@@ -317,10 +317,10 @@ export function updateNearby() {
   renderNearby(panel, res, { region: currentRegion, enMapa: true });
 }
 
-/** Centra el mapa y resalta esos puntos. Lo usan "Ver en el mapa" y el asistente (mostrar_en_mapa). */
+/** Centers the map and highlights those points. Used by "Ver en el mapa" and the assistant (mostrar_en_mapa). */
 export function showItems({ ids, lugar }) {
   const items = ids.map((id) => app.catalog.BY_ID.get(app.catalog.resolve(id))).filter(Boolean);
-  // Un pez se muestra en el lugar pedido, en la región abierta si también sale ahí, o en su mejor lugar.
+  // A fish is shown at the requested spot, in the open region if it's also found there, or at its best spot.
   const posOf = (it) => (lugar && it.lugares ? effectivePos({ lugares: it.lugares.filter((l) => l.id === lugar) }, app.puntos.mover, app.catalog) : null)
     || (it.lugares && effectivePos(it, app.puntos.mover, app.catalog, currentRegion))
     || effectivePos(it, app.puntos.mover, app.catalog);
@@ -332,7 +332,7 @@ export function showItems({ ids, lugar }) {
     map.invalidateSize();
     if (currentRegion !== region) await setRegion(region);
     highlightLayer.clearLayers();
-    // Si la categoría está oculta en "Qué mostrar", agrega el punto de todos modos.
+    // If the category is hidden in "Qué mostrar", add the point anyway.
     for (const { it, pos } of sameRegion) {
       if (pos.lugar) { drawSpots(pos.lugar); continue; }
       if (markerById.has(it.id)) continue;
@@ -352,7 +352,7 @@ export function showItems({ ids, lugar }) {
     else if (m) openPopup(first.it, m);
     setTimeout(() => highlightLayer.clearLayers(), 8000);
   };
-  setTimeout(run, 60); // da tiempo a que la vista del mapa se muestre y Leaflet mida el contenedor
+  setTimeout(run, 60); // gives the map view time to show and Leaflet time to measure the container
   return { mostrados: sameRegion.length, region };
 }
 

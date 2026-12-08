@@ -1,4 +1,4 @@
-// Textos de la interfaz en español. Para agregar inglés, crea en.js con las mismas claves.
+// Interface strings in Spanish. To add English, create en.js with the same keys.
 export default {
   'app.titulo': 'Guía 100% Stellar Blade',
   'app.subtitulo': 'Checklists, mapas y progreso',

@@ -1,12 +1,12 @@
 import { test, expect } from '@playwright/test';
 import { SINGLE, PAGES, watch } from './helpers.js';
 
-// Simula el runtime de artifacts de Claude: claude.use("sample" | "db" | "user").
+// Simulates the Claude artifact runtime: claude.use("sample" | "db" | "user").
 function mockClaude(mode = 'ok') {
   return ({ mode }) => {
     window.__dbWrites = [];
     window.__calls = [];
-    // La cuenta simulada vive en Node (conCuenta), fuera del navegador; sin eso, en memoria.
+    // The simulated account lives in Node (conCuenta), outside the browser; without it, in memory.
     let mem = null;
     const leer = async () => (window.__leer ? window.__leer() : mem);
     const guardar = async (d) => { if (window.__guardar) await window.__guardar(d); else mem = d; };
@@ -47,7 +47,7 @@ function mockClaude(mode = 'ok') {
   };
 }
 
-test('asistente con sample simulado: herramientas, confirmación, mapa y botones de IDs', async ({ page }) => {
+test('assistant with a simulated sample: tools, confirmation, map and ID buttons', async ({ page }) => {
   const w = watch(page);
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   await page.goto(SINGLE);
@@ -55,24 +55,24 @@ test('asistente con sample simulado: herramientas, confirmación, mapa y botones
   await page.click('#btn-preguntar');
   await page.fill('#asistente textarea', 'Estoy junto al teatro, ¿qué me falta?');
   await page.getByRole('button', { name: 'Enviar' }).click();
-  // La herramienta marcar espera la confirmación del jugador.
+  // The marcar tool waits for the player's confirmation.
   await expect(page.locator('#asistente .confirm')).toBeVisible();
   await expect(page.locator('#asistente .confirm')).toContainText('Starwell');
   await page.click('#asist-confirmar');
   await expect(page.locator('#asistente .msg.msg-bot')).toContainText('Marqué Starwell');
-  // El texto se muestra como texto, nunca como HTML.
+  // Text is shown as text, never as HTML.
   await expect(page.locator('#asistente .msg.msg-bot b')).toHaveCount(0);
   await expect(page.locator('#asistente .msg.msg-bot')).toContainText('<b>no es html</b>');
-  // Los IDs se vuelven botones "Ver en el mapa".
+  // IDs become "Ver en el mapa" buttons.
   await expect(page.locator('#asistente .id-btn[data-id="c-starwell"]')).toBeVisible();
   const r = await page.evaluate(() => window.__toolResults);
   expect(r.r3.ok).toBe(true);
   expect(r.r2.items.length).toBeGreaterThan(0);
   expect(r.r4.mostrados).toBe(1);
-  // mostrar_en_mapa abrió el mapa en el punto
+  // mostrar_en_mapa opened the map at the point
   await expect(page.locator('#view-mapa')).toBeVisible();
   await expect(page.locator('.pin.pulse').first()).toBeVisible();
-  // marcar guardó el progreso y se sincronizó con db en data/users/<uid>/progress
+  // marcar saved the progress and it synced with db at data/users/<uid>/progress
   const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
   expect(stored.perfiles[0].checked['c-starwell']).toBe(true);
   await expect.poll(async () => page.evaluate(() => window.__dbWrites.filter((x) => x.v.checked['c-starwell']).length)).toBeGreaterThan(0);
@@ -84,13 +84,13 @@ test('asistente con sample simulado: herramientas, confirmación, mapa y botones
   expect(calls[0].tieneSignal).toBe(true);
   expect(calls[0].tools).toEqual(['buscar', 'pendientes_cerca', 'progreso', 'marcar', 'desmarcar', 'mostrar_en_mapa']);
   expect(calls[0].ultimo).toBe('Estoy junto al teatro, ¿qué me falta?');
-  // Botón del ID centra el mapa
+  // The ID button centers the map
   await page.click('#asistente .id-btn[data-id="c-starwell"]');
   await expect(page.locator('.leaflet-popup')).toContainText('Starwell');
   expect(w.errors).toEqual([]);
 });
 
-test('si el jugador dice "No", no se marca nada', async ({ page }) => {
+test('if the player says "No", nothing gets marked', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   await page.goto(SINGLE);
   await page.click('#btn-preguntar');
@@ -104,7 +104,7 @@ test('si el jugador dice "No", no se marca nada', async ({ page }) => {
   expect(stored?.perfiles?.[0]?.checked?.['c-starwell']).toBeFalsy();
 });
 
-test('not_granted oculta el panel; rate_limited avisa y no reintenta', async ({ page }) => {
+test('not_granted hides the panel; rate_limited warns and does not retry', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'not_granted' });
   await page.goto(SINGLE);
   await page.click('#btn-preguntar');
@@ -124,7 +124,7 @@ test('not_granted oculta el panel; rate_limited avisa y no reintenta', async ({ 
   expect(await p2.evaluate(() => window.__calls.length)).toBe(1);
 });
 
-test('si sample es null o claude.use no existe, no aparece el asistente y la página funciona igual', async ({ page }) => {
+test('if sample is null or claude.use is missing, the assistant does not appear and the page works the same', async ({ page }) => {
   const w = watch(page);
   await page.addInitScript(mockClaude(), { mode: 'null' });
   await page.goto(SINGLE);
@@ -138,7 +138,7 @@ test('si sample es null o claude.use no existe, no aparece el asistente y la pá
   expect(w.errors).toEqual([]);
 });
 
-test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, context }) => {
+test('Llevar a Claude: copies the text and opens claude.ai/new?q=', async ({ page, context }) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.addInitScript(() => { window.__opened = []; window.open = (u) => { window.__opened.push(u); return {}; }; });
   await page.goto(PAGES);
@@ -148,7 +148,7 @@ test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, c
   await page.click('#btn-llevar');
   await page.fill('#hc-pregunta', '¿Hace falta algo antes de lanzarme por el tubo?');
   await page.click('#hc-abrir');
-  // Primero copia y luego abre: hay que esperar.
+  // It copies first and then opens: wait for it.
   await expect.poll(() => page.evaluate(() => window.__opened[0] || '')).toMatch(/^https:\/\/claude\.ai\/new\?q=/);
   const clip = await page.evaluate(() => navigator.clipboard.readText());
   expect(clip).toContain('Crumbling Rooftop');
@@ -158,7 +158,7 @@ test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, c
 });
 
 const CUENTA = { perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked: { 'p-koi': true, 'c-pixie': true } }], perfilActivo: 'p1', checked: { 'p-koi': true, 'c-pixie': true }, updatedAt: 1 };
-/** Cuenta guardada fuera del navegador, para que una recarga no pueda perderla. */
+/** Account stored outside the browser, so a reload can't lose it. */
 async function conCuenta(page, doc) {
   const cuenta = { doc };
   await page.exposeFunction('__leer', () => cuenta.doc);
@@ -167,7 +167,7 @@ async function conCuenta(page, doc) {
 }
 const marcas = (page) => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('sbg.progreso.v1')).perfiles[0].checked).sort());
 
-test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas y desmarcas de otro lado', async ({ page }) => {
+test('account: opening the guide writes nothing and loads what is saved; respects marks added or removed elsewhere', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'ok' });
   const cuenta = await conCuenta(page, CUENTA);
   await page.goto(SINGLE);
@@ -175,10 +175,10 @@ test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas 
   expect(await marcas(page)).toEqual(['c-pixie', 'p-koi']);
   await page.waitForTimeout(1000);
   expect(await page.evaluate(() => window.__dbWrites.length)).toBe(0);
-  // Claude, desde un chat, quita una marca y pone otra en `checked`.
+  // Claude, from a chat, removes one mark and adds another in `checked`.
   await page.evaluate((d) => window.__remoto({ ...d, checked: { 'p-koi': true, 'c-starwell': true } }), CUENTA);
   await expect.poll(() => marcas(page)).toEqual(['c-starwell', 'p-koi']);
-  // Un cambio aquí conserva lo demás, y la desmarca de otro lado no revive al recargar.
+  // A change here keeps the rest, and a mark removed elsewhere doesn't come back on reload.
   await page.fill('#f-q', 'Koi');
   await page.locator('#cb-p-koi').click();
   await expect.poll(() => page.evaluate(() => window.__dbWrites.length)).toBe(1);
@@ -189,7 +189,7 @@ test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas 
   expect(Object.keys(cuenta.doc.checked)).toEqual(['c-starwell']);
 });
 
-test('cuenta: sin respuesta del servidor no se escribe nada', async ({ page }) => {
+test('account: without a server answer nothing is written', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'sin-red' });
   await page.goto(SINGLE);
   await page.fill('#f-q', 'Koi');

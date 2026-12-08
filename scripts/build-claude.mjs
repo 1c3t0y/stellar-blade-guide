@@ -1,7 +1,7 @@
 // npm run build:claude
-// Genera claude/conocimiento/: un Markdown compacto por región y uno de mecánicas (finales, puntos de no
-// retorno, NG+, barra de Lily, Boss Challenge, pesca, trofeos y lo que no tiene región). Son para subirlos
-// al conocimiento de un proyecto de Claude.
+// Generates claude/conocimiento/: one compact Markdown file per region plus one for mechanics (endings, points
+// of no return, NG+, Lily's bar, Boss Challenge, fishing, trophies and anything without a region). They are meant
+// to be uploaded to a Claude project's knowledge. The content is in Spanish, like the guide.
 import fs from 'node:fs';
 import path from 'node:path';
 import { buildCatalog } from '../src/core/catalog.js';
@@ -75,7 +75,7 @@ for (const reg of [...cat.regiones, { id: 'global', nombre: 'General', orden: 99
   resumen.push(`${file}: ${items.length} objetos`);
 }
 
-// Mecánicas
+// Mechanics
 const m = cat.mecanicas;
 const used = new Set();
 const out = ['# Mecánicas · Guía 100% Stellar Blade', '', AVISO, ''];
@@ -101,10 +101,10 @@ fs.writeFileSync(path.join(OUT, 'LEEME.md'), [
   '',
   'Archivos generados con `npm run build:claude` a partir de `data/*.json`. No los edites a mano: corrige los datos y vuelve a generarlos.',
   '',
-  'Súbelos al conocimiento de tu proyecto de Claude junto con las instrucciones de `claude/INSTRUCCIONES-PROYECTO.md`.',
+  'Súbelos al conocimiento de tu proyecto de Claude junto con las instrucciones de `claude/PROJECT-INSTRUCTIONS.es.md`.',
   '',
   ...resumen.map((r) => `- ${r}`),
   '',
 ].join('\n'));
 const total = fs.readdirSync(OUT).reduce((n, f) => n + fs.statSync(path.join(OUT, f)).size, 0);
-console.log(resumen.join('\n') + `\nTotal: ${(total / 1024).toFixed(0)} KB en ${OUT}`);
+console.log(resumen.join('\n') + `\nTotal: ${(total / 1024).toFixed(0)} KB in ${OUT}`);

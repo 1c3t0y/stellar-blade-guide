@@ -1,6 +1,6 @@
-# Valida los datos, corre las pruebas y publica la guía en GitHub Pages.
-# También deja el index.html de un solo archivo (para el artifact de Claude) como artefacto descargable.
-name: Validar y publicar
+# Validates the data, runs the tests and publishes the guide to GitHub Pages.
+# Also keeps the single-file index.html (for the Claude artifact) as a downloadable artifact.
+name: Validate and publish
 
 on:
   push:
@@ -18,7 +18,7 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  validar:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -27,34 +27,34 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Validar datos
+      - name: Validate data
         run: npm run validate
-      - name: Pruebas unitarias
+      - name: Unit tests
         run: npm test
       - name: Builds
         run: |
           npm run build
           npm run build:single
           npm run build:claude
-      - name: Pruebas en navegador
+      - name: Browser tests
         run: |
           npx playwright install --with-deps chromium
           npm run test:e2e
-      - name: Guardar index.html de un solo archivo
+      - name: Save the single-file index.html
         uses: actions/upload-artifact@v4
         with:
-          name: guia-un-solo-archivo
+          name: single-file-guide
           path: dist-single/index.html
-      - name: Preparar Pages
+      - name: Prepare Pages
         if: github.event_name != 'pull_request' && !github.event.repository.private
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
-  publicar:
-    # Solo si el repositorio es público: Pages no está disponible en repos privados del plan gratuito.
+  publish:
+    # Only if the repository is public: Pages isn't available for private repos on the free plan.
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
-    needs: validar
+    needs: validate
     runs-on: ubuntu-latest
     environment:
       name: github-pages

@@ -1,5 +1,5 @@
-// Texto para "Llevar a Claude": la partida, dónde está el jugador, lo que le falta cerca con sus IDs,
-// un resumen del progreso y su pregunta. Se mantiene debajo de ~14,000 caracteres.
+// Text for "Llevar a Claude" (Take it to Claude): the playthrough, where the player is, what's missing nearby
+// with its IDs, a progress summary and their question. Kept under ~14,000 characters.
 import { nearby, distanceLabel, nearestCamp } from './nearby.js';
 import { displayName } from './catalog.js';
 
@@ -86,7 +86,7 @@ export function buildHandoffText(o) {
   lines.push('- Si las fuentes no coinciden, dímelo. Usa los IDs de la lista cuando hables de un objeto, para que pueda marcarlo en la guía.');
   let text = lines.join('\n');
 
-  // Si cabe, agrega los IDs ya marcados (formato de la guía) para que Claude no pregunte lo que ya tengo.
+  // If it fits, add the IDs already marked (guide format) so Claude doesn't ask about what's already done.
   const ids = Object.keys(progress.active.checked);
   if (ids.length) {
     const head = '\n\n## IDs que ya tengo marcados en este perfil\n';
@@ -106,7 +106,7 @@ export function buildHandoffText(o) {
   return text;
 }
 
-/** URL de Claude con el texto prellenado. Si sería demasiado larga, deja una nota corta: el texto va en el portapapeles. */
+/** Claude URL with the text prefilled. If it would be too long, leaves a short note: the text is in the clipboard. */
 export function claudeUrl(text, maxUrl = 12000) {
   const full = `${CLAUDE_URL}?q=${encodeURIComponent(text)}`;
   if (full.length <= maxUrl) return { url: full, completo: true };

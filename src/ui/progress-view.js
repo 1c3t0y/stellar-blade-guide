@@ -12,7 +12,7 @@ export function initProgressView(el) {
   app.on('spoiler', () => { if (app.ui.vista === 'progreso') render(); });
 }
 
-// Registro de la barra de Lily: el juego no deja consultarla, así que el jugador anota el último % que vio.
+// Lily's bar log: the game doesn't let you check it, so the player writes down the last % they saw.
 function lilyBox() {
   const pid = app.progress.active.id;
   app.ui.lily = app.ui.lily || {};
@@ -48,7 +48,7 @@ export function render() {
     h('p', { class: 'big-num' }, h('strong', null, `${all.done} / ${all.total}`), ` (${all.total ? Math.round((all.done / all.total) * 100) : 0}%)`),
     progressBar(all.done, all.total));
 
-  // Por categoría
+  // By category
   const cats = app.catalog.categorias.filter((c) => items.some((i) => i.cat === c.id));
   const catList = h('ul', { class: 'cat-progress' });
   for (const c of cats) {
@@ -62,7 +62,7 @@ export function render() {
   }
   root.append(h('h3', null, t('progreso.porcategoria')), catList);
 
-  // Tabla región × categoría
+  // Region × category table
   const regs = app.catalog.regiones;
   const table = h('table', { class: 'grid-table' },
     h('caption', null, t('progreso.tabla')),
@@ -80,7 +80,7 @@ export function render() {
     })));
   root.append(h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': t('progreso.tabla') }, table));
 
-  // Trofeos
+  // Trophies
   const tro = app.catalog.items.filter((i) => i.cat === 'trofeo');
   if (tro.length) {
     const n = app.progress.counts(tro);

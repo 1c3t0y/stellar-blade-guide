@@ -1,9 +1,9 @@
 import { defineConfig } from '@playwright/test';
 
-// Pruebas en navegador sobre los builds:
-//  - "single": dist-single/index.html abierto como archivo (igual que el artifact, sin servidor).
-//  - "pages": dist/ servido con vite preview (PWA con service worker).
-// Antes de correrlas: npm run build && npm run build:single
+// Browser tests against the builds:
+//  - "single": dist-single/index.html opened as a file (same as the artifact, no server).
+//  - "pages": dist/ served with vite preview (PWA with service worker).
+// Before running them: npm run build && npm run build:single
 export default defineConfig({
   testDir: 'tests/e2e',
   timeout: 30_000,
@@ -17,7 +17,7 @@ export default defineConfig({
     timeout: 30_000,
   },
   projects: [
-    { name: 'movil', use: { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } },
-    { name: 'escritorio', use: { viewport: { width: 1280, height: 860 } } },
+    { name: 'mobile', use: { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true } },
+    { name: 'desktop', use: { viewport: { width: 1280, height: 860 } } },
   ],
 });

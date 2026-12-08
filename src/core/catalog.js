@@ -1,11 +1,11 @@
-// Construye el catálogo a partir de los JSON de data/. Es puro: no depende de Vite ni del DOM,
-// para poder usarlo en el navegador, en los scripts de Node y en las pruebas.
+// Builds the catalog from the JSON files in data/. It is pure: it depends on neither Vite nor the DOM,
+// so it can be used in the browser, in the Node scripts and in the tests.
 import { plain } from './slug.js';
 
 export const PARTIDAS = ['ng', 'ngp', 'ngpp', 'ng3'];
 
 /**
- * @param {Record<string, any>} files  nombre de archivo -> contenido JSON
+ * @param {Record<string, any>} files  file name -> JSON content
  */
 export function buildCatalog(files) {
   const get = (name) => {
@@ -50,17 +50,17 @@ export function buildCatalog(files) {
   return {
     regiones, categorias, fuentes, mecanicas, items, lugares,
     REG, CAT, FUENTE, LUGAR, GRUPOS, BY_ID, ALIAS,
-    /** ¿Se consigue en esta región? Un pez cuenta en todas las regiones donde se pesca. */
+    /** Can it be obtained in this region? A fish counts in every region where it can be caught. */
     inRegion(it, regionId) {
       if (it.region === regionId) return true;
       return (it.lugares || []).some((l) => LUGAR.get(l.id)?.region === regionId);
     },
-    /** Los peces de un lugar de pesca, primero los que más guías respaldan ahí. */
+    /** The fish at a fishing spot, starting with those most guides back there. */
     pecesEn(lugarId) {
       const n = (it) => it.lugares.find((l) => l.id === lugarId).fuentes.length;
       return items.filter((i) => i.lugares?.some((l) => l.id === lugarId)).sort((a, b) => n(b) - n(a));
     },
-    /** Resuelve un ID actual o un alias viejo. */
+    /** Resolves a current ID or an old alias. */
     resolve(id) {
       if (BY_ID.has(id)) return id;
       if (ALIAS.has(id)) return ALIAS.get(id);
@@ -72,14 +72,14 @@ export function buildCatalog(files) {
   };
 }
 
-/** Nombre para mostrar: inglés como en el juego, con el español al lado si existe y es distinto. */
+/** Display name: English as in the game, with the Spanish next to it if it exists and differs. */
 export function displayName(it) {
   const en = it.nombre_en || it.nombre_es || it.id;
   const es = it.nombre_es && it.nombre_es !== en ? it.nombre_es : '';
   return { en, es };
 }
 
-/** ¿El objeto existe en una partida de este tipo? */
+/** Does the item exist in a playthrough of this type? */
 export function availableIn(it, partida) {
   const req = it.requisitos?.partida || 'cualquiera';
   const idx = (p) => ['ng', 'ngp', 'ngpp', 'ng3'].indexOf(p);

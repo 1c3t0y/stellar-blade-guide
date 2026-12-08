@@ -1,7 +1,7 @@
-// Integración con Claude:
-//  - "Llevar a Claude" (todas las versiones): arma un texto con la partida, dónde está el jugador, lo que le
-//    falta cerca y su pregunta; lo copia y abre claude.ai/new?q=...
-//  - "Pregúntale a la guía" (solo como artifact, con la capacidad `sample`).
+// Claude integration:
+//  - "Llevar a Claude" (all versions): builds a text with the playthrough, where the player is, what's
+//    missing nearby and their question; copies it and opens claude.ai/new?q=...
+//  - "Pregúntale a la guía" (only as an artifact, with the `sample` capability).
 import { app } from '../app.js';
 import { h, clear, toast, copyText, enArtifact } from '../lib/dom.js';
 import { buildHandoffText, claudeUrl, MAX_CHARS } from '../core/handoff.js';
@@ -63,9 +63,9 @@ export function openHandoff(preguntaInicial = '') {
     let msg = copied ? 'Texto copiado al portapapeles. ' : 'No pude copiar automáticamente: el texto quedó seleccionado; cópialo tú. ';
     if (abrir) {
       const { url, completo } = claudeUrl(text);
-      // En un artifact no se pueden abrir ventanas: el jugador toca el enlace.
+      // An artifact can't open windows: the player taps the link.
       const abierto = !enArtifact();
-      if (abierto) { try { window.open(url, '_blank', 'noopener'); } catch { /* queda el enlace */ } }
+      if (abierto) { try { window.open(url, '_blank', 'noopener'); } catch { /* the link remains */ } }
       msg += !abierto ? 'Toca "Abrir Claude" y, si el chat aparece vacío, pega el texto.' : completo
         ? 'Se abrió Claude con el texto. Si el chat aparece vacío, pégalo tú (Ctrl+V, o mantener presionado → Pegar).'
         : 'El texto es largo para la dirección web: se abrió Claude con una nota y tú pegas el texto completo (Ctrl+V, o mantener presionado → Pegar).';

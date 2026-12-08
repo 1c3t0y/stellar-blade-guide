@@ -14,7 +14,7 @@ export function counter(done, total) {
   return h('span', { class: 'count' }, `${done} / ${total}`);
 }
 
-/** Nombre en inglés (como en el juego) y español al lado. Aplica el modo sin spoilers. */
+/** English name (as in the game) with the Spanish next to it. Applies spoiler-free mode. */
 export function nameNodes(it) {
   if (!app.visible(it)) return [h('span', { class: 'name' }, t('item.oculto'))];
   const { en, es } = displayName(it);

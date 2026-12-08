@@ -1,10 +1,10 @@
-// Sincronización con la cuenta de Claude cuando la guía corre como artifact.
-// Documento data/users/<uid>/progress: {checked, perfiles, perfilActivo, updatedAt}. `checked` es la partida
-// activa, en el formato del Banco de datos de EVE, y Claude puede editarlo desde un chat.
+// Sync with the Claude account when the guide runs as an artifact.
+// Document data/users/<uid>/progress: {checked, perfiles, perfilActivo, updatedAt}. `checked` is the active
+// playthrough, in the "Banco de datos de EVE" format, and Claude can edit it from a chat.
 //
-// Cada guardado es leer → combinar → escribir. Se combina contra lo último sincronizado en este dispositivo
-// (la "base"), así que las marcas y las desmarcas hechas en otro lado se respetan. Nunca se escribe sin una
-// respuesta real del servidor: un "no existe" que viene de la caché no significa que no haya nada guardado.
+// Every save is read → merge → write. It merges against the last state synced on this device (the "base"),
+// so marks added or removed elsewhere are respected. It never writes without a real answer from the
+// server: a "does not exist" that comes from the cache doesn't mean nothing is stored.
 import { app } from './app.js';
 import { merge3, sameState, hasMarks } from './core/progress.js';
 import { readJSON, writeJSON, remove, KEYS } from './lib/storage.js';
@@ -20,8 +20,8 @@ const clone = (s) => JSON.parse(JSON.stringify({ perfiles: s.perfiles, perfilAct
 
 function setBase(state) {
   base = clone(state);
-  // La base solo sirve junto al progreso que le corresponde. Si este navegador no pudo guardar el progreso, se
-  // descarta: la próxima vez se unen las marcas en lugar de tomar lo viejo como un cambio hecho aquí.
+  // The base is only useful together with the progress it belongs to. If this browser couldn't save the
+  // progress, drop it: next time the marks are united instead of treating old data as a change made here.
   if (!writeJSON(KEYS.progreso, app.progress.state) || !writeJSON(KEYS.sync, { uid, base })) remove(KEYS.sync);
 }
 
@@ -30,12 +30,12 @@ function schedule(ms) {
   timer = setTimeout(flush, ms);
 }
 
-/** Combina lo guardado en la cuenta con lo de este dispositivo. Devuelve true si falta subir algo. */
+/** Merges what the account has with what this device has. Returns true if something still needs uploading. */
 function absorb(snap) {
   const data = snap.exists ? snap.data() || {} : null;
   const local = app.progress.state;
   if (!data) return hasMarks(local);
-  // Formato del Banco de datos de EVE ({checked}, sin partidas): va a la partida activa.
+  // "Banco de datos de EVE" format ({checked}, no playthroughs): goes to the active playthrough.
   const banco = !data.perfiles;
   const remote = banco
     ? { ...clone(local), perfiles: clone(local).perfiles.map((p) => ({ ...p, checked: p.id === app.progress.active.id ? app.progress.translate(data.checked).checked : p.checked })) }
@@ -62,7 +62,7 @@ async function flush() {
     }
     if (!dirty) app.setSaveStatus('nube');
   } catch {
-    // Sin reintentos en bucle: se vuelve a intentar con el siguiente cambio o al recuperar la conexión.
+    // No retry loop: it tries again on the next change or when the connection comes back.
     failed = true;
     dirty = true;
     app.setSaveStatus('error');
@@ -96,7 +96,7 @@ export async function connectCloud() {
       schedule(700);
     });
     await flush();
-    ref.onSnapshot(receive, () => { /* sigue funcionando en local */ });
+    ref.onSnapshot(receive, () => { /* keeps working locally */ });
     window.addEventListener('online', () => { if (dirty) schedule(200); });
     document.addEventListener('visibilitychange', () => { if (!document.hidden && dirty) schedule(200); });
     return true;

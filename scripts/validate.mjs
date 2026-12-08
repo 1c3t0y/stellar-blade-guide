@@ -1,7 +1,7 @@
 // npm run validate
-// Revisa los datos: esquema JSON, IDs únicos (y alias sin choques), prefijo correcto por categoría,
-// región válida, al menos una fuente con URL https, coordenadas dentro del mapa (0-1000) y referencias
-// a campamentos que existen.
+// Checks the data: JSON schema, unique IDs (and aliases that don't clash), correct prefix per category,
+// valid region, at least one source with an https URL, coordinates inside the map (0-1000) and references
+// to camps that exist.
 import fs from 'node:fs';
 import path from 'node:path';
 import Ajv from 'ajv';
@@ -27,7 +27,7 @@ function check(validate, file, obj) {
 
 const META = { 'regiones.json': 'regiones', 'categorias.json': 'categorias', 'fuentes.json': 'fuentes', 'mecanicas.json': 'mecanicas', 'lugares-pesca.json': 'lugares' };
 for (const [file, def] of Object.entries(META)) {
-  if (!fs.existsSync(path.join(DATA, file))) { if (file !== 'mecanicas.json') err(`Falta data/${file}`); continue; }
+  if (!fs.existsSync(path.join(DATA, file))) { if (file !== 'mecanicas.json') err(`Missing data/${file}`); continue; }
   check(ajv.getSchema(`meta.schema.json#/definitions/${def}`), file, read(file));
 }
 
@@ -41,11 +41,11 @@ const FUENTE = new Map(fuentes.map((f) => [f.id, f]));
 const LUGAR = new Map(read('lugares-pesca.json').lugares.map((l) => [l.id, l]));
 const usedFuentes = new Set();
 for (const l of LUGAR.values()) {
-  if (!REG.has(l.region)) err(`lugares-pesca.json → ${l.id}: región desconocida "${l.region}"`);
-  for (const f of l.fuentes) { if (!FUENTE.has(f)) err(`lugares-pesca.json → ${l.id}: fuente desconocida "${f}"`); usedFuentes.add(f); }
+  if (!REG.has(l.region)) err(`lugares-pesca.json → ${l.id}: unknown region "${l.region}"`);
+  for (const f of l.fuentes) { if (!FUENTE.has(f)) err(`lugares-pesca.json → ${l.id}: unknown source "${f}"`); usedFuentes.add(f); }
 }
 const dupFuente = fuentes.map((f) => f.id).filter((id, i, a) => a.indexOf(id) !== i);
-if (dupFuente.length) err(`fuentes.json: IDs repetidos ${dupFuente.join(', ')}`);
+if (dupFuente.length) err(`fuentes.json: duplicate IDs ${dupFuente.join(', ')}`);
 
 const ids = new Map();
 const aliases = new Map();
@@ -54,66 +54,66 @@ for (const file of fs.readdirSync(DATA).filter((f) => f.endsWith('.json') && !ME
   const doc = read(file);
   check(validateItems, file, doc);
   const cat = CAT.get(doc.categoria);
-  if (!cat) { err(`${file}: categoría desconocida "${doc.categoria}"`); continue; }
-  if (cat.archivo !== file) err(`${file}: la categoría ${cat.id} declara el archivo ${cat.archivo}`);
+  if (!cat) { err(`${file}: unknown category "${doc.categoria}"`); continue; }
+  if (cat.archivo !== file) err(`${file}: category ${cat.id} declares the file ${cat.archivo}`);
   const grupos = doc.grupos ? new Set(doc.grupos.map((g) => g.id)) : null;
   for (const it of doc.items || []) {
     const where = `${file} → ${it.id}`;
-    if (ids.has(it.id)) err(`${where}: ID repetido (también en ${ids.get(it.id)})`);
+    if (ids.has(it.id)) err(`${where}: duplicate ID (also in ${ids.get(it.id)})`);
     ids.set(it.id, file);
-    if (!it.id.startsWith(cat.prefijo)) err(`${where}: el ID debe empezar con "${cat.prefijo}"`);
-    if (it.region !== 'global' && !REG.has(it.region)) err(`${where}: región desconocida "${it.region}"`);
-    if (!it.fuentes?.length) err(`${where}: sin fuente`);
+    if (!it.id.startsWith(cat.prefijo)) err(`${where}: the ID must start with "${cat.prefijo}"`);
+    if (it.region !== 'global' && !REG.has(it.region)) err(`${where}: unknown region "${it.region}"`);
+    if (!it.fuentes?.length) err(`${where}: no source`);
     for (const f of it.fuentes || []) {
       const src = FUENTE.get(f);
-      if (!src) err(`${where}: fuente desconocida "${f}"`);
-      else if (!/^https:\/\//.test(src.url)) err(`${where}: la fuente ${f} no tiene URL https`);
+      if (!src) err(`${where}: unknown source "${f}"`);
+      else if (!/^https:\/\//.test(src.url)) err(`${where}: source ${f} has no https URL`);
       usedFuentes.add(f);
     }
     if (it.pos) {
       const { x, y } = it.pos;
-      if (!(x >= 0 && x <= 1000 && y >= 0 && y <= 1000)) err(`${where}: coordenadas fuera del mapa (${x}, ${y})`);
-      if (it.region === 'global') err(`${where}: tiene punto en el mapa pero región "global"`);
+      if (!(x >= 0 && x <= 1000 && y >= 0 && y <= 1000)) err(`${where}: coordinates outside the map (${x}, ${y})`);
+      if (it.region === 'global') err(`${where}: has a map point but region "global"`);
     }
     for (const l of it.lugares || []) {
-      if (!LUGAR.has(l.id)) err(`${where}: lugar de pesca desconocido "${l.id}"`);
-      for (const f of l.fuentes) if (!FUENTE.has(f)) err(`${where}: fuente desconocida "${f}" en ${l.id}`);
+      if (!LUGAR.has(l.id)) err(`${where}: unknown fishing spot "${l.id}"`);
+      for (const f of l.fuentes) if (!FUENTE.has(f)) err(`${where}: unknown source "${f}" in ${l.id}`);
     }
-    if (it.lugares && LUGAR.get(it.lugares[0].id)?.region !== it.region) err(`${where}: la región no es la de su mejor lugar de pesca`);
-    if (grupos && it.grupo && !grupos.has(it.grupo)) err(`${where}: grupo desconocido "${it.grupo}"`);
-    if (!it.nombre_en && !it.nombre_es) err(`${where}: sin nombre`);
-    if (!it.pasos?.length && it.cat !== 'trofeo') warn(`${where}: sin pasos`);
+    if (it.lugares && LUGAR.get(it.lugares[0].id)?.region !== it.region) err(`${where}: the region is not that of its best fishing spot`);
+    if (grupos && it.grupo && !grupos.has(it.grupo)) err(`${where}: unknown group "${it.grupo}"`);
+    if (!it.nombre_en && !it.nombre_es) err(`${where}: no name`);
+    if (!it.pasos?.length && it.cat !== 'trofeo') warn(`${where}: no steps`);
     for (const a of it.alias || []) {
-      if (aliases.has(a)) err(`${where}: alias ${a} repetido`);
+      if (aliases.has(a)) err(`${where}: duplicate alias ${a}`);
       aliases.set(a, it.id);
     }
-    if (/en tu caso|tu primera partida/i.test(JSON.stringify(it))) err(`${where}: contiene una frase personal ("En tu caso…")`);
+    if (/en tu caso|tu primera partida/i.test(JSON.stringify(it))) err(`${where}: contains a personal phrase ("En tu caso…")`);
     all.push({ ...it, _file: file, _cat: cat.id });
   }
 }
-for (const [a, id] of aliases) if (ids.has(a)) err(`El alias ${a} (de ${id}) choca con un ID existente`);
+for (const [a, id] of aliases) if (ids.has(a)) err(`Alias ${a} (of ${id}) clashes with an existing ID`);
 for (const it of [...all, ...[...LUGAR.values()].map((l) => ({ ...l, _file: 'lugares-pesca.json' }))]) {
   if (it.campamento) {
     const f = ids.get(it.campamento);
-    if (!f) err(`${it._file} → ${it.id}: campamento desconocido "${it.campamento}"`);
-    else if (f !== 'campamentos.json') err(`${it._file} → ${it.id}: "${it.campamento}" no es un campamento`);
+    if (!f) err(`${it._file} → ${it.id}: unknown camp "${it.campamento}"`);
+    else if (f !== 'campamentos.json') err(`${it._file} → ${it.id}: "${it.campamento}" is not a camp`);
   }
-  for (const r of it.relacion || []) if (!ids.has(r)) err(`${it._file} → ${it.id}: relación desconocida "${r}"`);
+  for (const r of it.relacion || []) if (!ids.has(r)) err(`${it._file} → ${it.id}: unknown relation "${r}"`);
 }
 if (fs.existsSync(path.join(DATA, 'mecanicas.json'))) {
   for (const s of read('mecanicas.json').secciones) for (const f of s.fuentes) {
-    if (!FUENTE.has(f)) err(`mecanicas.json → ${s.id}: fuente desconocida "${f}"`);
+    if (!FUENTE.has(f)) err(`mecanicas.json → ${s.id}: unknown source "${f}"`);
     usedFuentes.add(f);
   }
 }
-for (const f of fuentes) if (!usedFuentes.has(f.id)) warn(`fuentes.json: la fuente ${f.id} no se usa`);
+for (const f of fuentes) if (!usedFuentes.has(f.id)) warn(`fuentes.json: source ${f.id} is not used`);
 
 const conPos = all.filter((i) => i.pos || i.lugares).length;
 const verif = all.filter((i) => i.verificado).length;
-console.log(`Objetos: ${all.length} · con ubicación: ${conPos} · verificados: ${verif} · alias: ${aliases.size} · fuentes: ${fuentes.length}`);
-if (warnings.length) console.log(`Avisos (${warnings.length}):\n  ` + warnings.slice(0, 30).join('\n  ') + (warnings.length > 30 ? `\n  … y ${warnings.length - 30} más` : ''));
+console.log(`Items: ${all.length} · with location: ${conPos} · verified: ${verif} · aliases: ${aliases.size} · sources: ${fuentes.length}`);
+if (warnings.length) console.log(`Warnings (${warnings.length}):\n  ` + warnings.slice(0, 30).join('\n  ') + (warnings.length > 30 ? `\n  … and ${warnings.length - 30} more` : ''));
 if (errors.length) {
-  console.error(`\nErrores (${errors.length}):\n  ` + errors.join('\n  '));
+  console.error(`\nErrors (${errors.length}):\n  ` + errors.join('\n  '));
   process.exit(1);
 }
-console.log('Datos válidos.');
+console.log('Data is valid.');

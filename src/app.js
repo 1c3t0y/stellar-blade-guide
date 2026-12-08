@@ -1,4 +1,4 @@
-// Estado compartido de la app: catálogo, progreso, preferencias de interfaz, correcciones del mapa.
+// Shared app state: catalog, progress, interface preferences, map corrections.
 import { catalog } from './data.js';
 import { Progress, emptyState } from './core/progress.js';
 import { availableIn } from './core/catalog.js';
@@ -9,7 +9,7 @@ const UI_DEFAULT = {
   filtro: { region: '', cat: '', q: '', ocultar: false, sinVerificar: false },
   mapa: { region: 'great-desert', capas: null, opacidad: 1 },
   cerca: { region: 'great-desert', campamento: '', origen: null, cats: [] },
-  spoiler: null, // null = sin límite; número = orden de la última región visible
+  spoiler: null, // null = no limit; number = order of the last visible region
   tema: 'auto',
 };
 
@@ -33,7 +33,7 @@ export const app = {
   localOk: storageAvailable(),
   listeners: new Map(),
   saveStatus: 'local',
-  modo: import.meta.env.MODE, // 'production' (Pages) o 'single' (artifact)
+  modo: import.meta.env.MODE, // 'production' (Pages) or 'single' (artifact)
 
   on(evt, fn) {
     if (!this.listeners.has(evt)) this.listeners.set(evt, new Set());
@@ -65,7 +65,7 @@ export const app = {
     if (!r) return regionId;
     return this.regionVisible(regionId) ? r.nombre : `Región ${r.orden} (oculta)`;
   },
-  /** Oculta en un texto los términos que pertenecen a regiones posteriores al límite elegido. */
+  /** Hides terms in a text that belong to regions past the chosen limit. */
   sinSpoilers(text) {
     if (this.ui.spoiler == null || !text) return text;
     const terms = catalog.mecanicas?.spoilers || [];

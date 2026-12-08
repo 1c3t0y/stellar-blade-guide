@@ -1,5 +1,5 @@
-// Genera los PNG de la PWA a partir de public/icon.svg (ícono original, no del juego).
-// Uso: npm run icons   (necesita el navegador de Playwright: npx playwright install chromium)
+// Generates the PWA PNGs from public/icon.svg (an original icon, not from the game).
+// Usage: npm run icons   (needs Playwright's browser: npx playwright install chromium)
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from '@playwright/test';
@@ -22,4 +22,4 @@ await render('icon-512.png', 512);
 await render('apple-touch-icon.png', 180, { bg: '#14161f' });
 await render('maskable-512.png', 512, { pad: 64, bg: '#14161f' });
 await browser.close();
-console.log('Íconos generados en public/icons/');
+console.log('Icons generated in public/icons/');

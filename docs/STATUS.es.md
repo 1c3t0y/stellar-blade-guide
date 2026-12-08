@@ -1,8 +1,10 @@
-# Avance de la guía
+# Estado de la guía
+
+[English](STATUS.md) · **Español**
 
 Guía no oficial, sin relación con Shift Up ni Sony.
 
-Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y el estado real de los datos. La tabla de la sección "Estado de los datos" la genera `npm run avance` a partir de `data/*.json`; no se edita a mano.
+Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y el estado real de los datos. La tabla de la sección "Estado de los datos" la genera `npm run status` a partir de `data/*.json`; no se edita a mano.
 
 ## Definiciones
 
@@ -62,7 +64,7 @@ Además de los coleccionables, la guía cubre estas categorías, que no dependen
 
 ## Estado de los datos
 
-<!-- AVANCE:INICIO -->
+<!-- STATUS:START -->
 Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 | Región | Trajes | Latas | Campamentos | Beta Cores | Body Cores | Peces | Stellar Tears | Bone-Wrenches | Misiones secundarias | Peticiones del tablón | Contraseñas | Retos de fotos | Exospinas | Módulos del Tumbler | Módulos del dron | Núcleos de arma | Documentos | Memory sticks | Datos de Naytiba | Cajas | Boss Challenge | Trofeos | Total |
@@ -82,16 +84,16 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 - Objetos con fuentes que no coinciden (campo `discrepancia`): 24.
 - Objetos sin verificar (una sola fuente o sin cruce): 603.
-<!-- AVANCE:FIN -->
+<!-- STATUS:END -->
 
 ## Decisiones
 
 - **Coordenadas:** las páginas de Wand y MapGenie traen coordenadas en sus datos. No las uso, ni siquiera transformadas. Los puntos se ubican a mano desde descripciones de texto, y el jugador puede corregirlos con su propio fondo y el modo edición.
 - **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba la versión anterior de esta guía ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que el progreso anterior se importe sin perder marcas.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
-
 - **IDs de peces y contraseñas:** los peces usan `p-<slug del nombre en inglés>`, como el Banco de datos de EVE. Las contraseñas, que usaban `p-`, pasaron a `pw-`. Los IDs anteriores (`fi-…` y `p-gd-1`, etc.) quedan como alias y se traducen al importar y al cargar el progreso guardado.
 - **Peces en varias regiones:** un pez cuenta en cada región donde se pesca, así que en la tabla de Progreso las regiones no suman 25. En la tabla de este archivo cada pez va solo en la región de su mejor lugar.
+- **Idiomas:** el repositorio está documentado en inglés y en español. La app y sus datos están en español.
 
 ## Qué quedó sin verificar o pendiente
 
@@ -102,19 +104,18 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Lugares de pesca con una sola guía:** la alcantarilla de Eidos 7 (solo GamesRadar, y solo para Channel Catfish) y los que la ficha de cada pez marca como "1 de 4 guías".
 - **Boss Challenge:** ninguna fuente legible da la lista completa de los 19 jefes; la guía lista los retos con premio verificado y una lista parcial de jefes.
 - **Códigos de las Stellar Tears:** la ubicación está verificada con Sportskeeda, pero el código de cada una solo viene de la versión anterior de esta guía.
-- **Sin punto en el mapa:** la entrada a Matrix 11 en el Great Desert, el BAR 99 y la biblioteca de Eidos 7 (el BAR 99 se ubicó después con la guía de peticiones), la Villa de Wasteland y lo de la zona final. Ninguna fuente de texto dice dónde están.
+- **Sin punto en el mapa:** la entrada a Matrix 11 en el Great Desert, la biblioteca de Eidos 7, la Villa de Wasteland y lo de la zona final. Ninguna fuente de texto dice dónde están.
 - **Misiones sin detalle:** First Customer, Angel of Death, I Won't Forget You, Stubbornness, Fallen Angel y Siren's Song solo aparecen en listas; la guía dice dónde se aceptan, pero no su recompensa.
 - **Todas las posiciones son aproximadas:** se colocaron a mano a partir de descripciones de texto. La forma de mejorarlas es el modo edición y el envío de correcciones.
 
 ## Bitácora
 
+- 2026-12-08: repositorio en inglés, con versión en español de cada documento.
+- 2026-12-08: artifact de Claude. Sincronización con la cuenta que combina los cambios entre dispositivos y nunca escribe sin respuesta del servidor, diálogos propios y descargas que funcionan dentro de Claude.
 - 2026-12-08: pesca y Ocean String.
   - Los 25 peces, contrastados entre PowerPyx, Game8, GamesRadar y PC Invasion (lugares) y The Escapist (tamaño y carnada): todos verificados y sin los 4 conflictos anteriores. El mapa tiene un marcador por lugar de pesca con sus peces, la carnada y las casillas.
   - Ocean String: ruta corregida (Rail Yard → Underground Sewer → Rotten Labyrinth), confirmada por un comentario en Game Rant. Strange Signal se completa en el Scrap Yard de Wasteland, no en Matrix 11.
   - Progreso: los IDs viejos se traducen también al cargar lo guardado, y las marcas que Claude haga en `checked` desde un chat ya no se ignoran.
-  - Pruebas: 22 unitarias (1 más en espera del bloque `peces`) y 40 en navegador.
-
-- 2026-12-07: lectura del contexto, inventario y plan.
 - 2026-12-07: fase 6. README en español (instalación en iPhone y Android, uso con Claude, artifact, correcciones, fuentes y aviso legal), licencias MIT y CC BY 4.0, flujo de GitHub Actions (validación, pruebas y publicación en Pages), plantilla de issue y revisión de accesibilidad con axe (0 fallas WCAG A/AA en tema claro y oscuro). Gatos y mariposas, cruzados con Siliconera.
 - 2026-12-07: fase 5. Modo sin spoilers probado (regiones, jefes, finales y textos), índice en Progreso y registro de la barra de Lily por partida (el juego no deja consultarla). Los textos públicos ya no mencionan "el chat": dicen "la versión anterior de esta guía".
 - 2026-12-07: fase 4. Todas las regiones con los coleccionables de PowerPyx (los conteos por categoría cuadran con su desglose: 89 campamentos, 112 documentos, 186 memory sticks, 23 contraseñas, 20 + 20 cores, 15 módulos del Tumbler, 12 exospinas). 35 misiones, 28 peticiones, 5 misiones de NIKKE, retos del Boss Challenge y mecánicas. Las 49 latas, cruzadas con Game8. Pendiente: la lista completa de los 19 jefes del Boss Challenge (ninguna fuente legible la trae) y los nombres en el juego de los campamentos de las regiones lineales.

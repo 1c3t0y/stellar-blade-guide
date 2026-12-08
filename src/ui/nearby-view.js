@@ -1,4 +1,4 @@
-// "Cerca de mí": el jugador elige un campamento o toca el mapa, y ve lo que le falta ordenado por distancia.
+// "Near me": the player picks a camp or taps the map and sees what's missing, sorted by distance.
 import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
 import { nearby, distanceLabel, nearestCamp } from '../core/nearby.js';
@@ -83,7 +83,7 @@ function renderResults() {
   renderNearby(root.querySelector('#c-results'), res, { region: c.region, enMapa: false });
 }
 
-/** Pinta la lista de pendientes cercanos. La usan la pestaña "Cerca" y el panel bajo el mapa. */
+/** Renders the list of nearby pending items. Used by the "Cerca" tab and the panel under the map. */
 export function renderNearby(panel, res, { region, enMapa }) {
   clear(panel);
   const c = app.ui.cerca;

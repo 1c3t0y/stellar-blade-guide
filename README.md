@@ -1,139 +1,146 @@
-# Guía 100% Stellar Blade
+# Stellar Blade 100% Guide
 
-> **Guía no oficial, sin relación con Shift Up ni Sony.** La hacen fans. No usa logos, arte, capturas ni íconos del juego.
+**English** · [Español](README.es.md)
 
-Una guía interactiva en español para llegar al 100% de Stellar Blade: el juego base, los DLC de NieR:Automata y Goddess of Victory: NIKKE y las actualizaciones gratuitas (Bayonetta incluida).
+> **Unofficial guide, not affiliated with Shift Up or Sony.** Made by fans. It uses no logos, art, screenshots or icons from the game.
 
-- **Checklists** por categoría y por región, con buscador, filtros, "Ocultar conseguidos", contadores y barras de progreso.
-- **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, fondo propio (tu captura del mapa del juego) y modo edición para corregir puntos y agregar pines.
-- **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
-- **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
-- **Modo sin spoilers**: eliges hasta qué región vas y se ocultan jefes, regiones y finales posteriores.
-- **Asistente con Claude**: el botón "Llevar a Claude" y, en la versión artifact, el panel "Pregúntale a la guía".
+An interactive guide to reach 100% in Stellar Blade: the base game, the NieR:Automata and Goddess of Victory: NIKKE DLCs and the free updates (Bayonetta included).
 
-Sin backend, sin cuentas, sin anuncios y sin rastreo.
+> **The guide itself is in Spanish.** This repository is documented in English and Spanish, but the app, its data and the Claude knowledge files are only in Spanish for now. Items, places and camps keep their in-game English names.
 
-## Qué cubre
+- **Checklists** by category and region, with search, filters, "hide collected", counters and progress bars.
+- **Original schematic maps** of every region, with each point marked as approximate or confirmed, your own background (your screenshot of the in-game map) and an edit mode to fix points and add pins.
+- **"Near me"**: tap the map or pick a camp and it lists what you're missing around you, closest first.
+- **Several playthroughs** (first, NG+, NG++…) with separate progress; whatever carries over between them (cans, camps, outfits, data bank, fish) is counted automatically.
+- **Spoiler-free mode**: choose how far you've got and later bosses, regions and endings are hidden.
+- **Claude assistant**: the "Llevar a Claude" (Take it to Claude) button and, in the artifact version, the "Pregúntale a la guía" (Ask the guide) panel.
 
-Unos 1,260 objetos: 45 trofeos, 130 trajes, 49 latas, 89 campamentos, 20 Beta Cores, 20 Body Cores, 12 exospinas, 15 módulos del Tumbler, 26 módulos del dron, núcleos de arma, 23 contraseñas, 112 documentos, 186 memory sticks, unas 300 cajas, datos de Naytiba, 25 peces en 7 lugares de pesca, 31 fotos de retos, 15 Stellar Tears, 35 misiones secundarias, 28 peticiones del tablón, las misiones de NIKKE y el Boss Challenge, además de los puntos de no retorno, los 3 finales y la barra de Lily.
+No backend, no accounts, no ads and no tracking.
 
-El estado detallado, con lo que falta y lo que no se pudo verificar, está en [docs/AVANCE.md](docs/AVANCE.md).
+## What it covers
 
-### Cómo leer los datos
+About 1,260 items: 45 trophies, 130 outfits, 49 cans, 89 camps, 20 Beta Cores, 20 Body Cores, 12 exospines, 15 Tumbler modules, 26 drone modules, weapon cores, 23 passcodes, 112 documents, 186 memory sticks, around 300 crates, Naytiba data, 25 fish in 7 fishing spots, 31 challenge photos, 15 Stellar Tears, 35 side quests, 28 bulletin board requests, the NIKKE quests and the Boss Challenge, plus the points of no return, the 3 endings and Lily's bar.
 
-- **Nombres:** objetos, lugares y campamentos en inglés, como aparecen en el juego, con el español al lado. Los trofeos usan su nombre oficial en español (el de España; los latinoamericanos no se pudieron verificar).
-- **"Sin verificar":** solo una fuente lo menciona, o las fuentes no coinciden. Cada ficha lo dice y enlaza sus fuentes.
-- **"Las fuentes no coinciden":** la ficha explica en qué difieren, en lugar de elegir una versión en silencio.
-- **Puntos del mapa:** los dibujé a mano sobre esquemas propios a partir de descripciones de texto. Por eso son aproximados. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
+The detailed status, with what's missing and what couldn't be verified, is in [docs/STATUS.md](docs/STATUS.md).
 
-## Úsala
+### How to read the data
 
-### En el navegador
+- **Names:** items, places and camps in English, as they appear in the game, with the Spanish next to them. Trophies use their official Spanish name (the one from Spain; the Latin American ones couldn't be verified).
+- **"Sin verificar" (unverified):** only one source mentions it, or the sources disagree. Every entry says so and links its sources.
+- **"Las fuentes no coinciden" (sources disagree):** the entry explains how they differ instead of silently picking one version.
+- **Map points:** placed by hand on original schematics, from text descriptions. That's why they are approximate. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
 
-Abre la página de GitHub Pages del repositorio (`https://<usuario>.github.io/<repositorio>/`). Tu progreso se guarda en ese navegador.
+## Use it
 
-### Instálala en el celular (funciona sin internet)
+Button names are given as they appear in the app, with the English in parentheses.
+
+### In the browser
+
+Open the repository's GitHub Pages site (`https://<user>.github.io/<repository>/`), available when the repository is public. Your progress is saved in that browser.
+
+### Install it on your phone (works offline)
 
 **iPhone (Safari):**
-1. Abre la guía en Safari.
-2. Toca el botón Compartir (el cuadro con la flecha hacia arriba).
-3. Elige "Agregar a pantalla de inicio" y toca "Agregar".
-4. Ábrela una vez con internet; después funciona sin conexión.
+1. Open the guide in Safari.
+2. Tap the Share button (the square with the arrow pointing up).
+3. Choose "Add to Home Screen" and tap "Add".
+4. Open it once while online; after that it works offline.
 
 **Android (Chrome):**
-1. Abre la guía en Chrome.
-2. Toca el menú ⋮ y elige "Instalar app" (o "Agregar a pantalla principal").
-3. Confirma. Ábrela una vez con internet; después funciona sin conexión.
+1. Open the guide in Chrome.
+2. Tap the ⋮ menu and choose "Install app" (or "Add to Home screen").
+3. Confirm. Open it once while online; after that it works offline.
 
-Tu progreso vive en ese dispositivo. Para pasarlo a otro, usa **Más → Exportar progreso** y luego **Más → Importar progreso** en el otro.
+Your progress lives on that device. To move it to another one, use **Más → Exportar progreso** (More → Export progress) and then **Más → Importar progreso** (More → Import progress) on the other.
 
-### Guardar, exportar e importar
+### Save, export and import
 
-- El progreso se guarda solo, en el navegador.
-- **Exportar** descarga o copia un JSON con el formato `{"checked": {"<id>": true}}`, compatible con el Banco de datos de EVE.
-- **Importar** acepta ese formato pegando el texto o eligiendo el archivo. Une las marcas sin borrar ninguna y traduce los IDs viejos.
+- Progress saves by itself, in the browser.
+- **Exportar** (Export) downloads or copies a JSON in the format `{"checked": {"<id>": true}}`, compatible with the "Banco de datos de EVE", the tracker this guide grew out of.
+- **Importar** (Import) accepts that format by pasting the text or choosing the file. It merges the marks without removing any and translates old IDs.
 
-## Usa la guía con Claude
+## Use the guide with Claude
 
-Hay tres formas, de la más simple a la más completa.
+There are three ways, from the simplest to the most complete.
 
-### 1. Botón "Llevar a Claude" (en todas las versiones)
+### 1. The "Llevar a Claude" button (all versions)
 
-1. En la guía, elige en "Cerca" o en el mapa dónde estás (campamento o punto).
-2. Toca **Llevar a Claude**, escribe tu pregunta y elige **Copiar y abrir Claude**.
-3. Se abre claude.ai con el texto: tu partida, dónde estás, lo que te falta cerca con sus IDs y tu pregunta. Si el chat aparece vacío, pega el texto, que ya quedó copiado.
+1. In the guide, choose where you are (camp or point) in "Cerca" (Near) or on the map.
+2. Tap **Llevar a Claude** (Take it to Claude), type your question and choose **Copiar y abrir Claude** (Copy and open Claude).
+3. claude.ai opens with the text: your playthrough, where you are, what you're missing nearby with its IDs, and your question. If the chat shows up empty, paste the text; it's already copied.
 
-### 2. Un proyecto de Claude con el kit de esta guía
+### 2. A Claude project with this guide's kit
 
-1. En claude.ai, crea un **Proyecto** (por ejemplo, "Stellar Blade 100%").
-2. Dale el conocimiento, con una de estas dos opciones:
-   - Conecta este repositorio con la **integración de GitHub** del proyecto y elige la carpeta `claude/conocimiento/`.
-   - O sube a mano los archivos de [`claude/conocimiento/`](claude/conocimiento/): uno por región, `general.md` y `mecanicas.md`.
-3. Copia el bloque de instrucciones de [`claude/INSTRUCCIONES-PROYECTO.md`](claude/INSTRUCCIONES-PROYECTO.md) en las instrucciones del proyecto.
-4. Comparte tu progreso en cada chat, con lo que prefieras:
-   - el texto de **Llevar a Claude**;
-   - el enlace de tu artifact (opción 3);
-   - el JSON exportado.
+1. In claude.ai, create a **Project** (for example, "Stellar Blade 100%").
+2. Give it the knowledge, in one of these two ways:
+   - Connect this repository through the project's **GitHub integration** and choose the `claude/conocimiento/` folder.
+   - Or upload the files in [`claude/conocimiento/`](claude/conocimiento/) by hand: one per region, `general.md` and `mecanicas.md`. They are in Spanish; Claude can read them and answer in English.
+3. Copy the instructions block from [`claude/PROJECT-INSTRUCTIONS.md`](claude/PROJECT-INSTRUCTIONS.md) into the project's instructions.
+4. Share your progress in each chat, whichever way you prefer:
+   - the text from **Llevar a Claude**;
+   - the link to your artifact (option 3);
+   - the exported JSON.
 
-Los archivos de conocimiento se generan con `npm run build:claude` a partir de `data/*.json`. No los edites a mano.
+The knowledge files are generated with `npm run build:claude` from `data/*.json`. Don't edit them by hand.
 
-### 3. La guía como artifact de Claude, con el asistente adentro
+### 3. The guide as a Claude artifact, with the assistant inside
 
-La versión de un solo archivo (`dist-single/index.html`) no pide nada a internet y funciona como artifact de Claude:
+The single-file version (`dist-single/index.html`) requests nothing from the internet and works as a Claude artifact:
 
-1. Descarga `index.html` de la sección Releases o de los artefactos del flujo de GitHub Actions, o genéralo con `npm run build:single`.
-2. Abre un chat en claude.ai, sube el archivo y pide: *"Publica este archivo como artifact con las capacidades `db`, `user`, `sample` y `downloads`."*
-3. Abre el artifact:
-   - Tu progreso se guarda en tu cuenta, en `data/users/<tu id>/progress`, con el mismo formato que el Banco de datos de EVE.
-   - Aparece el panel **Pregúntale a la guía**. La primera vez, Claude te pide permiso.
-4. Comparte el enlace del artifact en tus chats o en tu proyecto para que Claude pueda leer tu progreso y marcar lo que consigas.
+1. Download `index.html` from the GitHub Actions artifacts, or generate it with `npm run build:single`.
+2. Open a chat in claude.ai, upload the file and ask: *"Publish this file as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
+3. Open the artifact:
+   - Your progress is saved in your account, at `data/users/<your id>/progress`, in the same format as the "Banco de datos de EVE".
+   - The **Pregúntale a la guía** (Ask the guide) panel appears. The first time, Claude asks for your permission.
+4. Share the artifact's link in your chats or your project so Claude can read your progress and mark what you collect.
 
-El asistente no tiene búsqueda web: responde con los datos de la guía y tu progreso. Antes de guardar cualquier cambio te pide confirmación, y lo que mencione lo puedes abrir con "Ver en el mapa". Si algo no está en los datos, te sugiere "Llevar a Claude".
+The assistant has no web search: it answers from the guide's data and your progress. It asks for confirmation before saving any change, and you can open whatever it mentions with "Ver en el mapa" (See on the map). If something isn't in the data, it suggests "Llevar a Claude".
 
-## Correcciones y contribuciones
+## Corrections and contributions
 
-¿Un punto está mal ubicado o falta algo?
+Is a point in the wrong place, or is something missing?
 
-- **Puntos del mapa:** activa el **Modo edición** en el mapa y arrastra el punto a su lugar. Si quieres, carga como fondo una captura del mapa del juego. Luego usa **Exportar correcciones** y adjunta el archivo `correcciones-mapa.json` en un issue. Las correcciones se guardan solo en tu dispositivo hasta que las envías.
-- **Datos:** abre un issue con la plantilla "Corrección de datos", o un pull request que edite `data/*.json`, siempre con al menos una fuente (URL).
-- Antes de enviar un PR, corre `npm run validate` y `npm test`.
+- **Map points:** turn on **Modo edición** (Edit mode) on the map and drag the point to its place. If you like, load a screenshot of the in-game map as the background. Then use **Exportar correcciones** (Export corrections) and attach the `correcciones-mapa.json` file to an issue. Corrections stay on your device until you send them.
+- **Data:** open an issue with the "Data correction" template, in English or Spanish, or a pull request that edits `data/*.json`, always with at least one source (URL).
+- Before sending a PR, run `npm run validate` and `npm test`.
 
-Reglas de contenido:
-- No copies imágenes, íconos, textos ni coordenadas de otros sitios: léelos y escribe con tus palabras.
-- Si las fuentes no coinciden, anótalo en `discrepancia`.
-- Lo que no puedas verificar va con `"verificado": false`.
+Content rules:
+- Text inside `data/` is written in Spanish.
+- Don't copy images, icons, text or coordinates from other sites: read them and write in your own words.
+- If the sources disagree, note it in `discrepancia`.
+- Anything you can't verify goes with `"verificado": false`.
 
-## Desarrollo
+## Development
 
-Requiere Node 20 o más reciente.
+Requires Node 22.12 or later.
 
 ```bash
 npm install
-npm run dev            # servidor de desarrollo
-npm run validate       # revisa data/*.json (esquema, IDs únicos, fuentes, coordenadas)
-npm test               # pruebas unitarias
-npm run build          # dist/ para GitHub Pages (PWA con service worker)
-npm run build:single   # dist-single/index.html autocontenido (artifact)
+npm run dev            # development server
+npm run validate       # checks data/*.json (schema, unique IDs, sources, coordinates)
+npm test               # unit tests
+npm run build          # dist/ for GitHub Pages (PWA with service worker)
+npm run build:single   # self-contained dist-single/index.html (artifact)
 npm run build:claude   # claude/conocimiento/*.md
-npm run avance         # actualiza la tabla de docs/AVANCE.md
-npx playwright install chromium && npm run test:e2e   # pruebas en navegador (después de los builds)
-node scripts/maps.mjs  # regenera los esquemas SVG desde maps/spec/
+npm run status         # updates the table in docs/STATUS.md and docs/STATUS.es.md
+npx playwright install chromium && npm run test:e2e   # browser tests (after the builds)
+node scripts/maps.mjs  # regenerates the SVG schematics from maps/spec/
 ```
 
-Estructura:
-- `data/`: un JSON por categoría, más regiones, categorías, fuentes y mecánicas, con su JSON Schema en `data/schema/`.
-- `maps/spec/` y `maps/*.svg`: los esquemas de cada región (cuadrícula de 1000 × 1000, norte arriba).
-- `src/core/`: la lógica sin interfaz (catálogo, progreso, cerca de mí, herramientas del asistente, Llevar a Claude).
-- `src/ui/` y `src/claude/`: la interfaz.
-- `src/i18n/es.js`: los textos de la interfaz, en un archivo aparte para agregar inglés después.
+Structure:
+- `data/`: one JSON per category, plus regions, categories, sources and mechanics, with their JSON Schema in `data/schema/`. File and field names are in Spanish.
+- `maps/spec/` and `maps/*.svg`: each region's schematic (1000 × 1000 grid, north up).
+- `src/core/`: the logic without interface (catalog, progress, near me, assistant tools, Take it to Claude).
+- `src/ui/` and `src/claude/`: the interface.
+- `src/i18n/es.js`: part of the interface strings. The rest are still inside `src/ui/` and `src/claude/`.
 
-## Fuentes
+## Sources
 
-Cada entrada enlaza sus fuentes. Las principales son [PowerPyx](https://www.powerpyx.com/stellar-blade-all-collectible-locations/), [Game8](https://game8.co/games/Stellar-Blade), [Wand](https://wand.com/maps/stellar-blade/great-desert/checklist), [Game Rant](https://gamerant.com/stellar-blade-all-outfits-costumes-nano-suits-eve-lily-adam-drone/), [la guía de Steam de Iron](https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955), [Sportskeeda](https://www.sportskeeda.com/esports/stellar-blade-all-stellar-tears-locations), [Dexerto](https://dexerto.com/stellar-blade/great-desert-fish-locations-stellar-blade-war-dress-outfit-2986003) y [Eliteguías](https://www.eliteguias.com/trucos/s/stellar-blade.php). La lista completa está en `data/fuentes.json` y en la app, en **Más → Acerca de**.
+Every entry links its sources. The main ones are [PowerPyx](https://www.powerpyx.com/stellar-blade-all-collectible-locations/), [Game8](https://game8.co/games/Stellar-Blade), [Wand](https://wand.com/maps/stellar-blade/great-desert/checklist), [Game Rant](https://gamerant.com/stellar-blade-all-outfits-costumes-nano-suits-eve-lily-adam-drone/), [Iron's Steam guide](https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955), [Sportskeeda](https://www.sportskeeda.com/esports/stellar-blade-all-stellar-tears-locations), [Dexerto](https://dexerto.com/stellar-blade/great-desert-fish-locations-stellar-blade-war-dress-outfit-2986003) and [Eliteguías](https://www.eliteguias.com/trucos/s/stellar-blade.php). The full list is in `data/fuentes.json` and in the app, under **Más → Acerca de** (More → About).
 
-## Aviso legal y licencias
+## Legal notice and licenses
 
-- Stellar Blade y todo lo relacionado son marcas y propiedad de sus dueños (Shift Up Corporation y Sony Interactive Entertainment). Esta guía es un proyecto de fans, no oficial, sin afiliación ni respaldo de ellos.
-- No incluye material del juego: ni logos, ni arte, ni capturas, ni íconos. El ícono de la app y los mapas son dibujos originales.
-- **Código:** licencia [MIT](LICENSE).
-- **Datos** (`data/`, `maps/` y `claude/conocimiento/`): licencia [CC BY 4.0](LICENSE-DATA.md). Puedes reutilizarlos citando la fuente.
+- Stellar Blade and everything related to it are trademarks and property of their owners (Shift Up Corporation and Sony Interactive Entertainment). This guide is an unofficial fan project, with no affiliation to or endorsement from them.
+- It includes no material from the game: no logos, art, screenshots or icons. The app icon and the maps are original drawings.
+- **Code:** [MIT](LICENSE) license.
+- **Data** (`data/`, `maps/` and `claude/conocimiento/`): [CC BY 4.0](LICENSE-DATA.md) license. You can reuse it with attribution.

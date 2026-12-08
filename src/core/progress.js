@@ -1,11 +1,11 @@
-// Progreso por perfiles (partidas). Lógica pura, sin almacenamiento: quien la usa decide dónde guardar.
+// Progress by profile (playthrough). Pure logic, no storage: the caller decides where to save.
 //
-// Alcance de cada categoría:
-//  - "cuenta": trofeos y Boss Challenge. Se cuentan una vez para toda la cuenta: si está marcado en
-//    cualquier perfil, está hecho en todos.
-//  - "acumula": categorías con `acumula: true` (latas, campamentos, trajes, banco de datos, peces...).
-//    Lo marcado en una partida anterior cuenta en las siguientes.
-//  - "partida": el resto (cores, módulos, peticiones, fotos...). Cada perfil lleva su propia cuenta.
+// Scope of each category:
+//  - "cuenta" (account): trophies and Boss Challenge. Counted once for the whole account: if marked in
+//    any profile, it's done in all of them.
+//  - "acumula" (carries over): categories with `acumula: true` (cans, camps, outfits, data bank, fish...).
+//    Anything marked in an earlier playthrough counts in the following ones.
+//  - "partida" (playthrough): the rest (cores, modules, requests, photos...). Each profile keeps its own count.
 
 export const PARTIDAS = {
   ng: 'Primera partida',
@@ -35,7 +35,7 @@ function cleanChecked(obj) {
   return out;
 }
 
-/** Acepta el estado completo de la guía o el formato del Banco de datos de EVE ({checked}). */
+/** Accepts the guide's full state or the "Banco de datos de EVE" format ({checked}). */
 export function normalizeState(raw) {
   if (!raw || typeof raw !== 'object') return emptyState();
   if (Array.isArray(raw.perfiles) && raw.perfiles.length) {
@@ -48,11 +48,11 @@ export function normalizeState(raw) {
         checked: cleanChecked(p.checked),
       }));
     if (!perfiles.length) return emptyState();
-    // Antes, al cambiar el tipo, el nombre se quedaba en "Primera partida".
+    // Previously, changing the type left the name as "Primera partida".
     for (const p of perfiles) if (p.nombre === PARTIDAS.ng && p.partida !== 'ng') p.nombre = PARTIDAS[p.partida];
     const activo = perfiles.some((p) => p.id === raw.perfilActivo) ? raw.perfilActivo : perfiles[0].id;
-    // La guía siempre escribe `checked` igual al de la partida activa. Si llega distinto, alguien lo editó por
-    // fuera (por ejemplo, Claude al marcar algo desde un chat): esa edición manda.
+    // The guide always writes `checked` equal to the active playthrough's. If it arrives different, someone edited
+    // it from outside (for example, Claude marking something from a chat): that edit wins.
     if (raw.checked && typeof raw.checked === 'object') perfiles.find((p) => p.id === activo).checked = cleanChecked(raw.checked);
     return { version: 1, perfilActivo: activo, perfiles, updatedAt: Number(raw.updatedAt) || 0 };
   }
@@ -81,8 +81,8 @@ export function sameState(a, b) {
 }
 
 /**
- * Combina dos estados que partieron de `base`: a lo remoto le aplica lo que cambió en este dispositivo.
- * Sin base (primera vez que se sincroniza), une las marcas de ambos y no quita ninguna.
+ * Merges two states that started from `base`: applies what changed on this device to the remote one.
+ * Without a base (first sync), it unites the marks from both and removes none.
  */
 export function merge3(base, remote, local) {
   const byId = (s) => new Map((s?.perfiles || []).map((p) => [p.id, p]));
@@ -94,7 +94,7 @@ export function merge3(base, remote, local) {
     const l = L.get(r.id);
     const b = B.get(r.id);
     if (!l) {
-      // Borrada aquí: se respeta, salvo que en otro lado se le hayan hecho cambios.
+      // Deleted here: respected, unless it was changed elsewhere.
       if (!b || !sameChecked(b.checked, r.checked)) out.push({ ...r, checked: { ...r.checked } });
       continue;
     }
@@ -112,7 +112,7 @@ export function merge3(base, remote, local) {
   for (const l of local.perfiles) {
     if (R.has(l.id)) continue;
     const b = B.get(l.id);
-    // Nueva aquí (con marcas, si es la primera sincronización) o borrada en otro lado pero cambiada aquí.
+    // New here (with marks, if this is the first sync) or deleted elsewhere but changed here.
     if (b ? !sameChecked(b.checked, l.checked) : (base || Object.keys(l.checked).length)) out.push({ ...l, checked: { ...l.checked } });
   }
   if (!out.length) out.push(...local.perfiles);
@@ -136,7 +136,7 @@ export class Progress {
     this.listeners = new Set();
   }
 
-  /** Normaliza un estado guardado y traduce los IDs viejos, para que un cambio de ID no pierda marcas. */
+  /** Normalizes a saved state and translates old IDs, so an ID change never loses marks. */
   load(raw) {
     const s = normalizeState(raw);
     for (const p of s.perfiles) p.checked = this.translate(p.checked).checked;
@@ -157,7 +157,7 @@ export class Progress {
     return this.catalog.CAT.get(it.cat)?.acumula ? 'acumula' : 'partida';
   }
 
-  /** Estado de un objeto en el perfil activo. */
+  /** An item's state in the active profile. */
   status(id) {
     const act = this.active;
     if (act.checked[id]) return { done: true, own: true, desde: null };
@@ -183,7 +183,7 @@ export class Progress {
     return had !== !!value;
   }
 
-  /** Marca o desmarca varios IDs (acepta alias). Devuelve qué cambió y qué no se reconoció. */
+  /** Marks or unmarks several IDs (aliases accepted). Returns what changed and what wasn't recognized. */
   setMany(ids, value) {
     const cambiados = [];
     const desconocidos = [];
@@ -206,8 +206,8 @@ export class Progress {
   }
 
   /**
-   * Importa {"checked": {...}} al perfil activo (une, nunca borra marcas), o un respaldo completo con perfiles.
-   * Los IDs viejos se traducen con los alias; los desconocidos se conservan para no perder nada.
+   * Imports {"checked": {...}} into the active profile (unites, never removes marks), or a full backup with profiles.
+   * Old IDs are translated through the aliases; unknown ones are kept so nothing is lost.
    */
   importData(obj, { reemplazarTodo = false } = {}) {
     if (!obj || typeof obj !== 'object') throw new Error('El archivo no tiene el formato esperado.');
@@ -238,14 +238,14 @@ export class Progress {
         out[r] = true;
         if (r !== id) alias.push([id, r]);
       } else {
-        out[id] = true; // se conserva aunque la guía ya no lo conozca
+        out[id] = true; // kept even if the guide no longer knows it
         desconocidos.push(id);
       }
     }
     return { checked: out, alias, desconocidos };
   }
 
-  /** Formato compatible con el Banco de datos de EVE: {"checked": {...}} del perfil activo. */
+  /** Format compatible with the "Banco de datos de EVE": the active profile's {"checked": {...}}. */
   exportData({ todo = false } = {}) {
     const out = { checked: { ...this.active.checked }, perfil: { nombre: this.active.nombre, partida: this.active.partida }, updatedAt: this.state.updatedAt || Date.now() };
     if (todo) {
@@ -268,7 +268,7 @@ export class Progress {
     if (!p) return;
     if (nombre && nombre.trim()) p.nombre = nombre.trim().slice(0, 60);
     if (partida && PARTIDAS[partida]) {
-      // El nombre sigue al tipo mientras el jugador no lo haya personalizado.
+      // The name follows the type as long as the player hasn't customized it.
       if (Object.values(PARTIDAS).includes(p.nombre)) p.nombre = PARTIDAS[partida];
       p.partida = partida;
     }
@@ -299,7 +299,7 @@ export class Progress {
     }
   }
 
-  /** Reemplaza el estado completo (por ejemplo, al llegar desde la nube). */
+  /** Replaces the whole state (for example, when it arrives from the cloud). */
   replace(state, reason = 'remoto') {
     this.state = this.load(state);
     for (const fn of this.listeners) fn(reason);

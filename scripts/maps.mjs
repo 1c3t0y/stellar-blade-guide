@@ -1,7 +1,7 @@
-// Genera los mapas esquemáticos maps/<region>.svg a partir de maps/spec/<region>.json y de los
-// campamentos de data/campamentos.json. Todo el dibujo es original: contornos y referencias trazados
-// a mano a partir de descripciones de texto, sin calcar mapas de otros sitios.
-// Uso: node scripts/maps.mjs
+// Generates the schematic maps maps/<region>.svg from maps/spec/<region>.json and the camps in
+// data/campamentos.json. All the artwork is original: outlines and landmarks drawn by hand from
+// text descriptions, without tracing maps from other sites.
+// Usage: node scripts/maps.mjs
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -50,7 +50,7 @@ function label(x, y, text, { size = 18, weight = 600, color = '#1d1b18', italic 
   return `<text x="${x}" y="${y}" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}"${italic ? ' font-style="italic"' : ''} paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">${esc(text)}</text>`;
 }
 
-// Colocación de etiquetas sin encimarse: prueba abajo, arriba, derecha e izquierda del punto.
+// Label placement without overlaps: tries below, above, right and left of the point.
 let placed = [];
 function box(x, y, w, h, anchor) {
   const x0 = anchor === 'middle' ? x - w / 2 : anchor === 'end' ? x - w : x;
@@ -118,7 +118,7 @@ function build(spec, camps) {
   for (const r of spec.referencias || []) {
     parts.push(placeLabel(r.x, r.y, r.en, { size: r.size || 16, weight: 700 }, r.es && r.es !== r.en ? r.es : null));
   }
-  // Rosa de los vientos y leyenda
+  // Compass rose and legend
   parts.push(`<g transform="translate(950 70)"><circle r="30" fill="#fff" fill-opacity=".8" stroke="#3b3730"/><path d="M0 -24 L8 4 L0 -2 L-8 4 Z" fill="#a8361a"/><text y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#3b3730">N</text></g>`);
   parts.push(label(500, 985, `${spec.titulo} · esquema aproximado, no oficial`, { size: 15, weight: 600, color: '#3b3730' }));
   parts.push('</svg>');
@@ -141,4 +141,4 @@ for (const f of fs.readdirSync(SPEC_DIR).filter((x) => x.endsWith('.json'))) {
   fs.writeFileSync(path.join(OUT_DIR, spec.region + '.svg'), build(spec, camps) + '\n');
   n++;
 }
-console.log(`Mapas generados: ${n}`);
+console.log(`Maps generated: ${n}`);

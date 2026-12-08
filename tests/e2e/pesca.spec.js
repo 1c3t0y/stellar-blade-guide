@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { SINGLE, watch } from './helpers.js';
 
-test('el mapa tiene los lugares de pesca, con sus peces, carnada y casillas', async ({ page }) => {
+test('the map has the fishing spots, with their fish, bait and checkboxes', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mapa]');
@@ -9,7 +9,7 @@ test('el mapa tiene los lugares de pesca, con sus peces, carnada y casillas', as
     await page.selectOption('#m-region', region);
     await expect(page.locator('.pin.spot')).toHaveCount(n);
   }
-  // Desde la ficha se abre el lugar elegido, aunque no sea el principal.
+  // The item sheet opens the chosen spot, even if it isn't the main one.
   await page.click('.tabs button[data-view=lista]');
   await page.fill('#f-q', 'Koi');
   await page.locator('[data-open="p-koi"]').click();
@@ -18,7 +18,7 @@ test('el mapa tiene los lugares de pesca, con sus peces, carnada y casillas', as
   await expect(page.locator('#m-region')).toHaveValue('eidos-7');
   await expect(page.locator('.spot-popup')).toContainText('reloj gigante');
   await expect(page.locator('.spot-popup li.hit')).toContainText('Koi');
-  // Marcar no cierra la ventana.
+  // Marking doesn't close the popup.
   await page.locator('.spot-popup input[data-pez="p-koi"]').click();
   await expect(page.locator('.spot-popup input[data-pez="p-koi"]')).toBeChecked();
   const s = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
@@ -26,7 +26,7 @@ test('el mapa tiene los lugares de pesca, con sus peces, carnada y casillas', as
   expect(w.errors).toEqual([]);
 });
 
-test('filtrar por región incluye los peces que se pescan ahí; sin spoilers no nombra Eidos 9', async ({ page }) => {
+test('filtering by region includes the fish caught there; spoiler-free mode does not name Eidos 9', async ({ page }) => {
   await page.goto(SINGLE);
   await page.selectOption('#f-region', 'eidos-9');
   await page.selectOption('#f-cat', 'pez');

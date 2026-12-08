@@ -1,5 +1,5 @@
-// IndexedDB para los fondos propios del mapa: imágenes que el jugador carga y que nunca salen
-// de su dispositivo. Si IndexedDB no existe o falla, la función devuelve null y la app sigue.
+// IndexedDB for the player's own map backgrounds: images they load that never leave their
+// device. If IndexedDB is missing or fails, the function returns null and the app carries on.
 
 const DB = 'sbg-fondos';
 const STORE = 'fondos';

@@ -2,7 +2,7 @@
 
 Archivos generados con `npm run build:claude` a partir de `data/*.json`. No los edites a mano: corrige los datos y vuelve a generarlos.
 
-Súbelos al conocimiento de tu proyecto de Claude junto con las instrucciones de `claude/INSTRUCCIONES-PROYECTO.md`.
+Súbelos al conocimiento de tu proyecto de Claude junto con las instrucciones de `claude/PROJECT-INSTRUCTIONS.es.md`.
 
 - eidos-7.md: 183 objetos
 - xion.md: 152 objetos
