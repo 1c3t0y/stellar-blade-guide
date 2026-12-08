@@ -269,6 +269,28 @@ body[data-view="mapa"] .fab { bottom: calc(var(--tabs-h) + var(--safe-b) + 54px)
 .toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(var(--tabs-h) + var(--safe-b) + 70px); z-index: 3000; background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 10px; max-width: calc(100vw - 32px); box-shadow: var(--shadow); }
 .toast.error { background: var(--danger); color: #fff; }
 
+/* Asistente */
+.assistant {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1500; height: 78dvh; display: flex; flex-direction: column; gap: 6px; overflow: hidden;
+  background: var(--surface); border-top: 1px solid var(--border); border-radius: 18px 18px 0 0; box-shadow: var(--shadow);
+  padding: 12px 14px calc(12px + var(--safe-b));
+}
+.assistant-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.assistant .msgs { flex: 1 1 auto; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.assistant > *:not(.msgs) { flex: none; }
+.msg { padding: 8px 12px; border-radius: 12px; white-space: pre-wrap; overflow-wrap: anywhere; max-width: 92%; }
+.msg.msg-user { align-self: flex-end; background: var(--accent-soft); }
+.msg.msg-bot { align-self: flex-start; background: var(--surface-2); }
+.id-btn { font: inherit; font-size: .85rem; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 999px; padding: 2px 8px; margin: 2px 1px; cursor: pointer; min-height: 32px; }
+.confirm { border: 2px solid var(--accent); border-radius: 10px; padding: 8px 12px; }
+.confirm ul { margin: 4px 0; padding-left: 1.2rem; }
+.ask textarea { min-height: 60px; font-family: inherit; font-size: 1rem; }
+.row.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+#hc-texto { width: 100%; }
+@media (min-width: 900px) {
+  .assistant { left: auto; right: 20px; bottom: 20px; width: 400px; height: min(640px, calc(100dvh - 140px)); border-radius: 18px; border: 1px solid var(--border); }
+}
+
 .foot { text-align: center; font-size: .8rem; color: var(--muted); padding: 0 16px 16px; }
 
 @media (min-width: 900px) {
@@ -293,3 +315,5 @@ body[data-view="mapa"] .fab { bottom: calc(var(--tabs-h) + var(--safe-b) + 54px)
   #view-mapa .legend { grid-area: lg; }
   #view-mapa .near-panel { grid-area: near; margin-top: 0; max-height: calc(100dvh - 260px); overflow-y: auto; }
 }
+
+#hc-pregunta { font-family: inherit; font-size: 1rem; }

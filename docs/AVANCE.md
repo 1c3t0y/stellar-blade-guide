@@ -17,7 +17,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 |---|---|---|
 | 1 | Esqueleto: Vite + JS sin framework, Leaflet 1.9.4, PWA (manifest + service worker), build de un solo archivo, perfiles, guardado local, importar/exportar, datos que ya existían (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos, trofeos) | hecha |
 | 2 | Great Desert completo: 20 campamentos, 67 cajas, 52 memory sticks, 19 documentos, 5 contraseñas, 16 latas, cores, módulos, trajes, 7 Stellar Tears, 10 fotos de Pisces, pesca del Oasis, esquema SVG del desierto, "Cerca de mí" | hecha |
-| 3 | Asistente con Claude: kit `claude/` (instrucciones de proyecto y del asistente, `npm run build:claude`), botón "Llevar a Claude", panel "Pregúntale a la guía" con `sample` y herramientas | pendiente |
+| 3 | Asistente con Claude: kit `claude/` (instrucciones de proyecto y del asistente, `npm run build:claude`), botón "Llevar a Claude", panel "Pregúntale a la guía" con `sample` y herramientas | hecha |
 | 4 | Resto de regiones y categorías: Eidos 7, Xion, Wasteland, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9, Spire 4 y zona final; pesca, misiones, peticiones, DLC (Emil, Volt, Scarlet), Boss Challenge | pendiente |
 | 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | pendiente |
 | 6 | Pulido: accesibilidad, rendimiento, README, licencias, GitHub Actions, pruebas | pendiente |
@@ -93,5 +93,6 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 ## Bitácora
 
 - 2026-12-07: lectura del contexto, inventario y plan.
+- 2026-12-07: fase 3. Herramientas del asistente (buscar, pendientes_cerca, progreso, marcar, desmarcar, mostrar_en_mapa) con confirmación antes de guardar; "Llevar a Claude" con texto de hasta 14,000 caracteres; kit `claude/` con conocimiento generado. Probado con un `sample` simulado: llamadas a herramientas, confirmación, mapa, IDs como botones, `not_granted`, `rate_limited` y página sin `claude.use`.
 - 2026-12-07: fase 2. Great Desert completo (campamentos con nombre deducido cruzando PowerPyx y Game8; 3 cajas y 1 módulo del dron que PowerPyx no lista, marcados como discrepancia), 25 peces, esquema SVG propio y "Cerca de mí". La entrada a Matrix 11 queda sin punto: ninguna fuente de texto dice dónde está.
 - 2026-12-07: fase 1. Migración de los datos del Banco de datos de EVE (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos) y lista completa de 45 trofeos con alias para los IDs viejos. Importar el formato anterior: sin perder marcas. Pruebas: 5 unitarias y 12 en navegador (390 px y escritorio, sin errores en consola, sin peticiones externas, PWA sin conexión).
