@@ -2,7 +2,7 @@
  "region": "great-desert",
  "titulo": "Great Desert",
  "fondo": "arena",
- "notas": "Esquema propio, dibujado a mano a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda, Dexerto y el chat original). No es el mapa del juego ni calca otros mapas. La entrada a Matrix 11 no está dibujada porque las fuentes de texto no dicen dónde está.",
+ "notas": "Esquema propio, dibujado a mano a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda, Dexerto y la versión anterior de esta guía). No es el mapa del juego ni calca otros mapas. La entrada a Matrix 11 no está dibujada porque las fuentes de texto no dicen dónde está.",
  "formas": [
   {
    "tipo": "poly",

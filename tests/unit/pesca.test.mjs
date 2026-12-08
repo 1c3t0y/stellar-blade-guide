@@ -47,9 +47,10 @@ test('cada pez aparece cerca en todas las regiones donde se pesca, en el lugar m
   assert.equal(en({ x: 850, y: 660 }), 'lp-wasteland-planta');
 });
 
-test('cruza los peces de contexto/datos-banco-eve.json cuando el archivo los traiga', (t) => {
-  const src = readJSON('contexto/datos-banco-eve.json').peces;
-  if (!src) return t.skip('datos-banco-eve.json todavía no trae "peces"');
+test('cruza los peces de datos-banco-eve.json (si existe en este equipo)', (t) => {
+  let src;
+  try { src = readJSON('datos-banco-eve.json').peces; } catch { /* archivo local, fuera del repo */ }
+  if (!src) return t.skip('sin datos-banco-eve.json en este equipo');
   const lista = Array.isArray(src) ? src : Object.values(src).find(Array.isArray);
   assert.equal(lista.length, 25);
   for (const x of lista) assert.ok(catalog.resolve(x.id), `ID sin equivalente: ${x.id}`);

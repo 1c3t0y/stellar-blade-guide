@@ -8,7 +8,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 
 - **Con ubicación:** la entrada tiene un punto en el mapa esquemático de su región (`pos`). Todos los puntos empiezan como `aprox`: los coloqué a mano sobre un esquema propio a partir de descripciones de texto, sin copiar coordenadas de ningún sitio. Un punto pasa a `confirmada` solo cuando alguien lo corrige contra el juego y la corrección entra al repositorio.
 - **Verificada:** al menos dos fuentes independientes (de autores distintos) mencionan el objeto con ese nombre en esa región, y ninguna lo contradice. El cruce es por nombre; los pasos de "cómo llegar" se escriben con palabras propias a partir de una de ellas. Si solo hay una fuente, o si las fuentes no coinciden, la entrada se muestra como "sin verificar", aunque tenga su URL.
-- **Nombre en español:** los trofeos usan el nombre oficial de España (Eliteguías). En los trajes, `nombre_es_oficial` viene del chat original y no lo pude comprobar contra el juego.
+- **Nombre en español:** los trofeos usan el nombre oficial de España (Eliteguías). En los trajes, `nombre_es_oficial` viene de la versión anterior de esta guía y no lo pude comprobar contra el juego.
 - **Discrepancia:** cuando las fuentes no coinciden, la entrada lo dice en el campo `discrepancia`, sin elegir una versión en silencio.
 
 ## Plan por fases
@@ -22,7 +22,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 | 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | hecha |
 | 6 | Pulido: accesibilidad, rendimiento, README, licencias, GitHub Actions, pruebas | hecha |
 
-Al cerrar cada fase: prueba en navegador a 390 px y en escritorio sin errores en consola, `npm run validate`, importación de `contexto/mi-progreso.json` y prueba del asistente con un `sample` simulado.
+Al cerrar cada fase: prueba en navegador a 390 px y en escritorio sin errores en consola, `npm run validate`, importación de un progreso en el formato anterior y prueba del asistente con un `sample` simulado.
 
 ## Inventario: lo que va a cubrir la guía
 
@@ -87,7 +87,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 ## Decisiones
 
 - **Coordenadas:** las páginas de Wand y MapGenie traen coordenadas en sus datos. No las uso, ni siquiera transformadas. Los puntos se ubican a mano desde descripciones de texto, y el jugador puede corregirlos con su propio fondo y el modo edición.
-- **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba el chat original ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que `mi-progreso.json` se importe sin perder marcas.
+- **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba la versión anterior de esta guía ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que el progreso anterior se importe sin perder marcas.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
 
 - **IDs de peces y contraseñas:** los peces usan `p-<slug del nombre en inglés>`, como el Banco de datos de EVE. Las contraseñas, que usaban `p-`, pasaron a `pw-`. Los IDs anteriores (`fi-…` y `p-gd-1`, etc.) quedan como alias y se traducen al importar y al cargar el progreso guardado.
@@ -97,9 +97,8 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 - **Cajas (≈300), núcleos de arma, la mayoría de módulos, cores y exospinas:** solo PowerPyx los describe uno por uno. Tienen fuente y punto, pero se muestran como "sin verificar".
 - **Campamentos de las regiones lineales** (Eidos 7, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9 y Spire 4): las fuentes no dan su nombre en el juego, así que van con el número de PowerPyx ("Eidos 7 Camp #3"). En el Great Desert y en Wasteland sí tienen nombre (cruce de PowerPyx, Game8 y Wand). En el desierto, los números 2, 3 y 4 podrían estar intercambiados; en Wasteland, los números 1 y 2.
-- **Nombres de trofeos en español latinoamericano:** sin verificar. Se usa el nombre de España (Eliteguías) y el del chat original queda como alternativo.
+- **Nombres de trofeos en español latinoamericano:** sin verificar. Se usa el nombre de España (Eliteguías) y el de la versión anterior queda como alternativo.
 - **`nombre_es_oficial` de los trajes:** viene de la versión anterior de esta guía y no se pudo comprobar contra el juego.
-- **Peces del Banco de datos:** el zip del 8 de diciembre no trae el bloque `peces` en `datos-banco-eve.json`, así que los datos salen de las guías. Cuando el archivo lo traiga, `npm test` comprueba que cada ID tenga equivalente.
 - **Lugares de pesca con una sola guía:** la alcantarilla de Eidos 7 (solo GamesRadar, y solo para Channel Catfish) y los que la ficha de cada pez marca como "1 de 4 guías".
 - **Boss Challenge:** ninguna fuente legible da la lista completa de los 19 jefes; la guía lista los retos con premio verificado y una lista parcial de jefes.
 - **Códigos de las Stellar Tears:** la ubicación está verificada con Sportskeeda, pero el código de cada una solo viene de la versión anterior de esta guía.
@@ -121,4 +120,4 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - 2026-12-07: fase 4. Todas las regiones con los coleccionables de PowerPyx (los conteos por categoría cuadran con su desglose: 89 campamentos, 112 documentos, 186 memory sticks, 23 contraseñas, 20 + 20 cores, 15 módulos del Tumbler, 12 exospinas). 35 misiones, 28 peticiones, 5 misiones de NIKKE, retos del Boss Challenge y mecánicas. Las 49 latas, cruzadas con Game8. Pendiente: la lista completa de los 19 jefes del Boss Challenge (ninguna fuente legible la trae) y los nombres en el juego de los campamentos de las regiones lineales.
 - 2026-12-07: fase 3. Herramientas del asistente (buscar, pendientes_cerca, progreso, marcar, desmarcar, mostrar_en_mapa) con confirmación antes de guardar; "Llevar a Claude" con texto de hasta 14,000 caracteres; kit `claude/` con conocimiento generado. Probado con un `sample` simulado: llamadas a herramientas, confirmación, mapa, IDs como botones, `not_granted`, `rate_limited` y página sin `claude.use`.
 - 2026-12-07: fase 2. Great Desert completo (campamentos con nombre deducido cruzando PowerPyx y Game8; 3 cajas y 1 módulo del dron que PowerPyx no lista, marcados como discrepancia), 25 peces, esquema SVG propio y "Cerca de mí". La entrada a Matrix 11 queda sin punto: ninguna fuente de texto dice dónde está.
-- 2026-12-07: fase 1. Migración de los datos del Banco de datos de EVE (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos) y lista completa de 45 trofeos con alias para los IDs viejos. Importar el formato anterior: sin perder marcas. Pruebas: 5 unitarias y 12 en navegador (390 px y escritorio, sin errores en consola, sin peticiones externas, PWA sin conexión).
+- 2026-12-07: fase 1. Migración de los datos del Banco de datos de EVE (130 trajes, 49 latas, 15 Stellar Tears, 31 fotos) y lista completa de 45 trofeos con alias para los IDs viejos. Importar el formato anterior: sin perder marcas, con los IDs viejos traducidos. Pruebas: 5 unitarias y 12 en navegador (390 px y escritorio, sin errores en consola, sin peticiones externas, PWA sin conexión).

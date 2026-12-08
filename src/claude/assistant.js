@@ -1,5 +1,5 @@
 // "Pregúntale a la guía": asistente dentro de la app, solo cuando corre como artifact de Claude con la
-// capacidad `sample`. Contrato del runtime (ver contexto/CONTEXTO.md):
+// capacidad `sample`. Contrato del runtime:
 //  - const sample = await claude.use("sample") → null si no está disponible: el panel no aparece.
 //  - await sample(input, { tools, onText, signal, modelTier, cache:false }) → { text, truncated }.
 //  - sample no tiene memoria: en cada llamada van las instrucciones, el historial corto y el contexto.

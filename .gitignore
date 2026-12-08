@@ -7,7 +7,11 @@ playwright-report/
 *.log
 .DS_Store
 
-# Progreso personal: nunca va al repositorio
+# Archivos personales: se quedan en el equipo, nunca en el repo
 mi-progreso*.json
-# El zip original trae mi-progreso.json dentro
+/contexto/
+/CONTEXTO.md
+/PROMPT.md
+/datos-banco-eve.json
+# Respaldos comprimidos
 *.zip

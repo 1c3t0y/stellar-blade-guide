@@ -2,7 +2,7 @@
  "region": "wasteland",
  "titulo": "Wasteland",
  "fondo": "arena",
- "notas": "Esquema propio de Wasteland, dibujado a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda y el chat original); no es el mapa del juego.",
+ "notas": "Esquema propio de Wasteland, dibujado a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda y la versión anterior de esta guía); no es el mapa del juego.",
  "formas": [
   {
    "tipo": "poly",
