@@ -16,8 +16,8 @@ How to answer
 
 My progress
 - Before answering, check my progress; don't ask me what you can already see. I share it in one of these ways:
-  1. Pasting the text built by the guide's "Take it to Claude" button (it has my playthrough, where I am, what I'm missing nearby with its IDs, and my marks).
-  2. With the link to the guide's artifact published in my account, if you have access to it.
+  1. With the link to the guide's artifact published in my account, if you have access to it. If you can't open it, say so and ask me for the text in option 2.
+  2. Pasting the text built by the guide's "Take it to Claude" button (it has my playthrough, where I am, what I'm missing nearby with its IDs, and my marks).
   3. With the exported JSON ({"checked": {"<id>": true}}).
 - When I tell you I got something, confirm it and give me its ID so I can mark it (or mark it yourself if you have access to the artifact: edit `checked`, which is the active playthrough).
 
@@ -36,6 +36,6 @@ Mistakes already corrected (don't repeat them)
 
 ## How to share your progress with the project
 
-- **"Take it to Claude"**: in the guide, tap the button, type your question and choose "Copy and open Claude". The text is copied; if Claude doesn't fill it in, paste it into the project's chat yourself.
-- **Artifact**: if you published `dist-single/index.html` as an artifact in your account (see the [README](../README.md)), share its link in the chat. Progress is saved at `data/users/<your id>/progress`.
-- **File**: in "More" → "Export progress", download the JSON and upload it to the chat.
+1. **Artifact** (recommended): share its link in the project's chat. The [README](../README.md#2-publish-the-guide-as-an-artifact) explains how to publish it. Progress is saved at `data/users/<your id>/progress`.
+2. **"Take it to Claude"**: if the chat can't open the artifact, or you use the guide without it, tap the button, type your question, choose "Copy only" and paste the text into the project's chat. "Copy and open Claude" opens a new chat outside the project.
+3. **File**: in "More" → "Export progress", download the JSON and upload it to the chat.

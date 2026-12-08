@@ -6,15 +6,49 @@
 
 An interactive guide, in English and Spanish, to reach 100% in Stellar Blade: the base game, the NieR:Automata and Goddess of Victory: NIKKE DLCs and the free updates (Bayonetta included).
 
+- **Made to use with Claude**: a project that knows the whole guide, and the guide as an artifact, with your progress in your account and an assistant inside. [Set it up](#use-it-in-claude-recommended).
 - **Checklists** by category and region, with search, filters, "hide collected", counters and progress bars.
 - **Original schematic maps** of every region, with each point marked as approximate or confirmed, your own background (your screenshot of the in-game map) and an edit mode to fix points and add pins.
 - **"Near me"**: tap the map or pick a camp and it lists what you're missing around you, closest first.
 - **Several playthroughs** (first, NG+, NG++…) with separate progress; whatever carries over between them (cans, camps, outfits, data bank, fish) is counted automatically.
 - **English and Spanish**: the **ES / EN** button at the top switches the whole guide, with no reload and without touching your progress.
 - **Spoiler-free mode**: choose how far you've got and later bosses, regions and endings are hidden.
-- **Claude assistant**: the "Take it to Claude" button and, in the artifact version, the "Ask the guide" panel.
 
-No backend, no accounts, no ads and no tracking.
+No backend, no ads and no tracking. It also works [without Claude](#other-ways-computer-and-phone), on a computer or phone.
+
+## Use it in Claude (recommended)
+
+You set up two things once: a **project**, so Claude knows the guide, and the **artifact**, which is the guide itself with its maps, your progress and an assistant. Each one also works without the other. Afterwards you can open both in Claude on the web, the desktop app and the mobile app.
+
+### 1. Create the project
+
+1. In claude.ai, create a **Project** (for example, "Stellar Blade 100%").
+2. Add the knowledge, in one of these two ways:
+   - **With GitHub:** in the project knowledge, tap **+** → **GitHub**, pick this repository and select the `claude/knowledge/` folder. When the guide changes, use **Sync now**. It only works in private projects, and if the repository is private you have to give the Claude GitHub App access to it.
+   - **By hand:** upload the files in [`claude/knowledge/`](claude/knowledge/).
+3. Copy the block from [`claude/PROJECT-INSTRUCTIONS.md`](claude/PROJECT-INSTRUCTIONS.md) into the project's instructions.
+
+Add only one language: the Spanish files, in `claude/conocimiento/`, have the same content.
+
+### 2. Publish the guide as an artifact
+
+Saving your progress in an artifact needs a paid Claude plan.
+
+1. Get `index.html`: on GitHub, open **Actions**, choose the latest successful run, download `single-file-guide` and unzip it. Or generate it with `npm run build:single` (it ends up in `dist-single/`).
+2. Upload it to a Claude chat and ask: *"Publish this file as it is, as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
+3. If that chat can't publish the file, ask for the same thing in [Claude Code](https://code.claude.com/docs/en/artifacts), from the folder where you have it. Claude's documentation doesn't say whether a regular chat can publish an HTML file you upload.
+4. Open the artifact. It starts private: only you can see it.
+5. If you already had progress somewhere else, bring it in with **More → Import progress**.
+
+Progress is saved in your account, at `data/users/<your id>/progress`.
+
+### 3. While you play
+
+- **In the project's chat:** say where you are or what you just got: *"I'm at the Oasis in the Great Desert, what am I missing nearby?"*. Share the artifact's link so Claude can check your progress and mark what you collect.
+- **If that chat can't open the artifact:** in the guide, choose where you are in "Nearby" or on the map, tap **Take it to Claude**, then **Copy only**, and paste the text into the project's chat. It has your playthrough, where you are and what you're missing nearby, with its IDs.
+- **Inside the artifact:** tap **Ask the guide**. The first time, Claude asks for your permission, and it counts toward your plan's usage. This assistant has no web search: it answers from the guide's data and your progress, and asks for confirmation before saving any change.
+
+**No setup:** in any version of the guide, **Take it to Claude → Copy and open Claude** opens a new chat with that text (inside the artifact, you then tap **Open Claude**). If the chat shows up empty, paste it; it's already copied.
 
 ## What it covers
 
@@ -29,71 +63,21 @@ The detailed status, with what's missing and what couldn't be verified, is in [d
 - **"Sources disagree":** the entry explains how they differ instead of silently picking one version.
 - **Map points:** placed by hand on original schematics, from text descriptions. That's why they are approximate. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
 
-## Use it
+## Other ways: computer and phone
 
-The first time, the guide opens in Spanish if your browser is in Spanish and in English otherwise. Switch with **ES / EN**; it's remembered on that device.
+Without Claude, the guide also works as a web page. There, progress stays on each device and the "Ask the guide" panel isn't available.
 
-### In the browser
+- **In the browser:** open the repository's GitHub Pages site (`https://<user>.github.io/<repository>/`), available when the repository is public.
+- **Installed on iPhone (Safari):** open that page, tap Share (the square with the arrow pointing up) and choose "Add to Home Screen".
+- **Installed on Android (Chrome):** open that page, tap ⋮ and choose "Install app" (or "Add to Home screen").
 
-Open the repository's GitHub Pages site (`https://<user>.github.io/<repository>/`), available when the repository is public. Your progress is saved in that browser.
+Once installed, open it one time while online; after that it works offline.
 
-### Install it on your phone (works offline)
+## Language and progress
 
-**iPhone (Safari):**
-1. Open the guide in Safari.
-2. Tap the Share button (the square with the arrow pointing up).
-3. Choose "Add to Home Screen" and tap "Add".
-4. Open it once while online; after that it works offline.
-
-**Android (Chrome):**
-1. Open the guide in Chrome.
-2. Tap the ⋮ menu and choose "Install app" (or "Add to Home screen").
-3. Confirm. Open it once while online; after that it works offline.
-
-Your progress lives on that device. To move it to another one, use **More → Export progress** and then **More → Import progress** on the other.
-
-### Save, export and import
-
-- Progress saves by itself, in the browser.
-- **Export** downloads or copies a JSON in the format `{"checked": {"<id>": true}}`, compatible with the "Banco de datos de EVE", the tracker this guide grew out of.
-- **Import** accepts that format by pasting the text or choosing the file. It merges the marks without removing any and translates old IDs.
-
-## Use the guide with Claude
-
-There are three ways, from the simplest to the most complete.
-
-### 1. The "Take it to Claude" button (all versions)
-
-1. In the guide, choose where you are (camp or point) in "Nearby" or on the map.
-2. Tap **Take it to Claude**, type your question and choose **Copy and open Claude**.
-3. claude.ai opens with the text: your playthrough, where you are, what you're missing nearby with its IDs, and your question. If the chat shows up empty, paste the text; it's already copied.
-
-### 2. A Claude project with this guide's kit
-
-1. In claude.ai, create a **Project** (for example, "Stellar Blade 100%").
-2. Give it the knowledge, in one of these two ways:
-   - Connect this repository through the project's **GitHub integration** and choose the `claude/knowledge/` folder.
-   - Or upload the files in [`claude/knowledge/`](claude/knowledge/) by hand: one per region, `general.md` and `mechanics.md`. The Spanish ones are in `claude/conocimiento/`.
-3. Copy the instructions block from [`claude/PROJECT-INSTRUCTIONS.md`](claude/PROJECT-INSTRUCTIONS.md) into the project's instructions.
-4. Share your progress in each chat, whichever way you prefer:
-   - the text from **Take it to Claude**;
-   - the link to your artifact (option 3);
-   - the exported JSON.
-
-The knowledge files are generated with `npm run build:claude` from `data/`. Don't edit them by hand.
-
-### 3. The guide as a Claude artifact, with the assistant inside
-
-The single-file version (`dist-single/index.html`) requests nothing from the internet and works as a Claude artifact:
-
-1. Download `index.html` from the GitHub Actions artifacts, or generate it with `npm run build:single`.
-2. Open a chat in claude.ai, upload the file and ask: *"Publish this file as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
-3. Open the artifact:
-   - Your progress is saved in your account, at `data/users/<your id>/progress`, in the same format as the "Banco de datos de EVE".
-   - The **Ask the guide** panel appears. The first time, Claude asks for your permission.
-4. Share the artifact's link in your chats or your project so Claude can read your progress and mark what you collect.
-
-The assistant has no web search: it answers from the guide's data and your progress. It asks for confirmation before saving any change, and you can open whatever it mentions with "See on the map". If something isn't in the data, it suggests "Take it to Claude".
+- **Language:** the first time, the guide opens in Spanish if your browser is in Spanish and in English otherwise. Switch with **ES / EN**; it's remembered on that device.
+- **More → Export progress** downloads or copies a JSON in the format `{"checked": {"<id>": true}}`, compatible with the "Banco de datos de EVE", the tracker this guide grew out of.
+- **More → Import progress** accepts that format, by pasting the text or choosing the file. It merges the marks without removing any and translates old IDs. It's also how you move your progress from one device to another, or to the artifact.
 
 ## Corrections and contributions
 
@@ -120,7 +104,7 @@ npm run validate       # checks data/*.json (schema, unique IDs, sources, coordi
 npm test               # unit tests
 npm run build          # dist/ for GitHub Pages (PWA with service worker)
 npm run build:single   # self-contained dist-single/index.html (artifact)
-npm run build:claude   # claude/knowledge/*.md and claude/conocimiento/*.md
+npm run build:claude   # claude/knowledge/*.md and claude/conocimiento/*.md (don't edit them by hand)
 npm run status         # updates the table in docs/STATUS.md and docs/STATUS.es.md
 npx playwright install chromium && npm run test:e2e   # browser tests (after the builds)
 node scripts/maps.mjs  # regenerates the SVG schematics from maps/spec/

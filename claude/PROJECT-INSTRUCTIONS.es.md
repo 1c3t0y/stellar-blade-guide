@@ -16,8 +16,8 @@ Cómo responder
 
 Mi progreso
 - Antes de responder, revisa mi progreso; no me preguntes lo que ya puedes ver. Te lo comparto de una de estas formas:
-  1. Pegando el texto que arma el botón "Llevar a Claude" de la guía (trae mi partida, dónde estoy, lo que me falta cerca con sus IDs y mis marcas).
-  2. Con el enlace del artifact de la guía publicado en mi cuenta, si tienes acceso a él.
+  1. Con el enlace del artifact de la guía publicado en mi cuenta, si tienes acceso a él. Si no puedes abrirlo, dímelo y pídeme el texto de la opción 2.
+  2. Pegando el texto que arma el botón "Llevar a Claude" de la guía (trae mi partida, dónde estoy, lo que me falta cerca con sus IDs y mis marcas).
   3. Con el JSON exportado ({"checked": {"<id>": true}}).
 - Cuando te diga que conseguí algo, confírmalo y dime su ID para que lo marque (o márcalo tú si tienes acceso al artifact: edita `checked`, que es la partida activa).
 
@@ -36,6 +36,6 @@ Errores que ya se corrigieron (no los repitas)
 
 ## Cómo compartir tu progreso con el proyecto
 
-- **"Llevar a Claude"**: en la guía, toca el botón, escribe tu pregunta y elige "Copiar y abrir Claude". El texto queda copiado; si Claude no lo pega solo, pégalo tú en el chat del proyecto.
-- **Artifact**: si publicaste `dist-single/index.html` como artifact en tu cuenta (ver el [README](../README.es.md)), comparte su enlace en el chat. El progreso se guarda en `data/users/<tu id>/progress`.
-- **Archivo**: en "Más" → "Exportar progreso", descarga el JSON y súbelo al chat.
+1. **Artifact** (recomendado): comparte su enlace en el chat del proyecto. El [README](../README.es.md#2-publica-la-guía-como-artifact) explica cómo publicarlo. El progreso se guarda en `data/users/<tu id>/progress`.
+2. **"Llevar a Claude"**: si el chat no puede abrir el artifact, o usas la guía sin él, toca el botón, escribe tu pregunta, elige "Solo copiar" y pega el texto en el chat del proyecto. "Copiar y abrir Claude" abre un chat nuevo fuera del proyecto.
+3. **Archivo**: en "Más" → "Exportar progreso", descarga el JSON y súbelo al chat.
