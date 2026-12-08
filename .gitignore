@@ -8,6 +8,6 @@ playwright-report/
 .DS_Store
 
 # Progreso personal: nunca va al repositorio
-contexto/mi-progreso.json
+mi-progreso*.json
 # El zip original trae mi-progreso.json dentro
 *.zip

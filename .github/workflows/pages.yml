@@ -46,13 +46,14 @@ jobs:
           name: guia-un-solo-archivo
           path: dist-single/index.html
       - name: Preparar Pages
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && !github.event.repository.private
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist
 
   publicar:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    # Solo si el repositorio es público: Pages no está disponible en repos privados del plan gratuito.
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && !github.event.repository.private
     needs: validar
     runs-on: ubuntu-latest
     environment:
