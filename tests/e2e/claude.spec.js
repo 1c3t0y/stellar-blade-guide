@@ -6,16 +6,18 @@ function mockClaude(mode = 'ok') {
   return ({ mode }) => {
     window.__dbWrites = [];
     window.__calls = [];
-    // db en memoria: lo guardado sobrevive a una recarga, como en la cuenta.
-    const read = () => JSON.parse(sessionStorage.getItem('__doc') || 'null');
-    const snap = () => { const d = read(); return { exists: !!d, data: () => d, metadata: { fromCache: mode === 'sin-red', hasPendingWrites: false } }; };
+    // La cuenta simulada vive en Node (conCuenta), fuera del navegador; sin eso, en memoria.
+    let mem = null;
+    const leer = async () => (window.__leer ? window.__leer() : mem);
+    const guardar = async (d) => { if (window.__guardar) await window.__guardar(d); else mem = d; };
+    const snap = (d) => ({ exists: !!d, data: () => d, metadata: { fromCache: mode === 'sin-red', hasPendingWrites: false } });
     const subs = [];
-    window.__remoto = (d) => { sessionStorage.setItem('__doc', JSON.stringify(d)); subs.forEach((f) => f(snap())); };
+    window.__remoto = async (d) => { await guardar(d); subs.forEach((f) => f(snap(d))); };
     const db = {
       doc(path) {
         return {
-          get: async () => snap(),
-          set: async (v) => { window.__dbWrites.push({ path, v: JSON.parse(JSON.stringify(v)) }); window.__remoto(v); },
+          get: async () => snap(await leer()),
+          set: async (v) => { await window.__remoto(v); window.__dbWrites.push({ path, v: JSON.parse(JSON.stringify(v)) }); },
           onSnapshot: (f) => { subs.push(f); return () => {}; },
         };
       },
@@ -156,11 +158,18 @@ test('Llevar a Claude: copia el texto y abre claude.ai/new?q=', async ({ page, c
 });
 
 const CUENTA = { perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked: { 'p-koi': true, 'c-pixie': true } }], perfilActivo: 'p1', checked: { 'p-koi': true, 'c-pixie': true }, updatedAt: 1 };
+/** Cuenta guardada fuera del navegador, para que una recarga no pueda perderla. */
+async function conCuenta(page, doc) {
+  const cuenta = { doc };
+  await page.exposeFunction('__leer', () => cuenta.doc);
+  await page.exposeFunction('__guardar', (d) => { cuenta.doc = d; });
+  return cuenta;
+}
 const marcas = (page) => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('sbg.progreso.v1')).perfiles[0].checked).sort());
 
 test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas y desmarcas de otro lado', async ({ page }) => {
   await page.addInitScript(mockClaude(), { mode: 'ok' });
-  await page.addInitScript((d) => { if (!sessionStorage.getItem('__doc')) sessionStorage.setItem('__doc', JSON.stringify(d)); }, CUENTA);
+  const cuenta = await conCuenta(page, CUENTA);
   await page.goto(SINGLE);
   await expect(page.locator('#perfil')).toContainText('NG+');
   expect(await marcas(page)).toEqual(['c-pixie', 'p-koi']);
@@ -173,9 +182,11 @@ test('cuenta: abrir la guía no escribe nada y trae lo guardado; respeta marcas 
   await page.fill('#f-q', 'Koi');
   await page.locator('#cb-p-koi').click();
   await expect.poll(() => page.evaluate(() => window.__dbWrites.length)).toBe(1);
+  expect(Object.keys(cuenta.doc.checked)).toEqual(['c-starwell']);
   await page.reload();
   await page.waitForTimeout(900);
   expect(await marcas(page)).toEqual(['c-starwell']);
+  expect(Object.keys(cuenta.doc.checked)).toEqual(['c-starwell']);
 });
 
 test('cuenta: sin respuesta del servidor no se escribe nada', async ({ page }) => {

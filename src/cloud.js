@@ -7,7 +7,7 @@
 // respuesta real del servidor: un "no existe" que viene de la caché no significa que no haya nada guardado.
 import { app } from './app.js';
 import { merge3, sameState, hasMarks } from './core/progress.js';
-import { readJSON, writeJSON, KEYS } from './lib/storage.js';
+import { readJSON, writeJSON, remove, KEYS } from './lib/storage.js';
 
 let ref = null;
 let uid = null;
@@ -20,7 +20,9 @@ const clone = (s) => JSON.parse(JSON.stringify({ perfiles: s.perfiles, perfilAct
 
 function setBase(state) {
   base = clone(state);
-  writeJSON(KEYS.sync, { uid, base });
+  // La base solo sirve junto al progreso que le corresponde. Si este navegador no pudo guardar el progreso, se
+  // descarta: la próxima vez se unen las marcas en lugar de tomar lo viejo como un cambio hecho aquí.
+  if (!writeJSON(KEYS.progreso, app.progress.state) || !writeJSON(KEYS.sync, { uid, base })) remove(KEYS.sync);
 }
 
 function schedule(ms) {
