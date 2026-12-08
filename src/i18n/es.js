@@ -130,7 +130,7 @@ export default {
   'mas.tema.claro': 'Claro',
   'mas.tema.oscuro': 'Oscuro',
   'mas.acerca': 'Acerca de',
-  'mas.licencias': 'Código MIT · Datos CC BY 4.0',
+  'mas.licencias': 'Código GPL-3.0 · Datos CC BY 4.0',
 
   'claude.llevar': 'Llevar a Claude',
   'claude.preguntar': 'Pregúntale a la guía',

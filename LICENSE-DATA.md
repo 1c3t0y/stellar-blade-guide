@@ -18,4 +18,4 @@ You can share and adapt the data for any purpose, even commercially, as long as 
 
 The names of the game's items, places and characters belong to their owners and are mentioned only to identify each thing. This guide is unofficial and has no relation to Shift Up or Sony.
 
-The code (everything else) uses the MIT license: see [LICENSE](LICENSE).
+The code (everything else) uses the GNU GPL, version 3 or later: see [LICENSE](LICENSE).

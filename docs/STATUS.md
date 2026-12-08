@@ -110,6 +110,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-08.
 
 ## Log
 
+- 2026-12-08: the code license changes from MIT to GPL-3.0-or-later. The data stays under CC BY 4.0.
 - 2026-12-08: repository in English, with a Spanish version of each document.
 - 2026-12-08: Claude artifact. Account sync that merges changes between devices and never writes without a server answer, in-page dialogs and downloads that work inside Claude.
 - 2026-12-08: fishing and Ocean String.

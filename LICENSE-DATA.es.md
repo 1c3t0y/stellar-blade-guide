@@ -18,4 +18,4 @@ Puedes compartir y adaptar los datos para cualquier fin, incluso comercial, siem
 
 Los nombres de objetos, lugares y personajes del juego son de sus dueños y se citan solo para identificar cada cosa. Esta guía es no oficial y no tiene relación con Shift Up ni Sony.
 
-El código (todo lo demás) usa la licencia MIT: ver [LICENSE](LICENSE).
+El código (todo lo demás) usa la GNU GPL, versión 3 o posterior: ver [LICENSE](LICENSE).

@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Unofficial interactive guide to 100% Stellar Blade, in Spanish: checklists, maps and a Claude assistant.",
-  "license": "MIT",
+  "license": "GPL-3.0-or-later",
   "type": "module",
   "scripts": {
     "dev": "vite",

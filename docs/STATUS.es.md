@@ -110,6 +110,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 ## Bitácora
 
+- 2026-12-08: la licencia del código cambia de MIT a GPL-3.0-or-later. Los datos siguen con CC BY 4.0.
 - 2026-12-08: repositorio en inglés, con versión en español de cada documento.
 - 2026-12-08: artifact de Claude. Sincronización con la cuenta que combina los cambios entre dispositivos y nunca escribe sin respuesta del servidor, diálogos propios y descargas que funcionan dentro de Claude.
 - 2026-12-08: pesca y Ocean String.

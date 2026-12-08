@@ -142,5 +142,5 @@ Every entry links its sources. The main ones are [PowerPyx](https://www.powerpyx
 
 - Stellar Blade and everything related to it are trademarks and property of their owners (Shift Up Corporation and Sony Interactive Entertainment). This guide is an unofficial fan project, with no affiliation to or endorsement from them.
 - It includes no material from the game: no logos, art, screenshots or icons. The app icon and the maps are original drawings.
-- **Code:** [MIT](LICENSE) license.
+- **Code:** [GNU General Public License](LICENSE), version 3 or (at your option) any later version (`GPL-3.0-or-later`). You can use, modify and share it; if you distribute a modified version, it must stay under the GPL with its source code available. Copyright (C) 2026 Stellar Blade 100% Guide contributors. It comes with no warranty.
 - **Data** (`data/`, `maps/` and `claude/conocimiento/`): [CC BY 4.0](LICENSE-DATA.md) license. You can reuse it with attribution.
