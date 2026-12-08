@@ -44,7 +44,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 420,
+    "y": 330,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-vibrant-cat",
@@ -59,7 +64,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 600,
+    "y": 110,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-rare-cat",
@@ -74,7 +84,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 655,
+    "y": 445,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-flamboyant-cat",
@@ -89,7 +104,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 432,
+    "y": 348,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-cute-cat",
@@ -104,7 +124,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 470,
+    "y": 485,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-graceful-cat",
@@ -120,7 +145,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 95,
+    "y": 850,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-precious-cat",
@@ -135,7 +165,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 505,
+    "y": 660,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-joyful-cat",
@@ -150,7 +185,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 645,
+    "y": 482,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-pure-cat",
@@ -165,7 +205,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 450,
+    "y": 628,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-mysterious-cat",
@@ -180,7 +225,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 212,
+    "y": 912,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-dreaming-cat",
@@ -195,7 +245,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-xion"
-   ]
+   ],
+   "pos": {
+    "x": 130,
+    "y": 878,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-vibrant-butterfly",
@@ -211,7 +266,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 112,
+    "y": 772,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-rare-butterfly",
@@ -226,7 +286,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 106,
+    "y": 432,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-flamboyant-butterfly",
@@ -241,7 +306,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 90,
+    "y": 350,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-cute-butterfly",
@@ -256,7 +326,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 572,
+    "y": 78,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-graceful-butterfly",
@@ -271,7 +346,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 950,
+    "y": 330,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-precious-butterfly",
@@ -286,7 +366,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 620,
+    "y": 335,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-joyful-butterfly",
@@ -301,7 +386,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 735,
+    "y": 482,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-pure-butterfly",
@@ -316,7 +406,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 905,
+    "y": 452,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-mysterious-butterfly",
@@ -331,7 +426,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 540,
+    "y": 282,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-dreaming-butterfly",
@@ -346,7 +446,12 @@
    "fuentes": [
     "wand-fotos",
     "wand-wl"
-   ]
+   ],
+   "pos": {
+    "x": 862,
+    "y": 610,
+    "precision": "aprox"
+   }
   },
   {
    "id": "f-vibrant-fish",

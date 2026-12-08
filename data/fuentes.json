@@ -112,11 +112,6 @@
    "url": "https://wand.com/maps/stellar-blade/great-desert/checklist/collectibles/photos"
   },
   {
-   "id": "wand-contrasenas",
-   "nombre": "Wand: contraseñas",
-   "url": "https://wand.com/maps/stellar-blade/great-desert/checklist/data-bank/passcodes"
-  },
-  {
    "id": "g8-trajes",
    "nombre": "Game8: trajes y nanotrajes",
    "url": "https://game8.co/games/Stellar-Blade/archives/451475"
@@ -145,11 +140,6 @@
    "id": "ath-bayo",
    "nombre": "AllThings.How: colaboración Bayonetta",
    "url": "https://allthings.how/stellar-blade-bayonetta-collaboration-all-four-couture-bullet-outfits/"
-  },
-  {
-   "id": "ps-gd",
-   "nombre": "Push Square: recorrido del Great Desert",
-   "url": "https://www.pushsquare.com/guides/stellar-blade-great-desert-walkthrough-cans-design-patterns-beta-cores-body-cores-exospines-passcodes-camps"
   },
   {
    "id": "eliteguias",
@@ -192,11 +182,6 @@
    "url": "https://game8.co/games/Stellar-Blade/archives/452476"
   },
   {
-   "id": "g8-al",
-   "nombre": "Game8: guía de Altess Levoire",
-   "url": "https://game8.co/games/Stellar-Blade/archives/452494"
-  },
-  {
    "id": "g8-m11",
    "nombre": "Game8: guía de Matrix 11",
    "url": "https://game8.co/games/Stellar-Blade/archives/453170"
@@ -215,6 +200,61 @@
    "id": "g8-s4",
    "nombre": "Game8: guía de Spire 4",
    "url": "https://game8.co/games/Stellar-Blade/archives/453200"
+  },
+  {
+   "id": "g8-misiones",
+   "nombre": "Game8: misiones secundarias y peticiones",
+   "url": "https://game8.co/games/Stellar-Blade/archives/451189"
+  },
+  {
+   "id": "g8-peticiones",
+   "nombre": "Game8: peticiones del tablón",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452081"
+  },
+  {
+   "id": "g8-lily",
+   "nombre": "Game8: cómo subir la afinidad de Lily",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452553"
+  },
+  {
+   "id": "g8-finales",
+   "nombre": "Game8: finales",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452362"
+  },
+  {
+   "id": "g8-perdibles",
+   "nombre": "Game8: perdibles y puntos de no retorno",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452535"
+  },
+  {
+   "id": "g8-boss",
+   "nombre": "Game8: modo Boss Challenge",
+   "url": "https://game8.co/games/Stellar-Blade/archives/452995"
+  },
+  {
+   "id": "g8-nikke",
+   "nombre": "Game8: misiones del DLC NIKKE",
+   "url": "https://game8.co/games/Stellar-Blade/archives/528694"
+  },
+  {
+   "id": "g8-nikke-trajes",
+   "nombre": "Game8: trajes del DLC NIKKE",
+   "url": "https://game8.co/games/Stellar-Blade/archives/528880"
+  },
+  {
+   "id": "g8-nikke-inicio",
+   "nombre": "Game8: cómo empezar el DLC NIKKE",
+   "url": "https://game8.co/games/Stellar-Blade/archives/528700"
+  },
+  {
+   "id": "g8-emil",
+   "nombre": "Game8: dónde encontrar a Emil",
+   "url": "https://game8.co/games/Stellar-Blade/archives/530014"
+  },
+  {
+   "id": "g8-nier",
+   "nombre": "Game8: trajes del DLC NieR:Automata",
+   "url": "https://game8.co/games/Stellar-Blade/archives/530163"
   }
  ]
 }

@@ -49,7 +49,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-black-pearl",
@@ -165,10 +170,10 @@
     "ppx-trajes",
     "ppx-gd"
    ],
-   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
    "pos": {
-    "x": 770,
-    "y": 610,
+    "x": 805,
+    "y": 765,
     "precision": "aprox"
    },
    "relacion": [
@@ -259,7 +264,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-daily-biker",
@@ -280,7 +290,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-daily-denim",
@@ -301,7 +316,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-daily-force",
@@ -501,7 +521,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-keyhole-suit",
@@ -521,7 +546,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-la-vie-en-rose",
@@ -607,7 +637,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-ocean-maid",
@@ -692,7 +727,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-photogenic",
@@ -745,7 +785,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-planet-diving-suit-3rd",
@@ -1180,6 +1225,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 556,
+    "y": 546,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-7",
+   "relacion": [
+    "b-s4-22"
    ]
   },
   {
@@ -1232,6 +1286,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 797,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "campamento": "cp-m11-7",
+   "relacion": [
+    "b-m11-33"
    ]
   },
   {
@@ -1253,6 +1316,14 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 451,
+    "y": 78,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-m11-06"
    ]
   },
   {
@@ -1274,6 +1345,16 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 153,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "campamento": "cp-m11-5",
+   "relacion": [
+    "b-m11-21",
+    "b-m11-22"
    ]
   },
   {
@@ -1347,6 +1428,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 769,
+    "y": 183,
+    "precision": "aprox"
+   },
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "relacion": [
+    "b-wl-33"
    ]
   },
   {
@@ -1368,7 +1458,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-emerald-passion",
@@ -1389,6 +1484,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 152,
+    "y": 657,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-11",
+   "relacion": [
+    "b-e7-33"
    ]
   },
   {
@@ -1410,7 +1514,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-fourseconds-denim",
@@ -1431,7 +1540,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-fourseconds-striped-denim",
@@ -1473,6 +1587,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 783,
+    "y": 105,
+    "precision": "aprox"
+   },
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "relacion": [
+    "b-wl-31"
    ]
   },
   {
@@ -1494,7 +1617,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-keyhole-dress",
@@ -1516,7 +1644,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-orca-pathfinder",
@@ -1537,7 +1670,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-orca-techie",
@@ -1600,7 +1738,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-planet-diving-suit-3rd-v2",
@@ -1686,7 +1829,12 @@
     "g8-trajes",
     "gr-trajes"
    ],
-   "discrepancia": "Las guías no coinciden en cuándo aparece el patrón en la tienda de Roxanne: unas dicen después de Abyss Levoire y otras al volver de Spire 4."
+   "discrepancia": "Las guías no coinciden en cuándo aparece el patrón en la tienda de Roxanne: unas dicen después de Abyss Levoire y otras al volver de Spire 4.",
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-punk-style",
@@ -1729,7 +1877,12 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-resonance",
@@ -1752,7 +1905,16 @@
     "gr-trajes",
     "ppx-trajes"
    ],
-   "etiqueta": "Eidos 9"
+   "etiqueta": "Eidos 9",
+   "pos": {
+    "x": 219,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e9-5",
+   "relacion": [
+    "b-e9-23"
+   ]
   },
   {
    "id": "s-ngp-speeder-s-high",
@@ -1773,6 +1935,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 193,
+    "y": 280,
+    "precision": "aprox"
+   },
+   "campamento": "cp-barren-land-legion-camp",
+   "relacion": [
+    "b-wl-09"
    ]
   },
   {
@@ -1794,6 +1965,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 948,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "campamento": "cp-junkyard-supply-camp",
+   "relacion": [
+    "b-wl-53"
    ]
   },
   {
@@ -1815,6 +1995,16 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 507,
+    "y": 887,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-12",
+   "relacion": [
+    "b-s4-36",
+    "b-s4-37"
    ]
   },
   {
@@ -1836,6 +2026,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
+   ],
+   "pos": {
+    "x": 139,
+    "y": 537,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-7",
+   "relacion": [
+    "b-e7-42"
    ]
   },
   {
@@ -1857,7 +2056,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 455,
+    "y": 585,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-ngp-white-monsoon",
@@ -1880,10 +2084,10 @@
     "gr-trajes",
     "ppx-gd"
    ],
-   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
    "pos": {
-    "x": 770,
-    "y": 610,
+    "x": 805,
+    "y": 765,
     "precision": "aprox"
    },
    "relacion": [
@@ -1940,6 +2144,14 @@
    "fuentes": [
     "gr-trajes",
     "steam-iron"
+   ],
+   "pos": {
+    "x": 451,
+    "y": 78,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-m11-06"
    ]
   },
   {
@@ -1981,6 +2193,15 @@
    "fuentes": [
     "gr-trajes",
     "steam-iron"
+   ],
+   "pos": {
+    "x": 948,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "campamento": "cp-junkyard-supply-camp",
+   "relacion": [
+    "b-wl-53"
    ]
   },
   {
@@ -1992,7 +2213,7 @@
    "region": "great-desert",
    "obtencion": "cofre",
    "pasos": [
-    "Great Desert, con Precious Treasure desbloqueada: vuela el barril a la izquierda del autobús para abrir el paso del puente."
+    "En NG++, con la petición Precious Treasure desbloqueada: en el Collapsed Overpass del Great Desert, vuela el barril a la izquierda del autobús para abrir el paso del puente."
    ],
    "requisitos": {
     "partida": "ngpp"
@@ -2001,7 +2222,13 @@
    "fuentes": [
     "gr-trajes",
     "steam-iron"
-   ]
+   ],
+   "pos": {
+    "x": 808,
+    "y": 770,
+    "precision": "aprox"
+   },
+   "campamento": "cp-way-to-the-solar-tower-supply-camp"
   },
   {
    "id": "s-ngpp-hydrangea",
@@ -2096,6 +2323,15 @@
     "gr-trajes",
     "ppx-trajes",
     "steam-iron"
+   ],
+   "pos": {
+    "x": 152,
+    "y": 657,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-11",
+   "relacion": [
+    "b-e7-33"
    ]
   },
   {
@@ -2298,6 +2534,15 @@
    "fuentes": [
     "gr-trajes",
     "steam-iron"
+   ],
+   "pos": {
+    "x": 556,
+    "y": 546,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-7",
+   "relacion": [
+    "b-s4-22"
    ]
   },
   {
@@ -2351,7 +2596,16 @@
     "gr-trajes",
     "steam-iron"
    ],
-   "etiqueta": "Eidos 9"
+   "etiqueta": "Eidos 9",
+   "pos": {
+    "x": 219,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e9-5",
+   "relacion": [
+    "b-e9-23"
+   ]
   },
   {
    "id": "s-ngpp-white-pearl",
@@ -2373,6 +2627,15 @@
    "fuentes": [
     "gr-trajes",
     "steam-iron"
+   ],
+   "pos": {
+    "x": 769,
+    "y": 183,
+    "precision": "aprox"
+   },
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "relacion": [
+    "b-wl-33"
    ]
   },
   {
@@ -2413,7 +2676,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 448,
+    "y": 522,
+    "precision": "aprox"
+   },
+   "campamento": "cp-hidden-path-supply-camp"
   },
   {
    "id": "s-extra-crimson-wings",
@@ -2455,7 +2724,12 @@
     "gr-trajes",
     "steam-iron"
    ],
-   "discrepancia": "Algunas guías dicen que solo sale en NG++; la guía de Steam de Iron lo pone en la tienda de Roxanne con afinidad 3, sin pedir NG++."
+   "discrepancia": "Algunas guías dicen que solo sale en NG++; la guía de Steam de Iron lo pone en la tienda de Roxanne con afinidad 3, sin pedir NG++.",
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-cyber-illusionist",
@@ -2495,7 +2769,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 448,
+    "y": 522,
+    "precision": "aprox"
+   },
+   "campamento": "cp-hidden-path-supply-camp"
   },
   {
    "id": "s-extra-elysion-combat-uniform",
@@ -2515,7 +2795,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 448,
+    "y": 522,
+    "precision": "aprox"
+   },
+   "campamento": "cp-hidden-path-supply-camp"
   },
   {
    "id": "s-extra-fourseconds-black-denim",
@@ -2556,7 +2842,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-fourseconds-everyday-wear",
@@ -2596,7 +2887,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-midsummer-redhood",
@@ -2616,7 +2912,12 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 490,
+    "y": 505,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-extra-missing-link",
@@ -2636,7 +2937,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 448,
+    "y": 522,
+    "precision": "aprox"
+   },
+   "campamento": "cp-hidden-path-supply-camp"
   },
   {
    "id": "s-extra-neurolink-skin",
@@ -2698,7 +3005,13 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes"
-   ]
+   ],
+   "pos": {
+    "x": 448,
+    "y": 522,
+    "precision": "aprox"
+   },
+   "campamento": "cp-hidden-path-supply-camp"
   },
   {
    "id": "s-extra-ocean-string",
@@ -2707,7 +3020,7 @@
    "nombre_es_oficial": false,
    "grupo": "extra",
    "region": "matrix-11",
-   "obtencion": "mision",
+   "obtencion": "cofre",
    "pasos": [
     "Puerta secreta de Matrix 11 (sala de desarrolladores).",
     "Requisitos: CnL, Madame Machine y la petición Strange Signal.",

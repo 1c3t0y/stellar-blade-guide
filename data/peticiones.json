@@ -1,5 +1,666 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "peticion",
- "items": []
+ "items": [
+  {
+   "id": "r-looking-for-my-brother",
+   "nombre_en": "Looking for My Brother",
+   "region": "wasteland",
+   "pasos": [
+    "Ve a la parte este de Wasteland, a la zona alta junto a un depósito de chatarra (sube por el camino del sur).",
+    "Usa el botón y dispara a los tres blancos para abrir la puerta: el cuerpo trae Aaron's Memory y la contraseña del casillero de Aaron en Xion (puerta al final del camino al norte del tablón)."
+   ],
+   "premio": "3500 de oro y 2 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Desde el inicio"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 870,
+    "y": 405,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-missing-husband",
+   "nombre_en": "Missing Husband",
+   "region": "xion",
+   "pasos": [
+    "En el camino al norte de Sisters' Junk, donde está la entrada a The Big Gulp, hay un cuerpo: trae Matthew's Memory."
+   ],
+   "premio": "1000 de oro",
+   "requisitos": {
+    "otros": [
+     "Desde el inicio"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 650,
+    "y": 445,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-simple-puzzle",
+   "nombre_en": "Simple Puzzle",
+   "region": "xion",
+   "pasos": [
+    "Resuelve el acertijo y escribe la respuesta en el panel junto a la entrada de la Presence Chamber. La respuesta es 304272."
+   ],
+   "premio": "1000 de oro y 2 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Desde el inicio"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 800,
+    "y": 290,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-find-the-cat",
+   "nombre_en": "Find the Cat",
+   "region": "xion",
+   "pasos": [
+    "Al norte de la ciudad, cerca de la entrada de la Presence Chamber: interactúa con el gato acostado."
+   ],
+   "premio": "1000 de oro",
+   "requisitos": {
+    "otros": [
+     "Desde el inicio"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 790,
+    "y": 280,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-sleeping-beauty",
+   "nombre_en": "Sleeping Beauty",
+   "region": "xion",
+   "pasos": [
+    "En la Presence Chamber (entrada norte de Xion), ve a la zona donde pusiste el Hyper Drive en la historia y usa la computadora marcada (documento CT27932)."
+   ],
+   "premio": "1400 de oro",
+   "requisitos": {
+    "otros": [
+     "Desde el inicio"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 845,
+    "y": 300,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-lost-device",
+   "nombre_en": "Lost Device",
+   "region": "xion",
+   "pasos": [
+    "Bucea en el estanque de la cueva entre Xion y Wasteland: el objeto está en el fondo (documento DB372-25)."
+   ],
+   "premio": "1000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar Sleeping Beauty"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 215,
+    "y": 930,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-missing-wife",
+   "nombre_en": "Missing Wife",
+   "region": "wasteland",
+   "pasos": [
+    "Al entrar a Wasteland, por el camino opuesto al primer campamento: el cuerpo recargado en la roca trae Amanda's Memory."
+   ],
+   "premio": "1300 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar Sleeping Beauty"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 450,
+    "y": 480,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-valuable-cargo",
+   "nombre_en": "Valuable Cargo",
+   "region": "wasteland",
+   "pasos": [
+    "Ve al Oil Storage Facility, al norte de Wasteland: abre la caja del fondo (está vacía) y sigue el objetivo."
+   ],
+   "premio": "2100 de oro y 2 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Al entregar Lost Device"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 560,
+    "y": 70,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-time-for-revenge",
+   "nombre_en": "Time for Revenge",
+   "region": "wasteland",
+   "pasos": [
+    "Vence a un Hedgeboar en Wasteland."
+   ],
+   "premio": "5000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar Missing Wife"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-secret-request",
+   "nombre_en": "Secret Request",
+   "region": "xion",
+   "pasos": [
+    "EVE la rechaza en cuanto la abres; no se puede completar."
+   ],
+   "premio": "5000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar Missing Wife"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "notas": "No se puede completar: no cuenta para nada."
+  },
+  {
+   "id": "r-wisdom-puzzle",
+   "nombre_en": "Wisdom Puzzle",
+   "region": "xion",
+   "pasos": [
+    "En el mismo panel de Simple Puzzle. La respuesta es 5005."
+   ],
+   "premio": "1000 de oro e insignia Queen of Arithmetic",
+   "requisitos": {
+    "otros": [
+     "Al entregar el segundo Hyper Drive y Simple Puzzle"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 805,
+    "y": 300,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-generous-drop-pod",
+   "nombre_en": "Generous Drop Pod",
+   "region": "eidos-7",
+   "pasos": [
+    "Ve al campamento del cráter de Eidos 7 y revisa la cápsula de donde rescataste a Lily: te da los aretes Hanging Memory."
+   ],
+   "premio": "1000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar el segundo Hyper Drive"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 808,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-legion-s-secret-stash",
+   "nombre_en": "Legion's Secret Stash",
+   "region": "eidos-7",
+   "pasos": [
+    "Regresa al BAR 99 de Eidos 7, en el primer camino de la historia: abre la caja cerrada con la contraseña 1228."
+   ],
+   "premio": "1500 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar el segundo Hyper Drive"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 192,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-the-diary-s-revenge",
+   "nombre_en": "The Diary's Revenge",
+   "region": "xion",
+   "pasos": [
+    "EVE la rechaza en cuanto la abres; no se puede completar."
+   ],
+   "premio": "10,000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al entregar el segundo Hyper Drive"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "notas": "No se puede completar: no cuenta para nada."
+  },
+  {
+   "id": "r-wife-s-medicine",
+   "nombre_en": "Wife's Medicine",
+   "region": "matrix-11",
+   "pasos": [
+    "La medicina está en Matrix 11, pasando el jefe Stalker, en el Rotten Labyrinth (después de inundar un cuarto)."
+   ],
+   "premio": "3000 de oro y 4 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Al completar Wisdom Puzzle"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 808,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-source-of-the-nightmare",
+   "nombre_en": "Source of the Nightmare",
+   "region": "matrix-11",
+   "pasos": [
+    "Vence a 10 Skulls en Matrix 11 (los Skullings se convierten en Skulls al pegarse a cuerpos)."
+   ],
+   "premio": "3600 de oro y 4 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Al completar Wisdom Puzzle"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-recruit-passcode-specialists",
+   "nombre_en": "Recruit Passcode Specialists",
+   "region": "wasteland",
+   "pasos": [
+    "Junta los 6 Chapters of Trial y abre la caja cerrada del barco en Wasteland con la contraseña βθαλδζ."
+   ],
+   "premio": "3600 de oro, 4 Vitcoin y el traje La Vie en Rose",
+   "requisitos": {
+    "otros": [
+     "Al recoger cualquier Chapter of Trial"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 120,
+    "y": 760,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-where-s-the-item",
+   "nombre_en": "Where's the Item",
+   "region": "great-desert",
+   "pasos": [
+    "En el Great Desert, entre las Buried Ruins y la Solar Tower, justo al norte del campamento Abandoned Overpass.",
+    "Destruye con cuidado las cajas explosivas y revisa la caja junto al cuerpo de la derecha."
+   ],
+   "premio": "2500 de oro y 4 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Al vencer al Alpha Naytiba de Matrix 11"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 620,
+    "y": 660,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-precious-treasure",
+   "nombre_en": "Precious Treasure",
+   "region": "great-desert",
+   "pasos": [
+    "El tesoro está en el Collapsed Overpass, al noreste de la Solar Tower; llega por el norte porque el lado sur está derrumbado.",
+    "Dispara a los barriles explosivos a la izquierda del autobús para tirarlo y subir; la segunda caja del puente trae el traje."
+   ],
+   "premio": "1000 de oro y el traje Blue Monsoon",
+   "requisitos": {
+    "otros": [
+     "Al completar Where's the Item"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 805,
+    "y": 765,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-lurker-hunt",
+   "nombre_en": "Lurker Hunt",
+   "region": "great-desert",
+   "pasos": [
+    "Vence Lurkers en el Great Desert (se ven por la estela de arena que dejan bajo tierra)."
+   ],
+   "premio": "4600 de oro",
+   "requisitos": {
+    "otros": [
+     "Al vencer al Alpha Naytiba de Matrix 11"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-the-last-wine",
+   "nombre_en": "The Last Wine",
+   "region": "eidos-7",
+   "pasos": [
+    "En Eidos 7, entra a la tienda del letrero de neón Liquor y toma la botella marcada."
+   ],
+   "premio": "2000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al completar la misión Barry and Wine"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-wife-s-water-tank",
+   "nombre_en": "Wife's Water Tank",
+   "region": "great-desert",
+   "pasos": [
+    "Pesca un Porcupinefish (en el Oasis con Small Shrimp; es el más raro de los pequeños)."
+   ],
+   "premio": "2000 de oro y 4 Vitcoin",
+   "requisitos": {
+    "otros": [
+     "Al completar Looking Glass"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 560,
+    "y": 440,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-unforgettable-fish-dish",
+   "nombre_en": "Unforgettable Fish Dish",
+   "region": "wasteland",
+   "pasos": [
+    "Pesca un Channel Catfish (Wriggling Insect)."
+   ],
+   "premio": "3000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al completar Wife's Water Tank"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-fish-research",
+   "nombre_en": "Fish Research",
+   "region": "eidos-7",
+   "pasos": [
+    "Pesca un Halibut; sale más en el estanque de Eidos 7 junto al acertijo de la torre del reloj, con Fish Slice."
+   ],
+   "premio": "4000 de oro",
+   "requisitos": {
+    "otros": [
+     "Al completar Unforgettable Fish Dish"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-a-gift-for-a-fishing-maniac",
+   "nombre_en": "A Gift for a Fishing Maniac",
+   "region": "wasteland",
+   "pasos": [
+    "Ve al norte de la Solar Tower de Wasteland (mismo lugar que Barry in Trouble) y bucea para abrir la caja."
+   ],
+   "premio": "5000 de oro y Best Fishing Data",
+   "requisitos": {
+    "otros": [
+     "Al completar Fish Research"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 170,
+    "y": 250,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-where-is-the-fantastic-bait",
+   "nombre_en": "Where Is the Fantastic Bait",
+   "region": "wasteland",
+   "pasos": [
+    "Pesca 20 especies distintas, habla con Clyde (\"About the Fantastic Bait\") y compra a Roxanne el documento Information: Fantastic Bait.",
+    "Ve a la zona inundada de Wasteland y entra nadando por el hoyo hasta la caja."
+   ],
+   "premio": "6000 de oro y Fantastic Bait",
+   "requisitos": {
+    "otros": [
+     "Al completar A Gift for a Fishing Maniac"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ]
+  },
+  {
+   "id": "r-the-fish-of-legends",
+   "nombre_en": "The Fish of Legends",
+   "region": "great-desert",
+   "pasos": [
+    "Pesca un Whale Shark en el Oasis con la Fantastic Bait (se puede usar sin límite)."
+   ],
+   "premio": "7000 de oro e insignia Legendary Fish",
+   "requisitos": {
+    "otros": [
+     "Al completar Where Is the Fantastic Bait"
+    ]
+   },
+   "perdible": "Se cierran al viajar a Eidos 9 o a Spire 4 (lo que llegue primero).",
+   "verificado": true,
+   "fuentes": [
+    "ppx-tablon",
+    "g8-peticiones"
+   ],
+   "pos": {
+    "x": 560,
+    "y": 440,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "r-strange-signal",
+   "nombre_en": "Strange Signal",
+   "region": "matrix-11",
+   "pasos": [
+    "Aparece en el tablón de Xion cuando ya recibiste el dispositivo de An Unknown Present y completaste CnL - Communicate and Link.",
+    "Lleva a la puerta secreta de Matrix 11 donde está Ocean String."
+   ],
+   "premio": "Acceso a Ocean String",
+   "requisitos": {
+    "mision": [
+     "An Unknown Present",
+     "CnL - Communicate and Link",
+     "Madame Machine"
+    ]
+   },
+   "verificado": false,
+   "fuentes": [
+    "steam-iron",
+    "gr-trajes"
+   ],
+   "notas": "Petición agregada en una actualización; PowerPyx no la incluye en su lista de 27. El chat original indicaba como requisitos CnL, Madame Machine y Strange Signal."
+  }
+ ],
+ "nota": "Peticiones del tablón de Xion (27 según PowerPyx). Se aceptan solo en el tablón de Xion; el de Wasteland sirve para entregarlas. Todas se pueden hacer hasta que viajas a Eidos 9 o a Spire 4 (lo que llegue primero): el juego avisa que se cierran. Las de fotos están en \"Retos de fotos\"."
 }

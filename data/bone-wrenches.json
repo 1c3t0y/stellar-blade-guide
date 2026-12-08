@@ -1,5 +1,138 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "bone-wrench",
- "items": []
+ "items": [
+  {
+   "id": "bw-scarlet-and-volt-s-situation",
+   "nombre_en": "Scarlet and Volt's Situation",
+   "region": "wasteland",
+   "num": 1,
+   "pos": {
+    "x": 406,
+    "y": 562,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Examina al perro robot Volt, al sur de la entrada de Wasteland; después de una escena, Scarlet te da las misiones.",
+    "Misión de disparos al estilo NIKKE."
+   ],
+   "premio": "2 Bone-Wrenches",
+   "requisitos": {
+    "mision": [
+     "Inicio de la misión principal Altess Levoire"
+    ]
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-nikke-inicio"
+   ],
+   "notas": "Game8 dice que las 2 primeras se pueden hacer en cuanto tienes Wasteland y las demás piden haber llegado al Great Desert; no detalla cuáles."
+  },
+  {
+   "id": "bw-scarlet-and-volt-s-predicament",
+   "nombre_en": "Scarlet and Volt's Predicament",
+   "region": "wasteland",
+   "num": 2,
+   "pos": {
+    "x": 418,
+    "y": 562,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Examina al perro robot Volt, al sur de la entrada de Wasteland; después de una escena, Scarlet te da las misiones.",
+    "Misión de disparos al estilo NIKKE."
+   ],
+   "premio": "2 Bone-Wrenches",
+   "requisitos": {
+    "mision": [
+     "Inicio de la misión principal Altess Levoire"
+    ]
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-nikke-inicio"
+   ]
+  },
+  {
+   "id": "bw-scarlet-and-volt-s-plight",
+   "nombre_en": "Scarlet and Volt's Plight",
+   "region": "wasteland",
+   "num": 3,
+   "pos": {
+    "x": 430,
+    "y": 562,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Examina al perro robot Volt, al sur de la entrada de Wasteland; después de una escena, Scarlet te da las misiones.",
+    "Misión de disparos al estilo NIKKE."
+   ],
+   "premio": "2 Bone-Wrenches",
+   "requisitos": {
+    "mision": [
+     "Acceso al Great Desert (misión principal Abyss Levoire)"
+    ]
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-nikke-inicio"
+   ]
+  },
+  {
+   "id": "bw-scarlet-and-volt-s-circumstance",
+   "nombre_en": "Scarlet and Volt's Circumstance",
+   "region": "wasteland",
+   "num": 4,
+   "pos": {
+    "x": 442,
+    "y": 562,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Examina al perro robot Volt, al sur de la entrada de Wasteland; después de una escena, Scarlet te da las misiones.",
+    "Misión de disparos al estilo NIKKE."
+   ],
+   "premio": "2 Bone-Wrenches",
+   "requisitos": {
+    "mision": [
+     "Acceso al Great Desert (misión principal Abyss Levoire)"
+    ]
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-nikke-inicio"
+   ]
+  },
+  {
+   "id": "bw-scarlet-and-volt-s-quagmire",
+   "nombre_en": "Scarlet and Volt's Quagmire",
+   "region": "wasteland",
+   "num": 5,
+   "pos": {
+    "x": 454,
+    "y": 562,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Examina al perro robot Volt, al sur de la entrada de Wasteland; después de una escena, Scarlet te da las misiones.",
+    "Misión de disparos al estilo NIKKE."
+   ],
+   "premio": "2 Bone-Wrenches",
+   "requisitos": {
+    "mision": [
+     "Acceso al Great Desert (misión principal Abyss Levoire)"
+    ]
+   },
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-nikke-inicio"
+   ]
+  }
+ ],
+ "nota": "DLC Stellar Blade x Goddess of Victory: NIKKE. Cada misión de Scarlet y Volt da 2 Bone-Wrenches (10 en total). En la tienda de Volt cada traje y cada peinado cuesta 1."
 }

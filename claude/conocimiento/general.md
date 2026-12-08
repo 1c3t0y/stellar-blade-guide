@@ -6,12 +6,11 @@ Objetos sin una región concreta: trajes de premio, DLC y parches, trofeos.
 
 Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).
 
-## Trajes (21)
-- `s-base-fluffy-bear` Fluffy Bear (Oso blandito) · Misión Memories in the Doll. · [g8-trajes, gr-trajes, ppx-trajes, wand-xion]
+## Trajes (20)
+- `s-base-fluffy-bear` Fluffy Bear (Oso blandito) · Misión Memories in the Doll. · [g8-trajes, gr-trajes, ppx-trajes, wand-xion, ppx-xion]
 - `s-base-planet-diving-suit-7th` Planet Diving Suit (7th) (Traje de buceo planetario (7º)) · Traje inicial. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-raven-suit` Raven Suit (Traje de cuervo) · Se recibe al empezar NG+. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-skin-suit` Skin Suit (Traje de piel) · Traje inicial. · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-base-stargazer-suit` Stargazer Suit (Traje de astrónoma) · Contenido Deluxe: viene en la Deluxe o la Complete Edition, o con el Deluxe Pack que se vende aparte en PS Store. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-ngp-pink-bear` Pink Bear (Oso rosa) · Variante de Oso blandito. Memories in the Doll. · Req.: NG+ · [g8-trajes, gr-trajes]
 - `s-extra-crimson-wings` Crimson Wings (Conjunto Alas carmesí) · Regalo automático de la actualización 1.011. · [g8-trajes, gr-trajes, steam-iron]
 - `s-extra-cyber-illusionist` Cyber Illusionist (Ciberilusionista) · Boss Challenge: vence a Raven en Difícil. · [g8-trajes, gr-trajes]
@@ -28,6 +27,12 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-soon-couture-bullet-black-tresses` Couture Bullet: Black Tresses (Couture Bullet: Melena negra) · Actualización 1.015. · FUENTES NO COINCIDEN: El chat original lo llama "Couture Bullet"; la guía de Steam de Iron lo escribe "Bullet Couture". · [sin verificar] · [steam-iron, ath-bayo]
 - `s-soon-couture-bullet-jeanne` Couture Bullet: Jeanne · Actualización 1.015. trae aretes de Jeanne. · FUENTES NO COINCIDEN: El chat original lo llama "Couture Bullet"; la guía de Steam de Iron lo escribe "Bullet Couture". · [sin verificar] · [steam-iron, ath-bayo]
 - `s-soon-couture-bullet-nun` Couture Bullet: Nun (Couture Bullet: Monja) · Actualización 1.015. trae lentes de la Monja. · FUENTES NO COINCIDEN: El chat original lo llama "Couture Bullet"; la guía de Steam de Iron lo escribe "Bullet Couture". · [sin verificar] · [steam-iron, ath-bayo]
+
+## Boss Challenge (4)
+- `bo-los-19-jefes` Boss Challenge: all 19 bosses (Normal or Hard) (Los 19 jefes en Normal o Difícil) · Vence a los 19 jefes del modo Boss Challenge en Normal o Difícil. Los jefes se desbloquean al vencerlos en la historia, incluidos los de los distintos finales; no hace falta un orden. El modo Difícil del Boss Challenge pide haber terminado el juego en Difícil. · Premio: Traje Neurolink Suit · [g8-boss, g8-trajes]
+- `bo-raven-dificil` Raven (Hard) (Raven en Difícil) · Vence a Raven en el Boss Challenge en dificultad Difícil. · Premio: Traje Cyber Illusionist · Nota: El premio aparece en las listas de trajes; la condición exacta (Raven en Difícil) viene del chat original. · [sin verificar] · [g8-trajes, gr-trajes]
+- `bo-mann` Mann (Normal or Hard) (Mann en Normal o Difícil) · Vence a Mann en el Boss Challenge en Normal o Difícil. · Premio: Traje Royal Guard Suit · [steam-iron, g8-trajes]
+- `bo-scarlet` Scarlet (Normal or higher) (Scarlet en Normal o más) · DLC NIKKE: vence a Scarlet en el Boss Challenge en Normal o más. · Premio: Traje Wandering Swordfighter · [g8-nikke, g8-trajes]
 
 ## Trofeos (26)
 - `t-protocolo-eve` Protocolo EVE (EVE Protocol) · Consigue los otros 42 trofeos del juego base. Los 2 de NG+ no cuentan. · [ppx-trofeos, eliteguias]
@@ -63,8 +68,11 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - gr-trajes: https://gamerant.com/stellar-blade-all-outfits-costumes-nano-suits-eve-lily-adam-drone/
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - wand-xion: https://wand.com/maps/stellar-blade/xion/checklist
+- ppx-xion: https://www.powerpyx.com/stellar-blade-xion-city-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
 - wand-wl: https://wand.com/maps/stellar-blade/wasteland/checklist
 - ath-bayo: https://allthings.how/stellar-blade-bayonetta-collaboration-all-four-couture-bullet-outfits/
+- g8-boss: https://game8.co/games/Stellar-Blade/archives/452995
+- g8-nikke: https://game8.co/games/Stellar-Blade/archives/528694
 - ppx-trofeos: https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/
 - eliteguias: https://www.eliteguias.com/trucos/s/stellar-blade.php

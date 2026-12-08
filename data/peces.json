@@ -113,7 +113,12 @@
    ],
    "verificado": true,
    "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 252,
+    "y": 935,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-dunkleosteus",
@@ -167,7 +172,12 @@
    ],
    "verificado": true,
    "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 214,
+    "y": 946,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-footballfish",
@@ -192,7 +202,12 @@
    "verificado": false,
    "premio": "84 puntos de pesca (Game8)",
    "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "discrepancia": "PowerPyx lo pone en: Lago de la cueva del norte/noroeste de Wasteland; Game8, en: Estanque del camino de Xion a Wasteland, Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records), Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8)."
+   "discrepancia": "PowerPyx lo pone en: Lago de la cueva del norte/noroeste de Wasteland; Game8, en: Estanque del camino de Xion a Wasteland, Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records), Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
+   "pos": {
+    "x": 232,
+    "y": 919,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-goldfish",
@@ -275,7 +290,12 @@
     "g8-pesca"
    ],
    "verificado": true,
-   "premio": "120 puntos de pesca (Game8)"
+   "premio": "120 puntos de pesca (Game8)",
+   "pos": {
+    "x": 615,
+    "y": 513,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-koi",
@@ -299,7 +319,12 @@
    ],
    "verificado": true,
    "premio": "72 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 208,
+    "y": 932,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-lobster",
@@ -353,7 +378,12 @@
    ],
    "verificado": true,
    "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 249,
+    "y": 926,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-mahi-mahi",
@@ -377,7 +407,12 @@
    ],
    "verificado": true,
    "premio": "120 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 172,
+    "y": 270,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-mudskipper",
@@ -431,7 +466,12 @@
    ],
    "verificado": true,
    "premio": "120 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 835,
+    "y": 654,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-pacific-bluefin-tuna",
@@ -456,7 +496,12 @@
    "verificado": false,
    "premio": "138 puntos de pesca (Game8)",
    "notas": "También se pesca en: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
-   "discrepancia": "PowerPyx lo pone en: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Game8, en: Lago de la cueva del norte/noroeste de Wasteland."
+   "discrepancia": "PowerPyx lo pone en: Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Game8, en: Lago de la cueva del norte/noroeste de Wasteland.",
+   "pos": {
+    "x": 199,
+    "y": 260,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-pirarucu",
@@ -542,7 +587,12 @@
    ],
    "verificado": true,
    "premio": "84 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
+   "pos": {
+    "x": 210,
+    "y": 941,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-sailfish",
@@ -566,7 +616,12 @@
    ],
    "verificado": true,
    "premio": "138 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8).",
+   "pos": {
+    "x": 611,
+    "y": 486,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-salmon",
@@ -590,7 +645,12 @@
    ],
    "verificado": true,
    "premio": "72 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 237,
+    "y": 950,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-sea-bass",
@@ -614,7 +674,12 @@
    ],
    "verificado": true,
    "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records)."
+   "notas": "También se pesca en: Lago de la cueva del norte/noroeste de Wasteland; Lago del sureste de Wasteland (zona de la planta, \"The Plant\" en Game8); Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records).",
+   "pos": {
+    "x": 211,
+    "y": 927,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-triggerfish",
@@ -638,7 +703,12 @@
    ],
    "verificado": true,
    "premio": "60 puntos de pesca (Game8)",
-   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9)."
+   "notas": "También se pesca en: Estanque del camino de Xion a Wasteland; Lago de la cueva del norte/noroeste de Wasteland; Estanque de la torre del reloj de Eidos 7 (camino al Hall of Records); Atelier, al final de Eidos 9 (se pierde si no abriste Eidos 9).",
+   "pos": {
+    "x": 866,
+    "y": 665,
+    "precision": "aprox"
+   }
   },
   {
    "id": "fi-whale-shark",

@@ -2,6 +2,16 @@
 
 Guía no oficial, sin relación con Shift Up ni Sony. Datos CC BY 4.0 de la Guía 100% Stellar Blade.
 
+## Puntos de no retorno
+Hay dos. El juego tiene un solo guardado automático por partida: antes de cada uno, haz un guardado en la nube.
+- Primero: misión principal Orcal's Testimony, al terminar Abyss Levoire. Si le dices "Sí" a Adam, ya no puedes hacer misiones secundarias, peticiones ni recoger coleccionables en Xion.
+- Las peticiones del tablón se cierran antes: al viajar a Eidos 9 o a Spire 4, lo que llegue primero (el juego avisa).
+- Segundo: misión principal Burning Xion, al terminar Spire 4. Si sigues la señal de la moto al hablar con Lily, ya no puedes volver a ninguna región anterior.
+- Antes del segundo deberías llevar 87 de 89 campamentos y 61 a 63 de 67 datos de Naytiba; el resto está en la zona final y en el final Vuelta a la Colonia.
+- Lo que se pierde se puede recuperar en NG+: los coleccionables, exospinas y equipo se conservan y se pueden volver a buscar.
+- Eidos 7 se puede volver a visitar después de la misión principal de Altess Levoire, por si te faltó algo de ahí.
+- Fuentes: g8-perdibles, ppx-trofeos, ppx-tablon
+
 ## Great Desert: lo que hay que saber
 Segunda zona abierta. El juego no trae mapa de esta región, así que el esquema de esta guía es el mapa.
 - La primera vez que llegas (camino a Matrix 11) solo puedes recorrer una parte pequeña; el resto se abre al terminar Matrix 11.
@@ -22,6 +32,66 @@ La pesca se abre con la misión Looking Glass en el Oasis del Great Desert. Clyd
 - Tidal Maid: se pesca como caja en el Oasis con Strange Bait. El chat original indicaba llevar puesto Ocean Maid; la guía de Steam de Iron dice que podría no hacer falta.
 - FUENTES NO COINCIDEN: PowerPyx y Game8 no coinciden en dónde se pescan algunas especies (Footballfish, Pacific Bluefin Tuna, Pirarucu, Porcupinefish). Cada pez lo indica en su ficha.
 - Fuentes: ppx-peces, g8-pesca, steam-iron
+
+## Los 3 finales
+Se deciden en la misión Selection of Species, en el Nido: tomar o no la mano de Adam, y si la barra de Lily está al 100%.
+- Vuelta a la Colonia (en el chat, "Regreso a la Colonia"): NO tomes la mano de Adam. Peleas contra el Elder Naytiba y se registran los 3 últimos datos de Naytiba.
+- Creando nuevos recuerdos (Making New Memories): barra de Lily al 100%, visita Eidos 9 antes de Spire 4 y toma la mano de Adam. Peleas contra Providence. Es el único con escena después de los créditos.
+- Coste de los recuerdos perdidos (en el chat, "Costo de los recuerdos perdidos"): barra de Lily por debajo del 100%, no visites Eidos 9 y toma la mano de Adam. Peleas contra Providence.
+- Creando nuevos recuerdos y Coste de los recuerdos perdidos se excluyen en la misma partida. Plan habitual: primera partida con Lily al 100% (Creando nuevos recuerdos) y guardado en la nube antes de la decisión para sacar Vuelta a la Colonia; Coste en NG+.
+- Conflicto: los trajes NG++ de Eidos 9 piden Lily al 100%, lo que choca con Coste de los recuerdos perdidos. Se resuelve con un guardado en la nube antes del punto de no retorno.
+- FUENTES NO COINCIDEN: Un párrafo de la página de finales de Game8 dice que rechazar la mano de Adam da Coste de los recuerdos perdidos; la misma página, más abajo, PowerPyx y el chat original dicen que rechazarla da Vuelta a la Colonia. La guía sigue a estas últimas.
+- Fuentes: ppx-trofeos, g8-finales
+
+## NG+ y NG++
+Al terminar el juego se abre NG+ (y el modo Difícil). Pasan a la siguiente partida las habilidades, el equipo, los objetos y los registros del banco de datos.
+- Al empezar NG+ recibes el Raven Suit; también hay mejoras nuevas del dron y 12 habilidades exclusivas de NG+ (trofeo Hoja infinita).
+- Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. Si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+.
+- En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos y peces se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.
+- Las latas de partidas anteriores cuentan para Coleccionista de latas; se revisan en la máquina del refugio de Xion.
+- FUENTES NO COINCIDEN: El chat original dice que el progreso de campamentos se acumula entre partidas; un comentario del autor de PowerPyx dice que los campamentos que vuelves a activar en NG+ no cuentan para el trofeo (sin confirmar).
+- Fuentes: g8-finales, g8-perdibles, ppx-colec
+
+## Barra de Lily
+Decide el final Creando nuevos recuerdos y abre Eidos 9 al llegar al 100%. No se puede consultar en un menú: la barra aparece en pantalla cuando sube.
+- Sube con el avance de la historia (confirmado al menos con la misión principal Abyss Levoire).
+- Sube con las misiones de Lily: Taboo y Looking at You.
+- Sube al juntar memory sticks, documentos y latas. En esta guía, esos objetos llevan la marca "Lily".
+- Cómo saber en qué porcentaje vas: fíjate en la barra que aparece al recoger esos objetos o al terminar esas misiones; anota el porcentaje que muestra. Hay de sobra: no hacen falta todos los memory sticks y documentos.
+- Para Coste de los recuerdos perdidos hay que quedarse por debajo del 100%: evita esas misiones y no recojas de más.
+- El chat original decía que algunas peticiones del tablón también la suben; no lo encontré en las fuentes consultadas (sin verificar).
+- FUENTES NO COINCIDEN: Según el chat original, cada documento, memory stick o lata sube alrededor de 0.9%; según Game8, la barra sube al llegar a ciertas cantidades (por hitos), no con cada objeto.
+- Fuentes: g8-lily, ppx-trofeos
+
+## Boss Challenge
+Modo agregado en la actualización 1.003 (24 de mayo de 2024). Se entra desde el menú principal y tiene dificultades Historia, Normal y Difícil; Difícil pide haber terminado el juego en Difícil.
+- Neurolink Suit: vence a los 19 jefes en Normal o Difícil, sin orden fijo. Los jefes se desbloquean al vencerlos en la historia, incluidos los de cada final (el Elder Naytiba solo existe si rechazas la mano de Adam).
+- Cyber Illusionist: Raven en Difícil. Royal Guard Suit: Mann en Normal o Difícil. Wandering Swordfighter: Scarlet (DLC NIKKE) en Normal o más.
+- Presets de estadísticas (según el chat original, sin verificar): último guardado, máximo, máximo NG+ (pide haber terminado NG+) y mínimo. Ningún preset da WB Pumps y cada pelea empieza con las barras en cero.
+- Jefes conocidos (lista parcial, sin verificar contra la lista del modo): Abaddon, Corrupter, Gigas, Brute, Maelstrom, Stalker, Juggernaut, Tachy, Behemoth, Belial, Karakuri, Demogorgon, Raven, Elder Naytiba, Providence, Mann y Scarlet (DLC).
+- FUENTES NO COINCIDEN: No pude leer ninguna fuente con la lista completa de los 19 jefes; la lista de arriba sale de los trofeos y de las demás guías y puede no coincidir con la del modo.
+- Fuentes: g8-boss, steam-iron, g8-nikke
+
+## DLC NIKKE: Scarlet, Volt y Bone-Wrenches
+Se empieza examinando al perro robot Volt, al sur de la entrada de Wasteland, una vez que tienes Wasteland (desde la misión principal Altess Levoire).
+- 5 misiones de Scarlet y Volt; cada una da 2 Bone-Wrenches (10 en total). Las primeras se pueden hacer pronto; las demás piden haber llegado al Great Desert.
+- Tienda de Volt: 5 trajes (Elegant Dress, Elysion Combat Uniform, Never Look Back, Missing Link y Cooling Suit) y peinados; cada uno cuesta 1 Bone-Wrench.
+- Wandering Swordfighter: vence a Scarlet en el Boss Challenge (Normal o más).
+- FUENTES NO COINCIDEN: Game8 dice que hay 5 peinados de NIKKE, pero en su lista aparecen 6 nombres (Noble Elegance, Standard Long, Energetic Bangs, First Affection, Poppin' Twin Tails y Moonlit Beauty).
+- Fuentes: g8-nikke, g8-nikke-trajes, g8-nikke-inicio
+
+## DLC NieR:Automata: Emil y Stellar Tears
+Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seguido cerca del campamento Junkyard. Dispárale con el dron para que se detenga.
+- 15 Stellar Tears: 8 en Wasteland y 7 en el Great Desert.
+- Tienda de Emil: los 4 trajes YoRHa de EVE cuestan 2 cada uno; Battle Goggles, cada uno de los 3 peinados, Emil's Head (Adam), el uniforme YoRHa No.9 Type S (Lily) y el Pod 042 Pack (dron) cuestan 1. Total: 15.
+- Si no aparece, viaja a otro punto y vuelve al campamento Junkyard.
+- Fuentes: g8-emil, g8-nier, wand-lagrimas
+
+## Colaboración Bayonetta
+4 trajes gratis con la actualización 1.015 (5 de noviembre de 2026): Bayonetta, Jeanne, Black Tresses y la Monja, con lentes y aretes.
+- Deberían aparecer solos en la lista de nanotrajes; si no, revisa la caja de bonos junto al refugio en Xion.
+- FUENTES NO COINCIDEN: El chat original los llama "Couture Bullet" y dice actualización 1.015; la guía de Steam de Iron los llama "Bullet Couture" y habla de la actualización 1.5.0.
+- Fuentes: steam-iron, ath-bayo
 
 ## Categorías y si se acumulan entre partidas
 - Trajes (prefijo de ID `s-`): Nanotrajes de EVE: base, variantes NG+ y NG++, DLC, parches y colaboraciones. Una vez conseguido, el traje se queda en las partidas siguientes. Se acumula entre partidas.
@@ -61,8 +131,22 @@ La pesca se abre con la misión Looking Glass en el Oasis del Great Desert. Clyd
 - 10. Zona final (`zona-final`): Lo que se juega después del segundo punto de no retorno: la Xion en ruinas y el Nido. Desde aquí no se puede volver a ninguna otra región.
 
 ## Fuentes
+- g8-perdibles: https://game8.co/games/Stellar-Blade/archives/452535
+- ppx-trofeos: https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/
+- ppx-tablon: https://www.powerpyx.com/stellar-blade-bulletin-board-requests-guide/
 - ppx-gd: https://www.powerpyx.com/stellar-blade-great-desert-collectible-locations/
 - g8-gd: https://game8.co/games/Stellar-Blade/archives/453150
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- g8-finales: https://game8.co/games/Stellar-Blade/archives/452362
+- ppx-colec: https://www.powerpyx.com/stellar-blade-all-collectible-locations/
+- g8-lily: https://game8.co/games/Stellar-Blade/archives/452553
+- g8-boss: https://game8.co/games/Stellar-Blade/archives/452995
+- g8-nikke: https://game8.co/games/Stellar-Blade/archives/528694
+- g8-nikke-trajes: https://game8.co/games/Stellar-Blade/archives/528880
+- g8-nikke-inicio: https://game8.co/games/Stellar-Blade/archives/528700
+- g8-emil: https://game8.co/games/Stellar-Blade/archives/530014
+- g8-nier: https://game8.co/games/Stellar-Blade/archives/530163
+- wand-lagrimas: https://wand.com/maps/stellar-blade/great-desert/checklist/additional-contents/stellar-tears-dlc
+- ath-bayo: https://allthings.how/stellar-blade-bayonetta-collaboration-all-four-couture-bullet-outfits/

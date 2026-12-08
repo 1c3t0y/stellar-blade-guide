@@ -9,14 +9,19 @@
    "codigo": "AW42150",
    "region": "wasteland",
    "pasos": [
-    "Solar Tower: en el suelo junto a los paneles del lado oeste."
+    "Solar Tower: en el suelo junto a los paneles del lado oeste (rodea la base desde el frente hacia la derecha)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 95,
+    "y": 427,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-ac6258b",
@@ -24,14 +29,19 @@
    "codigo": "AC6258B",
    "region": "wasteland",
    "pasos": [
-    "Barco abandonado al oeste del campamento Western Great Canyon: en el suelo del costado oeste, por la popa."
+    "Barco abandonado al oeste del campamento Western Great Canyon (al sur desde Solar Tower Entrance): rodea el extremo izquierdo del barco; está en el suelo por la popa."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 110,
+    "y": 778,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-at4756l",
@@ -39,15 +49,19 @@
    "codigo": "AT4756L",
    "region": "wasteland",
    "pasos": [
-    "Al norte del campamento Western Great Canyon, tras el reto de plataformas y los puentes.",
-    "No brilla: camina por el centro del claro."
+    "Al norte del campamento Western Great Canyon: trepa el acantilado, cruza ramas y puentes; en el puente, mira a la derecha y abajo: está en una cornisa pequeña. No brilla."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 262,
+    "y": 718,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-a03521p",
@@ -55,14 +69,19 @@
    "codigo": "A03521P",
    "region": "wasteland",
    "pasos": [
-    "Scrap Yard de D1G-g2r: cornisa del lado noreste, pasando el piano (sube por los contenedores junto al sillón)."
+    "Scrap Yard de D1G-g2r: junto al letrero Smiths y los contenedores azules; súbete a ellos y ve a la derecha (cornisa noreste, pasando el piano)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 706,
+    "y": 186,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-aj4875l",
@@ -70,14 +89,19 @@
    "codigo": "AJ4875L",
    "region": "wasteland",
    "pasos": [
-    "Junto al campamento Bus Stop Legion: al pie del letrero Sunset, en el montón de chatarra."
+    "Junto al campamento Bus Stop: sube la rampa de madera de la izquierda con la flecha; está junto al letrero (el chat lo describe al pie del letrero Sunset)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 790,
+    "y": 306,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-ac8653e",
@@ -85,14 +109,19 @@
    "codigo": "AC8653E",
    "region": "wasteland",
    "pasos": [
-    "Al norte del campamento Central Scrap Plains: sobre un contenedor frente al letrero DG caído."
+    "Al norte del campamento Central Scrap Plains, frente al letrero DG: sobre un contenedor verde pálido."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 545,
+    "y": 292,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-at8154e",
@@ -100,14 +129,19 @@
    "codigo": "AT8154E",
    "region": "wasteland",
    "pasos": [
-    "Wasteland Plant, al sureste: zona alta con la grúa pequeña, justo debajo de ella."
+    "Ruinas semisumergidas al sureste del campamento Junkyard (zona de la Wasteland Plant): cruza y sube al nivel alto; está en la esquina frente a la entrada (el chat la ubica bajo una grúa pequeña)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 870,
+    "y": 600,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-ab6148m",
@@ -115,14 +149,19 @@
    "codigo": "AB6148M",
    "region": "wasteland",
    "pasos": [
-    "Cueva del oasis escondido, al norte del campamento Solar Tower Entrance: plataforma de piedra sobre el agua."
+    "Cueva al noroeste de Solar Tower Entrance (oasis escondido): desde la orilla se ve sobre una plataforma de piedra; nada hasta ella."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
-    "wand-lagrimas",
+    "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "Wand confirma cuántas hay por región (8 en Wasteland, 7 en Great Desert), pero no el código de cada una."
+   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "pos": {
+    "x": 176,
+    "y": 258,
+    "precision": "aprox"
+   }
   },
   {
    "id": "e-an1632r",

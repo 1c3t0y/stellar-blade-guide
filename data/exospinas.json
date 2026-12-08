@@ -16,7 +16,8 @@
     "precision": "aprox"
    },
    "fuentes": [
-    "ppx-gd"
+    "ppx-gd",
+    "ppx-exospinas"
    ],
    "verificado": false
   },
@@ -34,7 +35,8 @@
     "precision": "aprox"
    },
    "fuentes": [
-    "ppx-gd"
+    "ppx-gd",
+    "ppx-exospinas"
    ],
    "verificado": false
   },
@@ -52,7 +54,8 @@
     "Baja al 2.º piso de la torre: un Cricket Boomer ronda junto a la caja (trae la exospina Chain-Type)."
    ],
    "fuentes": [
-    "ppx-e7"
+    "ppx-e7",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -73,7 +76,8 @@
     "Cruza el puente a la izquierda, baja por la cornisa amarilla hasta otra plaza con un Mutated Hydra: la caja trae la exospina Grenadier-Type."
    ],
    "fuentes": [
-    "ppx-e7"
+    "ppx-e7",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -94,7 +98,8 @@
     "Regresa al generador y sube por la cornisa: la caja trae la exospina Protection-Type."
    ],
    "fuentes": [
-    "ppx-e7"
+    "ppx-e7",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -115,7 +120,8 @@
     "Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type."
    ],
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -136,7 +142,8 @@
     "Encima de la Solar Tower, junto a la terminal que la reinicia; trae la exospina Camouflage-Type."
    ],
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -157,7 +164,8 @@
     "Junto al elevador: trae la exospina Eagle Eye-Type."
    ],
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -178,7 +186,8 @@
     "Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type."
    ],
    "fuentes": [
-    "ppx-m11"
+    "ppx-m11",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -199,7 +208,8 @@
     "Date la vuelta y toma la izquierda: caja al final del camino sin salida, con la exospina Burst Trace-Type."
    ],
    "fuentes": [
-    "ppx-m11"
+    "ppx-m11",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -220,7 +230,8 @@
     "Date la vuelta y baja por el camino izquierdo: al final, la caja con la exospina Beta Trance-Type, con enemigos."
    ],
    "fuentes": [
-    "ppx-m11"
+    "ppx-m11",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [
@@ -241,7 +252,8 @@
     "Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type."
    ],
    "fuentes": [
-    "ppx-s4"
+    "ppx-s4",
+    "ppx-exospinas"
    ],
    "verificado": false,
    "relacion": [

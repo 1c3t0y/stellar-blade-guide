@@ -1,5 +1,609 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "mision",
- "items": []
+ "items": [
+  {
+   "id": "q-the-scavenger-s-story",
+   "nombre_en": "The Scavenger's Story",
+   "region": "xion",
+   "pasos": [
+    "Habla con Kaya en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Primera parte de la historia de Kaya (trofeo Amor de hermana).",
+   "notas": "Cuenta para el trofeo Amor de hermana."
+  },
+  {
+   "id": "q-urgent-information",
+   "nombre_en": "Urgent Information",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta en Xion; los objetivos están en el Oil Storage Facility, al norte de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 560,
+    "y": 70,
+    "precision": "aprox"
+   },
+   "premio": "Memory sticks Lee's Complaint, Young's Screams y Woo's Record, y un Damaged Weapon Core."
+  },
+  {
+   "id": "q-looking-at-you",
+   "nombre_en": "Looking at You",
+   "region": "xion",
+   "pasos": [
+    "Misión de Lily, se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones",
+    "g8-lily"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Sube la barra de Lily. Parte de la historia de Enya y Su (trofeo Más allá del destino).",
+   "lily": true,
+   "notas": "Cuenta para el trofeo Más allá del destino."
+  },
+  {
+   "id": "q-first-customer",
+   "nombre_en": "First Customer",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-life-of-the-scavengers",
+   "nombre_en": "Life of the Scavengers",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta con el hombre de Xion; el Brute te espera en la Forbidden Area de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones",
+    "ppx-wl"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 925,
+    "y": 470,
+    "precision": "aprox"
+   },
+   "premio": "Pelea contra el Brute (trofeo Bestia), traje Sporty Yellow, Damaged Weapon Core, memory stick Tommy's Testament y la contraseña de la caja #9 de Xion."
+  },
+  {
+   "id": "q-angel-of-death",
+   "nombre_en": "Angel of Death",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-stolen-treasure",
+   "nombre_en": "Stolen Treasure",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta en Xion; lleva a la zona de la Villa en Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Documento Arin's Journal y abre la tienda de Lyle."
+  },
+  {
+   "id": "q-the-words-of-mother-sphere",
+   "nombre_en": "The Words of Mother Sphere",
+   "region": "eidos-7",
+   "pasos": [
+    "Se acepta en Xion; lleva a la biblioteca de Eidos 7."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Documento The Words of the Devout Felix."
+  },
+  {
+   "id": "q-oblivion",
+   "nombre_en": "Oblivion",
+   "region": "eidos-7",
+   "pasos": [
+    "Se acepta en Xion; regresas a Eidos 7 a drenar el sector inundado."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Documento Request Letter; abre la segunda visita al sector inundado de Eidos 7 y las misiones Siren's Song y End of the Nightmare."
+  },
+  {
+   "id": "q-taboo",
+   "nombre_en": "Taboo",
+   "region": "xion",
+   "pasos": [
+    "Misión de Lily, se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones",
+    "g8-lily"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Sube la barra de Lily. Documentos :::WARNING::: y The Lost 72 Years 4; según un comentario de PowerPyx, también hace aparecer Luther's Revelation en el Great Desert.",
+   "lily": true
+  },
+  {
+   "id": "q-an-unknown-present",
+   "nombre_en": "An Unknown Present",
+   "region": "xion",
+   "pasos": [
+    "En Xion, al volver de Altess Levoire, recibes un dispositivo."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Junto con CnL abre la petición Strange Signal (Ocean String), según la guía de Steam de Iron."
+  },
+  {
+   "id": "q-keeping-secrets",
+   "nombre_en": "Keeping Secrets",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta en Xion; los objetivos están en Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Documentos Investigation Journal y Search Record. Parte de la historia de Enya y Su (trofeo Más allá del destino).",
+   "notas": "Cuenta para el trofeo Más allá del destino."
+  },
+  {
+   "id": "q-a-treasure-with-a-name",
+   "nombre_en": "A Treasure with a Name",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta en Xion; los objetivos están en el Great Desert, cerca de West of Buried Ruins."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 615,
+    "y": 520,
+    "precision": "aprox"
+   },
+   "premio": "Memory sticks July's Memory, May's Memory y August's Memory."
+  },
+  {
+   "id": "q-memories-in-the-doll",
+   "nombre_en": "Memories in the Doll",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Traje Fluffy Bear."
+  },
+  {
+   "id": "q-an-eye-for-an-eye-a-tooth-for-a-tooth",
+   "nombre_en": "An Eye for an Eye, a Tooth for a Tooth",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta en Xion; el Abaddon está en una azotea de las Buried Ruins."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 785,
+    "y": 445,
+    "precision": "aprox"
+   },
+   "premio": "6 memory sticks y un Damaged Weapon Core."
+  },
+  {
+   "id": "q-the-king-of-the-tunnel",
+   "nombre_en": "The King of the Tunnel",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta con Cedric; hay que llevarle una fusion cell y abre el hipertubo del Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 205,
+    "y": 640,
+    "precision": "aprox"
+   },
+   "premio": "Acceso al hipertubo: cajas #65 y #66, Chapter of Trial 4 y varios documentos."
+  },
+  {
+   "id": "q-encounter",
+   "nombre_en": "Encounter",
+   "region": "great-desert",
+   "pasos": [
+    "Misión de Kaya; el Behemoth aparece en la zona en forma de ojo del noroeste del Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 170,
+    "y": 240,
+    "precision": "aprox"
+   },
+   "premio": "Traje Sky Ace, Damaged Weapon Core y trofeo Mastodonte. Termina la historia de Kaya (trofeo Amor de hermana).",
+   "notas": "Cuenta para el trofeo Amor de hermana."
+  },
+  {
+   "id": "q-an-offer-you-can-t-refuse",
+   "nombre_en": "An Offer You Can't Refuse",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Body Core #1 de Xion."
+  },
+  {
+   "id": "q-i-won-t-forget-you",
+   "nombre_en": "I Won't Forget You",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-lost-ark",
+   "nombre_en": "Lost Ark",
+   "region": "xion",
+   "pasos": [
+    "Se acepta con Mann en la Presence Chamber."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 840,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "premio": "Documentos del Arca y 4 memory sticks."
+  },
+  {
+   "id": "q-a-united-people-cannot-be-defeated",
+   "nombre_en": "A United People Cannot be Defeated",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta en Xion después de llegar por primera vez al Great Desert; el objetivo está en la estatua gigante del oeste."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 235,
+    "y": 575,
+    "precision": "aprox"
+   },
+   "premio": "Documentos To my allies, Truth of the Cradle y The Truth Under The City Of Xion; memory stick Echo's Lament."
+  },
+  {
+   "id": "q-let-there-be-light-again",
+   "nombre_en": "Let There Be Light Again",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta en Xion; Felix y sus pistas están en el Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 520,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "premio": "Documentos I Heard It, I Saw It y Damaged Legacy; memory stick I Felt It."
+  },
+  {
+   "id": "q-madame-machine",
+   "nombre_en": "Madame Machine",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Termina la historia de Enya y Su (trofeo Más allá del destino). Es requisito para Ocean String.",
+   "notas": "Cuenta para el trofeo Más allá del destino."
+  },
+  {
+   "id": "q-stubbornness",
+   "nombre_en": "Stubbornness",
+   "region": "xion",
+   "pasos": [
+    "Se acepta en Xion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-barry-and-wine",
+   "nombre_en": "Barry and Wine",
+   "region": "eidos-7",
+   "pasos": [
+    "Se acepta con Barry en Xion; lleva a la tienda del letrero de neón Liquor en Eidos 7."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Abre la petición The Last Wine."
+  },
+  {
+   "id": "q-barry-in-trouble",
+   "nombre_en": "Barry in Trouble",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta con Barry en Xion; el objetivo está al norte de la Solar Tower de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 170,
+    "y": 250,
+    "precision": "aprox"
+   },
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-reboot-wasteland",
+   "nombre_en": "Reboot",
+   "region": "wasteland",
+   "pasos": [
+    "Empieza al tocar el primer campamento de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Activa los campamentos de Wasteland (los que tocaste antes se activan solos)."
+  },
+  {
+   "id": "q-plan-to-clean-the-earth",
+   "nombre_en": "Plan to Clean the Earth",
+   "region": "wasteland",
+   "pasos": [
+    "Misión de D1G-g2r en el Scrap Yard de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 690,
+    "y": 195,
+    "precision": "aprox"
+   },
+   "premio": "Primera parte de la historia de D1G-g2r (trofeo ¡Bip!); abre su tienda.",
+   "notas": "Cuenta para el trofeo ¡Bip!."
+  },
+  {
+   "id": "q-cnl-communicate-and-link",
+   "nombre_en": "CnL - Communicate and Link",
+   "region": "wasteland",
+   "pasos": [
+    "Misión de D1G-g2r; pide afinidad 2 con él."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 690,
+    "y": 195,
+    "precision": "aprox"
+   },
+   "premio": "Termina la historia de D1G-g2r (trofeo ¡Bip!), documento I'm Leaving y requisito de Ocean String.",
+   "notas": "Cuenta para el trofeo ¡Bip!."
+  },
+  {
+   "id": "q-incarceration",
+   "nombre_en": "Incarceration",
+   "region": "wasteland",
+   "pasos": [
+    "Se acepta con el hombre encerrado en un contenedor de Wasteland."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Memory stick Go's Memory."
+  },
+  {
+   "id": "q-reboot-great-desert",
+   "nombre_en": "Reboot!!!",
+   "region": "great-desert",
+   "pasos": [
+    "Empieza al tocar el primer campamento del Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Activa los campamentos del Great Desert."
+  },
+  {
+   "id": "q-fallen-angel",
+   "nombre_en": "Fallen Angel",
+   "region": "great-desert",
+   "pasos": [
+    "Se acepta en el Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-looking-glass",
+   "nombre_en": "Looking Glass",
+   "region": "great-desert",
+   "pasos": [
+    "Habla con Clyde en el Oasis del Great Desert."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "pos": {
+    "x": 560,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "premio": "Abre la pesca y la tienda de Clyde. En NG+ hay que repetirla para que Clyde te dé Ocean Maid."
+  },
+  {
+   "id": "q-siren-s-song",
+   "nombre_en": "Siren's Song",
+   "region": "eidos-7",
+   "pasos": [
+    "En Eidos 7, solo después de completar Oblivion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+  },
+  {
+   "id": "q-end-of-the-nightmare",
+   "nombre_en": "End of the Nightmare",
+   "region": "eidos-7",
+   "pasos": [
+    "Se acepta con Baran en el sector inundado de Eidos 7, después de Oblivion."
+   ],
+   "verificado": true,
+   "fuentes": [
+    "ppx-misiones",
+    "g8-misiones"
+   ],
+   "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
+   "premio": "Documento Survival Journal."
+  }
+ ],
+ "nota": "35 misiones secundarias según PowerPyx y Game8. Se aceptan hablando con los personajes marcados con \"!\". Las de Kaya, Enya y Su, y D1G-g2r dan trofeos."
 }

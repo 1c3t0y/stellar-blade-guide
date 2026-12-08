@@ -1,5 +1,82 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "jefe",
- "items": []
+ "items": [
+  {
+   "id": "bo-los-19-jefes",
+   "nombre_en": "Boss Challenge: all 19 bosses (Normal or Hard)",
+   "nombre_es": "Los 19 jefes en Normal o Difícil",
+   "region": "global",
+   "pasos": [
+    "Vence a los 19 jefes del modo Boss Challenge en Normal o Difícil. Los jefes se desbloquean al vencerlos en la historia, incluidos los de los distintos finales; no hace falta un orden.",
+    "El modo Difícil del Boss Challenge pide haber terminado el juego en Difícil."
+   ],
+   "premio": "Traje Neurolink Suit",
+   "relacion": [
+    "s-extra-neurolink-suit"
+   ],
+   "verificado": true,
+   "fuentes": [
+    "g8-boss",
+    "g8-trajes"
+   ]
+  },
+  {
+   "id": "bo-raven-dificil",
+   "nombre_en": "Raven (Hard)",
+   "nombre_es": "Raven en Difícil",
+   "region": "global",
+   "spoiler": true,
+   "pasos": [
+    "Vence a Raven en el Boss Challenge en dificultad Difícil."
+   ],
+   "premio": "Traje Cyber Illusionist",
+   "relacion": [
+    "s-extra-cyber-illusionist"
+   ],
+   "verificado": false,
+   "fuentes": [
+    "g8-trajes",
+    "gr-trajes"
+   ],
+   "notas": "El premio aparece en las listas de trajes; la condición exacta (Raven en Difícil) viene del chat original."
+  },
+  {
+   "id": "bo-mann",
+   "nombre_en": "Mann (Normal or Hard)",
+   "nombre_es": "Mann en Normal o Difícil",
+   "region": "global",
+   "pasos": [
+    "Vence a Mann en el Boss Challenge en Normal o Difícil."
+   ],
+   "premio": "Traje Royal Guard Suit",
+   "relacion": [
+    "s-extra-royal-guard-suit"
+   ],
+   "verificado": true,
+   "fuentes": [
+    "steam-iron",
+    "g8-trajes"
+   ]
+  },
+  {
+   "id": "bo-scarlet",
+   "nombre_en": "Scarlet (Normal or higher)",
+   "nombre_es": "Scarlet en Normal o más",
+   "region": "global",
+   "pasos": [
+    "DLC NIKKE: vence a Scarlet en el Boss Challenge en Normal o más."
+   ],
+   "premio": "Traje Wandering Swordfighter",
+   "relacion": [
+    "s-extra-wandering-swordfighter"
+   ],
+   "verificado": true,
+   "fuentes": [
+    "g8-nikke",
+    "g8-trajes"
+   ]
+  }
+ ],
+ "nota": "Modo Boss Challenge (actualización 1.003, desde el menú principal). Las fuentes que se pudieron leer confirman 19 jefes pero no dan la lista completa; aquí van los retos con premio conocido."
 }

@@ -11,10 +11,11 @@
    "pasos": [
     "Tras drenar con Oblivion: máquina expendedora en la parte baja, camino al Warehouse 77."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-e7"
+    "ppx-e7",
+    "g8-latas"
    ],
    "requisitos": {
     "mision": [
@@ -42,7 +43,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -68,7 +70,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -91,7 +94,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -113,7 +117,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-m11",
-    "g8-m11"
+    "g8-m11",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -140,7 +145,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-exile-s-passage-supply-camp",
@@ -158,10 +164,11 @@
    "pasos": [
     "Tras la primera pelea con Belial, pasa el supply camp, rodea el muro y sigue hasta el final."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-s4"
+    "ppx-s4",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -184,7 +191,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-great-desert-supply-camp",
@@ -209,7 +217,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-latas"
    ],
    "lily": true
   },
@@ -226,7 +235,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-wl",
-    "wand-wl"
+    "wand-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -252,7 +262,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -274,7 +285,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-wl",
-    "wand-wl"
+    "wand-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -297,7 +309,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-m11",
-    "g8-m11"
+    "g8-m11",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -320,7 +333,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-great-desert-outskirts-supply-camp",
@@ -346,7 +360,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-abyss-levoire-entrance-supply-camp",
@@ -372,7 +387,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
@@ -398,7 +414,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "requisitos": {
     "habilidad": [
@@ -423,7 +440,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -449,7 +467,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -474,7 +493,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -497,7 +517,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "requisitos": {
     "habilidad": [
@@ -528,7 +549,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-oasis-supply-camp",
@@ -546,10 +568,11 @@
    "pasos": [
     "Detrás del sillón, arriba a la derecha del cuarto tras el primer campamento del Space Center."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-s4"
+    "ppx-s4",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -572,7 +595,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-northern-great-desert-legion-camp",
@@ -593,10 +617,11 @@
    "pasos": [
     "Tras drenar con Oblivion: mesa del restaurante Red Grill."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-e7"
+    "ppx-e7",
+    "g8-latas"
    ],
    "requisitos": {
     "mision": [
@@ -624,7 +649,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "requisitos": {
     "habilidad": [
@@ -646,7 +672,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -668,7 +695,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -694,7 +722,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
@@ -717,7 +746,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-underground-secret-passage-legion-camp",
@@ -738,10 +768,11 @@
    "pasos": [
     "Al final de las bandas transportadoras, detrás de los contenedores de la derecha."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-s4"
+    "ppx-s4",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -765,7 +796,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-buried-ruins-outskirts-supply-camp",
@@ -786,10 +818,11 @@
    "pasos": [
     "Construction Zone: 3er piso del edificio roto, en la mesa a la derecha de la barra."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-e7"
+    "ppx-e7",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -813,7 +846,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -839,7 +873,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-north-of-buried-ruins-legion-camp",
@@ -865,7 +900,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -882,10 +918,11 @@
    "pasos": [
     "Tras la Machine Hive, rodea el muro a la derecha hasta la máquina (también se pesca en el Oasis)."
    ],
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "ppx-latas",
-    "ppx-s4"
+    "ppx-s4",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -909,7 +946,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-crumbling-rooftop-legion-camp",
@@ -936,7 +974,8 @@
     "ppx-latas",
     "ppx-xion",
     "wand-xion",
-    "g8-xion"
+    "g8-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -958,7 +997,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
@@ -984,7 +1024,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "requisitos": {
     "habilidad": [
@@ -1015,7 +1056,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -1038,7 +1080,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
@@ -1063,7 +1106,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-wl",
-    "wand-wl"
+    "wand-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -1085,7 +1129,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -1107,7 +1152,8 @@
     "ppx-latas",
     "ppx-wl",
     "wand-wl",
-    "g8-wl"
+    "g8-wl",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -1132,7 +1178,8 @@
    "fuentes": [
     "ppx-latas",
     "ppx-m11",
-    "g8-m11"
+    "g8-m11",
+    "g8-latas"
    ],
    "lily": true,
    "pos": {
@@ -1155,7 +1202,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-debris-filled-entryway-supply-camp",
@@ -1181,7 +1229,8 @@
     "ppx-latas",
     "ppx-gd",
     "wand-gd",
-    "g8-gd"
+    "g8-gd",
+    "g8-latas"
    ],
    "lily": true,
    "campamento": "cp-crumbling-rooftop-legion-camp",

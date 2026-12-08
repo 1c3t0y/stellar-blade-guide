@@ -655,14 +655,14 @@
    "id": "b-gd-33",
    "nombre_en": "Supply Box #33",
    "region": "great-desert",
-   "campamento": "cp-debris-filled-entryway-supply-camp",
+   "campamento": "cp-way-to-the-solar-tower-supply-camp",
    "pasos": [
-    "Acepta primero la petición Precious Treasure en el tablón de Xion; esta caja se abre durante la misión.",
-    "Trae el traje Blue Monsoon."
+    "Acepta en el tablón de Xion la petición Precious Treasure.",
+    "En el Collapsed Overpass (llega por el norte), dispara a los barriles junto al autobús para tirarlo y subir: la segunda caja del puente trae Blue Monsoon."
    ],
    "pos": {
-    "x": 770,
-    "y": 610,
+    "x": 805,
+    "y": 765,
     "precision": "aprox"
    },
    "num": 33,
@@ -2174,7 +2174,8 @@
    "nombre_en": "Supply Box #37",
    "region": "eidos-7",
    "pasos": [
-    "Segunda visita: acepta en el tablón de Xion la petición Legion's Secret Stash y ve al Bar 99 para abrir la caja cerrada."
+    "Segunda visita: acepta en el tablón de Xion la petición Legion's Secret Stash.",
+    "Ve al BAR 99, sobre el primer camino de la historia en Eidos 7, y abre la caja cerrada con la contraseña 1228."
    ],
    "num": 37,
    "requisitos": {
@@ -2182,11 +2183,18 @@
      "Legion’s Secret Stash"
     ]
    },
-   "notas": "Segunda visita. Sin punto en el esquema: las fuentes no dicen dónde queda el Bar 99 dentro de la ruta.",
+   "notas": "La ubicación del BAR 99 sale de la guía de peticiones de PowerPyx (\"el primer camino de la historia\").",
    "fuentes": [
-    "ppx-e7"
+    "ppx-e7",
+    "ppx-tablon"
    ],
-   "verificado": false
+   "verificado": false,
+   "pos": {
+    "x": 222,
+    "y": 115,
+    "precision": "aprox"
+   },
+   "contrasena": "1228"
   },
   {
    "id": "b-e7-38",

@@ -8,15 +8,15 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 
 ## Trajes (16)
 - `s-base-black-wave` Black Wave (Ola negra) · camp. Debris-filled Entryway · Sureste del desierto, en las ruinas al este del campamento Debris-filled Entryway (al sur de las Buried Ruins). Mueve la caja naranja y sube por las cornisas amarillas; cruza las barras, el módulo del Tumbler y salta a la azotea de la izquierda: es la caja #30. · mapa 905,625 · [g8-trajes, gr-trajes, ppx-trajes, ppx-gd]
-- `s-base-blue-monsoon` Blue Monsoon (Monzón azul) · camp. Debris-filled Entryway · Petición Precious Treasure. · mapa 770,610 · [g8-trajes, gr-trajes, ppx-trajes, ppx-gd]
+- `s-base-blue-monsoon` Blue Monsoon (Monzón azul) · camp. Way to the Solar Tower · Petición Precious Treasure. · mapa 805,765 · [g8-trajes, gr-trajes, ppx-trajes, ppx-gd]
 - `s-base-cybernetic-bondage` Cybernetic Bondage (Servidumbre cibernética) · camp. Oasis · Cofre sumergido en el Oasis, cerca del campamento Oasis (caja #53). Contraseña λλλλαθ: la consigues en el cuarto escondido de los robots de mantenimiento, al suroeste del Tetrapod. · Contraseña: λλλλαθ · mapa 455,375 · [g8-trajes, gr-trajes, ppx-trajes, ppx-gd]
 - `s-base-daily-sailor` Daily Sailor (Marinero cotidiano) · camp. Twin Rocks · En el edificio roto frente a las rocas del campamento Twin Rocks (el chat original lo describía al norte del barco varado). Libera la caja naranja disparando al barril, sube por los escombros, las cornisas amarillas y las barras: es la caja #60. · mapa 375,150 · [g8-trajes, gr-trajes, ppx-trajes, ppx-gd]
 - `s-base-ocean-maid` Ocean Maid (Muchacha oceánica) · camp. Oasis · Habla con Clyde en su cabaña del Oasis cuando tengas las 25 especies de peces. En NG+ primero tienes que completar otra vez la misión Looking Glass para que Clyde te hable. · mapa 560,430 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, wand-gd, wand-wl, wand-xion]
 - `s-ngp-autonetic-bondage` Autonetic Bondage (Servidumbre autonética) · camp. Oasis · Variante NG+ de Cybernetic Bondage. Sale del mismo cofre sumergido del Oasis, con la misma contraseña, si ya tenías el traje base de una partida anterior. · Req.: NG+ · mapa 455,375 · [g8-trajes, gr-trajes, ppx-gd]
 - `s-ngp-comfort-sailor` Comfort Sailor (Marinero cómodo) · camp. Twin Rocks · Variante NG+ de Daily Sailor. Sale del mismo cofre del Great Desert si ya tenías el traje base de una partida anterior. · Req.: NG+ · mapa 375,150 · [g8-trajes, gr-trajes, ppx-gd]
-- `s-ngp-white-monsoon` White Monsoon (Monzón blanco) · camp. Debris-filled Entryway · Variante de Monzón azul. Precious Treasure. · Req.: NG+ · mapa 770,610 · [g8-trajes, gr-trajes, ppx-gd]
+- `s-ngp-white-monsoon` White Monsoon (Monzón blanco) · camp. Way to the Solar Tower · Variante de Monzón azul. Precious Treasure. · Req.: NG+ · mapa 805,765 · [g8-trajes, gr-trajes, ppx-gd]
 - `s-ngp-wild-wave` Wild Wave (Ola salvaje) · camp. Debris-filled Entryway · Variante NG+ de Black Wave. Sale del mismo cofre al este del campamento Debris-filled Entryway si ya tenías el traje base de una partida anterior. · Req.: NG+ · mapa 905,625 · [g8-trajes, gr-trajes, ppx-gd]
-- `s-ngpp-fourseconds-essential-wear` FourSeconds Essential Wear (Ropa esencial CuatroSegundos) · Great Desert, con Precious Treasure desbloqueada: vuela el barril a la izquierda del autobús para abrir el paso del puente. · Req.: NG++ · [gr-trajes, steam-iron]
+- `s-ngpp-fourseconds-essential-wear` FourSeconds Essential Wear (Ropa esencial CuatroSegundos) · camp. Way to the Solar Tower · En NG++, con la petición Precious Treasure desbloqueada: en el Collapsed Overpass del Great Desert, vuela el barril a la izquierda del autobús para abrir el paso del puente. · Req.: NG++ · mapa 808,770 · [gr-trajes, steam-iron]
 - `s-ngpp-neurocircuit-bondage` Neurocircuit Bondage (Servidumbre neurocircuito) · camp. Oasis · Great Desert, cofre hundido del Oasis. · Req.: NG++ · mapa 455,375 · [gr-trajes, steam-iron, ppx-gd]
 - `s-ngpp-prototype-sensate-suit` Prototype Sensate Suit (Prototipo de traje sensorial) · Great Desert. · Req.: NG++ · [sin verificar] · [steam-iron]
 - `s-ngpp-war-aegis` War Aegis (Égida de guerra) · camp. Debris-filled Entryway · Variante de Ola salvaje. Great Desert. · Req.: NG++ · mapa 905,625 · [gr-trajes, steam-iron, ppx-gd]
@@ -25,22 +25,22 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-extra-wave-oblique-monokini` Wave Oblique Monokini (Monokini oblicuo ola) · camp. Oasis · Tienda de Clyde (Great Desert). · mapa 560,430 · [g8-trajes, gr-trajes]
 
 ## Latas (16)
-- `c-newfoundland-dry-zero` Newfoundland Dry Zero · camp. Exile's Passage · A mitad del desierto, al sur, junto a un Lesser Lurker: hay una caja casi enterrada en la arena. Dispárale a la caja y la lata sale volando. · Lily+ · mapa 425,790 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-milky-pop-zero` Milky Pop Zero · camp. Great Desert · Sube las cornisas del acantilado, dispara al blanco para bajar la cuerda y cruza las barras. · Lily+ · mapa 262,436 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-cryo-cafe-mocha` Cryo Café Mocha · camp. Great Desert Outskirts · Caja en medio del desierto: dispara a los 3 blancos en el orden en que aparecen. · Lily+ · mapa 272,326 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-the-haven-earl-grey` The Haven Earl Grey · camp. Abyss Levoire Entrance · Encima del hypertube junto a Ruined Buildings, al final. · Lily+ · mapa 738,246 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-the-haven-milk-tea` The Haven Milk Tea · camp. Middle Path between Ruins · Zona de la Guard Turret: carritos en las plataformas hasta que todo esté en verde. · Lily+ · mapa 886,280 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-nectar-grape` Nectar Grape · camp. Oasis · Máquina expendedora junto a una roca grande, al sur del Oasis. · Lily+ · mapa 448,500 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-nectar-cranberry` Nectar Cranberry · camp. Northern Great Desert · Cuélgate de la cornisa del muro hasta los robots de mantenimiento y salta entre ellos. · Lily+ · mapa 262,612 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-behemoth-black` Behemoth Black · camp. Middle Path between Ruins · En el estacionamiento cerca de la cúpula (Opera House): pon las 3 cajas naranjas en los lugares 12, 2 y 13. · Lily+ · mapa 895,300 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-liquid-fire` Liquid Fire · camp. Underground Secret Passage · Caja en una azotea: destruye los drones con barriles explosivos que te atacan. · Lily+ · mapa 812,186 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-liquid-nuclear` Liquid Nuclear · camp. Buried Ruins Outskirts · Por el andamio a un edificio roto. Empuja la caja naranja y sal al callejón trasero. · Lily+ · mapa 670,343 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-potential-frost` Potential Frost · camp. North of Buried Ruins · Sube al techo del autobús escolar, usa el subibaja y cruza los láseres. · Lily+ · mapa 730,336 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-starwell` Starwell · camp. Crumbling Rooftop · Al oeste del campamento (PowerPyx dice "Buried Ruins camp"; el chat original, Crumbling Rooftop), junto al letrero "Road Closed". Pon una Smart Mine en el punto del suelo que parpadea; cuando el Lurker la pisa sale la caja con la lata. · Lily+ · FUENTES NO COINCIDEN: PowerPyx la ubica al oeste del campamento "Buried Ruins"; el chat original, al oeste de Crumbling Rooftop. Ambos campamentos están juntos en las Buried Ruins. · [sin verificar] · mapa 692,432 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-mountain-sparkle-everest` Mountain Sparkle Everest · camp. Middle Path between Ruins · Desde el campamento Middle Path between Ruins: empuja la caja naranja a los láseres. · Lily+ · mapa 873,504 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-cryo-the-malt` Cryo the Malt · camp. Middle Path between Ruins · Dispara al blanco, sube a la azotea y activa 3 fusibles antes de que acabe el tiempo. · Lily+ · mapa 913,428 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-johnson-s-highball-lemon` Johnson's Highball Lemon · camp. Debris-filled Entryway · Cueva con 2 Lurkers: mueve la caja naranja a las cornisas y sube. · Lily+ · mapa 918,715 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
-- `c-johnson-s-highball-ginger` Johnson's Highball Ginger · camp. Crumbling Rooftop · Justo debajo del campamento Crumbling Rooftop: déjate caer y usa la máquina expendedora. · Lily+ · mapa 752,445 · [ppx-latas, ppx-gd, wand-gd, g8-gd]
+- `c-newfoundland-dry-zero` Newfoundland Dry Zero · camp. Exile's Passage · A mitad del desierto, al sur, junto a un Lesser Lurker: hay una caja casi enterrada en la arena. Dispárale a la caja y la lata sale volando. · Lily+ · mapa 425,790 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-milky-pop-zero` Milky Pop Zero · camp. Great Desert · Sube las cornisas del acantilado, dispara al blanco para bajar la cuerda y cruza las barras. · Lily+ · mapa 262,436 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-cryo-cafe-mocha` Cryo Café Mocha · camp. Great Desert Outskirts · Caja en medio del desierto: dispara a los 3 blancos en el orden en que aparecen. · Lily+ · mapa 272,326 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-the-haven-earl-grey` The Haven Earl Grey · camp. Abyss Levoire Entrance · Encima del hypertube junto a Ruined Buildings, al final. · Lily+ · mapa 738,246 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-the-haven-milk-tea` The Haven Milk Tea · camp. Middle Path between Ruins · Zona de la Guard Turret: carritos en las plataformas hasta que todo esté en verde. · Lily+ · mapa 886,280 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-nectar-grape` Nectar Grape · camp. Oasis · Máquina expendedora junto a una roca grande, al sur del Oasis. · Lily+ · mapa 448,500 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-nectar-cranberry` Nectar Cranberry · camp. Northern Great Desert · Cuélgate de la cornisa del muro hasta los robots de mantenimiento y salta entre ellos. · Lily+ · mapa 262,612 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-behemoth-black` Behemoth Black · camp. Middle Path between Ruins · En el estacionamiento cerca de la cúpula (Opera House): pon las 3 cajas naranjas en los lugares 12, 2 y 13. · Lily+ · mapa 895,300 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-liquid-fire` Liquid Fire · camp. Underground Secret Passage · Caja en una azotea: destruye los drones con barriles explosivos que te atacan. · Lily+ · mapa 812,186 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-liquid-nuclear` Liquid Nuclear · camp. Buried Ruins Outskirts · Por el andamio a un edificio roto. Empuja la caja naranja y sal al callejón trasero. · Lily+ · mapa 670,343 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-potential-frost` Potential Frost · camp. North of Buried Ruins · Sube al techo del autobús escolar, usa el subibaja y cruza los láseres. · Lily+ · mapa 730,336 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-starwell` Starwell · camp. Crumbling Rooftop · Al oeste del campamento (PowerPyx dice "Buried Ruins camp"; el chat original, Crumbling Rooftop), junto al letrero "Road Closed". Pon una Smart Mine en el punto del suelo que parpadea; cuando el Lurker la pisa sale la caja con la lata. · Lily+ · FUENTES NO COINCIDEN: PowerPyx la ubica al oeste del campamento "Buried Ruins"; el chat original, al oeste de Crumbling Rooftop. Ambos campamentos están juntos en las Buried Ruins. · [sin verificar] · mapa 692,432 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-mountain-sparkle-everest` Mountain Sparkle Everest · camp. Middle Path between Ruins · Desde el campamento Middle Path between Ruins: empuja la caja naranja a los láseres. · Lily+ · mapa 873,504 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-cryo-the-malt` Cryo the Malt · camp. Middle Path between Ruins · Dispara al blanco, sube a la azotea y activa 3 fusibles antes de que acabe el tiempo. · Lily+ · mapa 913,428 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-johnson-s-highball-lemon` Johnson's Highball Lemon · camp. Debris-filled Entryway · Cueva con 2 Lurkers: mueve la caja naranja a las cornisas y sube. · Lily+ · mapa 918,715 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
+- `c-johnson-s-highball-ginger` Johnson's Highball Ginger · camp. Crumbling Rooftop · Justo debajo del campamento Crumbling Rooftop: déjate caer y usa la máquina expendedora. · Lily+ · mapa 752,445 · [ppx-latas, ppx-gd, wand-gd, g8-gd, g8-latas]
 
 ## Campamentos (20)
 - `cp-matrix-11-supply-camp` Matrix 11 Supply Camp · Es donde llegas al desierto la primera vez, camino a Matrix 11. Tiene teléfono para viaje rápido. · Nota: Sin punto en el mapa: las fuentes de texto consultadas no dicen en qué parte del desierto está la entrada a Matrix 11. Si la ubicas, corrígela en el modo edición y exporta la sugerencia. · [sin verificar] · [ppx-gd, wand-gd]
@@ -96,6 +96,24 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `e-an5409p` Stellar Tear · código AN5409P · camp. North of Buried Ruins · Dentro del Opera House (la cúpula, un teatro enterrado). Baja usando los robots que te van bajando y la cornisa; abajo, entre las butacas frente al escenario. · Nota: La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran). · mapa 838,368 · [sk-lagrimas, wand-gd]
 - `e-am6131l` Stellar Tear · código AM6131L · camp. Abandoned Overpass · Desde el campamento Abandoned Overpass ve al sur hasta la Solar Tower. Pasando la reja, sobre una pila de contenedores azules contra la pared (detrás de la torre). · Nota: La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran). · mapa 662,905 · [sk-lagrimas, wand-gd]
 
+## Misiones secundarias (9)
+- `q-a-treasure-with-a-name` A Treasure with a Name · Se acepta en Xion; los objetivos están en el Great Desert, cerca de West of Buried Ruins. · Premio: Memory sticks July's Memory, May's Memory y August's Memory. · mapa 615,520 · [ppx-misiones, g8-misiones]
+- `q-an-eye-for-an-eye-a-tooth-for-a-tooth` An Eye for an Eye, a Tooth for a Tooth · Se acepta en Xion; el Abaddon está en una azotea de las Buried Ruins. · Premio: 6 memory sticks y un Damaged Weapon Core. · mapa 785,445 · [ppx-misiones, g8-misiones]
+- `q-the-king-of-the-tunnel` The King of the Tunnel · Se acepta con Cedric; hay que llevarle una fusion cell y abre el hipertubo del Great Desert. · Premio: Acceso al hipertubo: cajas #65 y #66, Chapter of Trial 4 y varios documentos. · mapa 205,640 · [ppx-misiones, g8-misiones]
+- `q-encounter` Encounter · Misión de Kaya; el Behemoth aparece en la zona en forma de ojo del noroeste del Great Desert. · Premio: Traje Sky Ace, Damaged Weapon Core y trofeo Mastodonte. Termina la historia de Kaya (trofeo Amor de hermana). · Nota: Cuenta para el trofeo Amor de hermana. · mapa 170,240 · [ppx-misiones, g8-misiones]
+- `q-a-united-people-cannot-be-defeated` A United People Cannot be Defeated · Se acepta en Xion después de llegar por primera vez al Great Desert; el objetivo está en la estatua gigante del oeste. · Premio: Documentos To my allies, Truth of the Cradle y The Truth Under The City Of Xion; memory stick Echo's Lament. · mapa 235,575 · [ppx-misiones, g8-misiones]
+- `q-let-there-be-light-again` Let There Be Light Again · Se acepta en Xion; Felix y sus pistas están en el Great Desert. · Premio: Documentos I Heard It, I Saw It y Damaged Legacy; memory stick I Felt It. · mapa 520,300 · [ppx-misiones, g8-misiones]
+- `q-reboot-great-desert` Reboot!!! · Empieza al tocar el primer campamento del Great Desert. · Premio: Activa los campamentos del Great Desert. · [ppx-misiones, g8-misiones]
+- `q-fallen-angel` Fallen Angel · Se acepta en el Great Desert. · Nota: Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa. · [ppx-misiones, g8-misiones]
+- `q-looking-glass` Looking Glass · Habla con Clyde en el Oasis del Great Desert. · Premio: Abre la pesca y la tienda de Clyde. En NG+ hay que repetirla para que Clyde te dé Ocean Maid. · mapa 560,440 · [ppx-misiones, g8-misiones]
+
+## Peticiones del tablón (5)
+- `r-where-s-the-item` Where's the Item · En el Great Desert, entre las Buried Ruins y la Solar Tower, justo al norte del campamento Abandoned Overpass. Destruye con cuidado las cajas explosivas y revisa la caja junto al cuerpo de la derecha. · Req.: Al vencer al Alpha Naytiba de Matrix 11 · Premio: 2500 de oro y 4 Vitcoin · mapa 620,660 · [ppx-tablon, g8-peticiones]
+- `r-precious-treasure` Precious Treasure · El tesoro está en el Collapsed Overpass, al noreste de la Solar Tower; llega por el norte porque el lado sur está derrumbado. Dispara a los barriles explosivos a la izquierda del autobús para tirarlo y subir; la segunda caja del puente trae el traje. · Req.: Al completar Where's the Item · Premio: 1000 de oro y el traje Blue Monsoon · mapa 805,765 · [ppx-tablon, g8-peticiones]
+- `r-lurker-hunt` Lurker Hunt · Vence Lurkers en el Great Desert (se ven por la estela de arena que dejan bajo tierra). · Req.: Al vencer al Alpha Naytiba de Matrix 11 · Premio: 4600 de oro · [ppx-tablon, g8-peticiones]
+- `r-wife-s-water-tank` Wife's Water Tank · Pesca un Porcupinefish (en el Oasis con Small Shrimp; es el más raro de los pequeños). · Req.: Al completar Looking Glass · Premio: 2000 de oro y 4 Vitcoin · mapa 560,440 · [ppx-tablon, g8-peticiones]
+- `r-the-fish-of-legends` The Fish of Legends · Pesca un Whale Shark en el Oasis con la Fantastic Bait (se puede usar sin límite). · Req.: Al completar Where Is the Fantastic Bait · Premio: 7000 de oro e insignia Legendary Fish · mapa 560,440 · [ppx-tablon, g8-peticiones]
+
 ## Contraseñas (5)
 - `p-gd-1` Passcode λλλλαθ · camp. Northern Great Desert · Se consigue en el mismo cuarto escondido de los robots de mantenimiento. Abre el cofre sumergido del Oasis (caja #53), donde está Cybernetic Bondage. · Contraseña: λλλλαθ · mapa 258,632 · [ppx-gd, g8-gd]
 - `p-gd-2` Passcode μηζεεγ · camp. Abandoned Overpass · Dentro del edificio roto detrás de la reja, al noroeste del campamento Abandoned Overpass: lo suelta el robot. Abre una de las cajas de lo alto de la Solar Tower (caja #16). · Contraseña: μηζεεγ · mapa 575,700 · [ppx-gd, g8-gd]
@@ -116,8 +134,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `f-dreaming-fish` Dreaming Fish · camp. North of Buried Ruins · Al norte del Opera House, afuera del acertijo de las cajas numeradas (223). Junto a un cuerpo con bolsas de basura blancas: el pez está pintado en el contenedor verde pequeño de la derecha. · Nota: Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo. · mapa 836,320 · [dexerto-pisces, wand-gd]
 
 ## Exospinas (2)
-- `x-recovery-type-exospine` Recovery-Type Exospine · camp. Abandoned Overpass · Dentro de la caja #14, al final del puente del campamento Abandoned Overpass. · [sin verificar] · mapa 702,740 · [ppx-gd]
-- `x-suppression-type-exospine` Suppression-Type Exospine · camp. Hypertube · Dentro de la caja #64, en la plataforma de metal cerca de la estatua gigante. · [sin verificar] · mapa 263,615 · [ppx-gd]
+- `x-recovery-type-exospine` Recovery-Type Exospine · camp. Abandoned Overpass · Dentro de la caja #14, al final del puente del campamento Abandoned Overpass. · [sin verificar] · mapa 702,740 · [ppx-gd, ppx-exospinas]
+- `x-suppression-type-exospine` Suppression-Type Exospine · camp. Hypertube · Dentro de la caja #64, en la plataforma de metal cerca de la estatua gigante. · [sin verificar] · mapa 263,615 · [ppx-gd, ppx-exospinas]
 
 ## Módulos del Tumbler (1)
 - `mt-gd-1` Tumbler Expansion Module #1 · camp. Debris-filled Entryway · Desde la caja #29, cruza la rampa y usa las barras para llegar al edificio del robot: él lo suelta. Está en lo más profundo de las ruinas al este de Debris-filled Entryway. · mapa 900,640 · [ppx-gd, g8-gd]
@@ -250,7 +268,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `b-gd-30` Supply Box #30 · camp. Debris-filled Entryway · Sigue las barras desde el módulo del Tumbler y salta a la azotea de la izquierda. Trae el traje Black Wave. · Premio: Traje Black Wave · [sin verificar] · mapa 905,625 · [ppx-gd]
 - `b-gd-31` Supply Box #31 · camp. Debris-filled Entryway · Entra a la cueva en la pared del acantilado (si no la ves, rodea el acantilado pegado a la pared): te emboscan 2 Lurkers. Después, lleva la caja naranja a las cornisas amarillas y sube hasta arriba. · Premio: Lata Johnson's Highball Lemon · [sin verificar] · mapa 915,720 · [ppx-gd]
 - `b-gd-32` Supply Box #32 · camp. Debris-filled Entryway · Junto al pozo de arenas movedizas, con un Lurker y Creepers. · [sin verificar] · mapa 760,690 · [ppx-gd]
-- `b-gd-33` Supply Box #33 · camp. Debris-filled Entryway · Acepta primero la petición Precious Treasure en el tablón de Xion; esta caja se abre durante la misión. Trae el traje Blue Monsoon. · Req.: misión: Precious Treasure · Premio: Traje Blue Monsoon · [sin verificar] · mapa 770,610 · [ppx-gd]
+- `b-gd-33` Supply Box #33 · camp. Way to the Solar Tower · Acepta en el tablón de Xion la petición Precious Treasure. En el Collapsed Overpass (llega por el norte), dispara a los barriles junto al autobús para tirarlo y subir: la segunda caja del puente trae Blue Monsoon. · Req.: misión: Precious Treasure · Premio: Traje Blue Monsoon · [sin verificar] · mapa 805,765 · [ppx-gd]
 - `b-gd-34` Supply Box #34 · camp. West of Buried Ruins · Dentro del edificio roto junto a S2RV1C2-99991's Data. · [sin verificar] · mapa 665,500 · [ppx-gd]
 - `b-gd-35` Supply Box #35 · camp. West of Buried Ruins · Dentro de la zona cercada junto al campamento. · [sin verificar] · mapa 630,455 · [ppx-gd]
 - `b-gd-36` Supply Box #36 · camp. Crumbling Rooftop · Al oeste del campamento, junto a las luces del camino y el letrero "Road Closed". En el suelo brilla un punto, como una lata, por donde pasa un Lurker de ida y vuelta. Pon una Smart Mine en ese punto: cuando el Lurker la pisa, sale la caja con la lata (y unos enemigos). · Req.: Smart Mine · Premio: Lata Starwell · [sin verificar] · mapa 690,435 · [ppx-gd]
@@ -302,10 +320,16 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - wand-xion: https://wand.com/maps/stellar-blade/xion/checklist
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-gd: https://game8.co/games/Stellar-Blade/archives/453150
+- g8-latas: https://game8.co/games/Stellar-Blade/archives/452309
 - g8-campamentos: https://game8.co/games/Stellar-Blade/archives/451556
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
 - sk-lagrimas: https://www.sportskeeda.com/esports/stellar-blade-all-stellar-tears-locations
+- ppx-misiones: https://www.powerpyx.com/stellar-blade-all-side-quests-walkthrough/
+- g8-misiones: https://game8.co/games/Stellar-Blade/archives/451189
+- ppx-tablon: https://www.powerpyx.com/stellar-blade-bulletin-board-requests-guide/
+- g8-peticiones: https://game8.co/games/Stellar-Blade/archives/452081
 - dexerto-pisces: https://dexerto.com/stellar-blade/great-desert-fish-locations-stellar-blade-war-dress-outfit-2986003
+- ppx-exospinas: https://www.powerpyx.com/stellar-blade-all-exospine-locations/
 - ppx-trofeos: https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/
 - eliteguias: https://www.eliteguias.com/trucos/s/stellar-blade.php

@@ -7,19 +7,81 @@ Región opcional: solo se abre con la barra de Lily al 100% antes de ir a Spire 
 Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).
 
 ## Trajes (9)
-- `s-base-motivation` Motivation (Motivación) · Eidos 9, tras destruir las 6 crisálidas. · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-base-planet-diving-suit-6th` Planet Diving Suit (6th) (Traje de buceo planetario (6º)) · Bono de preventa, o caja roja en Eidos 9 (Fallen Overpass, detrás de la puerta). · [g8-trajes, gr-trajes, ppx-trajes, steam-iron]
-- `s-base-punk-top` Punk Top (Parte de arriba punk) · Eidos 9: desde la azotea del estacionamiento de varios pisos, salta a la reja y baja hasta el suelo. Ahí está el cofre. · [g8-trajes, gr-trajes, ppx-trajes]
+- `s-base-motivation` Motivation (Motivación) · camp. Eidos 9 Camp #5 · Eidos 9, tras destruir las 6 crisálidas. · mapa 219,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
+- `s-base-planet-diving-suit-6th` Planet Diving Suit (6th) (Traje de buceo planetario (6º)) · Bono de preventa, o caja roja en Eidos 9 (Fallen Overpass, detrás de la puerta). · mapa 716,109 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, ppx-e9]
+- `s-base-punk-top` Punk Top (Parte de arriba punk) · camp. Eidos 9 Camp #2 · Eidos 9: desde la azotea del estacionamiento de varios pisos, salta a la reja y baja hasta el suelo. Ahí está el cofre. · mapa 69,422 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
 - `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 (Traje de buceo planetario (6º) V2) · Variante NG+ del Planet Diving Suit (6th). Sale de la misma caja de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · [g8-trajes, gr-trajes]
 - `s-ngp-punk-style` Punk Style (Estilo punk) · Variante NG+ de Punk Top. Sale del mismo cofre de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-resonance` Resonance (Resonancia) · Variante de Motivación. Eidos 9. · Req.: NG+ · [g8-trajes, gr-trajes, ppx-trajes]
+- `s-ngp-resonance` Resonance (Resonancia) · camp. Eidos 9 Camp #5 · Variante de Motivación. Eidos 9. · Req.: NG+ · mapa 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-ngpp-hydrangea` Hydrangea (Hortensia) · Variante de Estilo punk. Eidos 9, Sector 2, cerca del estacionamiento derrumbado. · Req.: NG++ · [gr-trajes, steam-iron]
 - `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 (Traje de buceo planetario (6º) V3) · Eidos 9, Sector 1. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-war-suit` War Suit (Traje de guerra) · Variante de Resonancia. Eidos 9, montaña rusa. · Req.: NG++ · [gr-trajes, steam-iron]
+- `s-ngpp-war-suit` War Suit (Traje de guerra) · camp. Eidos 9 Camp #5 · Variante de Resonancia. Eidos 9, montaña rusa. · Req.: NG++ · mapa 219,682 · [gr-trajes, steam-iron]
+
+## Campamentos (6)
+- `cp-e9-1` Eidos 9 Camp #1 · A la izquierda de la autopista, camino a la sección 2. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 817,295 · [ppx-e9]
+- `cp-e9-2` Eidos 9 Camp #2 · Baja dos pisos de escaleras: el campamento está al pie del segundo tramo. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 370,295 · [ppx-e9]
+- `cp-e9-3` Eidos 9 Camp #3 · Regresa pasando el Cocoon y trepa el edificio alto: a media subida está el campamento. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 500,500 · [ppx-e9]
+- `cp-e9-4` Eidos 9 Camp #4 · Sigue el monorriel hasta que se divide, toma la izquierda hasta el tobogán rojo y bájalo: el campamento está al final. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 910,537 · [ppx-e9]
+- `cp-e9-5` Eidos 9 Camp #5 · Trepa el edificio: el campamento está arriba, antes de la escalera. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 183,705 · [ppx-e9]
+- `cp-e9-6` Eidos 9 Camp #6 · Al llegar al Atelier, en el camino que rodea la entrada. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 239,910 · [ppx-e9]
+
+## Módulos del dron (2)
+- `md-e9-1` Drone Upgrade Module #1 · Desde el segundo Cocoon, baja por las cornisas amarillas y salta a la zona tipo isla: el módulo está sobre el carro rojo. · [sin verificar] · mapa 740,49 · [ppx-e9]
+- `md-e9-2` Drone Upgrade Module #2 · camp. Eidos 9 Camp #2 · En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros. · [sin verificar] · mapa 106,512 · [ppx-e9]
+
+## Núcleos de arma (1)
+- `na-e9-1` Weapon Core #1 · camp. Eidos 9 Camp #5 · Lo suelta el Corrupter de la pelea tras el campamento; la caja está frente a la salida de la zona. · [sin verificar] · mapa 160,726 · [ppx-e9]
+
+## Documentos (4)
+- `d-eidos-9-of-you-and-mother` Eidos 9, Of You and Mother · camp. Eidos 9 Camp #1 · Desde el campamento, salta de la vía del monorriel a la islita: caja y un robot que suelta el documento; regresa saltando por los contenedores. · Lily+ · mapa 820,260 · [ppx-e9, g8-e9]
+- `d-ticket-to-heaven` Ticket to Heaven · camp. Eidos 9 Camp #1 · Cruza a la azotea del Cocoon y sube al techo de la derecha: ahí están los dos. · Lily+ · mapa 853,272 · [ppx-e9, g8-e9]
+- `d-book-of-quotes-2` Book of Quotes 2 · camp. Eidos 9 Camp #4 · Vuelve a subir, sigue el camino y trepa los ductos: el documento está en el suelo adelante. · Lily+ · mapa 591,698 · [ppx-e9, g8-e9]
+- `d-what-will-you-choose` What Will You Choose? · camp. Eidos 9 Camp #6 · En el suelo dentro del Atelier. · Lily+ · mapa 663,931 · [ppx-e9, g8-e9]
+
+## Memory sticks (7)
+- `m-legionnaire-158-s-memory` Legionnaire 158's Memory · Al saltar a la autopista, en un cuerpo recargado en un carro a la derecha. · Lily+ · mapa 764,55 · [ppx-e9, g8-e9]
+- `m-legionnaire-196-s-report` Legionnaire 196's Report · Salta a la siguiente azotea y entra: caja a la derecha; del otro lado, junto al hoyo en la pared, el memory stick. · Lily+ · mapa 750,133 · [ppx-e9, g8-e9]
+- `m-legionnaire-192-s-memory` Legionnaire 192's Memory · camp. Eidos 9 Camp #1 · Cruza a la azotea del Cocoon y sube al techo de la derecha: ahí están los dos. · Lily+ · mapa 778,288 · [ppx-e9, g8-e9]
+- `m-legionnaire-292-s-recollection` Legionnaire 292's Recollection · camp. Eidos 9 Camp #2 · Baja otra vez y entra al estacionamiento: el cuerpo está recargado en un pilar enfrente y la caja a la izquierda. · Lily+ · FUENTES NO COINCIDEN: PowerPyx repite el número 8 de caja; aquí se cuenta como una caja distinta, según el orden de su recorrido. · [sin verificar] · mapa 67,484 · [ppx-e9, g8-e9]
+- `m-legionnaire-230-s-resignation` Legionnaire 230's Resignation · camp. Eidos 9 Camp #2 · Al salir del estacionamiento por las cornisas amarillas, ve a la derecha y déjate caer a la parte baja del primer piso: ahí están los dos. · Lily+ · mapa 51,456 · [ppx-e9, g8-e9]
+- `m-legionnaire-207-s-request` Legionnaire 207's Request · camp. Eidos 9 Camp #2 · En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros. · Lily+ · mapa 45,482 · [ppx-e9, g8-e9]
+- `m-legionnaire-282-s-memory` Legionnaire 282's Memory · camp. Eidos 9 Camp #3 · Vuelve al estacionamiento, cruza al lado del monorriel y salta al edificio del Cocoon: detrás hay otras escaleras. · Lily+ · mapa 477,521 · [ppx-e9, g8-e9]
+
+## Datos de Naytiba (1)
+- `n-cocoon` Cocoon · Tras destruir el primer Cocoon, cruza la puerta roja: la caja está al final del pasillo. · mapa 784,120 · [ppx-e9, g8-e9]
+
+## Cajas (25)
+- `b-e9-8b` Supply Box #8 (repetida) · camp. Eidos 9 Camp #2 · Baja otra vez y entra al estacionamiento: el cuerpo está recargado en un pilar enfrente y la caja a la izquierda. · FUENTES NO COINCIDEN: PowerPyx repite el número 8 de caja; aquí se cuenta como una caja distinta, según el orden de su recorrido. · [sin verificar] · mapa 93,428 · [ppx-e9]
+- `b-e9-01` Supply Box #1 · Al aterrizar, detrás del Tetrapod: se abre con un acertijo de sonido. · [sin verificar] · mapa 738,111 · [ppx-e9]
+- `b-e9-02` Supply Box #2 · Tras destruir el primer Cocoon, cruza la puerta roja: la caja está al final del pasillo. · [sin verificar] · mapa 722,83 · [ppx-e9]
+- `b-e9-03` Supply Box #3 · Salta a la siguiente azotea y entra: caja a la derecha; del otro lado, junto al hoyo en la pared, el memory stick. · [sin verificar] · mapa 797,67 · [ppx-e9]
+- `b-e9-04` Supply Box #4 · Salta al edificio de columnas egipcias; nadas un poco por agua que te va dañando. Trae Planet Diving Suit (6th). · [sin verificar] · mapa 806,106 · [ppx-e9]
+- `b-e9-05` Supply Box #5 · Antes de saltar al letrero gigante "OCRAF", entra por la puerta roja abierta. · [sin verificar] · mapa 782,44 · [ppx-e9]
+- `b-e9-06` Supply Box #6 · camp. Eidos 9 Camp #1 · Desde el campamento, salta de la vía del monorriel a la islita: caja y un robot que suelta el documento; regresa saltando por los contenedores. · [sin verificar] · mapa 794,316 · [ppx-e9]
+- `b-e9-07` Supply Box #7 · camp. Eidos 9 Camp #1 · Sube la siguiente autopista rota: la caja está junto al Dozer que ronda. · [sin verificar] · mapa 840,325 · [ppx-e9]
+- `b-e9-08` Supply Box #8 · camp. Eidos 9 Camp #1 · Vuelve al monorriel y salta al primer edificio de la derecha; entra por la puerta abierta. · [sin verificar] · mapa 806,338 · [ppx-e9]
+- `b-e9-09` Supply Box #9 · camp. Eidos 9 Camp #1 · Salta al edificio del letrero "CARWASH": la caja está detrás del aire acondicionado gigante, tras las escaleras. · [sin verificar] · mapa 796,254 · [ppx-e9]
+- `b-e9-10` Supply Box #10 · camp. Eidos 9 Camp #2 · Sube un piso del estacionamiento y en la bifurcación ve a la izquierda hasta el final. · [sin verificar] · mapa 113,493 · [ppx-e9]
+- `b-e9-11` Supply Box #11 · camp. Eidos 9 Camp #2 · Al salir del estacionamiento por las cornisas amarillas, ve a la derecha y déjate caer a la parte baja del primer piso: ahí están los dos. · [sin verificar] · mapa 126,440 · [ppx-e9]
+- `b-e9-12` Supply Box #12 · camp. Eidos 9 Camp #2 · Sigue las cornisas amarillas; en la esquina izquierda, déjate caer y salta rápido a la plataforma de metal. Trae Punk Top. · [sin verificar] · mapa 79,506 · [ppx-e9]
+- `b-e9-13` Supply Box #13 · camp. Eidos 9 Camp #2 · En el tercer piso del estacionamiento, junto al Hydra. · [sin verificar] · mapa 135,479 · [ppx-e9]
+- `b-e9-14` Supply Box #14 · camp. Eidos 9 Camp #2 · En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros. · [sin verificar] · mapa 111,417 · [ppx-e9]
+- `b-e9-15` Supply Box #15 · camp. Eidos 9 Camp #2 · Desde el estacionamiento, salta al lado del edificio alto y ve a la derecha: detrás del Cocoon hay unas escaleras hacia la caja. · [sin verificar] · mapa 44,436 · [ppx-e9]
+- `b-e9-16` Supply Box #16 · camp. Eidos 9 Camp #4 · Después de la emboscada, en el edificio pequeño de la derecha. · [sin verificar] · mapa 607,726 · [ppx-e9]
+- `b-e9-17` Supply Box #17 · camp. Eidos 9 Camp #4 · Detrás del edificio, súbete, cruza la pared para correr y sube a la siguiente azotea: la caja está tras la reja. · [sin verificar] · mapa 633,670 · [ppx-e9]
+- `b-e9-18` Supply Box #18 · camp. Eidos 9 Camp #4 · Baja al nivel de la calle: la caja está en la esquina. · [sin verificar] · mapa 653,735 · [ppx-e9]
+- `b-e9-19` Supply Box #19 · camp. Eidos 9 Camp #4 · Sube la escalera: tras la reja, a la izquierda; otro acertijo de sonido. · [sin verificar] · mapa 666,682 · [ppx-e9]
+- `b-e9-20` Supply Box #20 · camp. Eidos 9 Camp #4 · Balancéate por las cuerdas y entra al edificio pequeño del final. · [sin verificar] · mapa 619,748 · [ppx-e9]
+- `b-e9-21` Supply Box #21 · camp. Eidos 9 Camp #5 · Lo suelta el Corrupter de la pelea tras el campamento; la caja está frente a la salida de la zona. · [sin verificar] · mapa 186,670 · [ppx-e9]
+- `b-e9-22` Supply Box #22 · camp. Eidos 9 Camp #5 · De regreso al monorriel original, baja por el tobogán gris hasta el último Cocoon: la caja está junto al botón que baja la cuerda. · [sin verificar] · mapa 206,735 · [ppx-e9]
+- `b-e9-23` Supply Box #23 · camp. Eidos 9 Camp #5 · Con los 6 Cocoons destruidos, baja por el tobogán rojo sin cambiarte al gris: al final está la caja con Motivation. · Nota: Eidos 9 solo se abre con la barra de Lily al 100% antes de ir a Spire 4. · [sin verificar] · mapa 144,698 · [ppx-e9]
+- `b-e9-24` Supply Box #24 · camp. Eidos 9 Camp #5 · Tras el segundo tobogán rojo, antes de saltar a la isla principal, salta al contenedor medio hundido: caes al agua junto a la caja. · [sin verificar] · mapa 172,748 · [ppx-e9]
 
 
 ## Fuentes
 - g8-trajes: https://game8.co/games/Stellar-Blade/archives/451475
 - gr-trajes: https://gamerant.com/stellar-blade-all-outfits-costumes-nano-suits-eve-lily-adam-drone/
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
+- ppx-e9: https://www.powerpyx.com/stellar-blade-eidos-9-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- g8-e9: https://game8.co/games/Stellar-Blade/archives/452907
