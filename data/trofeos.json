@@ -1,7 +1,7 @@
 {
  "$schema": "./schema/items.schema.json",
  "categoria": "trofeo",
- "nota": "Nombres oficiales en español de España según Eliteguías. Los nombres latinoamericanos que usaba el chat original no se pudieron verificar y se guardan en nombre_es_latam; sus IDs viejos quedan como alias. 45 trofeos: 43 del juego base (1 platino, 3 oro, 12 plata, 27 bronce) y 2 de NG+.",
+ "nota": "Nombres oficiales en español de España según Eliteguías. Los nombres latinoamericanos que usaba la versión anterior de esta guía no se pudieron verificar y se guardan en nombre_es_latam; sus IDs viejos quedan como alias. 45 trofeos: 43 del juego base (1 platino, 3 oro, 12 plata, 27 bronce) y 2 de NG+.",
  "grupos": [
   {
    "id": "platino",
@@ -406,7 +406,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Regreso a la Colonia",
-   "notas": "El chat original lo llamaba \"Regreso a la Colonia\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Regreso a la Colonia\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-regreso-a-la-colonia"
    ],
@@ -434,7 +434,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Costo de los recuerdos perdidos",
-   "notas": "El chat original lo llamaba \"Costo de los recuerdos perdidos\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Costo de los recuerdos perdidos\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-costo-de-los-recuerdos-perdidos"
    ],
@@ -462,7 +462,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Making New Memories",
-   "notas": "El chat original lo llamaba \"Making New Memories\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Making New Memories\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "spoiler": true,
    "grupo": "oro"
   },
@@ -598,7 +598,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Investigadora Naytiba",
-   "notas": "El chat original lo llamaba \"Investigadora Naytiba\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Investigadora Naytiba\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-investigadora-naytiba"
    ],
@@ -735,7 +735,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Energía beta perfeccionada",
-   "notas": "El chat original lo llamaba \"Energía beta perfeccionada\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Energía beta perfeccionada\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-energia-beta-perfeccionada"
    ],
@@ -762,7 +762,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Técnica rigurosa",
-   "notas": "El chat original lo llamaba \"Técnica rigurosa\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Técnica rigurosa\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-tecnica-rigurosa"
    ],
@@ -1033,7 +1033,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Terminar NG+ (Repeating Protocols)",
-   "notas": "El chat original lo llamaba \"Terminar NG+ (Repeating Protocols)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Terminar NG+ (Repeating Protocols)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-terminar-ng-repeating-protocols"
    ],
@@ -1060,7 +1060,7 @@
     "eliteguias"
    ],
    "nombre_es_latam": "Habilidades de NG+ (Infinite Blade)",
-   "notas": "El chat original lo llamaba \"Habilidades de NG+ (Infinite Blade)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
+   "notas": "La versión anterior de esta guía lo llamaba \"Habilidades de NG+ (Infinite Blade)\"; ese nombre (posiblemente el latinoamericano) no se pudo verificar.",
    "alias": [
     "t-habilidades-de-ng-infinite-blade"
    ],

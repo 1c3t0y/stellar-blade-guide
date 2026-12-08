@@ -29,18 +29,18 @@ La pesca se abre con la misión Looking Glass en el Oasis del Great Desert. Clyd
 - Trofeo Pescadora solitaria: 20 de las 25 especies.
 - Ocean Maid: premio de Clyde por las 25 especies. En NG+ hay que completar otra vez Looking Glass para que Clyde te hable.
 - Wave Diver Bikini: patrón en la tienda de Clyde por 1,500 puntos de pesca; se fabrica en un campamento.
-- Tidal Maid: se pesca como caja en el Oasis con Strange Bait. El chat original indicaba llevar puesto Ocean Maid; la guía de Steam de Iron dice que podría no hacer falta.
+- Tidal Maid: se pesca como caja en el Oasis con Strange Bait. La versión anterior de esta guía indicaba llevar puesto Ocean Maid; la guía de Steam de Iron dice que podría no hacer falta.
 - FUENTES NO COINCIDEN: PowerPyx y Game8 no coinciden en dónde se pescan algunas especies (Footballfish, Pacific Bluefin Tuna, Pirarucu, Porcupinefish). Cada pez lo indica en su ficha.
 - Fuentes: ppx-peces, g8-pesca, steam-iron
 
 ## Los 3 finales
 Se deciden en la misión Selection of Species, en el Nido: tomar o no la mano de Adam, y si la barra de Lily está al 100%.
-- Vuelta a la Colonia (en el chat, "Regreso a la Colonia"): NO tomes la mano de Adam. Peleas contra el Elder Naytiba y se registran los 3 últimos datos de Naytiba.
+- Vuelta a la Colonia (nombre alternativo sin verificar: "Regreso a la Colonia"): NO tomes la mano de Adam. Peleas contra el Elder Naytiba y se registran los 3 últimos datos de Naytiba.
 - Creando nuevos recuerdos (Making New Memories): barra de Lily al 100%, visita Eidos 9 antes de Spire 4 y toma la mano de Adam. Peleas contra Providence. Es el único con escena después de los créditos.
-- Coste de los recuerdos perdidos (en el chat, "Costo de los recuerdos perdidos"): barra de Lily por debajo del 100%, no visites Eidos 9 y toma la mano de Adam. Peleas contra Providence.
+- Coste de los recuerdos perdidos (nombre alternativo sin verificar: "Costo de los recuerdos perdidos"): barra de Lily por debajo del 100%, no visites Eidos 9 y toma la mano de Adam. Peleas contra Providence.
 - Creando nuevos recuerdos y Coste de los recuerdos perdidos se excluyen en la misma partida. Plan habitual: primera partida con Lily al 100% (Creando nuevos recuerdos) y guardado en la nube antes de la decisión para sacar Vuelta a la Colonia; Coste en NG+.
 - Conflicto: los trajes NG++ de Eidos 9 piden Lily al 100%, lo que choca con Coste de los recuerdos perdidos. Se resuelve con un guardado en la nube antes del punto de no retorno.
-- FUENTES NO COINCIDEN: Un párrafo de la página de finales de Game8 dice que rechazar la mano de Adam da Coste de los recuerdos perdidos; la misma página, más abajo, PowerPyx y el chat original dicen que rechazarla da Vuelta a la Colonia. La guía sigue a estas últimas.
+- FUENTES NO COINCIDEN: Un párrafo de la página de finales de Game8 dice que rechazar la mano de Adam da Coste de los recuerdos perdidos; la misma página, más abajo, PowerPyx y la versión anterior de esta guía dicen que rechazarla da Vuelta a la Colonia. La guía sigue a estas últimas.
 - Fuentes: ppx-trofeos, g8-finales
 
 ## NG+ y NG++
@@ -49,7 +49,7 @@ Al terminar el juego se abre NG+ (y el modo Difícil). Pasan a la siguiente part
 - Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. Si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+.
 - En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos y peces se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.
 - Las latas de partidas anteriores cuentan para Coleccionista de latas; se revisan en la máquina del refugio de Xion.
-- FUENTES NO COINCIDEN: El chat original dice que el progreso de campamentos se acumula entre partidas; un comentario del autor de PowerPyx dice que los campamentos que vuelves a activar en NG+ no cuentan para el trofeo (sin confirmar).
+- FUENTES NO COINCIDEN: La versión anterior de esta guía dice que el progreso de campamentos se acumula entre partidas; un comentario del autor de PowerPyx dice que los campamentos que vuelves a activar en NG+ no cuentan para el trofeo (sin confirmar).
 - Fuentes: g8-finales, g8-perdibles, ppx-colec
 
 ## Barra de Lily
@@ -59,15 +59,15 @@ Decide el final Creando nuevos recuerdos y abre Eidos 9 al llegar al 100%. No se
 - Sube al juntar memory sticks, documentos y latas. En esta guía, esos objetos llevan la marca "Lily".
 - Cómo saber en qué porcentaje vas: fíjate en la barra que aparece al recoger esos objetos o al terminar esas misiones; anota el porcentaje que muestra. Hay de sobra: no hacen falta todos los memory sticks y documentos.
 - Para Coste de los recuerdos perdidos hay que quedarse por debajo del 100%: evita esas misiones y no recojas de más.
-- El chat original decía que algunas peticiones del tablón también la suben; no lo encontré en las fuentes consultadas (sin verificar).
-- FUENTES NO COINCIDEN: Según el chat original, cada documento, memory stick o lata sube alrededor de 0.9%; según Game8, la barra sube al llegar a ciertas cantidades (por hitos), no con cada objeto.
+- La versión anterior de esta guía decía que algunas peticiones del tablón también la suben; no lo encontré en las fuentes consultadas (sin verificar).
+- FUENTES NO COINCIDEN: Según la versión anterior de esta guía, cada documento, memory stick o lata sube alrededor de 0.9%; según Game8, la barra sube al llegar a ciertas cantidades (por hitos), no con cada objeto.
 - Fuentes: g8-lily, ppx-trofeos
 
 ## Boss Challenge
 Modo agregado en la actualización 1.003 (24 de mayo de 2024). Se entra desde el menú principal y tiene dificultades Historia, Normal y Difícil; Difícil pide haber terminado el juego en Difícil.
 - Neurolink Suit: vence a los 19 jefes en Normal o Difícil, sin orden fijo. Los jefes se desbloquean al vencerlos en la historia, incluidos los de cada final (el Elder Naytiba solo existe si rechazas la mano de Adam).
 - Cyber Illusionist: Raven en Difícil. Royal Guard Suit: Mann en Normal o Difícil. Wandering Swordfighter: Scarlet (DLC NIKKE) en Normal o más.
-- Presets de estadísticas (según el chat original, sin verificar): último guardado, máximo, máximo NG+ (pide haber terminado NG+) y mínimo. Ningún preset da WB Pumps y cada pelea empieza con las barras en cero.
+- Presets de estadísticas (según la versión anterior de esta guía, sin verificar): último guardado, máximo, máximo NG+ (pide haber terminado NG+) y mínimo. Ningún preset da WB Pumps y cada pelea empieza con las barras en cero.
 - Jefes conocidos (lista parcial, sin verificar contra la lista del modo): Abaddon, Corrupter, Gigas, Brute, Maelstrom, Stalker, Juggernaut, Tachy, Behemoth, Belial, Karakuri, Demogorgon, Raven, Elder Naytiba, Providence, Mann y Scarlet (DLC).
 - FUENTES NO COINCIDEN: No pude leer ninguna fuente con la lista completa de los 19 jefes; la lista de arriba sale de los trofeos y de las demás guías y puede no coincidir con la del modo.
 - Fuentes: g8-boss, steam-iron, g8-nikke
@@ -90,13 +90,13 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 ## Colaboración Bayonetta
 4 trajes gratis con la actualización 1.015 (5 de noviembre de 2026): Bayonetta, Jeanne, Black Tresses y la Monja, con lentes y aretes.
 - Deberían aparecer solos en la lista de nanotrajes; si no, revisa la caja de bonos junto al refugio en Xion.
-- FUENTES NO COINCIDEN: El chat original los llama "Couture Bullet" y dice actualización 1.015; la guía de Steam de Iron los llama "Bullet Couture" y habla de la actualización 1.5.0.
+- FUENTES NO COINCIDEN: La versión anterior de esta guía los llama "Couture Bullet" y dice actualización 1.015; la guía de Steam de Iron los llama "Bullet Couture" y habla de la actualización 1.5.0.
 - Fuentes: steam-iron, ath-bayo
 
 ## Categorías y si se acumulan entre partidas
 - Trajes (prefijo de ID `s-`): Nanotrajes de EVE: base, variantes NG+ y NG++, DLC, parches y colaboraciones. Una vez conseguido, el traje se queda en las partidas siguientes. Se acumula entre partidas.
 - Latas (prefijo de ID `c-`): 49 latas. Las de partidas anteriores cuentan para el trofeo; se revisan en la máquina del refugio en Xion. Se acumula entre partidas.
-- Campamentos (prefijo de ID `cp-`): 89 campamentos. Según el chat original, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas). Se acumula entre partidas.
+- Campamentos (prefijo de ID `cp-`): 89 campamentos. Según la versión anterior de esta guía, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas). Se acumula entre partidas.
 - Beta Cores (prefijo de ID `bc-`): 20 Beta Cores para mejorar la energía beta. Cuenta por partida.
 - Body Cores (prefijo de ID `bd-`): 20 Body Cores para mejorar la salud. Cuenta por partida.
 - Peces (prefijo de ID `fi-`): 25 especies. La pesca se abre en el Great Desert. Se acumula entre partidas.

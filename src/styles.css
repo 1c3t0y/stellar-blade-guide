@@ -317,3 +317,9 @@ body[data-view="mapa"] .fab { bottom: calc(var(--tabs-h) + var(--safe-b) + 54px)
 }
 
 #hc-pregunta { font-family: inherit; font-size: 1rem; }
+
+.toc { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 0 12px; padding-bottom: 4px; }
+.toc a { flex: none; }
+.toc a { font-size: .85rem; padding: 6px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--text); min-height: 36px; display: inline-flex; align-items: center; }
+.mech, #prog-trofeos { scroll-margin-top: 120px; }
+input[type="number"] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 8rem; }

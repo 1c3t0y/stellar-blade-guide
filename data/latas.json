@@ -938,7 +938,7 @@
    "num": 38,
    "region": "great-desert",
    "pasos": [
-    "Al oeste del campamento (PowerPyx dice \"Buried Ruins camp\"; el chat original, Crumbling Rooftop), junto al letrero \"Road Closed\".",
+    "Al oeste del campamento (PowerPyx dice \"Buried Ruins camp\"; la versión anterior de esta guía, Crumbling Rooftop), junto al letrero \"Road Closed\".",
     "Pon una Smart Mine en el punto del suelo que parpadea; cuando el Lurker la pisa sale la caja con la lata."
    ],
    "verificado": false,
@@ -959,7 +959,7 @@
    "relacion": [
     "b-gd-36"
    ],
-   "discrepancia": "PowerPyx la ubica al oeste del campamento \"Buried Ruins\"; el chat original, al oeste de Crumbling Rooftop. Ambos campamentos están juntos en las Buried Ruins."
+   "discrepancia": "PowerPyx la ubica al oeste del campamento \"Buried Ruins\"; la versión anterior de esta guía, al oeste de Crumbling Rooftop. Ambos campamentos están juntos en las Buried Ruins."
   },
   {
    "id": "c-mountain-sparkle-mont-blanc",

@@ -19,7 +19,7 @@ Este archivo lleva el plan por fases, el inventario de lo que cubre la guía y e
 | 2 | Great Desert completo: 20 campamentos, 67 cajas, 52 memory sticks, 19 documentos, 5 contraseñas, 16 latas, cores, módulos, trajes, 7 Stellar Tears, 10 fotos de Pisces, pesca del Oasis, esquema SVG del desierto, "Cerca de mí" | hecha |
 | 3 | Asistente con Claude: kit `claude/` (instrucciones de proyecto y del asistente, `npm run build:claude`), botón "Llevar a Claude", panel "Pregúntale a la guía" con `sample` y herramientas | hecha |
 | 4 | Resto de regiones y categorías: Eidos 7, Xion, Wasteland, Altess Levoire, Matrix 11, Abyss Levoire, Eidos 9, Spire 4 y zona final; pesca, misiones, peticiones, DLC (Emil, Volt, Scarlet), Boss Challenge | hecha (Boss Challenge parcial) |
-| 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | pendiente |
+| 5 | Trofeos (45), puntos de no retorno, los 3 finales, barra de Lily, modo sin spoilers | hecha |
 | 6 | Pulido: accesibilidad, rendimiento, README, licencias, GitHub Actions, pruebas | pendiente |
 
 Al cerrar cada fase: prueba en navegador a 390 px y en escritorio sin errores en consola, `npm run validate`, importación de `contexto/mi-progreso.json` y prueba del asistente con un `sample` simulado.
@@ -93,6 +93,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 ## Bitácora
 
 - 2026-12-07: lectura del contexto, inventario y plan.
+- 2026-12-07: fase 5. Modo sin spoilers probado (regiones, jefes, finales y textos), índice en Progreso y registro de la barra de Lily por partida (el juego no deja consultarla). Los textos públicos ya no mencionan "el chat": dicen "la versión anterior de esta guía".
 - 2026-12-07: fase 4. Todas las regiones con los coleccionables de PowerPyx (los conteos por categoría cuadran con su desglose: 89 campamentos, 112 documentos, 186 memory sticks, 23 contraseñas, 20 + 20 cores, 15 módulos del Tumbler, 12 exospinas). 35 misiones, 28 peticiones, 5 misiones de NIKKE, retos del Boss Challenge y mecánicas. Las 49 latas, cruzadas con Game8. Pendiente: la lista completa de los 19 jefes del Boss Challenge (ninguna fuente legible la trae) y los nombres en el juego de los campamentos de las regiones lineales.
 - 2026-12-07: fase 3. Herramientas del asistente (buscar, pendientes_cerca, progreso, marcar, desmarcar, mostrar_en_mapa) con confirmación antes de guardar; "Llevar a Claude" con texto de hasta 14,000 caracteres; kit `claude/` con conocimiento generado. Probado con un `sample` simulado: llamadas a herramientas, confirmación, mapa, IDs como botones, `not_granted`, `rate_limited` y página sin `claude.use`.
 - 2026-12-07: fase 2. Great Desert completo (campamentos con nombre deducido cruzando PowerPyx y Game8; 3 cajas y 1 módulo del dron que PowerPyx no lista, marcados como discrepancia), 25 peces, esquema SVG propio y "Cerca de mí". La entrada a Matrix 11 queda sin punto: ninguna fuente de texto dice dónde está.

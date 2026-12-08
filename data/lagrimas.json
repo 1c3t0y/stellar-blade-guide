@@ -16,7 +16,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 95,
     "y": 427,
@@ -36,7 +36,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 110,
     "y": 778,
@@ -56,7 +56,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 262,
     "y": 718,
@@ -76,7 +76,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 706,
     "y": 186,
@@ -89,14 +89,14 @@
    "codigo": "AJ4875L",
    "region": "wasteland",
    "pasos": [
-    "Junto al campamento Bus Stop: sube la rampa de madera de la izquierda con la flecha; está junto al letrero (el chat lo describe al pie del letrero Sunset)."
+    "Junto al campamento Bus Stop: sube la rampa de madera de la izquierda con la flecha; está junto al letrero (la versión anterior lo describe al pie del letrero Sunset)."
    ],
    "verificado": true,
    "fuentes": [
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 790,
     "y": 306,
@@ -116,7 +116,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 545,
     "y": 292,
@@ -129,14 +129,14 @@
    "codigo": "AT8154E",
    "region": "wasteland",
    "pasos": [
-    "Ruinas semisumergidas al sureste del campamento Junkyard (zona de la Wasteland Plant): cruza y sube al nivel alto; está en la esquina frente a la entrada (el chat la ubica bajo una grúa pequeña)."
+    "Ruinas semisumergidas al sureste del campamento Junkyard (zona de la Wasteland Plant): cruza y sube al nivel alto; está en la esquina frente a la entrada (la versión anterior la ubica bajo una grúa pequeña)."
    ],
    "verificado": true,
    "fuentes": [
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 870,
     "y": 600,
@@ -156,7 +156,7 @@
     "sk-lagrimas",
     "wand-wl"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
    "pos": {
     "x": 176,
     "y": 258,
@@ -177,7 +177,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-twin-rocks-supply-camp",
    "pos": {
     "x": 322,
@@ -199,7 +199,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-exile-s-passage-supply-camp",
    "pos": {
     "x": 385,
@@ -220,7 +220,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-oasis-supply-camp",
    "pos": {
     "x": 388,
@@ -242,7 +242,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-northern-great-desert-legion-camp",
    "pos": {
     "x": 335,
@@ -264,7 +264,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-north-of-buried-ruins-legion-camp",
    "pos": {
     "x": 742,
@@ -286,7 +286,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-north-of-buried-ruins-legion-camp",
    "pos": {
     "x": 838,
@@ -308,7 +308,7 @@
     "sk-lagrimas",
     "wand-gd"
    ],
-   "notas": "La ubicación coincide entre el chat original y Sportskeeda; el código viene del chat original (las fuentes de texto consultadas no lo muestran).",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía (las fuentes de texto consultadas no lo muestran).",
    "campamento": "cp-abandoned-overpass-supply-camp",
    "pos": {
     "x": 662,

@@ -112,19 +112,27 @@ function renderStatus() {
 
 function renderSpoilers() {
   const sec = root.querySelector('#sec-spoilers');
+  // Con el modo activo, solo se nombra hasta la región siguiente a la elegida; las demás quedan ocultas.
+  const lim = app.ui.spoiler;
+  const label = (r) => {
+    if (lim == null || r.orden <= lim) return `Voy en ${r.nombre}`;
+    if (r.orden === lim + 1) return `Voy en ${r.nombre} (la siguiente)`;
+    return `Voy en la región ${r.orden} (oculta)`;
+  };
   const sel = h('select', { id: 'spoiler-sel', 'aria-label': t('mas.spoilers') },
     h('option', { value: '' }, t('mas.spoilers.sinlimite')),
-    app.catalog.regiones.map((r) => h('option', { value: String(r.orden) }, `Voy en ${r.nombre}`)));
+    app.catalog.regiones.map((r) => h('option', { value: String(r.orden) }, label(r))));
   sel.value = app.ui.spoiler == null ? '' : String(app.ui.spoiler);
   sel.addEventListener('change', () => {
     app.ui.spoiler = sel.value === '' ? null : Number(sel.value);
     app.saveUI();
     app.emit('spoiler');
+    renderSpoilers();
     toast(app.ui.spoiler == null ? 'Se muestra todo.' : 'Modo sin spoilers activado.');
   });
   clear(sec).append(h('h2', null, t('mas.spoilers')), h('p', { class: 'small muted' }, t('mas.spoilers.ayuda')),
     h('label', { class: 'field' }, h('span', null, 'Hasta dónde voy'), sel),
-    h('p', { class: 'small muted' }, 'Nota: los nombres de las regiones aparecen en esta lista para que puedas elegir.'));
+    h('p', { class: 'small muted' }, 'Con el modo activo, esta lista solo nombra hasta la región siguiente a la tuya.'));
 }
 
 function renderTheme() {

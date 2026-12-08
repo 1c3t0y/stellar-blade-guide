@@ -12,11 +12,38 @@ export function initProgressView(el) {
   app.on('spoiler', () => { if (app.ui.vista === 'progreso') render(); });
 }
 
+// Registro de la barra de Lily: el juego no deja consultarla, así que el jugador anota el último % que vio.
+function lilyBox() {
+  const pid = app.progress.active.id;
+  app.ui.lily = app.ui.lily || {};
+  const items = app.catalog.items.filter((i) => i.lily && app.visible(i));
+  const cnt = (cat) => { const a = items.filter((i) => i.cat === cat); return `${app.progress.counts(a).done}/${a.length}`; };
+  const inp = h('input', { type: 'number', min: '0', max: '100', step: '0.1', inputmode: 'decimal', id: 'lily-pct', 'aria-label': 'Último porcentaje de la barra de Lily que viste', value: app.ui.lily[pid] ?? '' });
+  inp.addEventListener('change', () => {
+    const v = inp.value === '' ? null : Math.max(0, Math.min(100, Number(inp.value)));
+    if (v == null) delete app.ui.lily[pid]; else app.ui.lily[pid] = v;
+    app.saveUI();
+    render();
+  });
+  const v = app.ui.lily[pid];
+  return h('section', { class: 'mech', id: 'mec-lily-registro' },
+    h('h3', null, 'Tu barra de Lily'),
+    h('p', { class: 'small' }, 'El juego no la muestra en un menú: aparece cuando sube. Anota aquí el último porcentaje que viste (se guarda por partida).'),
+    h('label', { class: 'field' }, h('span', null, 'Último porcentaje visto'), inp),
+    v != null ? progressBar(v, 100, `Barra de Lily: ${v}%`) : null,
+    v != null ? h('p', { class: 'small' }, v >= 100 ? 'Al 100%: se abre Eidos 9 y el final Creando nuevos recuerdos.' : `Te falta ${Math.round((100 - v) * 10) / 10}% para el 100%.`) : null,
+    h('p', { class: 'small muted' }, `Lo que la sube en esta partida: memory sticks ${cnt('memory-stick')}, documentos ${cnt('documento')}, latas ${cnt('lata')}; misiones de Lily ${cnt('mision')} (Taboo y Looking at You).`));
+}
+
 export function render() {
   if (!root) return;
   clear(root);
   const items = app.catalog.items.filter((i) => app.visible(i));
   const all = app.progress.counts(items);
+  const secs = (app.catalog.mecanicas?.secciones || []).filter((x) => !x.region || app.regionVisible(x.region));
+  root.append(h('nav', { class: 'toc', 'aria-label': 'Secciones de progreso' },
+    h('a', { href: '#prog-trofeos' }, 'Trofeos'), h('a', { href: '#mec-lily-registro' }, 'Tu barra de Lily'),
+    secs.map((x) => h('a', { href: '#mec-' + x.id }, app.sinSpoilers(x.titulo)))));
   root.append(h('h2', null, t('progreso.titulo') + ' · ' + app.progress.active.nombre),
     h('p', { class: 'big-num' }, h('strong', null, `${all.done} / ${all.total}`), ` (${all.total ? Math.round((all.done / all.total) * 100) : 0}%)`),
     progressBar(all.done, all.total));
@@ -74,8 +101,10 @@ export function render() {
             h('span', { class: 'badge ng' }, 'Conviene: ' + ({ primera: 'primera partida', cualquiera: 'cualquier partida', ngp: 'NG+' }[it.requisitos?.partida] || it.requisitos?.partida))),
           vis ? h('span', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null)));
     }
-    root.append(h('h3', null, `Trofeos · ${n.done} / ${n.total}`), ul);
+    root.append(h('h3', { id: 'prog-trofeos' }, `Trofeos · ${n.done} / ${n.total}`), ul);
   }
+
+  root.append(lilyBox());
 
   renderMechanics(root);
 }

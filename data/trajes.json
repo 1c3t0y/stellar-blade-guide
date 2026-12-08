@@ -28,7 +28,7 @@
    "descripcion": "Gratis con la actualización 1.015 (5 de noviembre de 2026). Deberían aparecer en la lista de nanotrajes; si no, revisa la caja de bonos junto al refugio en Xion."
   }
  ],
- "nota": "nombre_es_oficial viene del chat original y no se pudo comprobar contra el juego.",
+ "nota": "nombre_es_oficial viene de la versión anterior de esta guía y no se pudo comprobar contra el juego.",
  "items": [
   {
    "id": "s-base-black-full-dress",
@@ -425,7 +425,7 @@
    "region": "great-desert",
    "obtencion": "cofre",
    "pasos": [
-    "En el edificio roto frente a las rocas del campamento Twin Rocks (el chat original lo describía al norte del barco varado).",
+    "En el edificio roto frente a las rocas del campamento Twin Rocks (la versión anterior de esta guía lo describía al norte del barco varado).",
     "Libera la caja naranja disparando al barril, sube por los escombros, las cornisas amarillas y las barras: es la caja #60."
    ],
    "requisitos": {
@@ -3037,7 +3037,7 @@
     "steam-iron"
    ],
    "contrasena": "Puerta θεθλβλ · cofre θβδζκε",
-   "discrepancia": "La guía de Steam de Iron lo ubica en el Rotten Labyrinth; Game Rant y la corrección del chat original lo ubican en una puerta secreta de Matrix 11 (sala de desarrolladores). Las contraseñas θεθλβλ y θβδζκε vienen de Game Rant; una guía de Steam no coincide."
+   "discrepancia": "La guía de Steam de Iron lo ubica en el Rotten Labyrinth; Game Rant y la corrección de la versión anterior de esta guía lo ubican en una puerta secreta de Matrix 11 (sala de desarrolladores). Las contraseñas θεθλβλ y θβδζκε vienen de Game Rant; una guía de Steam no coincide."
   },
   {
    "id": "s-extra-planet-diving-suit-captain",
@@ -3341,7 +3341,7 @@
     "steam-iron",
     "ath-bayo"
    ],
-   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+   "discrepancia": "La versión anterior de esta guía lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
   },
   {
    "id": "s-soon-couture-bullet-black-tresses",
@@ -3362,7 +3362,7 @@
     "steam-iron",
     "ath-bayo"
    ],
-   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+   "discrepancia": "La versión anterior de esta guía lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
   },
   {
    "id": "s-soon-couture-bullet-jeanne",
@@ -3383,7 +3383,7 @@
     "steam-iron",
     "ath-bayo"
    ],
-   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+   "discrepancia": "La versión anterior de esta guía lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
   },
   {
    "id": "s-soon-couture-bullet-nun",
@@ -3404,7 +3404,7 @@
     "steam-iron",
     "ath-bayo"
    ],
-   "discrepancia": "El chat original lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
+   "discrepancia": "La versión anterior de esta guía lo llama \"Couture Bullet\"; la guía de Steam de Iron lo escribe \"Bullet Couture\"."
   }
  ]
 }
