@@ -15,12 +15,14 @@ export function render() {
   if (!root) return;
   clear(root);
   root.append(
+    h('section', { class: 'card', id: 'sec-importar' }),
     h('section', { class: 'card', id: 'sec-perfiles' }),
     h('section', { class: 'card', id: 'sec-guardado' }),
     h('section', { class: 'card', id: 'sec-spoilers' }),
     h('section', { class: 'card', id: 'sec-tema' }),
     h('section', { class: 'card', id: 'sec-acerca' }),
   );
+  renderImport();
   renderProfiles();
   renderStatus();
   renderSpoilers();
@@ -32,6 +34,8 @@ function renderProfiles() {
   const sec = root.querySelector('#sec-perfiles');
   if (!sec) return;
   const p = app.progress;
+  const destino = root.querySelector('#imp-destino');
+  if (destino) destino.textContent = p.active.nombre;
   clear(sec).append(h('h2', null, 'Partidas'), h('p', { class: 'small muted' }, t('perfil.ayuda')));
   const ul = h('ul', { class: 'profiles' });
   p.perfiles.forEach((pf, i) => {
@@ -58,10 +62,9 @@ function renderProfiles() {
     h('button', { type: 'button', class: 'btn primary', onclick: () => { p.addProfile(PARTIDAS[nuevoTipo.value], nuevoTipo.value); toast('Partida creada.'); } }, '＋ ' + t('perfil.nuevo'))));
 }
 
-function renderStatus() {
-  const sec = root.querySelector('#sec-guardado');
-  if (!sec) return;
-  const msg = { local: t('mas.guardado.local'), nube: t('mas.guardado.nube'), guardando: t('mas.guardado.guardando'), error: t('mas.guardado.error') }[app.saveStatus] || t('mas.guardado.local');
+// Importar va en su propia tarjeta, hasta arriba: es lo primero que busca quien ya trae progreso.
+function renderImport() {
+  const sec = root.querySelector('#sec-importar');
   const ta = h('textarea', { id: 'imp-text', rows: '5', placeholder: '{"checked": {"c-starwell": true}}', 'aria-label': t('mas.importar.pegar') });
   const file = h('input', { type: 'file', accept: 'application/json,.json,text/plain', id: 'imp-file', 'aria-label': t('mas.importar.archivo') });
   const res = h('p', { class: 'small', 'aria-live': 'polite', id: 'imp-res' });
@@ -87,7 +90,23 @@ function renderStatus() {
     if (!f) return;
     if (f.size > 5_000_000) { res.textContent = 'El archivo es demasiado grande.'; return; }
     doImport(await f.text());
+    file.value = ''; // permite elegir el mismo archivo otra vez
   });
+  clear(sec).append(
+    h('h2', null, t('mas.importar')),
+    h('p', { class: 'small' }, 'Se agrega a tu partida activa (', h('strong', { id: 'imp-destino' }, app.progress.active.nombre), ') sin borrar nada.'),
+    h('label', { class: 'btn primary wide file-btn' }, '📂 ' + t('mas.importar.archivo'), file),
+    res,
+    h('details', { id: 'imp-pegar' }, h('summary', null, 'O pega el texto'),
+      h('label', { class: 'field' }, h('span', null, t('mas.importar.pegar')), ta),
+      h('button', { type: 'button', class: 'btn', onclick: () => doImport(ta.value) }, t('mas.importar.boton'))),
+  );
+}
+
+function renderStatus() {
+  const sec = root.querySelector('#sec-guardado');
+  if (!sec) return;
+  const msg = { local: t('mas.guardado.local'), nube: t('mas.guardado.nube'), guardando: t('mas.guardado.guardando'), error: t('mas.guardado.error') }[app.saveStatus] || t('mas.guardado.local');
   const exportar = (todo) => JSON.stringify(app.progress.exportData({ todo }), null, 1);
   clear(sec).append(
     h('h2', null, t('mas.guardado')),
@@ -98,12 +117,6 @@ function renderStatus() {
       h('button', { type: 'button', class: 'btn', onclick: () => download(`progreso-${app.progress.active.nombre.replace(/[^\w+-]+/g, '_')}.json`, exportar(false)) }, '⬇ ' + t('mas.descargar')),
       h('button', { type: 'button', class: 'btn', onclick: async () => toast((await copyText(exportar(false))) ? t('mas.copiado') : 'No se pudo copiar.') }, '⧉ ' + t('mas.copiar')),
       h('button', { type: 'button', class: 'btn', onclick: () => download('progreso-todas-las-partidas.json', exportar(true)) }, t('mas.exportar.todo'))),
-    h('h3', null, t('mas.importar')),
-    h('label', { class: 'field' }, h('span', null, t('mas.importar.pegar')), ta),
-    h('div', { class: 'row-btns' },
-      h('button', { type: 'button', class: 'btn primary', onclick: () => doImport(ta.value) }, t('mas.importar.boton')),
-      h('label', { class: 'btn file-btn' }, t('mas.importar.archivo'), file)),
-    res,
     h('h3', null, 'Correcciones del mapa'),
     h('p', { class: 'small muted' }, t('mapa.correcciones.n', { n: Object.keys(app.puntos.mover).length, p: app.puntos.pines.length })),
     h('button', { type: 'button', class: 'btn', onclick: exportCorrections }, t('mapa.correcciones.exportar')),

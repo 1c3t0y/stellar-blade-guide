@@ -24,13 +24,16 @@ for (const [nombre, url] of [['un solo archivo', SINGLE], ['GitHub Pages', PAGES
 test('importar el progreso desde la interfaz marca lo correcto', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
-  await page.click('.tabs button[data-view=mas]');
+  await page.click('#ir-importar'); // acceso desde la Lista cuando no hay marcas
+  await expect(page.locator('.file-btn')).toBeInViewport();
+  await page.click('#imp-pegar summary');
   const legacy = fs.readFileSync(path.join(ROOT, 'tests/fixtures/progreso-legado.json'), 'utf8');
   await page.fill('#imp-text', legacy);
-  await page.getByRole('button', { name: 'Importar al perfil activo' }).click();
+  await page.getByRole('button', { name: 'Importar texto' }).click();
   await expect(page.locator('#imp-res')).toContainText('11 marcas nuevas de 11');
   await expect(page.locator('#imp-res')).toContainText('1 IDs desconocidos conservados');
   await page.click('.tabs button[data-view=lista]');
+  await expect(page.locator('#ir-importar')).toHaveCount(0);
   await page.fill('#f-q', 'Starwell');
   await expect(page.locator('#cb-c-starwell')).toBeChecked();
   await page.fill('#f-q', 'Técnica minuciosa');

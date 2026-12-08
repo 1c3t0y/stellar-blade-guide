@@ -45,7 +45,7 @@ Abre la página de GitHub Pages del repositorio (`https://<usuario>.github.io/<r
 2. Toca el menú ⋮ y elige "Instalar app" (o "Agregar a pantalla principal").
 3. Confirma. Ábrela una vez con internet; después funciona sin conexión.
 
-Tu progreso vive en ese dispositivo. Para pasarlo a otro, usa **Más → Exportar progreso** y luego **Importar** en el otro.
+Tu progreso vive en ese dispositivo. Para pasarlo a otro, usa **Más → Exportar progreso** y luego **Más → Importar progreso** en el otro.
 
 ### Guardar, exportar e importar
 

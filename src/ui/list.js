@@ -115,6 +115,10 @@ export function render() {
     progressBar(done, total, `${done} de ${total} conseguidos`),
   );
 
+  if (app.progress.perfiles.every((p) => !Object.keys(p.checked).length)) {
+    summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir', 'mas') }, '📂 ¿Ya llevas progreso? Impórtalo'));
+  }
+
   const list = root.querySelector('#lista-items');
   clear(list);
   const visibles = f.ocultar ? items.filter((it) => !app.progress.isDone(it.id)) : items;

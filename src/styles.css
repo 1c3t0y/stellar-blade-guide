@@ -331,3 +331,6 @@ input[type="number"] { font: inherit; color: var(--text); background: var(--surf
 .spot-popup li { display: grid; grid-template-columns: 24px 1fr auto; gap: 8px; align-items: center; padding: 2px 4px; border-radius: 6px; }
 .spot-popup li.hit { background: var(--accent-soft); }
 .fish-spots li { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; }
+#ir-importar { margin-top: 10px; }
+#sec-importar summary { min-height: 44px; display: list-item; padding: 10px 0; cursor: pointer; }
+.file-btn { position: relative; }
