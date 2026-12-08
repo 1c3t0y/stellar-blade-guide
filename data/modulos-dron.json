@@ -140,6 +140,372 @@
     "ppx-e7"
    ],
    "verificado": false
+  },
+  {
+   "id": "md-wl-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 503,
+    "y": 720,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un poco más adelante por el mismo pasillo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-wl-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 808,
+    "y": 320,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el robot en la orilla de la autopista rota; una torreta que no se destruye te dispara todo el tiempo."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-wl-3",
+   "nombre_en": "Drone Upgrade Module #3",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 777,
+    "y": 451,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el suelo detrás de un montón de cajas."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-wl-4",
+   "nombre_en": "Drone Upgrade Module #4",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 676,
+    "y": 857,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-al-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "altess-levoire",
+   "campamento": "cp-al-2",
+   "pos": {
+    "x": 67,
+    "y": 484,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto donde activas el láser, sobre el carrito a la izquierda de la puerta."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-al-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 633,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La contraseña está en un cuerpo a la mitad del pasillo infectado; el módulo del dron está en un carrito cercano."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-abl-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-2",
+   "pos": {
+    "x": 820,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras destruir el Hive de la parte del ventilador: campamento a la derecha y documento junto a la caja naranja de la izquierda (muévela para subir al módulo del dron)."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-abl-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-5",
+   "pos": {
+    "x": 887,
+    "y": 558,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja por el elevador: el módulo está en el fondo del cubo del elevador."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-e9-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "eidos-9",
+   "pos": {
+    "x": 740,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el segundo Cocoon, baja por las cornisas amarillas y salta a la zona tipo isla: el módulo está sobre el carro rojo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-e9-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 106,
+    "y": 512,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e9-14"
+   ]
+  },
+  {
+   "id": "md-m11-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 579,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Por donde salió el Berserker: el campamento está al pie de la escalera y un robot suelta un módulo del dron."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-m11-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 605,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, por el túnel: el módulo está en el suelo. Cuidado, el tren se suelta y viene hacia ti."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-m11-3",
+   "nombre_en": "Drone Upgrade Module #3",
+   "region": "matrix-11",
+   "campamento": "cp-m11-2",
+   "pos": {
+    "x": 933,
+    "y": 222,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza las vigas: caja sobre la barricada y un robot que suelta un módulo del dron."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-12"
+   ]
+  },
+  {
+   "id": "md-m11-4",
+   "nombre_en": "Drone Upgrade Module #4",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 787,
+    "y": 664,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja del campamento y toma el camino izquierdo de las viviendas: un robot suelta el módulo."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-m11-5",
+   "nombre_en": "Drone Upgrade Module #5",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 79,
+    "y": 851,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la misma zona, date la vuelta y entra al primer hueco a la derecha: el módulo está sobre los escombros."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-m11-6",
+   "nombre_en": "Drone Upgrade Module #6",
+   "region": "matrix-11",
+   "campamento": "cp-m11-10",
+   "pos": {
+    "x": 195,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo después de la parte de deslizarte entre sierras, date la vuelta: el robot de la pasarela suelta el módulo."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-s4-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "spire-4",
+   "campamento": "cp-s4-5",
+   "pos": {
+    "x": 93,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del contenedor rojo de la zona donde salen 2 Houndborgs."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-s4-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 585,
+    "y": 561,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la rampa: el robot de la esquina de la entrada suelta el módulo."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-s4-3",
+   "nombre_en": "Drone Upgrade Module #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-10",
+   "pos": {
+    "x": 210,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Afuera, en las vigas, salta a otra viga y síguela; al final sube las cornisas amarillas."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

@@ -100,6 +100,153 @@
    "relacion": [
     "b-e7-25"
    ]
+  },
+  {
+   "id": "x-impact-type-exospine",
+   "nombre_en": "Impact-Type Exospine",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 289,
+    "y": 403,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-03"
+   ]
+  },
+  {
+   "id": "x-camouflage-type-exospine",
+   "nombre_en": "Camouflage-Type Exospine",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 141,
+    "y": 397,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Encima de la Solar Tower, junto a la terminal que la reinicia; trae la exospina Camouflage-Type."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-07"
+   ]
+  },
+  {
+   "id": "x-eagle-eye-type-exospine",
+   "nombre_en": "Eagle Eye-Type Exospine",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 823,
+    "y": 800,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al elevador: trae la exospina Eagle Eye-Type."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-42"
+   ]
+  },
+  {
+   "id": "x-reflex-type-exospine",
+   "nombre_en": "Reflex-Type Exospine",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 563,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type."
+   ],
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-07"
+   ]
+  },
+  {
+   "id": "x-burst-trace-type-exospine",
+   "nombre_en": "Burst Trace-Type Exospine",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 147,
+    "y": 519,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y toma la izquierda: caja al final del camino sin salida, con la exospina Burst Trace-Type."
+   ],
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-23"
+   ]
+  },
+  {
+   "id": "x-beta-trance-type-exospine",
+   "nombre_en": "Beta Trance-Type Exospine",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 861,
+    "y": 488,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y baja por el camino izquierdo: al final, la caja con la exospina Beta Trance-Type, con enemigos."
+   ],
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-28"
+   ]
+  },
+  {
+   "id": "x-judgement-type-exospine",
+   "nombre_en": "Judgement-Type Exospine",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 578,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type."
+   ],
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-s4-13"
+   ]
   }
  ]
 }

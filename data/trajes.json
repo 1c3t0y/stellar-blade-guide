@@ -99,7 +99,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-s4"
+   ],
+   "pos": {
+    "x": 556,
+    "y": 546,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-7",
+   "relacion": [
+    "b-s4-22"
    ]
   },
   {
@@ -184,7 +194,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 769,
+    "y": 183,
+    "precision": "aprox"
+   },
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "relacion": [
+    "b-wl-33"
    ]
   },
   {
@@ -301,7 +321,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-m11"
+   ],
+   "pos": {
+    "x": 797,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "campamento": "cp-m11-7",
+   "relacion": [
+    "b-m11-33"
    ]
   },
   {
@@ -322,7 +352,16 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-m11"
+   ],
+   "pos": {
+    "x": 451,
+    "y": 78,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-m11-06"
    ]
   },
   {
@@ -343,7 +382,18 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-m11"
+   ],
+   "pos": {
+    "x": 153,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "campamento": "cp-m11-5",
+   "relacion": [
+    "b-m11-21",
+    "b-m11-22"
    ]
   },
   {
@@ -419,7 +469,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 783,
+    "y": 105,
+    "precision": "aprox"
+   },
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "relacion": [
+    "b-wl-31"
    ]
   },
   {
@@ -481,9 +541,20 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-wl"
    ],
-   "contrasena": "βθαλδζ"
+   "contrasena": "βθαλδζ",
+   "pos": {
+    "x": 81,
+    "y": 753,
+    "precision": "aprox"
+   },
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "relacion": [
+    "b-wl-55",
+    "b-wl-56"
+   ]
   },
   {
    "id": "s-base-motivation",
@@ -503,9 +574,19 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-e9"
    ],
-   "etiqueta": "Eidos 9"
+   "etiqueta": "Eidos 9",
+   "pos": {
+    "x": 219,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e9-5",
+   "relacion": [
+    "b-e9-23"
+   ]
   },
   {
    "id": "s-base-moutan-peony",
@@ -579,7 +660,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-s4"
+   ],
+   "pos": {
+    "x": 796,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-3",
+   "relacion": [
+    "b-s4-10"
    ]
   },
   {
@@ -621,7 +712,18 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-s4"
+   ],
+   "pos": {
+    "x": 507,
+    "y": 887,
+    "precision": "aprox"
+   },
+   "campamento": "cp-s4-12",
+   "relacion": [
+    "b-s4-36",
+    "b-s4-37"
    ]
   },
   {
@@ -663,7 +765,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-abl"
+   ],
+   "pos": {
+    "x": 778,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "campamento": "cp-abl-2",
+   "relacion": [
+    "b-abl-01"
    ]
   },
   {
@@ -685,9 +797,18 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes",
-    "steam-iron"
+    "steam-iron",
+    "ppx-e9"
    ],
-   "etiqueta": "Eidos 9"
+   "etiqueta": "Eidos 9",
+   "pos": {
+    "x": 716,
+    "y": 109,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-e9-04"
+   ]
   },
   {
    "id": "s-base-planet-diving-suit-7th",
@@ -787,9 +908,19 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-e9"
    ],
-   "etiqueta": "Eidos 9"
+   "etiqueta": "Eidos 9",
+   "pos": {
+    "x": 69,
+    "y": 422,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e9-2",
+   "relacion": [
+    "b-e9-12"
+   ]
   },
   {
    "id": "s-base-racer-s-high",
@@ -809,7 +940,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 193,
+    "y": 280,
+    "precision": "aprox"
+   },
+   "campamento": "cp-barren-land-legion-camp",
+   "relacion": [
+    "b-wl-09"
    ]
   },
   {
@@ -928,7 +1069,17 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes",
-    "wand-xion"
+    "wand-xion",
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 948,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "campamento": "cp-junkyard-supply-camp",
+   "relacion": [
+    "b-wl-53"
    ]
   },
   {

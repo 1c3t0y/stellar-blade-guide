@@ -97,6 +97,198 @@
     "ppx-e7"
    ],
    "verificado": false
+  },
+  {
+   "id": "mt-wl-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 233,
+    "y": 535,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del naufragio grande cercano: el robot pequeño lleva el módulo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-al-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "altess-levoire",
+   "campamento": "cp-al-5",
+   "pos": {
+    "x": 216,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, no subas la escalera: al otro lado del cuarto, un robot suelta el módulo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-abl-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 186,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera y salta a la siguiente plataforma: el robot de enfrente suelta el módulo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-m11-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "matrix-11",
+   "pos": {
+    "x": 391,
+    "y": 34,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el tren con un Hive, sal por la puerta izquierda y mira a la derecha: el cuerpo; en el siguiente vagón, el robot con el módulo del Tumbler."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-m11-2",
+   "nombre_en": "Tumbler Expansion Module #2",
+   "region": "matrix-11",
+   "campamento": "cp-m11-4",
+   "pos": {
+    "x": 153,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras vencer al Stalker, detrás de la plataforma giratoria gigante, sube la cornisa: lata en el suelo y, más arriba, el robot con el módulo del Tumbler."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-m11-3",
+   "nombre_en": "Tumbler Expansion Module #3",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 763,
+    "y": 519,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, baja la escalera y al entrar al siguiente mira a la izquierda: el robot con el módulo."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-m11-4",
+   "nombre_en": "Tumbler Expansion Module #4",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 67,
+    "y": 829,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el Train Graveyard, a la izquierda hay 2 contenedores rojos: en el segundo hay un robot con el módulo."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-s4-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 836,
+    "y": 109,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja más: en el centro hay una caja con varios enemigos y un robot con el módulo del Tumbler."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-s4-07"
+   ]
+  },
+  {
+   "id": "mt-s4-2",
+   "nombre_en": "Tumbler Expansion Module #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-6",
+   "pos": {
+    "x": 259,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Debajo del puente de la sección de torretas, un robot suelta el módulo."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-s4-3",
+   "nombre_en": "Tumbler Expansion Module #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 695,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube las escaleras: el robot sobre los contenedores suelta el módulo."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

@@ -2515,6 +2515,3503 @@
     "ppx-xion"
    ],
    "verificado": false
+  },
+  {
+   "id": "b-wl-01",
+   "nombre_en": "Supply Box #1",
+   "region": "wasteland",
+   "campamento": "cp-hidden-path-supply-camp",
+   "pos": {
+    "x": 466,
+    "y": 447,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La caja está en la orilla de la misma meseta; ronda un Hedgeboar."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-02",
+   "nombre_en": "Supply Box #2",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 277,
+    "y": 381,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al Hedgeboar."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-03",
+   "nombre_en": "Supply Box #3",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 336,
+    "y": 337,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-04",
+   "nombre_en": "Supply Box #4",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 345,
+    "y": 376,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La cuida un Hedgeboar; cerca ronda un Mutated Boarlet."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-05",
+   "nombre_en": "Supply Box #5",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 254,
+    "y": 333,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "A mitad del camino donde ruedan los Creepers."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-06",
+   "nombre_en": "Supply Box #6",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 127,
+    "y": 420,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Activa todas las terminales azules alrededor de la Solar Tower (la primera, al norte, junto a una caja amarilla grande) para abrir la caja."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-07",
+   "nombre_en": "Supply Box #7",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 66,
+    "y": 413,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Encima de la Solar Tower, junto a la terminal que la reinicia; trae la exospina Camouflage-Type."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-08",
+   "nombre_en": "Supply Box #8",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 147,
+    "y": 271,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro de la cueva del estanque grande, bajo el agua al este de la isla del centro."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-09",
+   "nombre_en": "Supply Box #9",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 173,
+    "y": 215,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Mirando la entrada de la cueva desde afuera, ve a la derecha y baja por las cajas a una plataforma más baja: la caja trae Racer's High."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-10",
+   "nombre_en": "Supply Box #10",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 207,
+    "y": 591,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás de los carros destrozados, cuidada por unos Lumps."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-11",
+   "nombre_en": "Supply Box #11",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 253,
+    "y": 600,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la orilla de la meseta con muchos enemigos; se abre con las flechas antes de que se acabe el tiempo."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-12",
+   "nombre_en": "Supply Box #12",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 191,
+    "y": 563,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el extremo sur de la misma meseta."
+   ],
+   "num": 12,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-13",
+   "nombre_en": "Supply Box #13",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 277,
+    "y": 911,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el camino en zigzag del sur del mapa, uno junto al otro."
+   ],
+   "num": 13,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-14",
+   "nombre_en": "Supply Box #14",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 261,
+    "y": 883,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El memory stick está en un cuerpo recargado en el carro y la caja a la derecha; la cuidan 3 Hedgeboars."
+   ],
+   "num": 14,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-15",
+   "nombre_en": "Supply Box #15",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 412,
+    "y": 720,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al norte de la zona en forma de cruz del sur, cuidada por 2 Hedgeboars."
+   ],
+   "num": 15,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-16",
+   "nombre_en": "Supply Box #16",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 367,
+    "y": 741,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la entrada norte de la zona en forma de cruz: sale con un blanco; síguelo y dispárale en cada punto."
+   ],
+   "num": 16,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-17",
+   "nombre_en": "Supply Box #17",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 413,
+    "y": 750,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un hueco junto a la zona en forma de cruz; el Chapter of Trial 5 está en la caja."
+   ],
+   "num": 17,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-18",
+   "nombre_en": "Supply Box #18",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 237,
+    "y": 816,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la meseta arriba del campamento, con unos enemigos."
+   ],
+   "num": 18,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-19",
+   "nombre_en": "Supply Box #19",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 263,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la misma meseta: empuja 2 esferas de metal a los botones para abrir la caja."
+   ],
+   "num": 19,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-20",
+   "nombre_en": "Supply Box #20",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 480,
+    "y": 800,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el centro de la zona, cuidada por 2 Hedgeboars; el cuerpo está justo a la derecha de la caja."
+   ],
+   "num": 20,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-21",
+   "nombre_en": "Supply Box #21",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 502,
+    "y": 690,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al norte del campamento Central Great Canyon, cuidada por un par de Mutated Boarlets."
+   ],
+   "num": 21,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-22",
+   "nombre_en": "Supply Box #22",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 563,
+    "y": 350,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el depósito de chatarra lleno de barriles explosivos, con Wasters; se abre con el hackeo del dron."
+   ],
+   "num": 22,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-23",
+   "nombre_en": "Supply Box #23",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 501,
+    "y": 313,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del contenedor de carga, un poco al noreste de la caja anterior."
+   ],
+   "num": 23,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-24",
+   "nombre_en": "Supply Box #24",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 576,
+    "y": 297,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la casita al norte del campamento Central Scrap Plains."
+   ],
+   "num": 24,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-25",
+   "nombre_en": "Supply Box #25",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 537,
+    "y": 91,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el extremo norte del mapa: jala la palanca para activar una plataforma (salen 2 Guard Turrets); vence a las torretas, jala de nuevo y corre a la plataforma."
+   ],
+   "num": 25,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-26",
+   "nombre_en": "Supply Box #26",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 583,
+    "y": 100,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al robot de mantenimiento que arregla el generador."
+   ],
+   "num": 26,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-25b",
+   "nombre_en": "Supply Box #25 (repetida)",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 521,
+    "y": 63,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el camino: un robot pequeño junto a la caja suelta la contraseña de la caja #27."
+   ],
+   "discrepancia": "PowerPyx repite los números 25 y 26 de caja en esta zona; aquí se cuentan como cajas distintas, según el orden de su recorrido.",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-26b",
+   "nombre_en": "Supply Box #26 (repetida)",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 549,
+    "y": 113,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del camino, presiona el botón: te muestra 5 blancos naranjas; dispárales para abrir la caja."
+   ],
+   "discrepancia": "PowerPyx repite los números 25 y 26 de caja en esta zona; aquí se cuentan como cajas distintas, según el orden de su recorrido.",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-27",
+   "nombre_en": "Supply Box #27",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 539,
+    "y": 29,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del vagón de monorriel azul colgado: ábrela con la contraseña que acabas de conseguir."
+   ],
+   "num": 27,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-28",
+   "nombre_en": "Supply Box #28",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 514,
+    "y": 43,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en el tablón la petición Valuable Cargo: la caja aparece en el mismo lugar."
+   ],
+   "num": 28,
+   "requisitos": {
+    "mision": [
+     "Valuable Cargo"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-29",
+   "nombre_en": "Supply Box #29",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 712,
+    "y": 195,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del Scrap Yard, junto a uno de los objetivos de la misión Plan to Clean the Earth."
+   ],
+   "num": 29,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-30",
+   "nombre_en": "Supply Box #30",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 617,
+    "y": 171,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del camino al este del campamento Scrap Yard Entrance; otro acertijo de flechas."
+   ],
+   "num": 30,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-31",
+   "nombre_en": "Supply Box #31",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 757,
+    "y": 161,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el acantilado pequeño pasando al Corrupter: la caja trae Holiday Rabbit y hay un memory stick al lado."
+   ],
+   "num": 31,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-32",
+   "nombre_en": "Supply Box #32",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 741,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lleva la caja naranja de al lado a la cornisa para subir."
+   ],
+   "num": 32,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-33",
+   "nombre_en": "Supply Box #33",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 816,
+    "y": 117,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la misma zona: pasa la caja naranja al otro lado de la reja y sube por la cuerda; al tocar la caja salen blancos (dispara a los blancos, no a los rojos). Trae Cyber Magician."
+   ],
+   "num": 33,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-34",
+   "nombre_en": "Supply Box #34",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 713,
+    "y": 340,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del edificio derrumbado de la misma zona."
+   ],
+   "num": 34,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-35",
+   "nombre_en": "Supply Box #35",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 762,
+    "y": 311,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al este del campamento Bus Stop, dentro de un contenedor."
+   ],
+   "num": 35,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-36",
+   "nombre_en": "Supply Box #36",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 746,
+    "y": 283,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el viaje rápido, sube la cornisa amarilla y sigue por el edificio roto."
+   ],
+   "num": 36,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-37",
+   "nombre_en": "Supply Box #37",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 774,
+    "y": 333,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa a la caja #36 y salta los escombros hacia el norte: se abre con la contraseña de antes."
+   ],
+   "num": 37,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-38",
+   "nombre_en": "Supply Box #38",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 892,
+    "y": 405,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Doblando la esquina, al pie de un acantilado."
+   ],
+   "num": 38,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-39",
+   "nombre_en": "Supply Box #39",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 737,
+    "y": 566,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la orilla del acantilado, junto al robot de mantenimiento: ábrela con la contraseña θηγγγζ del barco naufragado."
+   ],
+   "num": 39,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-40",
+   "nombre_en": "Supply Box #40",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 822,
+    "y": 686,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En una plataforma del otro lado del lago."
+   ],
+   "num": 40,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-41",
+   "nombre_en": "Supply Box #41",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 848,
+    "y": 630,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la zona del lago, pon los 3 carritos en las placas: la caja cae en la entrada del lago."
+   ],
+   "num": 41,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-42",
+   "nombre_en": "Supply Box #42",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 803,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al elevador: trae la exospina Eagle Eye-Type."
+   ],
+   "num": 42,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-43",
+   "nombre_en": "Supply Box #43",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 742,
+    "y": 835,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro de una cueva pequeña: el Chapter of Trial 6 está en la caja."
+   ],
+   "num": 43,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-44",
+   "nombre_en": "Supply Box #44",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 619,
+    "y": 839,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la misma zona, en una parte más alta del acantilado con enemigos."
+   ],
+   "num": 44,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-45",
+   "nombre_en": "Supply Box #45",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 595,
+    "y": 899,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la misma zona, pon los 3 carritos en la placa izquierda hasta que marque 23 y 3: aparece la caja con la lata."
+   ],
+   "num": 45,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-46",
+   "nombre_en": "Supply Box #46",
+   "region": "wasteland",
+   "pasos": [
+    "Con el doble salto: desde la cornisa, baja a las barras y síguelas junto con las cornisas amarillas hasta el final."
+   ],
+   "num": 46,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-47",
+   "nombre_en": "Supply Box #47",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 221,
+    "y": 788,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al norte del campamento Western Great Canyon, sube por las cornisas amarillas hasta una zona con enemigos que cuidan la caja y el Beta Core."
+   ],
+   "num": 47,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-48",
+   "nombre_en": "Supply Box #48",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 239,
+    "y": 754,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube por las otras cornisas amarillas y cruza el puente de madera: la caja está rodeada de enemigos."
+   ],
+   "num": 48,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-49",
+   "nombre_en": "Supply Box #49",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 441,
+    "y": 793,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el espectacular junto al campamento Central Great Canyon: mueve el bloque bajo el espectacular, junto a los carros, y salta."
+   ],
+   "num": 49,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-50",
+   "nombre_en": "Supply Box #50",
+   "region": "wasteland",
+   "pasos": [
+    "Encima de un acantilado: usa las barras para llegar a las cornisas amarillas."
+   ],
+   "num": 50,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-51",
+   "nombre_en": "Supply Box #51",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 667,
+    "y": 216,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del Scrap Yard, junto al letrero de no pasar: mueve el bloque para subir."
+   ],
+   "num": 51,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-52",
+   "nombre_en": "Supply Box #52",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 743,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final de la parte de correr por la pared, sube las cornisas amarillas hasta pasar 2 Tentacles."
+   ],
+   "num": 52,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-53",
+   "nombre_en": "Supply Box #53",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 928,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de vencer al Brute: detrás de la puerta por donde salió. Trae Sporty Yellow."
+   ],
+   "num": 53,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-54",
+   "nombre_en": "Supply Box #54",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 131,
+    "y": 243,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en el tablón la petición A Gift for a Fishing Maniac: la caja está en el lago de la caverna del norte."
+   ],
+   "num": 54,
+   "requisitos": {
+    "mision": [
+     "A Gift for a Fishing Maniac"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-55",
+   "nombre_en": "Supply Box #55",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 143,
+    "y": 790,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la petición Recruit Passcode Specialists y junta los 6 Chapters of Trial: abre el contenedor del barco en Great Canyon. Ahí salen La Vie en Rose y el Chapter of Salvation 0."
+   ],
+   "num": 55,
+   "requisitos": {
+    "mision": [
+     "Recruit Passcode Specialists"
+    ]
+   },
+   "notas": "La contraseña del contenedor es βθαλδζ (sale al juntar los 6 Chapters of Trial).",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-56",
+   "nombre_en": "Supply Box #56",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 156,
+    "y": 737,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la petición Recruit Passcode Specialists y junta los 6 Chapters of Trial: abre el contenedor del barco en Great Canyon. Ahí salen La Vie en Rose y el Chapter of Salvation 0."
+   ],
+   "num": 56,
+   "requisitos": {
+    "mision": [
+     "Recruit Passcode Specialists"
+    ]
+   },
+   "notas": "La contraseña del contenedor es βθαλδζ (sale al juntar los 6 Chapters of Trial).",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-wl-57",
+   "nombre_en": "Supply Box #57",
+   "region": "wasteland",
+   "pasos": [
+    "Después de comprarle a Roxanne el documento Information: Fantastic Bait (petición Where Is The Fantastic Bait), abre esta caja."
+   ],
+   "num": 57,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-01",
+   "nombre_en": "Supply Box #1",
+   "region": "altess-levoire",
+   "campamento": "cp-al-1",
+   "pos": {
+    "x": 794,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto siguiente al campamento; al abrirla aparece un enemigo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-02",
+   "nombre_en": "Supply Box #2",
+   "region": "altess-levoire",
+   "campamento": "cp-al-2",
+   "pos": {
+    "x": 347,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Subiendo la escalera, en el primer cuarto abierto; se abre con las flechas."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-03",
+   "nombre_en": "Supply Box #3",
+   "region": "altess-levoire",
+   "campamento": "cp-al-2",
+   "pos": {
+    "x": 113,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el último cuarto de la pasarela, antes de saltar de regreso a la escalera."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-04",
+   "nombre_en": "Supply Box #4",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 913,
+    "y": 502,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo después del campamento hay que vencer al Hive; la caja está detrás de él."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-05",
+   "nombre_en": "Supply Box #5",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 653,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del pasillo, en el cuarto sin salida."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-06",
+   "nombre_en": "Supply Box #6",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 160,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de destruir el Hive del ducto de aire, sube la escalera: se abre con el hackeo del dron."
+   ],
+   "num": 6,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-al-07",
+   "nombre_en": "Supply Box #7",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 186,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Bajando más por el ducto, justo antes de la escalera de subida; otro acertijo de flechas."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-01",
+   "nombre_en": "Supply Box #1",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-2",
+   "pos": {
+    "x": 840,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, entra al cuarto siguiente y gira dos veces a la derecha hasta la sala con una pieza de vidrio al centro: al final se encienden láseres; esquívalos. Trae Planet Diving Suit (3rd)."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-02",
+   "nombre_en": "Supply Box #2",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-2",
+   "pos": {
+    "x": 347,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la Capsule Control Room, la caja está en una plataforma a la izquierda: salta por las plataformas flotantes."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-03",
+   "nombre_en": "Supply Box #3",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-5",
+   "pos": {
+    "x": 913,
+    "y": 502,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Apaga los láseres, cruza al otro lado y, antes de la puerta, sube por el cubo del elevador de la derecha: la caja está arriba."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-04",
+   "nombre_en": "Supply Box #4",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 607,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el pasillo con vegetación, la caja está al final a la izquierda; el campamento, del otro lado de la puerta."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-05",
+   "nombre_en": "Supply Box #5",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 160,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el Collapsed Laboratory, cuando tengas que saltar a una escalera, entra al cuartito a la izquierda."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-06",
+   "nombre_en": "Supply Box #6",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 206,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Súbete al robot de mantenimiento con luces rojas: te lleva a un cuartito con la caja."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-07",
+   "nombre_en": "Supply Box #7",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 144,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al llegar al Barnacle, sube las escaleras: la caja está en el cuarto con 2 Infectors y el documento sobre la caja alta de la derecha."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-08",
+   "nombre_en": "Supply Box #8",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 172,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la cuerda y date la vuelta: la caja está en una plataforma angosta; déjate caer."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-09",
+   "nombre_en": "Supply Box #9",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 162,
+    "y": 664,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la pared para correr, las barras y la cuerda; balancéate a la izquierda a la plataforma: acertijo de flechas."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-10",
+   "nombre_en": "Supply Box #10",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 228,
+    "y": 721,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al bajar por la escalera de luces azules, la caja está a tu lado."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-abl-11",
+   "nombre_en": "Supply Box #11",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 138,
+    "y": 724,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja a la pasarela de abajo y date la vuelta: la caja está al final."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-01",
+   "nombre_en": "Supply Box #1",
+   "region": "eidos-9",
+   "pos": {
+    "x": 738,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al aterrizar, detrás del Tetrapod: se abre con un acertijo de sonido."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-02",
+   "nombre_en": "Supply Box #2",
+   "region": "eidos-9",
+   "pos": {
+    "x": 722,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras destruir el primer Cocoon, cruza la puerta roja: la caja está al final del pasillo."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-03",
+   "nombre_en": "Supply Box #3",
+   "region": "eidos-9",
+   "pos": {
+    "x": 797,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta a la siguiente azotea y entra: caja a la derecha; del otro lado, junto al hoyo en la pared, el memory stick."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-04",
+   "nombre_en": "Supply Box #4",
+   "region": "eidos-9",
+   "pos": {
+    "x": 806,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta al edificio de columnas egipcias; nadas un poco por agua que te va dañando. Trae Planet Diving Suit (6th)."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-05",
+   "nombre_en": "Supply Box #5",
+   "region": "eidos-9",
+   "pos": {
+    "x": 782,
+    "y": 44,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Antes de saltar al letrero gigante \"OCRAF\", entra por la puerta roja abierta."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-06",
+   "nombre_en": "Supply Box #6",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 794,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, salta de la vía del monorriel a la islita: caja y un robot que suelta el documento; regresa saltando por los contenedores."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-07",
+   "nombre_en": "Supply Box #7",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 840,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la siguiente autopista rota: la caja está junto al Dozer que ronda."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-08",
+   "nombre_en": "Supply Box #8",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 806,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al monorriel y salta al primer edificio de la derecha; entra por la puerta abierta."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-09",
+   "nombre_en": "Supply Box #9",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 796,
+    "y": 254,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta al edificio del letrero \"CARWASH\": la caja está detrás del aire acondicionado gigante, tras las escaleras."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-8b",
+   "nombre_en": "Supply Box #8 (repetida)",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 93,
+    "y": 428,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja otra vez y entra al estacionamiento: el cuerpo está recargado en un pilar enfrente y la caja a la izquierda."
+   ],
+   "discrepancia": "PowerPyx repite el número 8 de caja; aquí se cuenta como una caja distinta, según el orden de su recorrido.",
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-10",
+   "nombre_en": "Supply Box #10",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 113,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube un piso del estacionamiento y en la bifurcación ve a la izquierda hasta el final."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-11",
+   "nombre_en": "Supply Box #11",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 126,
+    "y": 440,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir del estacionamiento por las cornisas amarillas, ve a la derecha y déjate caer a la parte baja del primer piso: ahí están los dos."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-12",
+   "nombre_en": "Supply Box #12",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 79,
+    "y": 506,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue las cornisas amarillas; en la esquina izquierda, déjate caer y salta rápido a la plataforma de metal. Trae Punk Top."
+   ],
+   "num": 12,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-13",
+   "nombre_en": "Supply Box #13",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 135,
+    "y": 479,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el tercer piso del estacionamiento, junto al Hydra."
+   ],
+   "num": 13,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-14",
+   "nombre_en": "Supply Box #14",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 111,
+    "y": 417,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros."
+   ],
+   "num": 14,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-15",
+   "nombre_en": "Supply Box #15",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 44,
+    "y": 436,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el estacionamiento, salta al lado del edificio alto y ve a la derecha: detrás del Cocoon hay unas escaleras hacia la caja."
+   ],
+   "num": 15,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-16",
+   "nombre_en": "Supply Box #16",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 607,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de la emboscada, en el edificio pequeño de la derecha."
+   ],
+   "num": 16,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-17",
+   "nombre_en": "Supply Box #17",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 633,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del edificio, súbete, cruza la pared para correr y sube a la siguiente azotea: la caja está tras la reja."
+   ],
+   "num": 17,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-18",
+   "nombre_en": "Supply Box #18",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 653,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja al nivel de la calle: la caja está en la esquina."
+   ],
+   "num": 18,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-19",
+   "nombre_en": "Supply Box #19",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 666,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera: tras la reja, a la izquierda; otro acertijo de sonido."
+   ],
+   "num": 19,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-20",
+   "nombre_en": "Supply Box #20",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 619,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Balancéate por las cuerdas y entra al edificio pequeño del final."
+   ],
+   "num": 20,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-21",
+   "nombre_en": "Supply Box #21",
+   "region": "eidos-9",
+   "campamento": "cp-e9-5",
+   "pos": {
+    "x": 186,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el Corrupter de la pelea tras el campamento; la caja está frente a la salida de la zona."
+   ],
+   "num": 21,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-22",
+   "nombre_en": "Supply Box #22",
+   "region": "eidos-9",
+   "campamento": "cp-e9-5",
+   "pos": {
+    "x": 206,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "De regreso al monorriel original, baja por el tobogán gris hasta el último Cocoon: la caja está junto al botón que baja la cuerda."
+   ],
+   "num": 22,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-23",
+   "nombre_en": "Supply Box #23",
+   "region": "eidos-9",
+   "campamento": "cp-e9-5",
+   "pos": {
+    "x": 144,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Con los 6 Cocoons destruidos, baja por el tobogán rojo sin cambiarte al gris: al final está la caja con Motivation."
+   ],
+   "num": 23,
+   "notas": "Eidos 9 solo se abre con la barra de Lily al 100% antes de ir a Spire 4.",
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e9-24",
+   "nombre_en": "Supply Box #24",
+   "region": "eidos-9",
+   "campamento": "cp-e9-5",
+   "pos": {
+    "x": 172,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras el segundo tobogán rojo, antes de saltar a la isla principal, salta al contenedor medio hundido: caes al agua junto a la caja."
+   ],
+   "num": 24,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-01",
+   "nombre_en": "Supply Box #1",
+   "region": "matrix-11",
+   "pos": {
+    "x": 375,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al empezar, en el extremo izquierdo del segundo vagón del metro."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-02",
+   "nombre_en": "Supply Box #2",
+   "region": "matrix-11",
+   "pos": {
+    "x": 421,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube las escaleras cercanas y mira a la izquierda: la cuidan 2 Skullings."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-03",
+   "nombre_en": "Supply Box #3",
+   "region": "matrix-11",
+   "pos": {
+    "x": 434,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra al vagón y ve hasta la izquierda: se abre con las flechas."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-04",
+   "nombre_en": "Supply Box #4",
+   "region": "matrix-11",
+   "pos": {
+    "x": 443,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de esa pelea, sube la cornisa: la caja está frente a la reja cerrada."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-05",
+   "nombre_en": "Supply Box #5",
+   "region": "matrix-11",
+   "pos": {
+    "x": 419,
+    "y": 44,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la puerta que rompió el Skull Trooper: los dos están adentro."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-06",
+   "nombre_en": "Supply Box #6",
+   "region": "matrix-11",
+   "pos": {
+    "x": 352,
+    "y": 63,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un poco más adelante peleas con un Skull Gunner; luego, en el vagón, la caja con Daily Knitted Dress."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-07",
+   "nombre_en": "Supply Box #7",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 625,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-08",
+   "nombre_en": "Supply Box #8",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 581,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra al cuarto siguiente, cruza el puente y mira a la izquierda."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-09",
+   "nombre_en": "Supply Box #9",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 623,
+    "y": 44,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, abre la reja gigante y vence a los enemigos: la caja #9 está en el agua (contraseña de antes) y la #10 también adentro."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-10",
+   "nombre_en": "Supply Box #10",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 618,
+    "y": 139,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, abre la reja gigante y vence a los enemigos: la caja #9 está en el agua (contraseña de antes) y la #10 también adentro."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-11",
+   "nombre_en": "Supply Box #11",
+   "region": "matrix-11",
+   "campamento": "cp-m11-2",
+   "pos": {
+    "x": 887,
+    "y": 213,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el puente gigante, antes de cruzar las vigas, unas escaleritas a la derecha llevan a la caja."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-12",
+   "nombre_en": "Supply Box #12",
+   "region": "matrix-11",
+   "campamento": "cp-m11-2",
+   "pos": {
+    "x": 913,
+    "y": 157,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza las vigas: caja sobre la barricada y un robot que suelta un módulo del dron."
+   ],
+   "num": 12,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-13",
+   "nombre_en": "Supply Box #13",
+   "region": "matrix-11",
+   "campamento": "cp-m11-2",
+   "pos": {
+    "x": 871,
+    "y": 185,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del puente, a la izquierda, cerca de la reja gigante."
+   ],
+   "num": 13,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-14",
+   "nombre_en": "Supply Box #14",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 579,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cementerio de trenes, pasando el Hive, ve a la derecha del siguiente tren roto: la caja está detrás de una caja grande."
+   ],
+   "num": 14,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-15",
+   "nombre_en": "Supply Box #15",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 605,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando el segundo juego de vigas, junto a las cajas con lona verde: un acertijo nuevo de presionar botones."
+   ],
+   "num": 15,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-16",
+   "nombre_en": "Supply Box #16",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 638,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras otra sección de vigas, pasando la escalera: la caja está frente al letrero de neón."
+   ],
+   "num": 16,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-17",
+   "nombre_en": "Supply Box #17",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 591,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja por la escalera: la caja está bajo las escaleras."
+   ],
+   "num": 17,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-18",
+   "nombre_en": "Supply Box #18",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 557,
+    "y": 314,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto: caja en la esquina y Body Core sobre la barricada metálica."
+   ],
+   "num": 18,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-19",
+   "nombre_en": "Supply Box #19",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 623,
+    "y": 249,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto siguiente, la caja está detrás del Hive; el memory stick, subiendo las escaleras."
+   ],
+   "num": 19,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-20",
+   "nombre_en": "Supply Box #20",
+   "region": "matrix-11",
+   "campamento": "cp-m11-4",
+   "pos": {
+    "x": 375,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la rampa del tren y date la vuelta: la caja está detrás del tren."
+   ],
+   "num": 20,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-21",
+   "nombre_en": "Supply Box #21",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 215,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera y entra al túnel de enfrente (muchos enemigos): ahí están las cajas #21 (con Daily Mascot; contraseña de antes) y #22, y el memory stick."
+   ],
+   "num": 21,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-22",
+   "nombre_en": "Supply Box #22",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 228,
+    "y": 477,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera y entra al túnel de enfrente (muchos enemigos): ahí están las cajas #21 (con Daily Mascot; contraseña de antes) y #22, y el memory stick."
+   ],
+   "num": 22,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-23",
+   "nombre_en": "Supply Box #23",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 237,
+    "y": 516,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y toma la izquierda: caja al final del camino sin salida, con la exospina Burst Trace-Type."
+   ],
+   "num": 23,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-24",
+   "nombre_en": "Supply Box #24",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 401,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras inundar la zona, regresa al túnel de la caja cerrada y nada por un hoyo del techo a otra caja."
+   ],
+   "num": 24,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-25",
+   "nombre_en": "Supply Box #25",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 359,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando la reja, justo enfrente."
+   ],
+   "num": 25,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-26",
+   "nombre_en": "Supply Box #26",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 811,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el Rotten Maze, un Mutated Mite está enfrente; luego sube las cornisas amarillas frente al Hive hasta la caja."
+   ],
+   "num": 26,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-27",
+   "nombre_en": "Supply Box #27",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 829,
+    "y": 454,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y sigue hasta un pasillo sin salida a la derecha: acertijo para abrir la caja."
+   ],
+   "num": 27,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-28",
+   "nombre_en": "Supply Box #28",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 762,
+    "y": 473,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y baja por el camino izquierdo: al final, la caja con la exospina Beta Trance-Type, con enemigos."
+   ],
+   "num": 28,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-29",
+   "nombre_en": "Supply Box #29",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 913,
+    "y": 567,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, bajo la escalera."
+   ],
+   "num": 29,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-30",
+   "nombre_en": "Supply Box #30",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 871,
+    "y": 595,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, al fondo: memory stick, caja y documento."
+   ],
+   "num": 30,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-31",
+   "nombre_en": "Supply Box #31",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 785,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera del mismo cuarto: el campamento y la caja están arriba."
+   ],
+   "num": 31,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-32",
+   "nombre_en": "Supply Box #32",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 831,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la sala del altar detrás del campamento: el memory stick en el cuerpo de la esquina inferior derecha y Chapter of Trial 1 en la caja del altar."
+   ],
+   "num": 32,
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-33",
+   "nombre_en": "Supply Box #33",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 844,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, mirando la escalera, salta a la pasarela de enfrente: la caja trae Daily Force."
+   ],
+   "num": 33,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-34",
+   "nombre_en": "Supply Box #34",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 853,
+    "y": 721,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la reja de la fusion cell hacia el Hive, sube la rampa de madera y salta a la caja."
+   ],
+   "num": 34,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-35",
+   "nombre_en": "Supply Box #35",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 762,
+    "y": 678,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, detrás del elevador: se abre con el hackeo del dron."
+   ],
+   "num": 35,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-36",
+   "nombre_en": "Supply Box #36",
+   "region": "matrix-11",
+   "campamento": "cp-m11-8",
+   "pos": {
+    "x": 421,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la arena del jefe, salta el contenedor rojo: la caja está detrás."
+   ],
+   "num": 36,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-37",
+   "nombre_en": "Supply Box #37",
+   "region": "matrix-11",
+   "campamento": "cp-m11-8",
+   "pos": {
+    "x": 359,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la arena, sube a los contenedores azules y entra al contenedor rojo: la caja está adentro."
+   ],
+   "num": 37,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-38",
+   "nombre_en": "Supply Box #38",
+   "region": "matrix-11",
+   "campamento": "cp-m11-8",
+   "pos": {
+    "x": 434,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la arena, sube por los contenedores azules a la barricada, baja las escaleras: la caja con la lata está en el cuarto."
+   ],
+   "num": 38,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-39",
+   "nombre_en": "Supply Box #39",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 169,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la arena, sube la escalera hacia la salida: caja (acertijo de flechas) y campamento."
+   ],
+   "num": 39,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-40",
+   "nombre_en": "Supply Box #40",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 195,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al deslizarte por el cubo del elevador, la caja está enfrente."
+   ],
+   "num": 40,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-m11-41",
+   "nombre_en": "Supply Box #41",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 93,
+    "y": 773,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Nada al otro lado: a la derecha hay un paso tapado por contenedores; pásalo por debajo del agua."
+   ],
+   "num": 41,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-01",
+   "nombre_en": "Supply Box #1",
+   "region": "spire-4",
+   "pos": {
+    "x": 343,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Trepa el pilar de concreto: la caja está arriba."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-02",
+   "nombre_en": "Supply Box #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 506,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras abrir la reja de la presa y bajar a la cueva, sigue derecho: los dos están en el mismo cuarto."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-03",
+   "nombre_en": "Supply Box #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 552,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Toma el otro camino y sigue derecho hasta el final sin salida."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-04",
+   "nombre_en": "Supply Box #4",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 518,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Donde el piso empieza a caerse, entra por la puerta de la izquierda."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-05",
+   "nombre_en": "Supply Box #5",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 858,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al entrar a la zona del hipertubo, gira a la izquierda: la caja está al final sin salida."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-06",
+   "nombre_en": "Supply Box #6",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 917,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la siguiente esquina están el Aid Drone y el Battle Droid junto al Powerlink; baja las escaleras hasta la caja."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-07",
+   "nombre_en": "Supply Box #7",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 926,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja más: en el centro hay una caja con varios enemigos y un robot con el módulo del Tumbler."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-08",
+   "nombre_en": "Supply Box #8",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 897,
+    "y": 139,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera y déjate caer al otro lado: la caja está abajo; acertijo de flechas."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-09",
+   "nombre_en": "Supply Box #9",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 887,
+    "y": 257,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la primera pelea con Belial, ve al fondo del cuarto y a la derecha hasta el final."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-10",
+   "nombre_en": "Supply Box #10",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 770,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, salta rodeando la pared de atrás: la caja roja pequeña trae Orca Engineer."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-11",
+   "nombre_en": "Supply Box #11",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 594,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la zona de contenedores, a la izquierda, la cuida un Battle Droid."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-12",
+   "nombre_en": "Supply Box #12",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 620,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la esquina superior derecha de la misma zona."
+   ],
+   "num": 12,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-13",
+   "nombre_en": "Supply Box #13",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 640,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type."
+   ],
+   "num": 13,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-14",
+   "nombre_en": "Supply Box #14",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 606,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Trepa el contenedor verde para llegar a la caja."
+   ],
+   "num": 14,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-15",
+   "nombre_en": "Supply Box #15",
+   "region": "spire-4",
+   "campamento": "cp-s4-4",
+   "pos": {
+    "x": 243,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En las bandas transportadoras, sigue la que sube hasta el final."
+   ],
+   "num": 15,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-16",
+   "nombre_en": "Supply Box #16",
+   "region": "spire-4",
+   "campamento": "cp-s4-4",
+   "pos": {
+    "x": 269,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Donde te dejas caer y la banda te empuja rápido, salta a un lado para alcanzar la caja."
+   ],
+   "num": 16,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-17",
+   "nombre_en": "Supply Box #17",
+   "region": "spire-4",
+   "campamento": "cp-s4-5",
+   "pos": {
+    "x": 51,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras las cuerdas, salta a otra caja: se abre con el hackeo del dron."
+   ],
+   "num": 17,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ]
+   },
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-18",
+   "nombre_en": "Supply Box #18",
+   "region": "spire-4",
+   "campamento": "cp-s4-5",
+   "pos": {
+    "x": 126,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube al contenedor y cruza la parte estrecha del centro."
+   ],
+   "num": 18,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-19",
+   "nombre_en": "Supply Box #19",
+   "region": "spire-4",
+   "campamento": "cp-s4-5",
+   "pos": {
+    "x": 79,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto a la escalera por la que sigues, salta por los contenedores que se mueven a una zona pequeña."
+   ],
+   "num": 19,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-20",
+   "nombre_en": "Supply Box #20",
+   "region": "spire-4",
+   "campamento": "cp-s4-6",
+   "pos": {
+    "x": 239,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el inicio de las torretas, salta por el fuego hacia el autobús escolar."
+   ],
+   "num": 20,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-21",
+   "nombre_en": "Supply Box #21",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 542,
+    "y": 473,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Con la energía restablecida, entra por la primera puerta a la derecha del cuarto principal; hay unos enemigos."
+   ],
+   "num": 21,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-22",
+   "nombre_en": "Supply Box #22",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 641,
+    "y": 488,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al otro lado del cuarto grande, la puerta de la derecha antes del siguiente cuarto: trampa de láseres; trae Black Rose."
+   ],
+   "num": 22,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-23",
+   "nombre_en": "Supply Box #23",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 631,
+    "y": 458,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja la rampa: cuerpo en la esquina y caja al final a la derecha."
+   ],
+   "num": 23,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-24",
+   "nombre_en": "Supply Box #24",
+   "region": "spire-4",
+   "campamento": "cp-s4-8",
+   "pos": {
+    "x": 767,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la Gate 4, a la derecha en la esquina."
+   ],
+   "num": 24,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-25",
+   "nombre_en": "Supply Box #25",
+   "region": "spire-4",
+   "campamento": "cp-s4-8",
+   "pos": {
+    "x": 887,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Subiendo el elevador, junto a un contenedor del carril central."
+   ],
+   "num": 25,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-26",
+   "nombre_en": "Supply Box #26",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 711,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, derecho: la caja está en la esquina izquierda del fondo."
+   ],
+   "num": 26,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-27",
+   "nombre_en": "Supply Box #27",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 737,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Bajo las escaleras, lleva la caja naranja al contenedor alto y salta."
+   ],
+   "num": 27,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-28",
+   "nombre_en": "Supply Box #28",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 723,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube de nuevo, trepa las cornisas amarillas del cubo del elevador y cruza la cuerda hasta la caja."
+   ],
+   "num": 28,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-29",
+   "nombre_en": "Supply Box #29",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 538,
+    "y": 664,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del cuarto, en la esquina derecha."
+   ],
+   "num": 29,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-30",
+   "nombre_en": "Supply Box #30",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 604,
+    "y": 721,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube las escaleras, salta a los contenedores del Sentryborg y pasa por las grietas de la pared derecha."
+   ],
+   "num": 30,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-31",
+   "nombre_en": "Supply Box #31",
+   "region": "spire-4",
+   "campamento": "cp-s4-10",
+   "pos": {
+    "x": 184,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la pared para correr y las barras al siguiente piso: la caja está a la derecha."
+   ],
+   "num": 31,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-32",
+   "nombre_en": "Supply Box #32",
+   "region": "spire-4",
+   "campamento": "cp-s4-10",
+   "pos": {
+    "x": 230,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "De vuelta adentro, déjate caer: la caja está debajo."
+   ],
+   "num": 32,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-33",
+   "nombre_en": "Supply Box #33",
+   "region": "spire-4",
+   "campamento": "cp-s4-11",
+   "pos": {
+    "x": 96,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el Passenger Elevator, el campamento está a la izquierda y la caja detrás de Arisa."
+   ],
+   "num": 33,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-34",
+   "nombre_en": "Supply Box #34",
+   "region": "spire-4",
+   "campamento": "cp-s4-11",
+   "pos": {
+    "x": 122,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras quitar el Code Red y subir al segundo piso del Passenger Elevator, a la derecha."
+   ],
+   "num": 34,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-35",
+   "nombre_en": "Supply Box #35",
+   "region": "spire-4",
+   "campamento": "cp-s4-11",
+   "pos": {
+    "x": 80,
+    "y": 903,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la zona tipo sala, junto a uno de los sillones."
+   ],
+   "num": 35,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-36",
+   "nombre_en": "Supply Box #36",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 494,
+    "y": 940,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del pasillo, después de la pelea: dos cajas; una trae Photogenic."
+   ],
+   "num": 36,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-37",
+   "nombre_en": "Supply Box #37",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 432,
+    "y": 903,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del pasillo, después de la pelea: dos cajas; una trae Photogenic."
+   ],
+   "num": 37,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-38",
+   "nombre_en": "Supply Box #38",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 460,
+    "y": 953,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cubo del elevador: en la primera cornisa amarilla móvil salta a la derecha; en la tercera, otra caja."
+   ],
+   "num": 38,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-s4-39",
+   "nombre_en": "Supply Box #39",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 450,
+    "y": 869,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cubo del elevador: en la primera cornisa amarilla móvil salta a la derecha; en la tercera, otra caja."
+   ],
+   "num": 39,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

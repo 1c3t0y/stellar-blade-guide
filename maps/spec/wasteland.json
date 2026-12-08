@@ -2,23 +2,438 @@
  "region": "wasteland",
  "titulo": "Wasteland",
  "fondo": "arena",
+ "notas": "Esquema propio de Wasteland, dibujado a partir de descripciones de texto (PowerPyx, Game8, Sportskeeda y el chat original); no es el mapa del juego.",
  "formas": [
   {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     0,
+     0
+    ],
+    [
+     1000,
+     0
+    ],
+    [
+     1000,
+     1000
+    ],
+    [
+     0,
+     1000
+    ],
+    [
+     0,
+     950
+    ],
+    [
+     200,
+     975
+    ],
+    [
+     420,
+     950
+    ],
+    [
+     620,
+     980
+    ],
+    [
+     820,
+     955
+    ],
+    [
+     975,
+     960
+    ],
+    [
+     960,
+     640
+    ],
+    [
+     980,
+     330
+    ],
+    [
+     955,
+     50
+    ],
+    [
+     700,
+     30
+    ],
+    [
+     450,
+     20
+    ],
+    [
+     200,
+     40
+    ],
+    [
+     40,
+     60
+    ],
+    [
+     25,
+     360
+    ],
+    [
+     50,
+     640
+    ],
+    [
+     30,
+     900
+    ],
+    [
+     0,
+     950
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "duna",
+   "cx": 330,
+   "cy": 420,
+   "rx": 130,
+   "ry": 70,
+   "etiqueta": "Barren Land",
+   "etiqueta_pos": [
+    330,
+    410
+   ],
+   "etiqueta_size": 18
+  },
+  {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "puntos": [
+    [
+     120,
+     220
+    ],
+    [
+     230,
+     200
+    ],
+    [
+     250,
+     290
+    ],
+    [
+     150,
+     310
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "agua",
+   "cx": 175,
+   "cy": 255,
+   "rx": 40,
+   "ry": 24
+  },
+  {
    "tipo": "rect",
-   "x": 40,
-   "y": 40,
-   "w": 920,
-   "h": 920,
-   "r": 20,
-   "clase": "zona"
+   "clase": "edificio",
+   "x": 85,
+   "y": 395,
+   "w": 40,
+   "h": 50
+  },
+  {
+   "tipo": "poly",
+   "clase": "edificio",
+   "puntos": [
+    [
+     70,
+     740
+    ],
+    [
+     175,
+     720
+    ],
+    [
+     185,
+     755
+    ],
+    [
+     85,
+     780
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "acantilado",
+   "etiqueta": "Great Canyon",
+   "etiqueta_pos": [
+    500,
+    905
+   ],
+   "etiqueta_size": 20,
+   "puntos": [
+    [
+     200,
+     860
+    ],
+    [
+     880,
+     860
+    ],
+    [
+     900,
+     935
+    ],
+    [
+     180,
+     940
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "zona",
+   "puntos": [
+    [
+     360,
+     690
+    ],
+    [
+     420,
+     690
+    ],
+    [
+     420,
+     750
+    ],
+    [
+     360,
+     750
+    ]
+   ]
+  },
+  {
+   "tipo": "elipse",
+   "clase": "verde",
+   "cx": 370,
+   "cy": 820,
+   "rx": 35,
+   "ry": 20
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "etiqueta": "Scrap Plains",
+   "etiqueta_pos": [
+    560,
+    380
+   ],
+   "etiqueta_size": 18,
+   "puntos": [
+    [
+     440,
+     240
+    ],
+    [
+     700,
+     230
+    ],
+    [
+     720,
+     400
+    ],
+    [
+     460,
+     410
+    ]
+   ]
+  },
+  {
+   "tipo": "poly",
+   "clase": "ruinas",
+   "etiqueta": "Scrap Yard",
+   "etiqueta_pos": [
+    700,
+    240
+   ],
+   "etiqueta_size": 14,
+   "puntos": [
+    [
+     620,
+     170
+    ],
+    [
+     760,
+     160
+    ],
+    [
+     770,
+     230
+    ],
+    [
+     630,
+     240
+    ]
+   ]
+  },
+  {
+   "tipo": "linea",
+   "clase": "via",
+   "puntos": [
+    [
+     640,
+     245
+    ],
+    [
+     700,
+     300
+    ],
+    [
+     790,
+     290
+    ],
+    [
+     870,
+     400
+    ],
+    [
+     760,
+     470
+    ],
+    [
+     760,
+     545
+    ]
+   ]
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 720,
+   "y": 520,
+   "w": 90,
+   "h": 50,
+   "etiqueta": "Junkyard",
+   "etiqueta_pos": [
+    765,
+    515
+   ],
+   "etiqueta_size": 13
+  },
+  {
+   "tipo": "elipse",
+   "clase": "agua",
+   "cx": 850,
+   "cy": 670,
+   "rx": 55,
+   "ry": 32
+  },
+  {
+   "tipo": "poly",
+   "clase": "peligro",
+   "etiqueta": "Forbidden Area",
+   "etiqueta_pos": [
+    915,
+    520
+   ],
+   "etiqueta_size": 13,
+   "puntos": [
+    [
+     880,
+     430
+    ],
+    [
+     965,
+     430
+    ],
+    [
+     965,
+     510
+    ],
+    [
+     880,
+     510
+    ]
+   ]
+  },
+  {
+   "tipo": "rect",
+   "clase": "edificio",
+   "x": 615,
+   "y": 900,
+   "w": 60,
+   "h": 40
   }
  ],
  "referencias": [
   {
-   "x": 500,
-   "y": 480,
-   "en": "Esquema en construcción",
-   "es": "Pronto: contornos, referencias y campamentos"
+   "x": 105,
+   "y": 420,
+   "en": "Solar Tower",
+   "es": "Torre solar",
+   "size": 14
+  },
+  {
+   "x": 175,
+   "y": 255,
+   "en": "Cave lake",
+   "es": "Lago de la cueva (pesca)",
+   "size": 12
+  },
+  {
+   "x": 120,
+   "y": 760,
+   "en": "Wrecked ship",
+   "es": "Barco naufragado",
+   "size": 13
+  },
+  {
+   "x": 390,
+   "y": 720,
+   "en": "Plus-shaped area",
+   "es": "Zona en cruz",
+   "size": 12
+  },
+  {
+   "x": 560,
+   "y": 70,
+   "en": "North end",
+   "es": "Palanca y monorriel",
+   "size": 12
+  },
+  {
+   "x": 850,
+   "y": 670,
+   "en": "Lake",
+   "es": "Lago (pesca)",
+   "size": 12
+  },
+  {
+   "x": 645,
+   "y": 930,
+   "en": "Altess Levoire",
+   "es": "Entrada",
+   "size": 13
+  },
+  {
+   "x": 740,
+   "y": 470,
+   "en": "Wall run",
+   "es": "Correr por la pared",
+   "size": 12
+  },
+  {
+   "x": 690,
+   "y": 310,
+   "en": "Fast travel",
+   "es": "Viaje rápido",
+   "size": 11
   }
  ]
 }

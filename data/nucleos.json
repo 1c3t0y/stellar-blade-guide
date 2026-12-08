@@ -138,6 +138,262 @@
     "ppx-xion"
    ],
    "verificado": false
+  },
+  {
+   "id": "na-wl-d1",
+   "nombre_en": "Damaged Weapon Core #1",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 576,
+    "y": 119,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Urgent Information: los 3 memory sticks están en los cuerpos que revisas y ahí mismo aparece el Damaged Weapon Core."
+   ],
+   "num": 1,
+   "requisitos": {
+    "mision": [
+     "Urgent Information"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-wl-d2",
+   "nombre_en": "Damaged Weapon Core #2",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 802,
+    "y": 140,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el Corrupter que aparece al cruzar la reja de la caja #30."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-wl-d3",
+   "nombre_en": "Damaged Weapon Core #3",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 947,
+    "y": 470,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Life of the Scavengers: lo suelta el Brute durante la misión."
+   ],
+   "num": 3,
+   "requisitos": {
+    "mision": [
+     "Life of the Scavengers"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-wl-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: se registra al vencer a Raven, que además suelta un Weapon Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-al-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "altess-levoire",
+   "campamento": "cp-al-5",
+   "pos": {
+    "x": 689,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Maelstrom es el jefe de la zona y suelta un Weapon Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-abl-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-7",
+   "pos": {
+    "x": 663,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el Maelstrom al final de la zona."
+   ],
+   "num": 1,
+   "notas": "Al terminar Abyss Levoire llega el primer punto de no retorno: haz antes un guardado en la nube.",
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-e9-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "eidos-9",
+   "campamento": "cp-e9-5",
+   "pos": {
+    "x": 160,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el Corrupter de la pelea tras el campamento; la caja está frente a la salida de la zona."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e9-21"
+   ]
+  },
+  {
+   "id": "na-m11-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "matrix-11",
+   "campamento": "cp-m11-4",
+   "pos": {
+    "x": 195,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Stalker es jefe de historia y suelta un Weapon Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-m11-2",
+   "nombre_en": "Weapon Core #2",
+   "region": "matrix-11",
+   "campamento": "cp-m11-8",
+   "pos": {
+    "x": 401,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Juggernaut es jefe de historia y suelta un Weapon Core."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-m11-3",
+   "nombre_en": "Weapon Core #3",
+   "region": "matrix-11",
+   "campamento": "cp-m11-11",
+   "pos": {
+    "x": 811,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tachy es jefe de historia; al vencerla recibes un Weapon Core."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-s4-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "spire-4",
+   "campamento": "cp-s4-8",
+   "pos": {
+    "x": 913,
+    "y": 494,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Belial es jefe de historia y suelta un Weapon Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-s4-2",
+   "nombre_en": "Weapon Core #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 474,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Karakuri es jefa de historia y suelta un Weapon Core."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-s4-3",
+   "nombre_en": "Weapon Core #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-13",
+   "pos": {
+    "x": 845,
+    "y": 940,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se registran al vencer a Demogorgon, que además suelta un Weapon Core."
+   ],
+   "num": 3,
+   "notas": "Al terminar Spire 4 y hablar con Lily llega el segundo punto de no retorno: después ya no puedes volver a ninguna región. Deberías llevar 61 de 67 datos de Naytiba y 87 de 89 campamentos.",
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

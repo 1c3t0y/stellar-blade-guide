@@ -405,6 +405,829 @@
     "g8-xion"
    ],
    "verificado": true
+  },
+  {
+   "id": "n-hedgeboar",
+   "nombre_en": "Hedgeboar",
+   "region": "wasteland",
+   "campamento": "cp-hidden-path-supply-camp",
+   "pos": {
+    "x": 391,
+    "y": 463,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La caja está en la orilla de la misma meseta; ronda un Hedgeboar."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-01"
+   ]
+  },
+  {
+   "id": "n-boarlet",
+   "nombre_en": "Boarlet",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 323,
+    "y": 390,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-03"
+   ]
+  },
+  {
+   "id": "n-tentacle",
+   "nombre_en": "Tentacle",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 261,
+    "y": 353,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Por el camino de los 2 Hedgeboars (donde está una copia del Mind Map) hay Boarlets; al final, la caja con la exospina Impact-Type."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-03"
+   ]
+  },
+  {
+   "id": "n-mutated-boarlet",
+   "nombre_en": "Mutated Boarlet",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 279,
+    "y": 319,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La cuida un Hedgeboar; cerca ronda un Mutated Boarlet."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-04"
+   ]
+  },
+  {
+   "id": "n-lump",
+   "nombre_en": "Lump",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 252,
+    "y": 570,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás de los carros destrozados, cuidada por unos Lumps."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-10"
+   ]
+  },
+  {
+   "id": "n-waster",
+   "nombre_en": "Waster",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 517,
+    "y": 341,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El documento está en el cuerpo de un robot al sur del campamento; ronda un Waster."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-old-droid",
+   "nombre_en": "Old Droid",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 529,
+    "y": 363,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos rondan en el centro de la zona de la caja #24."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-turret-droid",
+   "nombre_en": "Turret Droid",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 519,
+    "y": 279,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos rondan en el centro de la zona de la caja #24."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-guard-turret",
+   "nombre_en": "Guard Turret",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 582,
+    "y": 70,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el extremo norte del mapa: jala la palanca para activar una plataforma (salen 2 Guard Turrets); vence a las torretas, jala de nuevo y corre a la plataforma."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-25"
+   ]
+  },
+  {
+   "id": "n-infector",
+   "nombre_en": "Infector",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 617,
+    "y": 901,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-defiler",
+   "nombre_en": "Defiler",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 643,
+    "y": 845,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-mutated-defiler",
+   "nombre_en": "Mutated Defiler",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 663,
+    "y": 910,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-test-subject",
+   "nombre_en": "Test Subject",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 601,
+    "y": 873,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-raven",
+   "nombre_en": "Raven",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: se registra al vencer a Raven, que además suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-adam-v1",
+   "nombre_en": "Adam V1",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: solo si NO tomas la mano de Adam en la última decisión (final Vuelta a la Colonia)."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-adam-v2",
+   "nombre_en": "Adam V2",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: solo si NO tomas la mano de Adam en la última decisión (final Vuelta a la Colonia)."
+   ],
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-elder-naytiba",
+   "nombre_en": "Elder Naytiba",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: solo si NO tomas la mano de Adam en la última decisión (final Vuelta a la Colonia)."
+   ],
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-hive",
+   "nombre_en": "Hive",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 887,
+    "y": 558,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo después del campamento hay que vencer al Hive; la caja está detrás de él."
+   ],
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-al-04"
+   ]
+  },
+  {
+   "id": "n-maelstrom",
+   "nombre_en": "Maelstrom",
+   "region": "altess-levoire",
+   "campamento": "cp-al-5",
+   "pos": {
+    "x": 663,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Maelstrom es el jefe de la zona y suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-cocoon",
+   "nombre_en": "Cocoon",
+   "region": "eidos-9",
+   "pos": {
+    "x": 784,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras destruir el primer Cocoon, cruza la puerta roja: la caja está al final del pasillo."
+   ],
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e9-02"
+   ]
+  },
+  {
+   "id": "n-skulling",
+   "nombre_en": "Skulling",
+   "region": "matrix-11",
+   "pos": {
+    "x": 401,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube las escaleras cercanas y mira a la izquierda: la cuidan 2 Skullings."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-02"
+   ]
+  },
+  {
+   "id": "n-skull-trooper",
+   "nombre_en": "Skull Trooper",
+   "region": "matrix-11",
+   "pos": {
+    "x": 377,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pelea obligatoria con el Skull Trooper al pasar el memory stick anterior."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-skull-gunner",
+   "nombre_en": "Skull Gunner",
+   "region": "matrix-11",
+   "pos": {
+    "x": 414,
+    "y": 139,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un poco más adelante peleas con un Skull Gunner; luego, en el vagón, la caja con Daily Knitted Dress."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-06"
+   ]
+  },
+  {
+   "id": "n-skull-berserker",
+   "nombre_en": "Skull Berserker",
+   "region": "matrix-11",
+   "pos": {
+    "x": 442,
+    "y": 127,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al avanzar aparece un Skull Berserker."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-mite",
+   "nombre_en": "Mite",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 647,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja por el elevador, vence a los 3 Mites y toma el memory stick del cuerpo cercano."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-skull-fighter",
+   "nombre_en": "Skull Fighter",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 625,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras cruzar por encima del tren, peleas con un Skull Fighter; luego, en el tren cercano, el cuerpo con el Beta Core."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-stalker",
+   "nombre_en": "Stalker",
+   "region": "matrix-11",
+   "campamento": "cp-m11-4",
+   "pos": {
+    "x": 169,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Stalker es jefe de historia y suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-mutated-mite",
+   "nombre_en": "Mutated Mite",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 785,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el Rotten Maze, un Mutated Mite está enfrente; luego sube las cornisas amarillas frente al Hive hasta la caja."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-26"
+   ]
+  },
+  {
+   "id": "n-juggernaut",
+   "nombre_en": "Juggernaut",
+   "region": "matrix-11",
+   "campamento": "cp-m11-8",
+   "pos": {
+    "x": 375,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Juggernaut es jefe de historia y suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-tachy",
+   "nombre_en": "Tachy",
+   "region": "matrix-11",
+   "campamento": "cp-m11-11",
+   "pos": {
+    "x": 785,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tachy es jefe de historia; al vencerla recibes un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-broken-droid",
+   "nombre_en": "Broken Droid",
+   "region": "spire-4",
+   "pos": {
+    "x": 331,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sobre el camino del objetivo, después de las barras: está justo debajo de ti."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-houndborg",
+   "nombre_en": "Houndborg",
+   "region": "spire-4",
+   "pos": {
+    "x": 357,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Houndborg está afuera de la cueva por la que sigues; adentro, buceando, hay un cuerpo con el memory stick."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-droid",
+   "nombre_en": "Droid",
+   "region": "spire-4",
+   "pos": {
+    "x": 315,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir de la cueva, el Droid está enfrente; el cuerpo con el memory stick está en el centro de la zona."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-aid-drone",
+   "nombre_en": "Aid Drone",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 904,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la siguiente esquina están el Aid Drone y el Battle Droid junto al Powerlink; baja las escaleras hasta la caja."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-s4-06"
+   ]
+  },
+  {
+   "id": "n-battle-droid",
+   "nombre_en": "Battle Droid",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 842,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la siguiente esquina están el Aid Drone y el Battle Droid junto al Powerlink; baja las escaleras hasta la caja."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-s4-06"
+   ]
+  },
+  {
+   "id": "n-sentryborg",
+   "nombre_en": "Sentryborg",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 870,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja más: en el centro hay una caja con varios enemigos y un robot con el módulo del Tumbler."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-s4-07"
+   ]
+  },
+  {
+   "id": "n-heavy-droid",
+   "nombre_en": "Heavy Droid",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 860,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja más: en el centro hay una caja con varios enemigos y un robot con el módulo del Tumbler."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-s4-07"
+   ]
+  },
+  {
+   "id": "n-belial",
+   "nombre_en": "Belial",
+   "region": "spire-4",
+   "campamento": "cp-s4-8",
+   "pos": {
+    "x": 887,
+    "y": 550,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Belial es jefe de historia y suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-machine-hive",
+   "nombre_en": "Machine Hive",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 536,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Machine Hive bloquea el paso y a veces suelta Kokeshis."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-kokeshi",
+   "nombre_en": "Kokeshi",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 562,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Machine Hive bloquea el paso y a veces suelta Kokeshis."
+   ],
+   "fuentes": [
+    "ppx-s4",
+    "g8-s4"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-karakuri",
+   "nombre_en": "Karakuri",
+   "region": "spire-4",
+   "campamento": "cp-s4-12",
+   "pos": {
+    "x": 448,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Karakuri es jefa de historia y suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-democrawler",
+   "nombre_en": "Democrawler",
+   "region": "spire-4",
+   "campamento": "cp-s4-13",
+   "pos": {
+    "x": 799,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se registran al vencer a Demogorgon, que además suelta un Weapon Core."
+   ],
+   "notas": "Al terminar Spire 4 y hablar con Lily llega el segundo punto de no retorno: después ya no puedes volver a ninguna región. Deberías llevar 61 de 67 datos de Naytiba y 87 de 89 campamentos.",
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-demogorgon",
+   "nombre_en": "Demogorgon",
+   "region": "spire-4",
+   "campamento": "cp-s4-13",
+   "pos": {
+    "x": 825,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se registran al vencer a Demogorgon, que además suelta un Weapon Core."
+   ],
+   "notas": "Al terminar Spire 4 y hablar con Lily llega el segundo punto de no retorno: después ya no puedes volver a ninguna región. Deberías llevar 61 de 67 datos de Naytiba y 87 de 89 campamentos.",
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

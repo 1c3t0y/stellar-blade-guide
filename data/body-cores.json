@@ -173,6 +173,226 @@
     "ppx-xion"
    ],
    "verificado": false
+  },
+  {
+   "id": "bd-wl-1",
+   "nombre_en": "Body Core #1",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 483,
+    "y": 655,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos cuerpos están dentro de una cueva pequeña a la izquierda del pasillo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-wl-2",
+   "nombre_en": "Body Core #2",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 613,
+    "y": 58,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en el tablón la petición Valuable Cargo: la caja aparece en el mismo lugar."
+   ],
+   "num": 2,
+   "requisitos": {
+    "mision": [
+     "Valuable Cargo"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-28"
+   ]
+  },
+  {
+   "id": "bd-wl-3",
+   "nombre_en": "Body Core #3",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 723,
+    "y": 800,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo cuidado por unos enemigos."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-m11-1",
+   "nombre_en": "Body Core #1",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 655,
+    "y": 78,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue y toma la primera izquierda: vence al Hive que tapa el túnel; el Body Core está detrás."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-m11-2",
+   "nombre_en": "Body Core #2",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 647,
+    "y": 311,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto: caja en la esquina y Body Core sobre la barricada metálica."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-18"
+   ]
+  },
+  {
+   "id": "bd-m11-3",
+   "nombre_en": "Body Core #3",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 51,
+    "y": 801,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el último tren hundido, a la izquierda: el cuerpo está en una plataforma de metal (usa las tablas)."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-m11-4",
+   "nombre_en": "Body Core #4",
+   "region": "matrix-11",
+   "campamento": "cp-m11-11",
+   "pos": {
+    "x": 579,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, sube las escaleras: el cuerpo está detrás del siguiente tramo."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-s4-1",
+   "nombre_en": "Body Core #1",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 490,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y sube la escalera metálica: al final hay un cuerpo con el Body Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-s4-2",
+   "nombre_en": "Body Core #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-4",
+   "pos": {
+    "x": 289,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras bajar por donde se debe, el cuerpo está bajo la rampa."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-s4-3",
+   "nombre_en": "Body Core #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 604,
+    "y": 549,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras abrir la Gate 3, el cuerpo está en el centro del cuarto."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-s4-4",
+   "nombre_en": "Body Core #4",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 770,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cuando para el elevador, cruza la puerta, sube y baja por el elevador pequeño: el cuerpo queda detrás de la escalera."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

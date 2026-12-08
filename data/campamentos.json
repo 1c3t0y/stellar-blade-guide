@@ -688,6 +688,1030 @@
     "y": 910,
     "precision": "aprox"
    }
+  },
+  {
+   "id": "cp-hidden-path-supply-camp",
+   "nombre_en": "Hidden Path Supply Camp",
+   "region": "wasteland",
+   "num": 1,
+   "pasos": [
+    "Al principio de Wasteland: es el campamento apagado donde empiezas."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 430,
+    "y": 470,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-barren-land-legion-camp",
+   "nombre_en": "Barren Land Legion Camp",
+   "region": "wasteland",
+   "num": 2,
+   "pasos": [
+    "En la meseta pequeña junto a una pieza de metal que sale del suelo."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 353,
+    "y": 348,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-solar-tower-entrance-supply-camp",
+   "nombre_en": "Solar Tower Entrance Supply Camp",
+   "region": "wasteland",
+   "num": 3,
+   "pasos": [
+    "En la meseta al este de la Solar Tower."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 190,
+    "y": 430,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-western-great-canyon-supply-camp",
+   "nombre_en": "Western Great Canyon Supply Camp",
+   "region": "wasteland",
+   "num": 4,
+   "pasos": [
+    "Justo enfrente del hueco de la caja #17."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 260,
+    "y": 795,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-central-great-canyon-legion-camp",
+   "nombre_en": "Central Great Canyon Legion Camp",
+   "region": "wasteland",
+   "num": 5,
+   "pasos": [
+    "Justo enfrente de la caja #20."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 483,
+    "y": 765,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-central-scrap-plains-supply-camp",
+   "nombre_en": "Central Scrap Plains Supply Camp",
+   "region": "wasteland",
+   "num": 6,
+   "pasos": [
+    "En la entrada oeste de las Scrap Plains."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 540,
+    "y": 320,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-scrap-yard-entrance-supply-camp",
+   "nombre_en": "Scrap Yard Entrance Supply Camp",
+   "region": "wasteland",
+   "num": 7,
+   "pasos": [
+    "Un poco al norte del Scrap Yard."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 640,
+    "y": 150,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-bus-stop-legion-camp",
+   "nombre_en": "Bus Stop Legion Camp",
+   "region": "wasteland",
+   "num": 8,
+   "pasos": [
+    "Dentro de la parada de autobús."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 785,
+    "y": 290,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-junkyard-supply-camp",
+   "nombre_en": "Junkyard Supply Camp",
+   "region": "wasteland",
+   "num": 9,
+   "pasos": [
+    "Justo después de la parte de correr por la pared, a la izquierda."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 760,
+    "y": 545,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-eastern-great-canyon-legion-camp",
+   "nombre_en": "Eastern Great Canyon Legion Camp",
+   "region": "wasteland",
+   "num": 10,
+   "pasos": [
+    "Junto al contenedor azul."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 800,
+    "y": 770,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-altess-levoire-entrance-supply-camp",
+   "nombre_en": "Altess Levoire Entrance Supply Camp",
+   "region": "wasteland",
+   "num": 11,
+   "pasos": [
+    "En la entrada de la zona grande antes de Altess Levoire."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "pos": {
+    "x": 640,
+    "y": 880,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-wl-12",
+   "nombre_en": "Wasteland Camp #12",
+   "region": "zona-final",
+   "num": 12,
+   "pasos": [
+    "Zona final: en la entrada del Nido, durante la última misión."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx."
+  },
+  {
+   "id": "cp-wl-13",
+   "nombre_en": "Wasteland Camp #13",
+   "region": "zona-final",
+   "num": 13,
+   "pasos": [
+    "Zona final: dentro del Nido, sobre el camino principal."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx."
+  },
+  {
+   "id": "cp-al-1",
+   "nombre_en": "Altess Levoire Camp #1",
+   "region": "altess-levoire",
+   "num": 1,
+   "pasos": [
+    "Desde el documento, cruza unas puertas: el campamento está pasando el pasillo."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 817,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-al-2",
+   "nombre_en": "Altess Levoire Camp #2",
+   "region": "altess-levoire",
+   "num": 2,
+   "pasos": [
+    "En el pasillo justo después del documento anterior."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 370,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-al-3",
+   "nombre_en": "Altess Levoire Camp #3",
+   "region": "altess-levoire",
+   "num": 3,
+   "pasos": [
+    "Justo al llegar abajo en el elevador largo."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 500,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-al-4",
+   "nombre_en": "Altess Levoire Camp #4",
+   "region": "altess-levoire",
+   "num": 4,
+   "pasos": [
+    "Después de vencer a todos los enemigos de la sala de láseres y subir el elevador pequeño, justo enfrente."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 910,
+    "y": 537,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-al-5",
+   "nombre_en": "Altess Levoire Camp #5",
+   "region": "altess-levoire",
+   "num": 5,
+   "pasos": [
+    "Arriba de la escalera, desde la caja anterior."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 239,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-1",
+   "nombre_en": "Abyss Levoire Camp #1",
+   "region": "abyss-levoire",
+   "num": 1,
+   "pasos": [
+    "Al principio de la zona, bajando la primera escalera."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 761,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-2",
+   "nombre_en": "Abyss Levoire Camp #2",
+   "region": "abyss-levoire",
+   "num": 2,
+   "pasos": [
+    "Tras destruir el Hive de la parte del ventilador: campamento a la derecha y documento junto a la caja naranja de la izquierda (muévela para subir al módulo del dron)."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 817,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-3",
+   "nombre_en": "Abyss Levoire Camp #3",
+   "region": "abyss-levoire",
+   "num": 3,
+   "pasos": [
+    "Justo al salir de la Capsule Control Room."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 463,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-4",
+   "nombre_en": "Abyss Levoire Camp #4",
+   "region": "abyss-levoire",
+   "num": 4,
+   "pasos": [
+    "Abriendo la siguiente reja desde el campamento anterior, arriba de las escaleras."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 500,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-5",
+   "nombre_en": "Abyss Levoire Camp #5",
+   "region": "abyss-levoire",
+   "num": 5,
+   "pasos": [
+    "En el cuarto justo después del pasillo largo con oleadas de enemigos."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 910,
+    "y": 537,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-6",
+   "nombre_en": "Abyss Levoire Camp #6",
+   "region": "abyss-levoire",
+   "num": 6,
+   "pasos": [
+    "En el pasillo con vegetación, la caja está al final a la izquierda; el campamento, del otro lado de la puerta."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 630,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-abl-7",
+   "nombre_en": "Abyss Levoire Camp #7",
+   "region": "abyss-levoire",
+   "num": 7,
+   "pasos": [
+    "Pasando el Collapsed Laboratory, en el pasillo rojo: el documento está a la izquierda de la puerta del cuarto del campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 239,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-1",
+   "nombre_en": "Eidos 9 Camp #1",
+   "region": "eidos-9",
+   "num": 1,
+   "pasos": [
+    "A la izquierda de la autopista, camino a la sección 2."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 817,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-2",
+   "nombre_en": "Eidos 9 Camp #2",
+   "region": "eidos-9",
+   "num": 2,
+   "pasos": [
+    "Baja dos pisos de escaleras: el campamento está al pie del segundo tramo."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 370,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-3",
+   "nombre_en": "Eidos 9 Camp #3",
+   "region": "eidos-9",
+   "num": 3,
+   "pasos": [
+    "Regresa pasando el Cocoon y trepa el edificio alto: a media subida está el campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 500,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-4",
+   "nombre_en": "Eidos 9 Camp #4",
+   "region": "eidos-9",
+   "num": 4,
+   "pasos": [
+    "Sigue el monorriel hasta que se divide, toma la izquierda hasta el tobogán rojo y bájalo: el campamento está al final."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 910,
+    "y": 537,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-5",
+   "nombre_en": "Eidos 9 Camp #5",
+   "region": "eidos-9",
+   "num": 5,
+   "pasos": [
+    "Trepa el edificio: el campamento está arriba, antes de la escalera."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 183,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e9-6",
+   "nombre_en": "Eidos 9 Camp #6",
+   "region": "eidos-9",
+   "num": 6,
+   "pasos": [
+    "Al llegar al Atelier, en el camino que rodea la entrada."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e9"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 239,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-1",
+   "nombre_en": "Matrix 11 Camp #1",
+   "region": "matrix-11",
+   "num": 1,
+   "pasos": [
+    "Por donde salió el Berserker: el campamento está al pie de la escalera y un robot suelta un módulo del dron."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-2",
+   "nombre_en": "Matrix 11 Camp #2",
+   "region": "matrix-11",
+   "num": 2,
+   "pasos": [
+    "Justo antes de la zona del puente gigante."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 808,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-3",
+   "nombre_en": "Matrix 11 Camp #3",
+   "region": "matrix-11",
+   "num": 3,
+   "pasos": [
+    "Del otro lado de la reja gigante."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 808,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-4",
+   "nombre_en": "Matrix 11 Camp #4",
+   "region": "matrix-11",
+   "num": 4,
+   "pasos": [
+    "Date la vuelta, pasa la rampa que cruza el tren: el campamento está al final."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 398,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-5",
+   "nombre_en": "Matrix 11 Camp #5",
+   "region": "matrix-11",
+   "num": 5,
+   "pasos": [
+    "Se activa sola durante una escena."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 398,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-6",
+   "nombre_en": "Matrix 11 Camp #6",
+   "region": "matrix-11",
+   "num": 6,
+   "pasos": [
+    "Siguiendo el camino, a la izquierda."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-7",
+   "nombre_en": "Matrix 11 Camp #7",
+   "region": "matrix-11",
+   "num": 7,
+   "pasos": [
+    "Sube la escalera del mismo cuarto: el campamento y la caja están arriba."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 808,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-8",
+   "nombre_en": "Matrix 11 Camp #8",
+   "region": "matrix-11",
+   "num": 8,
+   "pasos": [
+    "Justo después del viaje en elevador."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-9",
+   "nombre_en": "Matrix 11 Camp #9",
+   "region": "matrix-11",
+   "num": 9,
+   "pasos": [
+    "En la arena, sube la escalera hacia la salida: caja (acertijo de flechas) y campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 192,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-10",
+   "nombre_en": "Matrix 11 Camp #10",
+   "region": "matrix-11",
+   "num": 10,
+   "pasos": [
+    "Tras abrir la reja del Train Graveyard, nada bajo el ducto metálico: el campamento está en el cuarto siguiente."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 192,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-m11-11",
+   "nombre_en": "Matrix 11 Camp #11",
+   "region": "matrix-11",
+   "num": 11,
+   "pasos": [
+    "Se activa solo al pasar ese Hive."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-1",
+   "nombre_en": "Spire 4 Camp #1",
+   "region": "spire-4",
+   "num": 1,
+   "pasos": [
+    "Sube las 2 escaleras del lado izquierdo de la presa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 529,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-2",
+   "nombre_en": "Spire 4 Camp #2",
+   "region": "spire-4",
+   "num": 2,
+   "pasos": [
+    "Tras saltar el piso que se cae, el cuerpo está junto a la escalera; el campamento, arriba."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 705,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-3",
+   "nombre_en": "Spire 4 Camp #3",
+   "region": "spire-4",
+   "num": 3,
+   "pasos": [
+    "Hasta arriba de las escaleras."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 793,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-4",
+   "nombre_en": "Spire 4 Camp #4",
+   "region": "spire-4",
+   "num": 4,
+   "pasos": [
+    "Tras cruzar el primer contenedor, a la izquierda."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 441,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-5",
+   "nombre_en": "Spire 4 Camp #5",
+   "region": "spire-4",
+   "num": 5,
+   "pasos": [
+    "Al final de la zona de bandas."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-6",
+   "nombre_en": "Spire 4 Camp #6",
+   "region": "spire-4",
+   "num": 6,
+   "pasos": [
+    "Tras la reja y la cuerda larga, abajo."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 471,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-7",
+   "nombre_en": "Spire 4 Camp #7",
+   "region": "spire-4",
+   "num": 7,
+   "pasos": [
+    "Dentro del Space Center, en medio del primer cuarto; un robot detrás suelta el documento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 412,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-8",
+   "nombre_en": "Spire 4 Camp #8",
+   "region": "spire-4",
+   "num": 8,
+   "pasos": [
+    "Cuerpo recargado en el muro pequeño a la derecha del pasillo principal; detrás está el campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 764,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-9",
+   "nombre_en": "Spire 4 Camp #9",
+   "region": "spire-4",
+   "num": 9,
+   "pasos": [
+    "Al cruzar la puerta verde grande, a la izquierda."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 734,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-10",
+   "nombre_en": "Spire 4 Camp #10",
+   "region": "spire-4",
+   "num": 10,
+   "pasos": [
+    "En el Maintenance Sector, cruza las vigas del extremo derecho del cuarto."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 383,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-11",
+   "nombre_en": "Spire 4 Camp #11",
+   "region": "spire-4",
+   "num": 11,
+   "pasos": [
+    "En el Passenger Elevator, el campamento está a la izquierda y la caja detrás de Arisa."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 764,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-12",
+   "nombre_en": "Spire 4 Camp #12",
+   "region": "spire-4",
+   "num": 12,
+   "pasos": [
+    "Se activa durante una escena al cruzar la puerta de la sala."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 295,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-s4-13",
+   "nombre_en": "Spire 4 Camp #13",
+   "region": "spire-4",
+   "num": 13,
+   "pasos": [
+    "Arriba del cubo del elevador, a la izquierda: el Beta Core; también hay un campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 646,
+    "y": 910,
+    "precision": "aprox"
+   }
   }
  ],
  "nota": "num = número del campamento en la lista de PowerPyx de su región."

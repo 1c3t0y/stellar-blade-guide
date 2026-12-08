@@ -159,6 +159,247 @@
     "ppx-e7"
    ],
    "verificado": false
+  },
+  {
+   "id": "bc-wl-1",
+   "nombre_en": "Beta Core #1",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 651,
+    "y": 303,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo dentro del montón de chatarra gigante."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-wl-2",
+   "nombre_en": "Beta Core #2",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 821,
+    "y": 267,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta al pilar roto hasta la barra; en vez de saltar a la barra, salta al bloque de concreto colgado."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-wl-3",
+   "nombre_en": "Beta Core #3",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 717,
+    "y": 491,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando el tutorial de correr por la pared, entra al hueco de la izquierda con 3 paredes y crúzalas (doble salto)."
+   ],
+   "num": 3,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-wl-4",
+   "nombre_en": "Beta Core #4",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 249,
+    "y": 838,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al norte del campamento Western Great Canyon, sube por las cornisas amarillas hasta una zona con enemigos que cuidan la caja y el Beta Core."
+   ],
+   "num": 4,
+   "requisitos": {
+    "habilidad": [
+     "Doble salto"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-47"
+   ]
+  },
+  {
+   "id": "bc-m11-1",
+   "nombre_en": "Beta Core #1",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 563,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras cruzar por encima del tren, peleas con un Skull Fighter; luego, en el tren cercano, el cuerpo con el Beta Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-m11-2",
+   "nombre_en": "Beta Core #2",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 421,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto central inundado, nada a la esquina derecha junto a la reja por la que sigues y sube."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-m11-3",
+   "nombre_en": "Beta Core #3",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 787,
+    "y": 459,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve por la barra y entra al cuarto de la izquierda: el cuerpo está abajo."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-m11-4",
+   "nombre_en": "Beta Core #4",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 829,
+    "y": 659,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasa la reja que tapaba el primer Hive: otro Hive bloquea un camino a la derecha; detrás están el memory stick y el Beta Core."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-s4-1",
+   "nombre_en": "Beta Core #1",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 884,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde la entrada del hipertubo, toma la derecha y salta rodeando la pared: el cuerpo tiene el Beta Core."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-s4-2",
+   "nombre_en": "Beta Core #2",
+   "region": "spire-4",
+   "campamento": "cp-s4-6",
+   "pos": {
+    "x": 213,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la sección de las torretas, corre derecho hasta el otro extremo: el cuerpo tiene el Beta Core."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-s4-3",
+   "nombre_en": "Beta Core #3",
+   "region": "spire-4",
+   "campamento": "cp-s4-11",
+   "pos": {
+    "x": 142,
+    "y": 940,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Subiendo la cuerda al 4.º piso, en un cuerpo junto a la cama."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bc-s4-4",
+   "nombre_en": "Beta Core #4",
+   "region": "spire-4",
+   "campamento": "cp-s4-13",
+   "pos": {
+    "x": 623,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Arriba del cubo del elevador, a la izquierda: el Beta Core; también hay un campamento."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

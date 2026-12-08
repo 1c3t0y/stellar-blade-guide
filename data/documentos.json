@@ -1476,6 +1476,780 @@
    "fuentes": [
     "ppx-xion"
    ]
+  },
+  {
+   "id": "d-the-xion-2",
+   "nombre_en": "The Xion #2",
+   "region": "wasteland",
+   "campamento": "cp-hidden-path-supply-camp",
+   "pos": {
+    "x": 407,
+    "y": 491,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el enemigo pequeño justo pasando el campamento apagado del inicio."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-trial-5",
+   "nombre_en": "Chapter of Trial 5",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 351,
+    "y": 713,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un hueco junto a la zona en forma de cruz; el Chapter of Trial 5 está en la caja."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-17"
+   ]
+  },
+  {
+   "id": "d-s2rv1c2-7812-s-data",
+   "nombre_en": "S2RV1C2-7812's Data",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 543,
+    "y": 285,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El documento está en el cuerpo de un robot al sur del campamento; ronda un Waster."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-truth-article-5",
+   "nombre_en": "THE TRUTH, Article 5",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 693,
+    "y": 275,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el puesto de periódicos junto a la máquina expendedora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-do-not-disturb",
+   "nombre_en": "Do Not Disturb",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 726,
+    "y": 287,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Usa la pantalla con carita sonriente del segundo piso del edificio junto al montón de chatarra."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-trial-6",
+   "nombre_en": "Chapter of Trial 6",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 697,
+    "y": 856,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro de una cueva pequeña: el Chapter of Trial 6 está en la caja."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-43"
+   ]
+  },
+  {
+   "id": "d-the-truth-article-1",
+   "nombre_en": "THE TRUTH, Article 1",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 629,
+    "y": 923,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entre las 2 rejas que van al elevador y a Altess Levoire, trepa el acantilado: arriba hay 4 enemigos nuevos para registrar y luego un módulo del dron."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-investigation-journal",
+   "nombre_en": "Investigation Journal",
+   "region": "wasteland",
+   "pasos": [
+    "Acepta la misión Keeping Secrets: los dos se recogen durante un objetivo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-search-record",
+   "nombre_en": "Search Record",
+   "region": "wasteland",
+   "pasos": [
+    "Acepta la misión Keeping Secrets: los dos se recogen durante un objetivo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-arin-s-journal",
+   "nombre_en": "Arin's Journal",
+   "region": "wasteland",
+   "pasos": [
+    "Acepta la misión Stolen Treasure: se recoge al llegar a la zona de la Villa."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-chapter-of-salvation-0",
+   "nombre_en": "Chapter of Salvation 0",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 109,
+    "y": 803,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la petición Recruit Passcode Specialists y junta los 6 Chapters of Trial: abre el contenedor del barco en Great Canyon. Ahí salen La Vie en Rose y el Chapter of Salvation 0."
+   ],
+   "requisitos": {
+    "mision": [
+     "Recruit Passcode Specialists"
+    ]
+   },
+   "lily": true,
+   "notas": "La contraseña del contenedor es βθαλδζ (sale al juntar los 6 Chapters of Trial).",
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-55",
+    "b-wl-56"
+   ]
+  },
+  {
+   "id": "d-i-m-leaving",
+   "nombre_en": "I'm Leaving",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 693,
+    "y": 160,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de la misión CnL - Communicate and Link, D1G-g2r se va a Xion; regresa al Scrap Yard: el documento está en la computadora con la carita verde."
+   ],
+   "requisitos": {
+    "mision": [
+     "CnL – Communicate and Link"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-information-service-drones",
+   "nombre_en": "Information: Service Drones",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 720,
+    "y": 220,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de D1G-g2r (Scrap Yard) después de la misión Plan to Clean the Earth."
+   ],
+   "requisitos": {
+    "mision": [
+     "Plan to Clean the Earth"
+    ]
+   },
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ]
+  },
+  {
+   "id": "d-plastic-hearts-vol-2",
+   "nombre_en": "Plastic Hearts, Vol. 2",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 733,
+    "y": 220,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de D1G-g2r (Scrap Yard) después de la misión Plan to Clean the Earth."
+   ],
+   "requisitos": {
+    "mision": [
+     "Plan to Clean the Earth"
+    ]
+   },
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ]
+  },
+  {
+   "id": "d-information-conspiracy",
+   "nombre_en": "Information: Conspiracy",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 746,
+    "y": 220,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de D1G-g2r (Scrap Yard) después de la misión Plan to Clean the Earth."
+   ],
+   "requisitos": {
+    "mision": [
+     "Plan to Clean the Earth"
+    ]
+   },
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-wl"
+   ]
+  },
+  {
+   "id": "d-you-are-fake",
+   "nombre_en": "You Are Fake",
+   "region": "altess-levoire",
+   "pos": {
+    "x": 738,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando la puerta 04, al pie de la primera escalera."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-booting-sequence",
+   "nombre_en": "Booting Sequence",
+   "region": "altess-levoire",
+   "pos": {
+    "x": 764,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el suelo justo después de la parte de correr por la pared."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-humanity-liberation-front",
+   "nombre_en": "Humanity Liberation Front",
+   "region": "altess-levoire",
+   "campamento": "cp-al-1",
+   "pos": {
+    "x": 820,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la computadora con el letrero grande de advertencia, junto al botón que abre la siguiente puerta."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-security-procedure-guide",
+   "nombre_en": "Security Procedure Guide",
+   "region": "altess-levoire",
+   "campamento": "cp-al-1",
+   "pos": {
+    "x": 840,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo después del acertijo de plataformas con figuras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-visitor-information",
+   "nombre_en": "Visitor Information",
+   "region": "altess-levoire",
+   "campamento": "cp-al-2",
+   "pos": {
+    "x": 373,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue la pasarela al siguiente cuarto: el documento está en el piso a la izquierda de la puerta."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-eidos-company-promotion-al",
+   "nombre_en": "Eidos Company Promotion",
+   "region": "altess-levoire",
+   "campamento": "cp-al-2",
+   "pos": {
+    "x": 93,
+    "y": 428,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Con los láseres encendidos, entra por la primera puerta junto a donde saltaste a la pasarela: el robot pequeño suelta el documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-kill-mother-sphere",
+   "nombre_en": "Kill Mother Sphere",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-2",
+   "pos": {
+    "x": 794,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras destruir el Hive de la parte del ventilador: campamento a la derecha y documento junto a la caja naranja de la izquierda (muévela para subir al módulo del dron)."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-abl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-cultivation-experiment",
+   "nombre_en": "Cultivation Experiment",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-2",
+   "pos": {
+    "x": 853,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto de la caja naranja, ve a la sala de control de la derecha y usa la computadora de pantalla verde."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-abl",
+    "g8-abl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-attack-detected",
+   "nombre_en": "Attack Detected",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-4",
+   "pos": {
+    "x": 477,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra al cuarto siguiente y salta por la ventana a la sala de control: el documento está junto a la escalera bloqueada."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-abl",
+    "g8-abl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-mass-production",
+   "nombre_en": "Mass Production",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-6",
+   "pos": {
+    "x": 219,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al llegar al Barnacle, sube las escaleras: la caja está en el cuarto con 2 Infectors y el documento sobre la caja alta de la derecha."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-abl",
+    "g8-abl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-abl-07"
+   ]
+  },
+  {
+   "id": "d-quarantine-failure",
+   "nombre_en": "Quarantine Failure",
+   "region": "abyss-levoire",
+   "campamento": "cp-abl-7",
+   "pos": {
+    "x": 216,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando el Collapsed Laboratory, en el pasillo rojo: el documento está a la izquierda de la puerta del cuarto del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-abl",
+    "g8-abl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-eidos-9-of-you-and-mother",
+   "nombre_en": "Eidos 9, Of You and Mother",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 820,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, salta de la vía del monorriel a la islita: caja y un robot que suelta el documento; regresa saltando por los contenedores."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e9-06"
+   ]
+  },
+  {
+   "id": "d-ticket-to-heaven",
+   "nombre_en": "Ticket to Heaven",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 853,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza a la azotea del Cocoon y sube al techo de la derecha: ahí están los dos."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-book-of-quotes-2",
+   "nombre_en": "Book of Quotes 2",
+   "region": "eidos-9",
+   "campamento": "cp-e9-4",
+   "pos": {
+    "x": 591,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve a subir, sigue el camino y trepa los ductos: el documento está en el suelo adelante."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-what-will-you-choose",
+   "nombre_en": "What Will You Choose?",
+   "region": "eidos-9",
+   "campamento": "cp-e9-6",
+   "pos": {
+    "x": 663,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el suelo dentro del Atelier."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-transport-delay-notice",
+   "nombre_en": "Transport Delay Notice",
+   "region": "matrix-11",
+   "pos": {
+    "x": 359,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja las escaleras y rompe las tablas: el robot de enfrente suelta el documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-to-the-little-drone",
+   "nombre_en": "To the Little Drone",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 375,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En los controles de las compuertas, sube las escaleras: un robot pequeño lo suelta."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-crevice",
+   "nombre_en": "Crevice",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 776,
+    "y": 546,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa por el camino que te falta: a la primera izquierda, el documento está en una mesa."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-z-s-diary",
+   "nombre_en": "Z's Diary",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 887,
+    "y": 623,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En las viviendas, a la izquierda: el documento está en el librero."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-j-s-memo",
+   "nombre_en": "J's Memo",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 946,
+    "y": 579,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, al fondo: memory stick, caja y documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-30"
+   ]
+  },
+  {
+   "id": "d-chapter-of-trial-1",
+   "nombre_en": "Chapter of Trial 1",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 769,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la sala del altar detrás del campamento: el memory stick en el cuerpo de la esquina inferior derecha y Chapter of Trial 1 en la caja del altar."
+   ],
+   "lily": true,
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-32"
+   ]
+  },
+  {
+   "id": "d-orca-aerospace-company-promotion",
+   "nombre_en": "Orca Aerospace Company Promotion",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 565,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del Space Center, en medio del primer cuarto; un robot detrás suelta el documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-welcome-to-the-raphael-space-centre",
+   "nombre_en": "Welcome to the Raphael Space Centre!",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 633,
+    "y": 516,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El cuerpo está detrás del edificio de información y el documento adentro."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

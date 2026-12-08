@@ -1903,6 +1903,1946 @@
     "ppx-xion"
    ],
    "verificado": false
+  },
+  {
+   "id": "m-amanda-s-memory",
+   "nombre_en": "Amanda's Memory",
+   "region": "wasteland",
+   "campamento": "cp-hidden-path-supply-camp",
+   "pos": {
+    "x": 433,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en el tablón de Xion la petición Missing Wife: el cuerpo está por el camino de la derecha desde el campamento del inicio."
+   ],
+   "requisitos": {
+    "mision": [
+     "Missing Wife"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-donna-s-memory",
+   "nombre_en": "Donna's Memory",
+   "region": "wasteland",
+   "campamento": "cp-hidden-path-supply-camp",
+   "pos": {
+    "x": 453,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en el tablón de Xion la petición Missing Wife: el cuerpo está por el camino de la derecha desde el campamento del inicio."
+   ],
+   "requisitos": {
+    "mision": [
+     "Missing Wife"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-439-s-resignation",
+   "nombre_en": "Citizen 439's Resignation",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 300,
+    "y": 360,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al árbol seco al entrar a Barren Land."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-248-s-despair",
+   "nombre_en": "Scavenger 248's Despair",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 303,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo recargado en unas rocas."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-82-s-report",
+   "nombre_en": "Sentinel 82's Report",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 255,
+    "y": 379,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo entre unos Mutated Creepers."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-131-s-memory",
+   "nombre_en": "Scavenger 131's Memory",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 321,
+    "y": 314,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo detrás de las rocas; al acercarte salen Creepers."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-78-s-consolation",
+   "nombre_en": "Sentinel 78's Consolation",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 316,
+    "y": 409,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo detrás del metal derrumbado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-160-s-advice",
+   "nombre_en": "Scavenger 160's Advice",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 268,
+    "y": 406,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos cuerpos están juntos, cerca del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-102-s-decision",
+   "nombre_en": "Scavenger 102's Decision",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 293,
+    "y": 304,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos cuerpos están juntos, cerca del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-323-s-warning",
+   "nombre_en": "Legionnaire 323's Warning",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 108,
+    "y": 385,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo a la izquierda de la tercera terminal."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-311-s-resolution",
+   "nombre_en": "Legionnaire 311's Resolution",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 128,
+    "y": 450,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo recargado en la Solar Tower."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-marco-s-recollection",
+   "nombre_en": "Marco's Recollection",
+   "region": "wasteland",
+   "campamento": "cp-solar-tower-entrance-supply-camp",
+   "pos": {
+    "x": 167,
+    "y": 451,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo cerca del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-the-search-for-a-haven",
+   "nombre_en": "The Search for a Haven",
+   "region": "wasteland",
+   "campamento": "cp-barren-land-legion-camp",
+   "pos": {
+    "x": 192,
+    "y": 250,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo frente a la entrada de la cueva."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-citizen-303-s-plea",
+   "nombre_en": "Citizen 303's Plea",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 142,
+    "y": 760,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El memory stick está en un cuerpo dentro de un contenedor azul del barco naufragado; pasa por la puerta abierta y vence al robot para la contraseña de la caja #39."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-212-s-memory",
+   "nombre_en": "Citizen 212's Memory",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 322,
+    "y": 890,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el camino en zigzag del sur del mapa, uno junto al otro."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-13"
+   ]
+  },
+  {
+   "id": "m-scavenger-212-s-testament",
+   "nombre_en": "Scavenger 212's Testament",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 303,
+    "y": 855,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un poco más abajo en el mismo camino en zigzag."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-citizen-224-s-memory",
+   "nombre_en": "Citizen 224's Memory",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 323,
+    "y": 920,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El memory stick está en un cuerpo recargado en el carro y la caja a la derecha; la cuidan 3 Hedgeboars."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-14"
+   ]
+  },
+  {
+   "id": "m-scavenger-103-s-farewell",
+   "nombre_en": "Scavenger 103's Farewell",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 392,
+    "y": 820,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cuidado por unos enemigos, en medio de las plantas rojas."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-yohan-s-testimony",
+   "nombre_en": "Yohan's Testimony",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 457,
+    "y": 821,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el centro de la zona, cuidada por 2 Hedgeboars; el cuerpo está justo a la derecha de la caja."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-20"
+   ]
+  },
+  {
+   "id": "m-citizen-275-s-testament",
+   "nombre_en": "Citizen 275's Testament",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 503,
+    "y": 830,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo recargado en el carro, junto al bloque grande que se mueve."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-27-s-testimony",
+   "nombre_en": "Sentinel 27's Testimony",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 457,
+    "y": 711,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos cuerpos están dentro de una cueva pequeña a la izquierda del pasillo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-188-s-advice",
+   "nombre_en": "Scavenger 188's Advice",
+   "region": "wasteland",
+   "campamento": "cp-central-great-canyon-legion-camp",
+   "pos": {
+    "x": 441,
+    "y": 683,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final del pasillo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-90-s-resignation",
+   "nombre_en": "Sentinel 90's Resignation",
+   "region": "wasteland",
+   "campamento": "cp-central-scrap-plains-supply-camp",
+   "pos": {
+    "x": 585,
+    "y": 336,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás de los cubos de chatarra gigantes, junto a la grúa pequeña."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lee-s-complaint",
+   "nombre_en": "Lee's Complaint",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 605,
+    "y": 86,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Urgent Information: los 3 memory sticks están en los cuerpos que revisas y ahí mismo aparece el Damaged Weapon Core."
+   ],
+   "requisitos": {
+    "mision": [
+     "Urgent Information"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-young-s-screams",
+   "nombre_en": "Young's Screams",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 515,
+    "y": 89,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Urgent Information: los 3 memory sticks están en los cuerpos que revisas y ahí mismo aparece el Damaged Weapon Core."
+   ],
+   "requisitos": {
+    "mision": [
+     "Urgent Information"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-woo-s-record",
+   "nombre_en": "Woo's Record",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 581,
+    "y": 24,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Urgent Information: los 3 memory sticks están en los cuerpos que revisas y ahí mismo aparece el Damaged Weapon Core."
+   ],
+   "requisitos": {
+    "mision": [
+     "Urgent Information"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-114-s-wish",
+   "nombre_en": "Scavenger 114's Wish",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 662,
+    "y": 245,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Debajo del puente roto."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-47-s-decision",
+   "nombre_en": "Sentinel 47's Decision",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 803,
+    "y": 170,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el acantilado pequeño pasando al Corrupter: la caja trae Holiday Rabbit y hay un memory stick al lado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-wl-31"
+   ]
+  },
+  {
+   "id": "m-citizen-290-s-prayer",
+   "nombre_en": "Citizen 290's Prayer",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 712,
+    "y": 310,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al oeste del punto de viaje rápido, junto al edificio derrumbado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-albert-s-memory",
+   "nombre_en": "Albert's Memory",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 847,
+    "y": 426,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El primero está en un cuerpo en la orilla del acantilado; el segundo pide la petición Looking for My Brother. Ahí mismo está la contraseña del casillero de Xion."
+   ],
+   "requisitos": {
+    "mision": [
+     "Looking for my Brother"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-aaron-s-memory",
+   "nombre_en": "Aaron's Memory",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 873,
+    "y": 370,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El primero está en un cuerpo en la orilla del acantilado; el segundo pide la petición Looking for My Brother. Ahí mismo está la contraseña del casillero de Xion."
+   ],
+   "requisitos": {
+    "mision": [
+     "Looking for my Brother"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-luke-s-memory",
+   "nombre_en": "Luke's Memory",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 867,
+    "y": 665,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En un cuerpo bajo el agua del lago."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-295-s-order",
+   "nombre_en": "Legionnaire 295's Order",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 777,
+    "y": 791,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la plataforma izquierda antes del elevador, cerca del campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-scavenger-216-s-advice",
+   "nombre_en": "Scavenger 216's Advice",
+   "region": "wasteland",
+   "campamento": "cp-eastern-great-canyon-legion-camp",
+   "pos": {
+    "x": 761,
+    "y": 763,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto a la reja al bajar por el elevador."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sentinel-65-s-testament",
+   "nombre_en": "Sentinel 65's Testament",
+   "region": "wasteland",
+   "campamento": "cp-altess-levoire-entrance-supply-camp",
+   "pos": {
+    "x": 685,
+    "y": 896,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa un poco a las barras, crúzalas hasta caer en un cuarto cerrado cerca del campamento: el cuerpo está adentro."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-go-s-memory",
+   "nombre_en": "Go's Memory",
+   "region": "wasteland",
+   "pasos": [
+    "Acepta la misión Incarceration del hombre encerrado en un contenedor de Wasteland: el memory stick está en el cuerpo que buscas."
+   ],
+   "requisitos": {
+    "mision": [
+     "Incarceration"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-tommy-s-testament",
+   "nombre_en": "Tommy's Testament",
+   "region": "wasteland",
+   "campamento": "cp-junkyard-supply-camp",
+   "pos": {
+    "x": 902,
+    "y": 491,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de vencer al Brute en Life of the Scavengers."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-wl",
+    "g8-wl"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-158-s-memory",
+   "nombre_en": "Legionnaire 158's Memory",
+   "region": "eidos-9",
+   "pos": {
+    "x": 764,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al saltar a la autopista, en un cuerpo recargado en un carro a la derecha."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-196-s-report",
+   "nombre_en": "Legionnaire 196's Report",
+   "region": "eidos-9",
+   "pos": {
+    "x": 750,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta a la siguiente azotea y entra: caja a la derecha; del otro lado, junto al hoyo en la pared, el memory stick."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e9-03"
+   ]
+  },
+  {
+   "id": "m-legionnaire-192-s-memory",
+   "nombre_en": "Legionnaire 192's Memory",
+   "region": "eidos-9",
+   "campamento": "cp-e9-1",
+   "pos": {
+    "x": 778,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza a la azotea del Cocoon y sube al techo de la derecha: ahí están los dos."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-292-s-recollection",
+   "nombre_en": "Legionnaire 292's Recollection",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 67,
+    "y": 484,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja otra vez y entra al estacionamiento: el cuerpo está recargado en un pilar enfrente y la caja a la izquierda."
+   ],
+   "lily": true,
+   "discrepancia": "PowerPyx repite el número 8 de caja; aquí se cuenta como una caja distinta, según el orden de su recorrido.",
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e9-8b"
+   ]
+  },
+  {
+   "id": "m-legionnaire-230-s-resignation",
+   "nombre_en": "Legionnaire 230's Resignation",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 51,
+    "y": 456,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir del estacionamiento por las cornisas amarillas, ve a la derecha y déjate caer a la parte baja del primer piso: ahí están los dos."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e9-11"
+   ]
+  },
+  {
+   "id": "m-legionnaire-207-s-request",
+   "nombre_en": "Legionnaire 207's Request",
+   "region": "eidos-9",
+   "campamento": "cp-e9-2",
+   "pos": {
+    "x": 45,
+    "y": 482,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En lo alto del estacionamiento, junto al autobús escolar de la rampa; el módulo del dron está en el suelo junto a los carros."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e9-14"
+   ]
+  },
+  {
+   "id": "m-legionnaire-282-s-memory",
+   "nombre_en": "Legionnaire 282's Memory",
+   "region": "eidos-9",
+   "campamento": "cp-e9-3",
+   "pos": {
+    "x": 477,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al estacionamiento, cruza al lado del monorriel y salta al edificio del Cocoon: detrás hay otras escaleras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e9",
+    "g8-e9"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-employee-38-s-memory",
+   "nombre_en": "Employee 38's Memory",
+   "region": "matrix-11",
+   "pos": {
+    "x": 387,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la reja rota: el cuerpo está a un lado de las vías."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-547-s-testament",
+   "nombre_en": "Legionnaire 547's Testament",
+   "region": "matrix-11",
+   "pos": {
+    "x": 353,
+    "y": 109,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la puerta que rompió el Skull Trooper: los dos están adentro."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-05"
+   ]
+  },
+  {
+   "id": "m-legionnaire-569-s-recollection",
+   "nombre_en": "Legionnaire 569's Recollection",
+   "region": "matrix-11",
+   "pos": {
+    "x": 366,
+    "y": 136,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el tren con un Hive, sal por la puerta izquierda y mira a la derecha: el cuerpo; en el siguiente vagón, el robot con el módulo del Tumbler."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-552-s-advice",
+   "nombre_en": "Legionnaire 552's Advice",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 638,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Recorre el pasillo y entra al de la derecha: un cuerpo trae el memory stick y la contraseña de la caja #9."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-employee-33-s-determination",
+   "nombre_en": "Employee 33's Determination",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 557,
+    "y": 109,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja por el elevador, vence a los 3 Mites y toma el memory stick del cuerpo cercano."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-507-s-regret",
+   "nombre_en": "Legionnaire 507's Regret",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 556,
+    "y": 63,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras la puerta de la fusion cell, a la derecha de las vías."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-alex-s-memory",
+   "nombre_en": "Alex's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 581,
+    "y": 254,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta y cruza el pasillo estrecho: el cuerpo está al final."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-robert-s-last-farewell",
+   "nombre_en": "Robert's Last Farewell",
+   "region": "matrix-11",
+   "campamento": "cp-m11-3",
+   "pos": {
+    "x": 618,
+    "y": 344,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto siguiente, la caja está detrás del Hive; el memory stick, subiendo las escaleras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-19"
+   ]
+  },
+  {
+   "id": "m-legionnaire-514-s-memory",
+   "nombre_en": "Legionnaire 514's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 67,
+    "y": 419,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja las escaleras del campamento y date la vuelta: el cuerpo está tras el musgo colgante."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-jamie-s-plea",
+   "nombre_en": "Jamie's Plea",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 169,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En las alcantarillas, baja la escalera: los dos están en los cuerpos de adelante."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-paul-s-memory",
+   "nombre_en": "Paul's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 181,
+    "y": 543,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera y entra al túnel de enfrente (muchos enemigos): ahí están las cajas #21 (con Daily Mascot; contraseña de antes) y #22, y el memory stick."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-m11-21",
+    "b-m11-22"
+   ]
+  },
+  {
+   "id": "m-norman-s-advice",
+   "nombre_en": "Norman's Advice",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 171,
+    "y": 459,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube en el elevador hasta el cruce de 4 caminos y sigue derecho: el cuerpo está junto a la reja."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-pascal-s-warning",
+   "nombre_en": "Pascal's Warning",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 831,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, déjate caer y cruza el túnel: el cuerpo está al final."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-daisy-s-memory",
+   "nombre_en": "Daisy's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 769,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la reja del Hive: el cuerpo está antes de la segunda reja."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-harry-s-memory",
+   "nombre_en": "Harry's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 797,
+    "y": 543,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, sube la otra escalera y cruza la barra hasta la cornisa del cuerpo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-jesse-s-memory",
+   "nombre_en": "Jesse's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 853,
+    "y": 516,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sal por la otra puerta abierta y sigue hasta las cornisas amarillas; sube hasta arriba."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-leana-s-advice",
+   "nombre_en": "Leana's Advice",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 824,
+    "y": 549,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras abrir la reja con la fusion cell, el cuerpo está enfrente."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-susan-s-warning",
+   "nombre_en": "Susan's Warning",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 933,
+    "y": 632,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el mismo cuarto, al fondo: memory stick, caja y documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-30"
+   ]
+  },
+  {
+   "id": "m-jake-s-speech",
+   "nombre_en": "Jake's Speech",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 811,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la sala del altar detrás del campamento: el memory stick en el cuerpo de la esquina inferior derecha y Chapter of Trial 1 en la caja del altar."
+   ],
+   "lily": true,
+   "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-m11-32"
+   ]
+  },
+  {
+   "id": "m-katherine-s-testament",
+   "nombre_en": "Katherine's Testament",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 763,
+    "y": 724,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasa la reja que tapaba el primer Hive: otro Hive bloquea un camino a la derecha; detrás están el memory stick y el Beta Core."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-sam-s-resignation",
+   "nombre_en": "Sam's Resignation",
+   "region": "matrix-11",
+   "campamento": "cp-m11-7",
+   "pos": {
+    "x": 824,
+    "y": 754,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras deslizarte por un túnel, sube la escalera y sigue hasta el generador: el cuerpo está al lado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-516-s-memory",
+   "nombre_en": "Legionnaire 516's Memory",
+   "region": "matrix-11",
+   "campamento": "cp-m11-10",
+   "pos": {
+    "x": 169,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, baja las escaleras y date la vuelta: el cuerpo está en el huequito."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-511-s-prayer",
+   "nombre_en": "Legionnaire 511's Prayer",
+   "region": "matrix-11",
+   "campamento": "cp-m11-10",
+   "pos": {
+    "x": 375,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la escalera gigante que lleva al Hive final, a media subida."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-m11",
+    "g8-m11"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-753-s-memory",
+   "nombre_en": "Legionnaire 753's Memory",
+   "region": "spire-4",
+   "pos": {
+    "x": 377,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Houndborg está afuera de la cueva por la que sigues; adentro, buceando, hay un cuerpo con el memory stick."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-717-s-order",
+   "nombre_en": "Legionnaire 717's Order",
+   "region": "spire-4",
+   "pos": {
+    "x": 390,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir de la cueva, el Droid está enfrente; el cuerpo con el memory stick está en el centro de la zona."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-742-s-complaint",
+   "nombre_en": "Legionnaire 742's Complaint",
+   "region": "spire-4",
+   "pos": {
+    "x": 333,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del agua de la presa, entra al centro y abre la puerta: un cuerpo trae el memory stick y la contraseña de la presa."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-712-s-memory",
+   "nombre_en": "Legionnaire 712's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 532,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras abrir la reja de la presa y bajar a la cueva, sigue derecho: los dos están en el mismo cuarto."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-s4-02"
+   ]
+  },
+  {
+   "id": "m-legionnaire-466-s-memory",
+   "nombre_en": "Legionnaire 466's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-1",
+   "pos": {
+    "x": 565,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la parte de la cueva de las plataformas de roca, salta a la sección baja antes de terminar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-716-s-proposal",
+   "nombre_en": "Legionnaire 716's Proposal",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 682,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras saltar el piso que se cae, el cuerpo está junto a la escalera; el campamento, arriba."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-798-s-advice",
+   "nombre_en": "Legionnaire 798's Advice",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 902,
+    "y": 44,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Ve al Powerlink del fondo del piso: el cuerpo está en el suelo cerca."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-708-s-shout",
+   "nombre_en": "Legionnaire 708's Shout",
+   "region": "spire-4",
+   "campamento": "cp-s4-2",
+   "pos": {
+    "x": 913,
+    "y": 201,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Del otro lado del cuarto, junto a las escaleras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-721-s-plea",
+   "nombre_en": "Legionnaire 721's Plea",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 754,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza la puerta grande de metal: el cuerpo está a la izquierda contra la pared."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-725-s-question",
+   "nombre_en": "Legionnaire 725's Question",
+   "region": "spire-4",
+   "campamento": "cp-s4-3",
+   "pos": {
+    "x": 653,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de correr entre contenedores que caen, el cuerpo está enfrente."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-775-s-plea",
+   "nombre_en": "Legionnaire 775's Plea",
+   "region": "spire-4",
+   "campamento": "cp-s4-5",
+   "pos": {
+    "x": 113,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Donde te piden balancearte por las cuerdas, déjate caer al cuerpo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-738-s-memory",
+   "nombre_en": "Legionnaire 738's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-6",
+   "pos": {
+    "x": 197,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando las torretas, al entrar al edificio, a la izquierda."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-terry-s-resignation",
+   "nombre_en": "Terry's Resignation",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 591,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto detrás del campamento, a la izquierda: 2 cuerpos contra la barricada y el tercero cerca."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-jim-s-resolution",
+   "nombre_en": "Jim's Resolution",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 611,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto detrás del campamento, a la izquierda: 2 cuerpos contra la barricada y el tercero cerca."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-729-s-memory",
+   "nombre_en": "Legionnaire 729's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 549,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuarto detrás del campamento, a la izquierda: 2 cuerpos contra la barricada y el tercero cerca."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-kane-s-memory",
+   "nombre_en": "Kane's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 624,
+    "y": 477,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al muro de vidrio hay un sillón con un cuerpo recargado atrás: memory stick y contraseña de la Gate 2."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-749-s-testament",
+   "nombre_en": "Legionnaire 749's Testament",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 567,
+    "y": 459,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El cuerpo está detrás del edificio de información y el documento adentro."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-715-s-advice",
+   "nombre_en": "Legionnaire 715's Advice",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 543,
+    "y": 519,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Del otro lado del cuarto, un cuerpo recargado en el sillón; la lata está en el suelo detrás del sillón."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-251-s-resolution",
+   "nombre_en": "Legionnaire 251's Resolution",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 581,
+    "y": 444,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruzando la reja que se abre con la energía, a la izquierda: 2 cuerpos."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-212-s-end",
+   "nombre_en": "Legionnaire 212's End",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 632,
+    "y": 537,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruzando la reja que se abre con la energía, a la izquierda: 2 cuerpos."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-754-s-shout",
+   "nombre_en": "Legionnaire 754's Shout",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 529,
+    "y": 502,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja la rampa: cuerpo en la esquina y caja al final a la derecha."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-s4-23"
+   ]
+  },
+  {
+   "id": "m-legionnaire-751-s-testament",
+   "nombre_en": "Legionnaire 751's Testament",
+   "region": "spire-4",
+   "campamento": "cp-s4-8",
+   "pos": {
+    "x": 741,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cuerpo recargado en el muro pequeño a la derecha del pasillo principal; detrás está el campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-759-s-resignation",
+   "nombre_en": "Legionnaire 759's Resignation",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 757,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el cuartito de las 3 cajas naranjas, mueve las 2 de la derecha para entrar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-761-s-request",
+   "nombre_en": "Legionnaire 761's Request",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 713,
+    "y": 664,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al entrar al cuarto contaminado tras el elevador pequeño, el cuerpo está enfrente."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-760-s-memory",
+   "nombre_en": "Legionnaire 760's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 582,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Uno detrás del segundo Machine Hive; el otro en medio del piso tras saltar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-743-s-shock",
+   "nombre_en": "Legionnaire 743's Shock",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 520,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Uno detrás del segundo Machine Hive; el otro en medio del piso tras saltar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-john-s-retrospection",
+   "nombre_en": "John's Retrospection",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 595,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Uno bajo las escaleras al doblar la esquina; el otro al regresar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-719-s-memory",
+   "nombre_en": "Legionnaire 719's Memory",
+   "region": "spire-4",
+   "campamento": "cp-s4-9",
+   "pos": {
+    "x": 548,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Uno bajo las escaleras al doblar la esquina; el otro al regresar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }

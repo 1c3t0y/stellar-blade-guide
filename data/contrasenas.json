@@ -254,6 +254,223 @@
     "ppx-xion"
    ],
    "verificado": false
+  },
+  {
+   "id": "p-wl-1",
+   "nombre_en": "Box #39 Passcode",
+   "region": "wasteland",
+   "campamento": "cp-western-great-canyon-supply-camp",
+   "pos": {
+    "x": 97,
+    "y": 781,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El memory stick está en un cuerpo dentro de un contenedor azul del barco naufragado; pasa por la puerta abierta y vence al robot para la contraseña de la caja #39."
+   ],
+   "contrasena": "θηγγγζ",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-wl-2",
+   "nombre_en": "Box #27 Passcode",
+   "region": "wasteland",
+   "campamento": "cp-scrap-yard-entrance-supply-camp",
+   "pos": {
+    "x": 596,
+    "y": 47,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el camino: un robot pequeño junto a la caja suelta la contraseña de la caja #27."
+   ],
+   "contrasena": "μλκιαβ",
+   "discrepancia": "PowerPyx repite los números 25 y 26 de caja en esta zona; aquí se cuentan como cajas distintas, según el orden de su recorrido.",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-wl-25b"
+   ]
+  },
+  {
+   "id": "p-wl-3",
+   "nombre_en": "Box #37 Passcode",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 788,
+    "y": 255,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Lo suelta el robot dentro del edificio derrumbado."
+   ],
+   "contrasena": "γβθαλα",
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-wl-4",
+   "nombre_en": "Xion Locker Passcode",
+   "region": "wasteland",
+   "campamento": "cp-bus-stop-legion-camp",
+   "pos": {
+    "x": 893,
+    "y": 435,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El primero está en un cuerpo en la orilla del acantilado; el segundo pide la petición Looking for My Brother. Ahí mismo está la contraseña del casillero de Xion."
+   ],
+   "contrasena": "αζαζαζ",
+   "requisitos": {
+    "mision": [
+     "Looking for my Brother"
+    ]
+   },
+   "fuentes": [
+    "ppx-wl"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-al-1",
+   "nombre_en": "Vent Gate Passcode",
+   "region": "altess-levoire",
+   "campamento": "cp-al-4",
+   "pos": {
+    "x": 607,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "La contraseña está en un cuerpo a la mitad del pasillo infectado; el módulo del dron está en un carrito cercano."
+   ],
+   "contrasena": "μηλαμη",
+   "fuentes": [
+    "ppx-al"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-m11-1",
+   "nombre_en": "Box #9 Passcode",
+   "region": "matrix-11",
+   "campamento": "cp-m11-1",
+   "pos": {
+    "x": 591,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Recorre el pasillo y entra al de la derecha: un cuerpo trae el memory stick y la contraseña de la caja #9."
+   ],
+   "contrasena": "αγδμθδ",
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-m11-2",
+   "nombre_en": "Box #21 Passcode",
+   "region": "matrix-11",
+   "campamento": "cp-m11-5",
+   "pos": {
+    "x": 195,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En las alcantarillas, baja la escalera: los dos están en los cuerpos de adelante."
+   ],
+   "contrasena": "εκακδζ",
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-m11-3",
+   "nombre_en": "Box #29 Passcode",
+   "region": "matrix-11",
+   "campamento": "cp-m11-6",
+   "pos": {
+    "x": 844,
+    "y": 477,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasa la siguiente reja, sube la escalera y cruza la barra a la otra cornisa: un robot suelta la contraseña de la caja #29."
+   ],
+   "contrasena": "λβκβδβ",
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-m11-4",
+   "nombre_en": "Train Graveyard Gate Passcode",
+   "region": "matrix-11",
+   "campamento": "cp-m11-9",
+   "pos": {
+    "x": 113,
+    "y": 838,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue los trenes hundidos: en el último, un cuerpo trae la contraseña."
+   ],
+   "contrasena": "μηλδκα",
+   "fuentes": [
+    "ppx-m11"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-s4-1",
+   "nombre_en": "Dam Gate Passcode",
+   "region": "spire-4",
+   "pos": {
+    "x": 399,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del agua de la presa, entra al centro y abre la puerta: un cuerpo trae el memory stick y la contraseña de la presa."
+   ],
+   "contrasena": "ιθγηκλ",
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-s4-2",
+   "nombre_en": "Gate 2 Passcode",
+   "region": "spire-4",
+   "campamento": "cp-s4-7",
+   "pos": {
+    "x": 577,
+    "y": 543,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al muro de vidrio hay un sillón con un cuerpo recargado atrás: memory stick y contraseña de la Gate 2."
+   ],
+   "contrasena": "ηεγβεγ",
+   "fuentes": [
+    "ppx-s4"
+   ],
+   "verificado": false
   }
  ]
 }
