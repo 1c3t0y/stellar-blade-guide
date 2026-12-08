@@ -48,7 +48,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `b-al-07` Supply Box #7 · camp. Altess Levoire Camp #4 · Bajando más por el ducto, justo antes de la escalera de subida; otro acertijo de flechas. · [sin verificar] · mapa 186,670 · [ppx-al]
 
 ## Trofeos (1)
-- `t-altess-levoire` Altess Levoire (Altess Levoire) · Recupera la Hyper Cell de Altess Levoire al vencer al jefe del final de la zona. · [ppx-trofeos, eliteguias]
+- `t-altess-levoire` Altess Levoire · Recupera la Hyper Cell de Altess Levoire al vencer al jefe del final de la zona. · [ppx-trofeos, eliteguias]
 
 
 ## Fuentes

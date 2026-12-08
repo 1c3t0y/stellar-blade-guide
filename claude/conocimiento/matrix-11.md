@@ -172,8 +172,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 
 ## Trofeos (3)
 - `t-acosador` Acosador (Stalker) · Jefe de historia en Matrix 11, al entrar al Rail Yard. · [ppx-trofeos, eliteguias]
-- `t-juggernaut` Juggernaut (Juggernaut) · Jefe de historia en Matrix 11, al fondo del elevador de carga gigante. · [ppx-trofeos, eliteguias]
-- `t-tachy` Tachy (Tachy) · Jefe de historia en Matrix 11, en la planta purificadora de agua contaminada. · [ppx-trofeos, eliteguias]
+- `t-juggernaut` Juggernaut · Jefe de historia en Matrix 11, al fondo del elevador de carga gigante. · [ppx-trofeos, eliteguias]
+- `t-tachy` Tachy · Jefe de historia en Matrix 11, en la planta purificadora de agua contaminada. · [ppx-trofeos, eliteguias]
 
 
 ## Fuentes

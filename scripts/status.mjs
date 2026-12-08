@@ -27,16 +27,10 @@ const disc = items.filter((i) => i.discrepancia).length;
 const unverified = items.filter((i) => !i.verificado).length;
 const today = new Date().toISOString().slice(0, 10);
 
-// The data only has Spanish names; these are the ones that change in English.
-const EN = {
-  traje: 'Outfits', lata: 'Cans', campamento: 'Camps', pez: 'Fish', mision: 'Side quests', peticion: 'Bulletin board requests',
-  contrasena: 'Passcodes', foto: 'Photo challenges', exospina: 'Exospines', 'modulo-tumbler': 'Tumbler modules',
-  'modulo-dron': 'Drone modules', nucleo: 'Weapon Cores', equipo: 'Gear', documento: 'Documents', naytiba: 'Naytiba data',
-  caja: 'Crates', trofeo: 'Trophies', 'zona-final': 'Final area',
-};
+const en = read('i18n/en.json');
 const LANGS = [
   {
-    file: 'STATUS.md', region: 'Region', global: 'General (no region)', name: (x) => EN[x.id] || x.nombre,
+    file: 'STATUS.md', region: 'Region', global: 'General (no region)', name: (x) => en[x.nombre],
     intro: `Each cell: **items / with location / verified**. Generated on ${today}.`,
     notes: [`- Items whose sources disagree (\`discrepancia\` field): ${disc}.`, `- Unverified items (a single source or no cross-check): ${unverified}.`],
   },

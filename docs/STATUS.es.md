@@ -93,7 +93,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
 - **IDs de peces y contraseñas:** los peces usan `p-<slug del nombre en inglés>`, como el Banco de datos de EVE. Las contraseñas, que usaban `p-`, pasaron a `pw-`. Los IDs anteriores (`fi-…` y `p-gd-1`, etc.) quedan como alias y se traducen al importar y al cargar el progreso guardado.
 - **Peces en varias regiones:** un pez cuenta en cada región donde se pesca, así que en la tabla de Progreso las regiones no suman 25. En la tabla de este archivo cada pez va solo en la región de su mejor lugar.
-- **Idiomas:** el repositorio está documentado en inglés y en español. La app y sus datos están en español.
+- **Idiomas:** el repositorio está documentado en inglés y en español. La app también, con el botón ES / EN. Los datos se escriben en español y se traducen con `data/i18n/en.json`; los nombres en inglés son los del juego. El texto en inglés es traducción del español de esta guía, no copia de otros sitios.
 
 ## Qué quedó sin verificar o pendiente
 
@@ -110,6 +110,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 ## Bitácora
 
+- 2026-12-08: la guía en inglés. Botón ES / EN, 1,657 textos de los datos traducidos (`npm run validate` falla si falta alguno), el asistente y "Llevar a Claude" en el idioma elegido, y los archivos de conocimiento para proyectos de Claude también en inglés (`claude/knowledge/`).
 - 2026-12-08: la licencia del código cambia de MIT a GPL-3.0-or-later. Los datos siguen con CC BY 4.0.
 - 2026-12-08: repositorio en inglés, con versión en español de cada documento.
 - 2026-12-08: artifact de Claude. Sincronización con la cuenta que combina los cambios entre dispositivos y nunca escribe sin respuesta del servidor, diálogos propios y descargas que funcionan dentro de Claude.

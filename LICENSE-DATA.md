@@ -6,7 +6,7 @@ The data of the Stellar Blade 100% Guide is published under the **Creative Commo
 
 - `data/`: texts, names, requirements and schematic points.
 - `maps/`: the SVG schematics and their specifications.
-- `claude/conocimiento/`: the files generated from the data.
+- `claude/knowledge/` and `claude/conocimiento/`: the files generated from the data.
 
 Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
 

@@ -6,7 +6,7 @@ Los datos de la Guía 100% Stellar Blade se publican bajo la licencia **Creative
 
 - `data/`: textos, nombres, requisitos y puntos de los esquemas.
 - `maps/`: los esquemas SVG y sus especificaciones.
-- `claude/conocimiento/`: los archivos generados a partir de los datos.
+- `claude/knowledge/` y `claude/conocimiento/`: los archivos generados a partir de los datos.
 
 Texto legal completo: https://creativecommons.org/licenses/by/4.0/legalcode.es
 

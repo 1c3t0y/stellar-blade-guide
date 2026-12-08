@@ -223,7 +223,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `t-preparacion-de-campamento` Preparación de campamento (Camp Preparation) · Activa el primer campamento. Es parte de la historia. · [ppx-trofeos, eliteguias]
 - `t-abadon` Abadón (Abaddon) · Jefe de historia en Eidos 7, en la azotea del estacionamiento. · [ppx-trofeos, eliteguias]
 - `t-corruptor` Corruptor (Corrupter) · Jefe de historia en Eidos 7, justo después de recibir la Hyper Cell. · [ppx-trofeos, eliteguias]
-- `t-gigas` Gigas (Gigas) · Jefe de historia al final de Eidos 7, dentro del cráter. · [ppx-trofeos, eliteguias]
+- `t-gigas` Gigas · Jefe de historia al final de Eidos 7, dentro del cráter. · [ppx-trofeos, eliteguias]
 
 
 ## Fuentes

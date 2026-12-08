@@ -4,12 +4,13 @@
 
 > **Guía no oficial, sin relación con Shift Up ni Sony.** La hacen fans. No usa logos, arte, capturas ni íconos del juego.
 
-Una guía interactiva en español para llegar al 100% de Stellar Blade: el juego base, los DLC de NieR:Automata y Goddess of Victory: NIKKE y las actualizaciones gratuitas (Bayonetta incluida).
+Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar Blade: el juego base, los DLC de NieR:Automata y Goddess of Victory: NIKKE y las actualizaciones gratuitas (Bayonetta incluida).
 
 - **Checklists** por categoría y por región, con buscador, filtros, "Ocultar conseguidos", contadores y barras de progreso.
 - **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, fondo propio (tu captura del mapa del juego) y modo edición para corregir puntos y agregar pines.
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
+- **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.
 - **Modo sin spoilers**: eliges hasta qué región vas y se ocultan jefes, regiones y finales posteriores.
 - **Asistente con Claude**: el botón "Llevar a Claude" y, en la versión artifact, el panel "Pregúntale a la guía".
 
@@ -29,6 +30,8 @@ El estado detallado, con lo que falta y lo que no se pudo verificar, está en [d
 - **Puntos del mapa:** los dibujé a mano sobre esquemas propios a partir de descripciones de texto. Por eso son aproximados. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
 
 ## Úsala
+
+La primera vez, la guía abre en español si tu navegador está en español, y en inglés si no. Cámbialo con **ES / EN**; se recuerda en ese dispositivo.
 
 ### En el navegador
 
@@ -70,14 +73,14 @@ Hay tres formas, de la más simple a la más completa.
 1. En claude.ai, crea un **Proyecto** (por ejemplo, "Stellar Blade 100%").
 2. Dale el conocimiento, con una de estas dos opciones:
    - Conecta este repositorio con la **integración de GitHub** del proyecto y elige la carpeta `claude/conocimiento/`.
-   - O sube a mano los archivos de [`claude/conocimiento/`](claude/conocimiento/): uno por región, `general.md` y `mecanicas.md`.
+   - O sube a mano los archivos de [`claude/conocimiento/`](claude/conocimiento/): uno por región, `general.md` y `mecanicas.md`. Los de inglés están en `claude/knowledge/`.
 3. Copia el bloque de instrucciones de [`claude/PROJECT-INSTRUCTIONS.es.md`](claude/PROJECT-INSTRUCTIONS.es.md) en las instrucciones del proyecto.
 4. Comparte tu progreso en cada chat, con lo que prefieras:
    - el texto de **Llevar a Claude**;
    - el enlace de tu artifact (opción 3);
    - el JSON exportado.
 
-Los archivos de conocimiento se generan con `npm run build:claude` a partir de `data/*.json`. No los edites a mano.
+Los archivos de conocimiento se generan con `npm run build:claude` a partir de `data/`. No los edites a mano.
 
 ### 3. La guía como artifact de Claude, con el asistente adentro
 
@@ -101,7 +104,7 @@ El asistente no tiene búsqueda web: responde con los datos de la guía y tu pro
 - Antes de enviar un PR, corre `npm run validate` y `npm test`.
 
 Reglas de contenido:
-- Los textos dentro de `data/` van en español.
+- Los textos de `data/*.json` van en español y su inglés va en `data/i18n/en.json` (`"texto en español": "texto en inglés"`). `npm run validate` dice lo que falta. Si solo escribes uno de los dos, dilo en el PR.
 - No copies imágenes, íconos, textos ni coordenadas de otros sitios: léelos y escribe con tus palabras.
 - Si las fuentes no coinciden, anótalo en `discrepancia`.
 - Lo que no puedas verificar va con `"verificado": false`.
@@ -117,7 +120,7 @@ npm run validate       # revisa data/*.json (esquema, IDs únicos, fuentes, coor
 npm test               # pruebas unitarias
 npm run build          # dist/ para GitHub Pages (PWA con service worker)
 npm run build:single   # dist-single/index.html autocontenido (artifact)
-npm run build:claude   # claude/conocimiento/*.md
+npm run build:claude   # claude/knowledge/*.md y claude/conocimiento/*.md
 npm run status         # actualiza la tabla de docs/STATUS.md y docs/STATUS.es.md
 npx playwright install chromium && npm run test:e2e   # pruebas en navegador (después de los builds)
 node scripts/maps.mjs  # regenera los esquemas SVG desde maps/spec/
@@ -128,7 +131,7 @@ Estructura:
 - `maps/spec/` y `maps/*.svg`: los esquemas de cada región (cuadrícula de 1000 × 1000, norte arriba).
 - `src/core/`: la lógica sin interfaz (catálogo, progreso, cerca de mí, herramientas del asistente, Llevar a Claude).
 - `src/ui/` y `src/claude/`: la interfaz.
-- `src/i18n/es.js`: parte de los textos de la interfaz. Los demás siguen dentro de `src/ui/` y `src/claude/`.
+- `src/i18n/`: los textos de la interfaz, `es.js` y `en.js`, con las mismas claves. Los de los datos se traducen en `data/i18n/en.json`.
 
 ## Fuentes
 
@@ -139,4 +142,4 @@ Cada entrada enlaza sus fuentes. Las principales son [PowerPyx](https://www.powe
 - Stellar Blade y todo lo relacionado son marcas y propiedad de sus dueños (Shift Up Corporation y Sony Interactive Entertainment). Esta guía es un proyecto de fans, no oficial, sin afiliación ni respaldo de ellos.
 - No incluye material del juego: ni logos, ni arte, ni capturas, ni íconos. El ícono de la app y los mapas son dibujos originales.
 - **Código:** [Licencia Pública General de GNU](LICENSE), versión 3 o (a tu elección) cualquier versión posterior (`GPL-3.0-or-later`). Puedes usarlo, modificarlo y compartirlo; si distribuyes una versión modificada, debe seguir bajo la GPL y con su código fuente disponible. Copyright (C) 2026 Colaboradores de la Guía 100% Stellar Blade. Se ofrece sin garantía.
-- **Datos** (`data/`, `maps/` y `claude/conocimiento/`): licencia [CC BY 4.0](LICENSE-DATA.es.md). Puedes reutilizarlos citando la fuente.
+- **Datos** (`data/`, `maps/`, `claude/knowledge/` y `claude/conocimiento/`): licencia [CC BY 4.0](LICENSE-DATA.es.md). Puedes reutilizarlos citando la fuente.

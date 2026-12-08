@@ -162,9 +162,9 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `b-s4-39` Supply Box #39 · camp. Spire 4 Camp #12 · En el cubo del elevador: en la primera cornisa amarilla móvil salta a la derecha; en la tercera, otra caja. · [sin verificar] · mapa 450,869 · [ppx-s4]
 
 ## Trofeos (3)
-- `t-belial` Belial (Belial) · Jefe de historia al final del Space Center de Spire 4. · [ppx-trofeos, eliteguias]
-- `t-karakuri` Karakuri (Karakuri) · Jefe de historia en el Vermillion Garden de Spire 4. · [ppx-trofeos, eliteguias]
-- `t-demogorgon` Demogorgon (Demogorgon) · Jefe de historia en el Central Core de Spire 4. · [ppx-trofeos, eliteguias]
+- `t-belial` Belial · Jefe de historia al final del Space Center de Spire 4. · [ppx-trofeos, eliteguias]
+- `t-karakuri` Karakuri · Jefe de historia en el Vermillion Garden de Spire 4. · [ppx-trofeos, eliteguias]
+- `t-demogorgon` Demogorgon · Jefe de historia en el Central Core de Spire 4. · [ppx-trofeos, eliteguias]
 
 
 ## Fuentes
