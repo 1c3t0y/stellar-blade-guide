@@ -422,6 +422,272 @@
     "y": 650,
     "precision": "aprox"
    }
+  },
+  {
+   "id": "cp-e7-1",
+   "nombre_en": "Eidos 7 Camp #1",
+   "region": "eidos-7",
+   "num": 1,
+   "pasos": [
+    "Sobre el camino principal, a la izquierda, frente al letrero azul BARKER. La historia te lleva aquí."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 398,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-2",
+   "nombre_en": "Eidos 7 Camp #2",
+   "region": "eidos-7",
+   "num": 2,
+   "pasos": [
+    "Arriba de la escalera, después de la parte del agua."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 90,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-3",
+   "nombre_en": "Eidos 7 Camp #3",
+   "region": "eidos-7",
+   "num": 3,
+   "pasos": [
+    "Segundo piso de la torre de estacionamiento; la historia te trae aquí."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 910,
+    "y": 192,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-4",
+   "nombre_en": "Eidos 7 Camp #4",
+   "region": "eidos-7",
+   "num": 4,
+   "pasos": [
+    "En la azotea de la torre: el Abaddon es el primer jefe y suelta un Weapon Core. Ahí mismo hay otro campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 811,
+    "y": 260,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-5",
+   "nombre_en": "Eidos 7 Camp #5",
+   "region": "eidos-7",
+   "num": 5,
+   "pasos": [
+    "Al salir de la torre de estacionamiento, en el callejón de enfrente."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-6",
+   "nombre_en": "Eidos 7 Camp #6",
+   "region": "eidos-7",
+   "num": 6,
+   "pasos": [
+    "Abre la puerta con la contraseña, sube por el elevador y la cuerda: el campamento queda enfrente."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 192,
+    "y": 295,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-7",
+   "nombre_en": "Eidos 7 Camp #7",
+   "region": "eidos-7",
+   "num": 7,
+   "pasos": [
+    "Bajando las escaleras al salir de la estación del monorriel."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 192,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-8",
+   "nombre_en": "Eidos 7 Camp #8",
+   "region": "eidos-7",
+   "num": 8,
+   "pasos": [
+    "Abre la reja con esa contraseña: el campamento está justo detrás, sobre el camino principal."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 398,
+    "y": 500,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-9",
+   "nombre_en": "Eidos 7 Camp #9",
+   "region": "eidos-7",
+   "num": 9,
+   "pasos": [
+    "Regresa y baja las escaleras hasta el campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 910,
+    "y": 602,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-10",
+   "nombre_en": "Eidos 7 Camp #10",
+   "region": "eidos-7",
+   "num": 10,
+   "pasos": [
+    "Arriba de la escalera gigante, a la derecha. Detrás del campamento hay un cuerpo con un memory stick."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-11",
+   "nombre_en": "Eidos 7 Camp #11",
+   "region": "eidos-7",
+   "num": 11,
+   "pasos": [
+    "Al entrar a la Construction Zone, ve a la izquierda y salta al techo de varillas para subir al campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 398,
+    "y": 705,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-12",
+   "nombre_en": "Eidos 7 Camp #12",
+   "region": "eidos-7",
+   "num": 12,
+   "pasos": [
+    "Al cruzar el puente que armaste con la grúa, en el cuarto de la izquierda."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 90,
+    "y": 808,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-13",
+   "nombre_en": "Eidos 7 Camp #13",
+   "region": "eidos-7",
+   "num": 13,
+   "pasos": [
+    "Sube la cuerda y sigue hasta otro cruce de 4 caminos: el campamento está en el cuarto de la derecha."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 398,
+    "y": 910,
+    "precision": "aprox"
+   }
+  },
+  {
+   "id": "cp-e7-14",
+   "nombre_en": "Eidos 7 Camp #14",
+   "region": "eidos-7",
+   "num": 14,
+   "pasos": [
+    "Al llegar al cráter, baja: el cuerpo está junto a las rocas frente al campamento."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "notas": "Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx.",
+   "pos": {
+    "x": 602,
+    "y": 910,
+    "precision": "aprox"
+   }
   }
  ],
  "nota": "num = número del campamento en la lista de PowerPyx de su región."

@@ -1,0 +1,5 @@
+{
+ "$schema": "./schema/items.schema.json",
+ "categoria": "bone-wrench",
+ "items": []
+}

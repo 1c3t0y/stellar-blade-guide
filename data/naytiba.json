@@ -82,6 +82,329 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "n-creeper",
+   "nombre_en": "Creeper",
+   "region": "eidos-7",
+   "pos": {
+    "x": 214,
+    "y": 90,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Es el primer enemigo que aparece al empezar la región."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-cricket-slasher",
+   "nombre_en": "Cricket Slasher",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 375,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pelea obligatoria justo después del primer campamento."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-hydra",
+   "nombre_en": "Hydra",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 359,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Bajando del puente, toma la calle de la izquierda: un Hydra invisible (encuéntralo escaneando) cuida la caja."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-04"
+   ]
+  },
+  {
+   "id": "n-mutated-creeper",
+   "nombre_en": "Mutated Creeper",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 377,
+    "y": 49,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Grupo de enemigos que aparece después de recoger la fusion cell."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-heavy-guardian",
+   "nombre_en": "Heavy Guardian",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 443,
+    "y": 106,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Grupo de enemigos que aparece después de recoger la fusion cell."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-guardian",
+   "nombre_en": "Guardian",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 353,
+    "y": 109,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final de la calle, en el callejón de la izquierda con Creepers y un Guardian: el Beta Core está en un cuerpo."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-barnacle",
+   "nombre_en": "Barnacle",
+   "region": "eidos-7",
+   "campamento": "cp-e7-2",
+   "pos": {
+    "x": 579,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue adelante desde el campamento: vence al Barnacle (tiene escudo y te agarra). La caja #8 se abre con la contraseña βθακθγ."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-08"
+   ]
+  },
+  {
+   "id": "n-abaddon",
+   "nombre_en": "Abaddon",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 808,
+    "y": 295,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la azotea de la torre: el Abaddon es el primer jefe y suelta un Weapon Core. Ahí mismo hay otro campamento."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-cricket-boomer",
+   "nombre_en": "Cricket Boomer",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 844,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja al 2.º piso de la torre: un Cricket Boomer ronda junto a la caja (trae la exospina Chain-Type)."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-10"
+   ]
+  },
+  {
+   "id": "n-cannon-guardian",
+   "nombre_en": "Cannon Guardian",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 625,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja del balcón al suelo: el documento está en un puesto de periódicos junto al edificio; ronda un Cannon Guardian."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-dozer",
+   "nombre_en": "Dozer",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 581,
+    "y": 254,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa al campamento #5 y ve hacia el otro lado: el Dozer sale del suelo y tienes que vencerlo."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-mutated-hydra",
+   "nombre_en": "Mutated Hydra",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 215,
+    "y": 530,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza el puente a la izquierda, baja por la cornisa amarilla hasta otra plaza con un Mutated Hydra: la caja trae la exospina Grenadier-Type."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-17"
+   ]
+  },
+  {
+   "id": "n-corrupter",
+   "nombre_en": "Corrupter",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 769,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Corrupter es el segundo jefe, en el callejón detrás de la Memory Tower tras conseguir la Hyper Cell; suelta un Weapon Core. El memory stick está en un cuerpo cerca."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "n-cricket-butcher",
+   "nombre_en": "Cricket Butcher",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 147,
+    "y": 724,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube por las cajas al siguiente piso: vence al Cricket Butcher; la caja trae otra ID Card para avanzar."
+   ],
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-28"
+   ]
+  },
+  {
+   "id": "n-gigas",
+   "nombre_en": "Gigas",
+   "region": "eidos-7",
+   "campamento": "cp-e7-14",
+   "pos": {
+    "x": 785,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Gigas es el tercer jefe, en el cráter; suelta un Weapon Core."
+   ],
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-unidentified-naytiba",
+   "nombre_en": "Unidentified Naytiba",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: lo suelta el Unidentified Naytiba al vencerlo."
+   ],
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "n-orcal",
+   "nombre_en": "Orcal",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: se registra solo después de unas escenas."
+   ],
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
   }
  ]
 }

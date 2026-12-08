@@ -432,6 +432,1050 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "d-plastic-hearts-vol-3",
+   "nombre_en": "Plastic Hearts, Vol.3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-2",
+   "pos": {
+    "x": 563,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo después de usar la fusion cell, a la izquierda: vence al Barnacle que cuida el librero; el documento está en el librero."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-memo",
+   "nombre_en": "Memo",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 579,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, mirando hacia la torre, ve a la derecha, sube por la caja amarilla de la esquina y rodea el balcón hasta arriba."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-12"
+   ]
+  },
+  {
+   "id": "d-the-truth-article-3",
+   "nombre_en": "THE TRUTH, Article 3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 563,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja del balcón al suelo: el documento está en un puesto de periódicos junto al edificio; ronda un Cannon Guardian."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-words-of-the-devout-felix",
+   "nombre_en": "The Words of the Devout Felix",
+   "region": "eidos-7",
+   "pasos": [
+    "Segunda visita: acepta la misión The Words of Mother Sphere; el documento está en un librero de la biblioteca."
+   ],
+   "requisitos": {
+    "mision": [
+     "The Words of Mother Sphere"
+    ]
+   },
+   "lily": true,
+   "notas": "Segunda visita. Sin punto en el esquema: las fuentes no ubican la biblioteca dentro de la ruta.",
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-book-of-faith-and-wisdom-2-3-6",
+   "nombre_en": "Book of Faith and Wisdom 2:3-6",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 133,
+    "y": 502,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-warning",
+   "nombre_en": ":::WARNING:::",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 785,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta en Xion la misión Taboo y regresa a la puerta del Hall of Records."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-survival-journal",
+   "nombre_en": "Survival Journal",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 206,
+    "y": 436,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la misión End of the Nightmare de Baran en el sector inundado; el documento se recoge durante el objetivo."
+   ],
+   "requisitos": {
+    "mision": [
+     "End of the Nightmare"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-notes-on-eve-protocol-1",
+   "nombre_en": "Notes on EVE Protocol 1",
+   "region": "xion",
+   "pos": {
+    "x": 302,
+    "y": 720,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el barandal izquierdo del puente al salir del refugio."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-xion-freedom-liberation-alliance-flyer",
+   "nombre_en": "Xion Freedom Liberation Alliance Flyer",
+   "region": "xion",
+   "pos": {
+    "x": 382,
+    "y": 650,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la pared junto a las escaleras del camino de la izquierda al entrar a Xion."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-book-of-faith-and-wisdom-2-1-4",
+   "nombre_en": "Book of Faith and Wisdom 2:1-4",
+   "region": "xion",
+   "pos": {
+    "x": 322,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra a la librería: los 3 documentos están en los estantes."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-lost-72-years-3",
+   "nombre_en": "The Lost 72 Years 3",
+   "region": "xion",
+   "pos": {
+    "x": 277,
+    "y": 636,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra a la librería: los 3 documentos están en los estantes."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-how-to-speak-with-style",
+   "nombre_en": "How to Speak with Style",
+   "region": "xion",
+   "pos": {
+    "x": 303,
+    "y": 580,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra a la librería: los 3 documentos están en los estantes."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-curse-the-heaven-s-royalty",
+   "nombre_en": "Curse the Heaven's Royalty!",
+   "region": "xion",
+   "pos": {
+    "x": 337,
+    "y": 671,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al entrar a Xion, baja las escaleras junto al punto de viaje rápido: el documento está en la pared."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-lost-72-years-1",
+   "nombre_en": "The Lost 72 Years 1",
+   "region": "xion",
+   "pos": {
+    "x": 447,
+    "y": 541,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos están justo al lado del tablón de peticiones."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-xi-04"
+   ]
+  },
+  {
+   "id": "d-the-truth-article-2",
+   "nombre_en": "THE TRUTH, Article 2",
+   "region": "xion",
+   "pos": {
+    "x": 493,
+    "y": 550,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del puesto de periódicos junto a la máquina expendedora que se puede usar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-help-wanted",
+   "nombre_en": "Help Wanted",
+   "region": "xion",
+   "pos": {
+    "x": 607,
+    "y": 560,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos están junto a la reja con contraseña cerca de las escaleras que suben a Sisters' Junk."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-funding-announcement-colony-bound-rocket",
+   "nombre_en": "Funding Announcement: Colony-bound Rocket",
+   "region": "xion",
+   "pos": {
+    "x": 562,
+    "y": 581,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos están junto a la reja con contraseña cerca de las escaleras que suben a Sisters' Junk."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-for-you-dimwits-still-believing-in-mother-sphere",
+   "nombre_en": "For You Dimwits Still Believing in Mother Sphere",
+   "region": "xion",
+   "pos": {
+    "x": 662,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la pared de un callejón pequeño, subiendo las escaleras hacia Sisters' Junk."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-prayer-meeting-guide",
+   "nombre_en": "Prayer Meeting Guide",
+   "region": "xion",
+   "pos": {
+    "x": 667,
+    "y": 491,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un poco más adelante en el mismo balcón, en la pared de la derecha."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-lost-72-years-2",
+   "nombre_en": "The Lost 72 Years 2",
+   "region": "xion",
+   "pos": {
+    "x": 617,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Justo a la izquierda de Sisters' Junk."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-plastic-hearts-vol-5",
+   "nombre_en": "Plastic Hearts, Vol. 5",
+   "region": "xion",
+   "pos": {
+    "x": 542,
+    "y": 640,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde la máquina, baja a la parte baja del callejón: el documento está sobre un barril."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-attention-citizens-2",
+   "nombre_en": "Attention, Citizens! 2",
+   "region": "xion",
+   "pos": {
+    "x": 582,
+    "y": 400,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la pared izquierda de las escaleras que suben al centro de Xion."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-attention-citizens-1",
+   "nombre_en": "Attention, Citizens! 1",
+   "region": "xion",
+   "pos": {
+    "x": 537,
+    "y": 421,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Junto al punto de viaje rápido del centro de Xion."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-angels-are-rigged",
+   "nombre_en": "Angels Are Rigged",
+   "region": "xion",
+   "pos": {
+    "x": 583,
+    "y": 430,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Dentro del edificio de al lado de esa máquina."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-xion-5",
+   "nombre_en": "The Xion #5",
+   "region": "xion",
+   "pos": {
+    "x": 521,
+    "y": 393,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al final de ese callejón, sin bajar las escaleras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-xion-1",
+   "nombre_en": "The Xion #1",
+   "region": "xion",
+   "pos": {
+    "x": 662,
+    "y": 360,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el suelo junto a las máquinas expendedoras, a la derecha de la estatua gigante; la primera máquina tiene la lata."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-the-xion-3",
+   "nombre_en": "The Xion #3",
+   "region": "xion",
+   "pos": {
+    "x": 742,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la esquina junto al elevador que baja a los niveles inferiores de Xion."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-ct27932",
+   "nombre_en": "CT27932",
+   "region": "xion",
+   "pasos": [
+    "Acepta la petición Sleeping Beauty: el documento está en la computadora que usas para completarla."
+   ],
+   "requisitos": {
+    "mision": [
+     "Sleeping Beauty"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-db372-25",
+   "nombre_en": "DB372-25",
+   "region": "xion",
+   "pos": {
+    "x": 232,
+    "y": 925,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la petición Lost Device: el documento está en el agua cerca de la salida hacia Wasteland."
+   ],
+   "requisitos": {
+    "mision": [
+     "Lost Device"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-kasim-s-memo",
+   "nombre_en": "Kasim's Memo",
+   "region": "xion",
+   "pos": {
+    "x": 497,
+    "y": 661,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sobre la mesa dentro de la estética de Gwen; el local se abre cuando hablas con Adam antes de ir a Wasteland."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-aaron-s-journal",
+   "nombre_en": "Aaron's Journal",
+   "region": "xion",
+   "pos": {
+    "x": 506,
+    "y": 497,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Completa la petición Looking for My Brother: te da la contraseña de la reja del callejón junto al tablón; adentro están la caja y el documento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-xi-08"
+   ]
+  },
+  {
+   "id": "d-request-letter",
+   "nombre_en": "Request Letter",
+   "region": "xion",
+   "pasos": [
+    "Se recibe solo al aceptar la misión Oblivion."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-introducing-the-ark-tech-s-ark",
+   "nombre_en": "Introducing the Ark-Tech's Ark!",
+   "region": "xion",
+   "pos": {
+    "x": 862,
+    "y": 300,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acepta la misión Lost Ark con Mann en la Presence Chamber: está en el cuerpo que buscas."
+   ],
+   "requisitos": {
+    "mision": [
+     "Lost Ark"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-experience-ark-tech-s-ark",
+   "nombre_en": "Experience Ark-Tech's Ark!",
+   "region": "xion",
+   "pos": {
+    "x": 817,
+    "y": 321,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Durante la misión Lost Ark lo recoges a la fuerza para avanzar."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-ark-tech-delivers-its-best-service-by-protecting-its-customers",
+   "nombre_en": "Ark-Tech delivers its best service by protecting its customers!",
+   "region": "xion",
+   "pasos": [
+    "Durante la misión Lost Ark, dentro del Arca: los 4 memory sticks están en cuerpos y el documento en la computadora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion",
+    "g8-xion"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "d-to-my-allies",
+   "nombre_en": "To my allies",
+   "region": "xion",
+   "pasos": [
+    "Se recibe solo al aceptar la misión A United People Cannot be Defeated."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-the-lost-72-years-4",
+   "nombre_en": "The Lost 72 Years 4",
+   "region": "xion",
+   "pos": {
+    "x": 257,
+    "y": 741,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de terminar la misión Taboo, en el barandal del puente hacia Wasteland, junto al viaje rápido (tras recargar la zona)."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "d-information-solar-tower",
+   "nombre_en": "Information: Solar Tower",
+   "region": "xion",
+   "pos": {
+    "x": 490,
+    "y": 498,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-can",
+   "nombre_en": "Information: Can",
+   "region": "xion",
+   "pos": {
+    "x": 503,
+    "y": 498,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-crazy-drone",
+   "nombre_en": "Information: Crazy Drone",
+   "region": "xion",
+   "pos": {
+    "x": 516,
+    "y": 498,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-prayer",
+   "nombre_en": "Information: Prayer",
+   "region": "xion",
+   "pos": {
+    "x": 529,
+    "y": 498,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne. PowerPyx lo lista como contraseña (\"Information: Prayer Passcode\")."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-personal-link-with-orcal",
+   "nombre_en": "Information: Personal Link with Orcal",
+   "region": "xion",
+   "pos": {
+    "x": 490,
+    "y": 485,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-the-xion-6",
+   "nombre_en": "The Xion #6",
+   "region": "xion",
+   "pos": {
+    "x": 503,
+    "y": 485,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-plastic-hearts-vol-1",
+   "nombre_en": "Plastic Hearts, Vol. 1",
+   "region": "xion",
+   "pos": {
+    "x": 516,
+    "y": 485,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-notes-on-eve-protocol-3",
+   "nombre_en": "Notes on EVE Protocol 3",
+   "region": "xion",
+   "pos": {
+    "x": 529,
+    "y": 485,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-oasis",
+   "nombre_en": "Information: Oasis",
+   "region": "xion",
+   "pos": {
+    "x": 490,
+    "y": 472,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne. Solo antes de ir a Matrix 11."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-hypertube",
+   "nombre_en": "Information: Hypertube",
+   "region": "xion",
+   "pos": {
+    "x": 503,
+    "y": 472,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne. Solo antes de ir a Matrix 11."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-information-fantastic-bait",
+   "nombre_en": "Information: Fantastic Bait",
+   "region": "xion",
+   "pos": {
+    "x": 516,
+    "y": 472,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Roxanne. Después de aceptar la petición Where Is The Fantastic Bait."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-light-of-the-colony",
+   "nombre_en": "Light of the Colony",
+   "region": "xion",
+   "pos": {
+    "x": 499,
+    "y": 552,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle. Se abre al completar la misión Stolen Treasure."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-angel-accepting-shed-tears",
+   "nombre_en": "Angel Accepting Shed Tears",
+   "region": "xion",
+   "pos": {
+    "x": 460,
+    "y": 539,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-for-a-better-world",
+   "nombre_en": "For a Better World",
+   "region": "xion",
+   "pos": {
+    "x": 473,
+    "y": 539,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-book-of-quotes-1",
+   "nombre_en": "Book of Quotes 1",
+   "region": "xion",
+   "pos": {
+    "x": 486,
+    "y": 539,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-eidos-company-promotion",
+   "nombre_en": "Eidos Company Promotion",
+   "region": "xion",
+   "pos": {
+    "x": 499,
+    "y": 539,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-tattered-report",
+   "nombre_en": "Tattered Report",
+   "region": "xion",
+   "pos": {
+    "x": 460,
+    "y": 526,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
+  },
+  {
+   "id": "d-notes-on-eve-protocol-2",
+   "nombre_en": "Notes on EVE Protocol 2",
+   "region": "xion",
+   "pos": {
+    "x": 473,
+    "y": 526,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Se compra en la tienda de Lyle."
+   ],
+   "lily": true,
+   "verificado": false,
+   "fuentes": [
+    "ppx-xion"
+   ]
   }
  ]
 }

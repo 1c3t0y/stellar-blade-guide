@@ -37,6 +37,69 @@
     "ppx-gd"
    ],
    "verificado": false
+  },
+  {
+   "id": "x-chain-type-exospine",
+   "nombre_en": "Chain-Type Exospine",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 787,
+    "y": 254,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja al 2.º piso de la torre: un Cricket Boomer ronda junto a la caja (trae la exospina Chain-Type)."
+   ],
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e7-10"
+   ]
+  },
+  {
+   "id": "x-grenadier-type-exospine",
+   "nombre_en": "Grenadier-Type Exospine",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 228,
+    "y": 477,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza el puente a la izquierda, baja por la cornisa amarilla hasta otra plaza con un Mutated Hydra: la caja trae la exospina Grenadier-Type."
+   ],
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e7-17"
+   ]
+  },
+  {
+   "id": "x-protection-type-exospine",
+   "nombre_en": "Protection-Type Exospine",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 153,
+    "y": 698,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa al generador y sube por la cornisa: la caja trae la exospina Protection-Type."
+   ],
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e7-25"
+   ]
   }
  ]
 }

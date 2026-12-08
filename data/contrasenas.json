@@ -118,6 +118,142 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "p-e7-1",
+   "nombre_en": "Gate Passcode",
+   "region": "eidos-7",
+   "pos": {
+    "x": 169,
+    "y": 111,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al empezar te piden abrir una reja: el código está en un cuerpo dentro del edificio de la izquierda, el del letrero \"Caliente\"."
+   ],
+   "contrasena": "γθαγθα",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-e7-2",
+   "nombre_en": "Box #8 Passcode",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 451,
+    "y": 78,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza las barras: el cuerpo con el memory stick y la contraseña de la caja #8 está antes del siguiente juego de barras."
+   ],
+   "contrasena": "βθακθγ",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-e7-3",
+   "nombre_en": "Flood Underground Parking Lot Passcode",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 375,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el estacionamiento inundado, nada hasta la reja casi sumergida y bucea por el hueco: el cuerpo con el memory stick y la contraseña está del otro lado."
+   ],
+   "contrasena": "δβμκδβ",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-e7-4",
+   "nombre_en": "Flooded Section Gate Passcode",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 171,
+    "y": 459,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa por la cornisa amarilla y toma el camino derecho desde el puente: sube todas las cornisas; el cuerpo está detrás de los Naytibas de piedra."
+   ],
+   "contrasena": "ααμθβθ",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-e7-5",
+   "nombre_en": "Memory Tower Underground Passcode",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 785,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la Memory Tower, sube las escaleras de la izquierda: el cuerpo con el memory stick y la contraseña está arriba."
+   ],
+   "contrasena": "λμακθκ",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-e7-6",
+   "nombre_en": "Box #40 Passcode",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 213,
+    "y": 454,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja la rampa: el robot de abajo suelta la contraseña."
+   ],
+   "contrasena": "αααδδκ",
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "p-xi-1",
+   "nombre_en": "Box #6 Passcode",
+   "region": "xion",
+   "pos": {
+    "x": 517,
+    "y": 181,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Un robot dentro de un contenedor verde, al norte de Xion, suelta la contraseña."
+   ],
+   "contrasena": "θθκκκε",
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
   }
  ]
 }

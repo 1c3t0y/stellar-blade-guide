@@ -80,6 +80,66 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "md-e7-1",
+   "nombre_en": "Drone Upgrade Module #1",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 623,
+    "y": 249,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde donde venciste al Dozer: derecha, luego izquierda en el siguiente cruce, al callejón y a la izquierda: un cafecito con un cuerpo, una caja y un enemigo con el módulo del dron."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e7-13"
+   ]
+  },
+  {
+   "id": "md-e7-2",
+   "nombre_en": "Drone Upgrade Module #2",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 853,
+    "y": 721,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir del callejón, a la derecha, sube las cornisas amarillas y ve a la izquierda: el módulo está en el piso frente a una maceta de un edificio pequeño."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "md-e7-3",
+   "nombre_en": "Drone Upgrade Module #3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-13",
+   "pos": {
+    "x": 421,
+    "y": 940,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Pasando las compuertas, en otro cruce de 4 caminos, un enemigo abajo a la derecha suelta el módulo."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
   }
  ]
 }

@@ -1485,6 +1485,1036 @@
     "ppx-gd"
    ],
    "verificado": false
+  },
+  {
+   "id": "b-e7-01",
+   "nombre_en": "Supply Box #1",
+   "region": "eidos-7",
+   "pos": {
+    "x": 153,
+    "y": 83,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "De regreso, échate a la alberca: la caja está en el fondo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-02",
+   "nombre_en": "Supply Box #2",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 401,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el edificio de la izquierda pasando el primer campamento, donde peleas con el primer Cricket Slasher."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-03",
+   "nombre_en": "Supply Box #3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 421,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras cruzar las barras del puente, salta al edificio de la izquierda y sube al siguiente, más alto."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-04",
+   "nombre_en": "Supply Box #4",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 434,
+    "y": 67,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Bajando del puente, toma la calle de la izquierda: un Hydra invisible (encuéntralo escaneando) cuida la caja."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-05",
+   "nombre_en": "Supply Box #5",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 387,
+    "y": 133,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después del tutorial de escaneo, en la calle principal: trepa el muro junto al andamio de la derecha hasta arriba."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-06",
+   "nombre_en": "Supply Box #6",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 414,
+    "y": 139,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Siguiendo el objetivo, tras la primera cornisa no uses las barras: ve a la izquierda y sube a la azotea."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-07",
+   "nombre_en": "Supply Box #7",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 391,
+    "y": 34,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al agua, empuja el tablón hacia la izquierda para pasar la reja por la escalera alta y bucea: la caja está al fondo."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-08",
+   "nombre_en": "Supply Box #8",
+   "region": "eidos-7",
+   "campamento": "cp-e7-2",
+   "pos": {
+    "x": 605,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue adelante desde el campamento: vence al Barnacle (tiene escudo y te agarra). La caja #8 se abre con la contraseña βθακθγ."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-09",
+   "nombre_en": "Supply Box #9",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 769,
+    "y": 288,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento de la azotea baja un nivel: cuerpo recargado al pie de la rampa; la caja está a la izquierda al entrar al 3.er piso."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-10",
+   "nombre_en": "Supply Box #10",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 797,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja al 2.º piso de la torre: un Cricket Boomer ronda junto a la caja (trae la exospina Chain-Type)."
+   ],
+   "num": 10,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-11",
+   "nombre_en": "Supply Box #11",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 853,
+    "y": 311,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja al 1.er piso: elimina a todos los enemigos del piso y la caja junto a la rampa se abre."
+   ],
+   "num": 11,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-12",
+   "nombre_en": "Supply Box #12",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 605,
+    "y": 260,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, mirando hacia la torre, ve a la derecha, sube por la caja amarilla de la esquina y rodea el balcón hasta arriba."
+   ],
+   "num": 12,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-13",
+   "nombre_en": "Supply Box #13",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 557,
+    "y": 314,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde donde venciste al Dozer: derecha, luego izquierda en el siguiente cruce, al callejón y a la izquierda: un cafecito con un cuerpo, una caja y un enemigo con el módulo del dron."
+   ],
+   "num": 13,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-14",
+   "nombre_en": "Supply Box #14",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 556,
+    "y": 268,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve sobre el muro: el Dozer cuidaba la caja. Luego entra a la zona cercada de la izquierda: ahí está el memory stick."
+   ],
+   "num": 14,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-15",
+   "nombre_en": "Supply Box #15",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 570,
+    "y": 341,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Entra a la zona de basura de la izquierda y sube la cornisa amarilla: la caja está al final del balcón."
+   ],
+   "num": 15,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-16",
+   "nombre_en": "Supply Box #16",
+   "region": "eidos-7",
+   "campamento": "cp-e7-6",
+   "pos": {
+    "x": 67,
+    "y": 419,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja las escaleras cercanas y abre la puerta entreabierta: la caja está adentro (trae Planet Diving Suit (7th) V2)."
+   ],
+   "num": 16,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-17",
+   "nombre_en": "Supply Box #17",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 153,
+    "y": 493,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza el puente a la izquierda, baja por la cornisa amarilla hasta otra plaza con un Mutated Hydra: la caja trae la exospina Grenadier-Type."
+   ],
+   "num": 17,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-18",
+   "nombre_en": "Supply Box #18",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 181,
+    "y": 543,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la plaza cercana, dentro de uno de los cuartos de la derecha."
+   ],
+   "num": 18,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-19",
+   "nombre_en": "Supply Box #19",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 375,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En medio del callejón junto al campamento, sobre el camino de la historia."
+   ],
+   "num": 19,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-20",
+   "nombre_en": "Supply Box #20",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 887,
+    "y": 623,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, en lugar de subir la cornisa amarilla, baja por la de al lado y cruza las barras hasta el siguiente edificio."
+   ],
+   "num": 20,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-21",
+   "nombre_en": "Supply Box #21",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 831,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde la entrada a la zona de la Memory Tower, cruza la pasarela de la izquierda."
+   ],
+   "num": 21,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-22",
+   "nombre_en": "Supply Box #22",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 763,
+    "y": 724,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sal del cuarto y ve al extremo izquierdo del balcón: la caja está en la esquina."
+   ],
+   "num": 22,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-23",
+   "nombre_en": "Supply Box #23",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 169,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el camino por la parte baja de la Construction Zone hasta el final."
+   ],
+   "num": 23,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-24",
+   "nombre_en": "Supply Box #24",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 195,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube por los escombros cerca de un elevador, a la derecha entra al edificio roto: la caja está pasando el generador y se abre con las flechas."
+   ],
+   "num": 24,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-25",
+   "nombre_en": "Supply Box #25",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 215,
+    "y": 735,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa al generador y sube por la cornisa: la caja trae la exospina Protection-Type."
+   ],
+   "num": 25,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-26",
+   "nombre_en": "Supply Box #26",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 228,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Tras encender el generador, sube por el elevador: después de la escena, la caja está detrás de ti y trae una ID Card que necesitas para avanzar."
+   ],
+   "num": 26,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-27",
+   "nombre_en": "Supply Box #27",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 171,
+    "y": 664,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde ahí, salta entre los edificios rotos hasta la caja."
+   ],
+   "num": 27,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-28",
+   "nombre_en": "Supply Box #28",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 213,
+    "y": 659,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube por las cajas al siguiente piso: vence al Cricket Butcher; la caja trae otra ID Card para avanzar."
+   ],
+   "num": 28,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-29",
+   "nombre_en": "Supply Box #29",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 208,
+    "y": 754,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Salta a la cuerda y balancéate al otro andamio: la caja está en la parte baja."
+   ],
+   "num": 29,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-30",
+   "nombre_en": "Supply Box #30",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 160,
+    "y": 751,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Usa la barra para subir otro piso: la caja está al fondo del cuarto."
+   ],
+   "num": 30,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-31",
+   "nombre_en": "Supply Box #31",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 185,
+    "y": 649,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Con las grúas, usa la izquierda para romper los escombros del muro izquierdo y deja la viga de puente para cruzar."
+   ],
+   "num": 31,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-32",
+   "nombre_en": "Supply Box #32",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 235,
+    "y": 663,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al punto de entrada y sube por la cornisa amarilla al siguiente piso: la caja está al final del cuarto."
+   ],
+   "num": 32,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-33",
+   "nombre_en": "Supply Box #33",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 189,
+    "y": 766,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Usa la grúa derecha para romper los escombros del muro derecho y cruzar: la caja trae el traje Red Passion."
+   ],
+   "num": 33,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-34",
+   "nombre_en": "Supply Box #34",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 214,
+    "y": 910,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el túnel, al llegar al cruce de 4 caminos: se abre con las flechas antes de que se acabe el tiempo."
+   ],
+   "num": 34,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-35",
+   "nombre_en": "Supply Box #35",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 237,
+    "y": 926,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue por el túnel hasta una cuerda y baja: la caja está abajo."
+   ],
+   "num": 35,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-36",
+   "nombre_en": "Supply Box #36",
+   "region": "eidos-7",
+   "campamento": "cp-e7-13",
+   "pos": {
+    "x": 401,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, sigue derecho: al final hay un cuerpo con el memory stick y una caja detrás."
+   ],
+   "num": 36,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-37",
+   "nombre_en": "Supply Box #37",
+   "region": "eidos-7",
+   "pasos": [
+    "Segunda visita: acepta en el tablón de Xion la petición Legion's Secret Stash y ve al Bar 99 para abrir la caja cerrada."
+   ],
+   "num": 37,
+   "requisitos": {
+    "mision": [
+     "Legion’s Secret Stash"
+    ]
+   },
+   "notas": "Segunda visita. Sin punto en el esquema: las fuentes no dicen dónde queda el Bar 99 dentro de la ruta.",
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-38",
+   "nombre_en": "Supply Box #38",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 237,
+    "y": 516,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Segunda visita, con el sector inundado ya drenado (misión Oblivion): regresa a las cornisas amarillas de la plaza y baja; unos enemigos cuidan la caja."
+   ],
+   "num": 38,
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-39",
+   "nombre_en": "Supply Box #39",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 147,
+    "y": 519,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube de nuevo, baja pasando la reja, toma la rampa de la derecha y sigue hasta pasar la estatua."
+   ],
+   "num": 39,
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-40",
+   "nombre_en": "Supply Box #40",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 208,
+    "y": 549,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve a subir la rampa y entra a Wayfield: la caja cerrada se abre con la contraseña αααδδκ."
+   ],
+   "num": 40,
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-41",
+   "nombre_en": "Supply Box #41",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 245,
+    "y": 488,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza el puente, ve a la izquierda, baja por las cornisas amarillas y sube la rampa de la izquierda hasta el final."
+   ],
+   "num": 41,
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-42",
+   "nombre_en": "Supply Box #42",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 255,
+    "y": 508,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al salir del Warehouse 77, en la esquina del otro lado de la pasarela de abajo: trae el traje Wasteland Adventurer."
+   ],
+   "num": 42,
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-e7-43",
+   "nombre_en": "Supply Box #43",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 255,
+    "y": 713,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al volver a la Construction Zone, baja por la autopista rota y a la izquierda hay una caja que se abre con el hackeo del dron."
+   ],
+   "num": 43,
+   "requisitos": {
+    "habilidad": [
+     "Hackeo del dron (mejora del dron)"
+    ],
+    "mision": [
+     "Segunda visita a Eidos 7"
+    ]
+   },
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-01",
+   "nombre_en": "Supply Box #1",
+   "region": "xion",
+   "pos": {
+    "x": 167,
+    "y": 811,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del refugio, bajando por la escalera."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-02",
+   "nombre_en": "Supply Box #2",
+   "region": "xion",
+   "pos": {
+    "x": 193,
+    "y": 755,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el documento del puente, baja por la cuerda hasta la caja; luego salta a la roca de atrás para la lata."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-03",
+   "nombre_en": "Supply Box #3",
+   "region": "xion",
+   "pos": {
+    "x": 363,
+    "y": 615,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube por el contenedor verde al techo del edificio de al lado: la caja está arriba."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-04",
+   "nombre_en": "Supply Box #4",
+   "region": "xion",
+   "pos": {
+    "x": 473,
+    "y": 485,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Los dos están justo al lado del tablón de peticiones."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-05",
+   "nombre_en": "Supply Box #5",
+   "region": "xion",
+   "pos": {
+    "x": 712,
+    "y": 470,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Rodea la zona tipo balcón: la caja está a media vuelta, subiendo unos escalones."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-06",
+   "nombre_en": "Supply Box #6",
+   "region": "xion",
+   "pos": {
+    "x": 543,
+    "y": 125,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "A la derecha de donde salió la contraseña, detrás del edificio: ábrela con esa contraseña."
+   ],
+   "num": 6,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-07",
+   "nombre_en": "Supply Box #7",
+   "region": "xion",
+   "pos": {
+    "x": 682,
+    "y": 170,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás del mostrador del café, cerca del punto de viaje rápido del norte."
+   ],
+   "num": 7,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-08",
+   "nombre_en": "Supply Box #8",
+   "region": "xion",
+   "pos": {
+    "x": 431,
+    "y": 513,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Completa la petición Looking for My Brother: te da la contraseña de la reja del callejón junto al tablón; adentro están la caja y el documento."
+   ],
+   "num": 8,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-09",
+   "nombre_en": "Supply Box #9",
+   "region": "xion",
+   "pos": {
+    "x": 643,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al completar la misión Life of the Scavengers te dan la contraseña de la caja junto a Sisters' Junk."
+   ],
+   "num": 9,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "b-xi-10",
+   "nombre_en": "Supply Box #10",
+   "region": "xion",
+   "pos": {
+    "x": 588,
+    "y": 525,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás de la reja con contraseña junto a las escaleras de Sisters' Junk. La contraseña (ηαεδγγ) está en el Great Desert."
+   ],
+   "num": 10,
+   "notas": "La contraseña es ηαεδγγ y se consigue en el Great Desert, detrás de la Solar Tower.",
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
   }
  ]
 }

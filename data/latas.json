@@ -21,7 +21,13 @@
      "Oblivion (drenar el sector inundado de Eidos 7)"
     ]
    },
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 160,
+    "y": 546,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-7"
   },
   {
    "id": "c-cryo-zero",
@@ -51,9 +57,15 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 562,
+    "y": 160,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-pixie-zero",
@@ -197,9 +209,15 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 617,
+    "y": 381,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-cryo-cafe-original",
@@ -361,9 +379,18 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 213,
+    "y": 820,
+    "precision": "aprox"
+   },
+   "relacion": [
+    "b-xi-02"
+   ]
   },
   {
    "id": "c-graint-corn",
@@ -484,7 +511,13 @@
      "Oblivion (drenar el sector inundado de Eidos 7)"
     ]
    },
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 146,
+    "y": 473,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-7"
   },
   {
    "id": "c-elixir-green",
@@ -519,9 +552,15 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 563,
+    "y": 365,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-behemoth-green",
@@ -643,7 +682,13 @@
     "ppx-latas",
     "ppx-e7"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 245,
+    "y": 693,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-11"
   },
   {
    "id": "c-potential-tempest",
@@ -700,9 +745,15 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 492,
+    "y": 520,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-moonwell",
@@ -759,9 +810,15 @@
    "fuentes": [
     "ppx-latas",
     "ppx-xion",
-    "wand-xion"
+    "wand-xion",
+    "g8-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 693,
+    "y": 435,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-mountain-sparkle-everest",
@@ -882,7 +939,12 @@
     "ppx-xion",
     "wand-xion"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 462,
+    "y": 600,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-corsair-lager",

@@ -1117,6 +1117,792 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "m-legionnaire-451-s-resolution",
+   "nombre_en": "Legionnaire 451's Resolution",
+   "region": "eidos-7",
+   "pos": {
+    "x": 195,
+    "y": 55,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de abrir la reja, sube a la cornisa de la derecha: el cuerpo está al final."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-the-last-words-of-the-hopeless",
+   "nombre_en": "The Last Words of the Hopeless",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 352,
+    "y": 63,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Cruza las barras: el cuerpo con el memory stick y la contraseña de la caja #8 está antes del siguiente juego de barras."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-louis-s-testimony",
+   "nombre_en": "Louis's Testimony",
+   "region": "eidos-7",
+   "campamento": "cp-e7-1",
+   "pos": {
+    "x": 366,
+    "y": 136,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la zona donde empujas un tablón por el agua, sube la escalerita a la reja de alambre y trepa hasta arriba del edificio."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lament-of-despair",
+   "nombre_en": "Lament of Despair",
+   "region": "eidos-7",
+   "campamento": "cp-e7-2",
+   "pos": {
+    "x": 625,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue adelante desde el campamento: vence al Barnacle (tiene escudo y te agarra). La caja #8 se abre con la contraseña βθακθγ."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-08"
+   ]
+  },
+  {
+   "id": "m-legionnaire-204-s",
+   "nombre_en": "Legionnaire 204's",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 831,
+    "y": 325,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento de la azotea baja un nivel: cuerpo recargado al pie de la rampa; la caja está a la izquierda al entrar al 3.er piso."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-09"
+   ]
+  },
+  {
+   "id": "m-outcry-to-the-sky",
+   "nombre_en": "Outcry to the Sky",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 638,
+    "y": 272,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Date la vuelta hacia la estatua rota: el cuerpo está frente a ella."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-302-s-sorrow",
+   "nombre_en": "Legionnaire 302's Sorrow",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 618,
+    "y": 344,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el lugar del Dozer, calle de la izquierda: sube por la caja amarilla, pasa el muro y el cuerpo está en la esquina."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-request-to-mother-sphere",
+   "nombre_en": "Request to Mother Sphere",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 655,
+    "y": 283,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve sobre el muro: el Dozer cuidaba la caja. Luego entra a la zona cercada de la izquierda: ahí está el memory stick."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-14"
+   ]
+  },
+  {
+   "id": "m-respite-of-the-hopeful",
+   "nombre_en": "Respite of the Hopeful",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 420,
+    "y": 295,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En el estacionamiento inundado, nada hasta la reja casi sumergida y bucea por el hueco: el cuerpo con el memory stick y la contraseña está del otro lado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-244-s-memory",
+   "nombre_en": "Legionnaire 244's Memory",
+   "region": "eidos-7",
+   "campamento": "cp-e7-6",
+   "pos": {
+    "x": 112,
+    "y": 398,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al bajar del monorriel, en un cuerpo a la izquierda."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-272-s-eyewitness-account",
+   "nombre_en": "Legionnaire 272's Eyewitness Account",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 169,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, mirando a la estación, ve a la derecha: el cuerpo está detrás de los Naytibas de piedra."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-memory-of-a-believer",
+   "nombre_en": "Memory of a Believer",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 401,
+    "y": 465,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el callejón y gira a la derecha al llegar a la escalera."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-249-s-memory",
+   "nombre_en": "Legionnaire 249's Memory",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 624,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de la escena del reloj gigante, baja a la zona de contenedores: hay un estanque con peces dorados y el cuerpo está en el fondo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-bitter-suicide-note",
+   "nombre_en": "Bitter Suicide Note",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 579,
+    "y": 521,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Detrás de la reja con luz azul: el código es 1225, la hora que marca el reloj gigante."
+   ],
+   "lily": true,
+   "notas": "La contraseña 1225 sale de la hora que marca el reloj gigante.",
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-max-s-memory",
+   "nombre_en": "Max's Memory",
+   "region": "eidos-7",
+   "campamento": "cp-e7-8",
+   "pos": {
+    "x": 830,
+    "y": 500,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sube la escalera junto al anterior y avanza hasta que Adam mencione el Hall of Records; baja a la rejilla y luego a la izquierda."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-artemis-8-s-orders",
+   "nombre_en": "Artemis 8's Orders",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 830,
+    "y": 705,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la Memory Tower, sube las escaleras de la izquierda: el cuerpo con el memory stick y la contraseña está arriba."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-artemis-132-s-orders",
+   "nombre_en": "Artemis 132's Orders",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 811,
+    "y": 670,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Mirando de frente a la Memory Tower, el cuerpo está detrás, un poco escondido a un lado."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-artemis-49-s-reply",
+   "nombre_en": "Artemis 49's Reply",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 797,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Corrupter es el segundo jefe, en el callejón detrás de la Memory Tower tras conseguir la Hyper Cell; suelta un Weapon Core. El memory stick está en un cuerpo cerca."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-214-s-testament",
+   "nombre_en": "Legionnaire 214's Testament",
+   "region": "eidos-7",
+   "campamento": "cp-e7-10",
+   "pos": {
+    "x": 579,
+    "y": 726,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Arriba de la escalera gigante, a la derecha. Detrás del campamento hay un cuerpo con un memory stick."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-286-s-recollection",
+   "nombre_en": "Legionnaire 286's Recollection",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 214,
+    "y": 705,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa al techo de varillas y baja: el cuerpo está debajo."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-212-s-question",
+   "nombre_en": "Legionnaire 212's Question",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 181,
+    "y": 748,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Baja por el hoyo junto al sillón: el cuerpo está recargado en una viga."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-athena-82-s-order",
+   "nombre_en": "Athena 82's Order",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 237,
+    "y": 721,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve a bajar por el elevador, sigue derecho y toma el primer camino a la izquierda hasta el final."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-326-s-transmission",
+   "nombre_en": "Legionnaire 326's Transmission",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 133,
+    "y": 707,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Regresa a donde subiste y salta al siguiente edificio: el cuerpo está al final."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-220-s-memory",
+   "nombre_en": "Legionnaire 220's Memory",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 169,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue derecho: un cuerpo antes de la puerta abierta trae el memory stick, y pasando la puerta otro trae el Body Core."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-legionnaire-498-s-wish",
+   "nombre_en": "Legionnaire 498's Wish",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 153,
+    "y": 903,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Métete al agua: el cuerpo está bajo el agua."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-248-s-complaint",
+   "nombre_en": "Legionnaire 248's Complaint",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 228,
+    "y": 887,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Después de la escena del tubo que cae, súbete a él y entra al edificio roto de la izquierda."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-lament-of-the-disappointed",
+   "nombre_en": "Lament of the Disappointed",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 171,
+    "y": 869,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve a la rampa rota y embosca al enemigo de abajo: el cuerpo está donde caes."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-legionnaire-268-s-prayer",
+   "nombre_en": "Legionnaire 268's Prayer",
+   "region": "eidos-7",
+   "campamento": "cp-e7-13",
+   "pos": {
+    "x": 375,
+    "y": 931,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde el campamento, sigue derecho: al final hay un cuerpo con el memory stick y una caja detrás."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true,
+   "relacion": [
+    "b-e7-36"
+   ]
+  },
+  {
+   "id": "m-legionnaire-274-s-memory",
+   "nombre_en": "Legionnaire 274's Memory",
+   "region": "eidos-7",
+   "campamento": "cp-e7-14",
+   "pos": {
+    "x": 830,
+    "y": 910,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Al llegar al cráter, baja: el cuerpo está junto a las rocas frente al campamento."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-she-is-here",
+   "nombre_en": "She Is Here",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 185,
+    "y": 444,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-help",
+   "nombre_en": "Help",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 236,
+    "y": 537,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-a-melancholic-cry",
+   "nombre_en": "A Melancholic Cry",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 235,
+    "y": 458,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-memory-of-despair",
+   "nombre_en": "Memory of Despair",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 189,
+    "y": 561,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-voice-of-objection",
+   "nombre_en": "Voice of Objection",
+   "region": "eidos-7",
+   "campamento": "cp-e7-7",
+   "pos": {
+    "x": 152,
+    "y": 452,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue el pasillo y entra al Warehouse 77: los 6 están en cuerpos adentro."
+   ],
+   "requisitos": {
+    "mision": [
+     "Oblivion"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-e7",
+    "g8-e7"
+   ],
+   "verificado": true
+  },
+  {
+   "id": "m-matthew-s-memory",
+   "nombre_en": "Matthew's Memory",
+   "region": "xion",
+   "pasos": [
+    "Acepta en el tablón la petición Missing Husband: el memory stick está en el cuerpo del esposo."
+   ],
+   "requisitos": {
+    "mision": [
+     "Missing Husband"
+    ]
+   },
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-lament-of-the-trapped",
+   "nombre_en": "Lament of the Trapped",
+   "region": "xion",
+   "pasos": [
+    "Durante la misión Lost Ark, dentro del Arca: los 4 memory sticks están en cuerpos y el documento en la computadora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-who-are-you-guys",
+   "nombre_en": "Who Are You Guys?",
+   "region": "xion",
+   "pasos": [
+    "Durante la misión Lost Ark, dentro del Arca: los 4 memory sticks están en cuerpos y el documento en la computadora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-let-me-out",
+   "nombre_en": "Let Me Out",
+   "region": "xion",
+   "pasos": [
+    "Durante la misión Lost Ark, dentro del Arca: los 4 memory sticks están en cuerpos y el documento en la computadora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "m-monologue-of-a-trapped-man",
+   "nombre_en": "Monologue of a Trapped Man",
+   "region": "xion",
+   "pasos": [
+    "Durante la misión Lost Ark, dentro del Arca: los 4 memory sticks están en cuerpos y el documento en la computadora."
+   ],
+   "lily": true,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
   }
  ]
 }

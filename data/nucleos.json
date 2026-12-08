@@ -68,6 +68,76 @@
     "ppx-gd"
    ],
    "verificado": false
+  },
+  {
+   "id": "na-e7-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "eidos-7",
+   "campamento": "cp-e7-4",
+   "pos": {
+    "x": 785,
+    "y": 316,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "En la azotea de la torre: el Abaddon es el primer jefe y suelta un Weapon Core. Ahí mismo hay otro campamento."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-e7-2",
+   "nombre_en": "Weapon Core #2",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 844,
+    "y": 682,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "El Corrupter es el segundo jefe, en el callejón detrás de la Memory Tower tras conseguir la Hyper Cell; suelta un Weapon Core. El memory stick está en un cuerpo cerca."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-e7-3",
+   "nombre_en": "Weapon Core #3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-14",
+   "pos": {
+    "x": 811,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Gigas es el tercer jefe, en el cráter; suelta un Weapon Core."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "na-xi-1",
+   "nombre_en": "Weapon Core #1",
+   "region": "zona-final",
+   "pasos": [
+    "Zona final: lo suelta el Unidentified Naytiba al vencerlo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
   }
  ]
 }

@@ -72,8 +72,14 @@
     "ppx-trajes",
     "wand-gd",
     "wand-wl",
-    "wand-xion"
-   ]
+    "wand-xion",
+    "ppx-xion"
+   ],
+   "pos": {
+    "x": 151,
+    "y": 783,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-black-rose",
@@ -391,7 +397,8 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes",
-    "wand-xion"
+    "wand-xion",
+    "ppx-xion"
    ]
   },
   {
@@ -721,7 +728,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-e7"
+   ],
+   "pos": {
+    "x": 93,
+    "y": 363,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-6",
+   "relacion": [
+    "b-e7-16"
    ]
   },
   {
@@ -742,8 +759,14 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
-   ]
+    "ppx-trajes",
+    "ppx-xion"
+   ],
+   "pos": {
+    "x": 459,
+    "y": 563,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-punk-top",
@@ -828,7 +851,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-e7"
+   ],
+   "pos": {
+    "x": 152,
+    "y": 657,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-11",
+   "relacion": [
+    "b-e7-33"
    ]
   },
   {
@@ -871,7 +904,8 @@
     "g8-trajes",
     "gr-trajes",
     "ppx-trajes",
-    "wand-xion"
+    "wand-xion",
+    "ppx-xion"
    ]
   },
   {
@@ -903,7 +937,7 @@
    "nombre_es": "Traje de astrónoma",
    "nombre_es_oficial": true,
    "grupo": "base",
-   "region": "global",
+   "region": "xion",
    "obtencion": "premio",
    "pasos": [
     "Contenido Deluxe: viene en la Deluxe o la Complete Edition, o con el Deluxe Pack que se vende aparte en PS Store."
@@ -915,9 +949,15 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-xion"
    ],
-   "etiqueta": "Deluxe"
+   "etiqueta": "Deluxe",
+   "pos": {
+    "x": 212,
+    "y": 790,
+    "precision": "aprox"
+   }
   },
   {
    "id": "s-base-wasteland-adventurer",
@@ -937,7 +977,17 @@
    "fuentes": [
     "g8-trajes",
     "gr-trajes",
-    "ppx-trajes"
+    "ppx-trajes",
+    "ppx-e7"
+   ],
+   "pos": {
+    "x": 139,
+    "y": 537,
+    "precision": "aprox"
+   },
+   "campamento": "cp-e7-7",
+   "relacion": [
+    "b-e7-42"
    ]
   },
   {

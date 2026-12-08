@@ -22,6 +22,81 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "mt-e7-1",
+   "nombre_en": "Tumbler Expansion Module #1",
+   "region": "eidos-7",
+   "pos": {
+    "x": 215,
+    "y": 120,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue la orilla de la zona tipo alberca hasta un callejón con enemigos pequeños; el que lleva una especie de mochila suelta el módulo."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-e7-2",
+   "nombre_en": "Tumbler Expansion Module #2",
+   "region": "eidos-7",
+   "campamento": "cp-e7-9",
+   "pos": {
+    "x": 829,
+    "y": 659,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "De regreso en la autopista, a la izquierda de la escalera gigante: el enemigo detrás de los carros suelta el módulo."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-e7-3",
+   "nombre_en": "Tumbler Expansion Module #3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 146,
+    "y": 678,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al campamento y entra al edificio roto de atrás: el enemigo con el módulo está adentro."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "mt-e7-4",
+   "nombre_en": "Tumbler Expansion Module #4",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 215,
+    "y": 940,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Vuelve al cruce de 4 caminos, toma la derecha y baja dos veces a la derecha: el enemigo con el módulo está abajo."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
   }
  ]
 }

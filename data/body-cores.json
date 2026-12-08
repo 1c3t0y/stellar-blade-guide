@@ -62,6 +62,117 @@
     "g8-gd"
    ],
    "verificado": true
+  },
+  {
+   "id": "bd-e7-1",
+   "nombre_en": "Body Core #1",
+   "region": "eidos-7",
+   "campamento": "cp-e7-2",
+   "pos": {
+    "x": 830,
+    "y": 90,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Primer piso de la torre de estacionamiento, en un cuerpo bajo la escalera."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-e7-2",
+   "nombre_en": "Body Core #2",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 591,
+    "y": 338,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue la calle, baja las escaleras a la zona subterránea y sube al callejón: el cuerpo está recargado en la pared."
+   ],
+   "num": 2,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-e7-3",
+   "nombre_en": "Body Core #3",
+   "region": "eidos-7",
+   "campamento": "cp-e7-5",
+   "pos": {
+    "x": 647,
+    "y": 311,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Desde donde venciste al Dozer: derecha, luego izquierda en el siguiente cruce, al callejón y a la izquierda: un cafecito con un cuerpo, una caja y un enemigo con el módulo del dron."
+   ],
+   "num": 3,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false,
+   "relacion": [
+    "b-e7-13"
+   ]
+  },
+  {
+   "id": "bd-e7-4",
+   "nombre_en": "Body Core #4",
+   "region": "eidos-7",
+   "campamento": "cp-e7-11",
+   "pos": {
+    "x": 236,
+    "y": 742,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Acomoda la grúa izquierda para trepar al edificio cercano: el cuerpo está contra la pared derecha."
+   ],
+   "num": 4,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-e7-5",
+   "nombre_en": "Body Core #5",
+   "region": "eidos-7",
+   "campamento": "cp-e7-12",
+   "pos": {
+    "x": 195,
+    "y": 875,
+    "precision": "aprox"
+   },
+   "pasos": [
+    "Sigue derecho: un cuerpo antes de la puerta abierta trae el memory stick, y pasando la puerta otro trae el Body Core."
+   ],
+   "num": 5,
+   "fuentes": [
+    "ppx-e7"
+   ],
+   "verificado": false
+  },
+  {
+   "id": "bd-xi-1",
+   "nombre_en": "Body Core #1",
+   "region": "xion",
+   "pasos": [
+    "Premio por terminar la misión An Offer You Can't Refuse."
+   ],
+   "num": 1,
+   "fuentes": [
+    "ppx-xion"
+   ],
+   "verificado": false
   }
  ]
 }
