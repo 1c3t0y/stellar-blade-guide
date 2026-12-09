@@ -3,6 +3,7 @@
 import { plain } from './slug.js';
 import { nearby, effectivePos, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
 import { profileName } from './progress.js';
+import { describir } from './seguimiento.js';
 import { t } from '../i18n/index.js';
 
 const MAX = { buscar: 8, cerca: 12, pendientes: 20 };
@@ -137,7 +138,9 @@ export function createTools(ctx) {
           throw new Error(t('tool.cerca.falta'));
         }
         const cats = (input.categorias || []).map(catId).filter(Boolean);
-        const res = nearby(catalog, progress, { region: r, origen, categorias: cats, visible, overrides: overrides(), limite: MAX.cerca });
+        // Without categories, only what the playthrough tracks; if Claude asks for some, those.
+        const vis = cats.length ? visible : (it) => visible(it) && progress.sigue(it);
+        const res = nearby(catalog, progress, { region: r, origen, categorias: cats, visible: vis, overrides: overrides(), limite: MAX.cerca });
         return {
           desde,
           total_pendientes_con_punto: res.total,
@@ -157,7 +160,8 @@ export function createTools(ctx) {
       inputSchema: { type: 'object', properties: { region: { type: 'string', description: t('tool.progreso.region') } } },
       execute(input) {
         const r = regionId(input?.region);
-        const items = catalog.items.filter((it) => visible(it) && (!r || catalog.inRegion(it, r)));
+        // Only what the playthrough tracks (if it chose).
+        const items = catalog.items.filter((it) => visible(it) && progress.sigue(it) && (!r || catalog.inRegion(it, r)));
         const conteos = {};
         for (const c of catalog.categorias) {
           const arr = items.filter((i) => i.cat === c.id);
@@ -165,14 +169,16 @@ export function createTools(ctx) {
           conteos[c.nombre] = `${progress.counts(arr).done}/${arr.length}`;
         }
         const prioritarias = ['traje', 'lata', 'campamento', 'beta-core', 'pez', 'lagrima', 'bone-wrench', 'mision', 'contrasena', 'foto', 'body-core'];
+        const orden = (c) => { const i = prioritarias.indexOf(c); return i < 0 ? prioritarias.length : i; };
         const pendientes = items
-          .filter((i) => prioritarias.includes(i.cat) && !progress.isDone(i.id))
-          .sort((a, b) => prioritarias.indexOf(a.cat) - prioritarias.indexOf(b.cat))
+          .filter((i) => (progress.seguidas || prioritarias.includes(i.cat)) && !progress.isDone(i.id))
+          .sort((a, b) => orden(a.cat) - orden(b.cat))
           .slice(0, MAX.pendientes)
           .map((i) => ({ id: i.id, nombre: nombre(i), categoria: catalog.CAT.get(i.cat).singular, region: catalog.REG.get(i.region)?.nombre || t('region.general') }));
         return {
           perfil: profileName(progress.active),
           partida: progress.active.partida,
+          sigue: describir(progress.seguidas, catalog),
           region: r ? catalog.REG.get(r).nombre : t('tool.todas'),
           conteos,
           pendientes_prioritarios: pendientes,

@@ -93,3 +93,17 @@ test('merge3: merges changes from two devices and, the first time, unites withou
   const otra = st(['a']); otra.perfiles[0].id = 'px'; otra.perfilActivo = 'px';
   assert.deepEqual(merge3(null, otra, emptyState()).perfiles.map((p) => p.id), ['px']);
 });
+
+test('deleting a playthrough: the other stays in use; the only one starts over empty', () => {
+  const p = new Progress(catalog, emptyState());
+  p.set('c-starwell', true);
+  const ng = p.active.id;
+  const ngp = p.addProfile('NG+', 'ngp');
+  assert.equal(p.deleteProfile(ngp), true);
+  assert.equal(p.active.id, ng);
+  assert.equal(p.deleteProfile('no-existe'), false);
+  assert.equal(p.deleteProfile(ng), 'reset');
+  assert.equal(p.perfiles.length, 1);
+  assert.deepEqual(p.active.checked, {});
+  assert.equal(p.active.partida, 'ng');
+});

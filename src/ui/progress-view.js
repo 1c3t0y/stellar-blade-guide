@@ -4,6 +4,7 @@ import { progressBar, plainName, nameNodes } from './common.js';
 import { openDetail } from './detail.js';
 import { renderMechanics } from './mechanics.js';
 import { profileName } from '../core/progress.js';
+import { describir } from '../core/seguimiento.js';
 
 let root;
 
@@ -11,6 +12,7 @@ export function initProgressView(el) {
   root = el;
   app.on('progreso', () => { if (app.ui.vista === 'progreso') render(); });
   app.on('spoiler', () => { if (app.ui.vista === 'progreso') render(); });
+  app.on('seguimiento', () => { if (app.ui.vista === 'progreso') render(); });
 }
 
 // Lily's bar log: the game doesn't let you check it, so the player writes down the last % they saw.
@@ -39,7 +41,8 @@ function lilyBox() {
 export function render() {
   if (!root) return;
   clear(root);
-  const items = app.catalog.items.filter((i) => app.visible(i));
+  // Only what the playthrough tracks counts here.
+  const items = app.catalog.items.filter((i) => app.visible(i) && app.progress.sigue(i));
   const all = app.progress.counts(items);
   const secs = (app.catalog.mecanicas?.secciones || []).filter((x) => !x.region || app.regionVisible(x.region));
   root.append(h('nav', { class: 'toc', 'aria-label': t('progreso.secciones') },
@@ -47,7 +50,9 @@ export function render() {
     secs.map((x) => h('a', { href: '#mec-' + x.id }, app.sinSpoilers(x.titulo)))));
   root.append(h('h2', null, t('progreso.titulo') + ' · ' + profileName(app.progress.active)),
     h('p', { class: 'big-num' }, h('strong', null, `${all.done} / ${all.total}`), ` (${all.total ? Math.round((all.done / all.total) * 100) : 0}%)`),
-    progressBar(all.done, all.total));
+    progressBar(all.done, all.total),
+    h('p', { class: 'small seguir-linea' }, t('seguir.progreso', { lista: describir(app.progress.seguidas, app.catalog) }), ' ',
+      h('button', { type: 'button', class: 'linklike', id: 'prog-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))));
 
   // By category
   const cats = app.catalog.categorias.filter((c) => items.some((i) => i.cat === c.id));
@@ -82,7 +87,7 @@ export function render() {
   root.append(h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': t('progreso.tabla') }, table));
 
   // Trophies
-  const tro = app.catalog.items.filter((i) => i.cat === 'trofeo');
+  const tro = app.progress.sigue('trofeo') ? app.catalog.items.filter((i) => i.cat === 'trofeo') : [];
   if (tro.length) {
     const n = app.progress.counts(tro);
     const ul = h('ul', { class: 'trophies' });

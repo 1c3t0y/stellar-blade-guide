@@ -11,6 +11,7 @@ export function initNearbyView(el) {
   root = el;
   app.on('progreso', () => { if (app.ui.vista === 'cerca') renderResults(); });
   app.on('spoiler', fill);
+  app.on('seguimiento', fill);
   app.on('idioma', build);
   build();
 }
@@ -70,6 +71,7 @@ function fill() {
   clear(chips);
   const sel = new Set(c.cats || []);
   for (const cat of app.catalog.categorias) {
+    if (!app.progress.sigue(cat.id) && !sel.has(cat.id)) continue; // only what the playthrough tracks
     if (!app.catalog.items.some((i) => i.cat === cat.id && app.catalog.inRegion(i, c.region) && (i.pos || i.lugares || i.campamento))) continue;
     chips.append(h('button', { type: 'button', class: 'chip' + (sel.has(cat.id) ? ' on' : ''), 'data-cat': cat.id, 'aria-pressed': String(sel.has(cat.id)), style: { '--c': cat.color } },
       h('span', { class: 'dot', 'aria-hidden': 'true' }), cat.nombre));
@@ -82,7 +84,7 @@ function renderResults() {
   let res = null;
   if (c.origen || c.campamento) {
     try {
-      res = nearby(app.catalog, app.progress, { region: c.region, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it), overrides: app.puntos.mover });
+      res = nearby(app.catalog, app.progress, { region: c.region, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it) && (app.progress.sigue(it) || (c.cats || []).includes(it.cat)), overrides: app.puntos.mover });
     } catch { res = null; }
   }
   renderNearby(root.querySelector('#c-results'), res, { region: c.region, enMapa: false });

@@ -13,6 +13,7 @@ export function initList(el) {
   root = el;
   app.on('progreso', () => { if (app.ui.vista === 'lista') render(); });
   app.on('spoiler', () => { fillSelects(); render(); });
+  app.on('seguimiento', () => { fillSelects(); render(); });
   app.on('idioma', build);
   build();
 }
@@ -78,7 +79,11 @@ function fillSelects() {
     ...app.catalog.regiones.map((r) => h('option', { value: r.id }, app.regionName(r.id))));
   regionSel.value = f.region || '';
   const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id));
-  clear(catSel).append(h('option', { value: '' }, t('filtro.categoria.todas')), ...cats.map((c) => h('option', { value: c.id }, c.nombre)));
+  const opt = (c) => h('option', { value: c.id }, c.nombre);
+  const fuera = cats.filter((c) => !app.progress.sigue(c.id));
+  // The ones not tracked go apart, at the end: picking one shows it anyway.
+  clear(catSel).append(h('option', { value: '' }, t('filtro.categoria.todas')), ...cats.filter((c) => app.progress.sigue(c.id)).map(opt),
+    fuera.length ? h('optgroup', { label: t('seguir.nosigues.grupo') }, fuera.map(opt)) : null);
   catSel.value = f.cat || '';
 }
 
@@ -86,28 +91,32 @@ export function filteredItems() {
   const f = app.ui.filtro;
   const words = plain(f.q).split(/\s+/).filter(Boolean);
   let ocultosSpoiler = 0;
+  let noSigue = 0;
   const out = [];
   for (const it of app.catalog.items) {
     if (f.region && !app.catalog.inRegion(it, f.region)) continue;
     if (f.cat && it.cat !== f.cat) continue;
     if (!app.visible(it)) { ocultosSpoiler++; continue; }
+    // What isn't tracked stays out, unless the player looks for it by name or picks its category.
+    if (!f.cat && !words.length && !app.progress.sigue(it)) { noSigue++; continue; }
     if (f.sinVerificar && it.verificado) continue;
     if (words.length && !words.every((w) => it._q.includes(w))) continue;
     out.push(it);
   }
-  return { items: out, ocultosSpoiler };
+  return { items: out, ocultosSpoiler, noSigue };
 }
 
 export function render() {
   if (!root) return;
   const f = app.ui.filtro;
-  const { items, ocultosSpoiler } = filteredItems();
+  const { items, ocultosSpoiler, noSigue } = filteredItems();
   const { done, total } = app.progress.counts(items);
 
   // Category chips with their count for the filtered region.
   const chips = root.querySelector('.cat-chips');
   clear(chips);
   for (const c of app.catalog.categorias) {
+    if (!app.progress.sigue(c.id) && f.cat !== c.id) continue;
     const ofCat = app.catalog.items.filter((i) => i.cat === c.id && (!f.region || app.catalog.inRegion(i, f.region)) && app.visible(i));
     if (!ofCat.length) continue;
     const cnt = app.progress.counts(ofCat);
@@ -117,12 +126,14 @@ export function render() {
 
   const summary = root.querySelector('.list-summary');
   clear(summary).append(
-    h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos'), ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null),
+    h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos'), ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null,
+      noSigue ? h('span', { class: 'muted' }, ' · ' + t('seguir.nosigues', { n: noSigue }) + ' · ') : null,
+      noSigue ? h('button', { type: 'button', class: 'linklike', id: 'ir-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar')) : null),
     progressBar(done, total, t('lista.resumen', { n: done, total })),
   );
 
   if (app.progress.perfiles.every((p) => !Object.keys(p.checked).length)) {
-    summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir', 'mas') }, '📂 ' + t('lista.importar')));
+    summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir-mas', 'sec-importar') }, '📂 ' + t('lista.importar')));
   }
 
   const list = root.querySelector('#lista-items');

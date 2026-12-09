@@ -40,6 +40,14 @@ function cleanChecked(obj) {
   return out;
 }
 
+/** What the playthrough tracks: a list of category IDs, or nothing (everything). */
+function cleanSeguir(v) {
+  if (!Array.isArray(v)) return {};
+  const cats = [...new Set(v.filter((c) => typeof c === 'string' && c.length > 0 && c.length < 40))].slice(0, 60);
+  return cats.length ? { seguir: cats } : {};
+}
+const sameSeguir = (a, b) => (a || []).join() === (b || []).join();
+
 /** Accepts the guide's full state or the "Banco de datos de EVE" format ({checked}). */
 export function normalizeState(raw) {
   if (!raw || typeof raw !== 'object') return emptyState();
@@ -51,6 +59,7 @@ export function normalizeState(raw) {
         nombre: typeof p.nombre === 'string' && p.nombre.trim() ? p.nombre.slice(0, 60) : PARTIDAS[p.partida] || 'Partida',
         partida: PARTIDAS[p.partida] ? p.partida : 'ng',
         checked: cleanChecked(p.checked),
+        ...cleanSeguir(p.seguir),
       }));
     if (!perfiles.length) return emptyState();
     // Previously, changing the type left the name as "Primera partida".
@@ -81,7 +90,7 @@ export function sameState(a, b) {
   return a.perfilActivo === b.perfilActivo && a.perfiles.length === b.perfiles.length
     && a.perfiles.every((p, i) => {
       const q = b.perfiles[i];
-      return p.id === q.id && p.nombre === q.nombre && p.partida === q.partida && sameChecked(p.checked, q.checked);
+      return p.id === q.id && p.nombre === q.nombre && p.partida === q.partida && sameSeguir(p.seguir, q.seguir) && sameChecked(p.checked, q.checked);
     });
 }
 
@@ -107,11 +116,13 @@ export function merge3(base, remote, local) {
     const checked = { ...r.checked };
     for (const id of Object.keys(l.checked)) if (!antes[id]) checked[id] = true;
     for (const id of Object.keys(antes)) if (!l.checked[id]) delete checked[id];
+    const seguir = b && !sameSeguir(l.seguir, b.seguir) ? l.seguir : r.seguir;
     out.push({
       id: r.id,
       nombre: b && l.nombre !== b.nombre ? l.nombre : r.nombre,
       partida: b && l.partida !== b.partida ? l.partida : r.partida,
       checked,
+      ...cleanSeguir(seguir),
     });
   }
   for (const l of local.perfiles) {
@@ -262,7 +273,8 @@ export class Progress {
 
   addProfile(nombre, partida) {
     const id = 'p' + Date.now().toString(36);
-    this.state.perfiles.push({ id, nombre: (nombre || PARTIDAS[partida] || 'Partida').slice(0, 60), partida: PARTIDAS[partida] ? partida : 'ngp', checked: {} });
+    // A new playthrough tracks the same as the one in use: usually the goal doesn't change.
+    this.state.perfiles.push({ id, nombre: (nombre || PARTIDAS[partida] || 'Partida').slice(0, 60), partida: PARTIDAS[partida] ? partida : 'ngp', checked: {}, ...cleanSeguir(this.active?.seguir) });
     this.state.perfilActivo = id;
     this.emit('perfil');
     return id;
@@ -280,8 +292,33 @@ export class Progress {
     this.emit('perfil');
   }
 
+  // ---------- What it tracks ----------
+  /** The categories the playthrough in use tracks, or null if it tracks everything. */
+  get seguidas() { return Array.isArray(this.active.seguir) ? this.active.seguir : null; }
+  /** Does the playthrough in use track this item (or category ID)? */
+  sigue(it) {
+    const s = this.active.seguir;
+    return !Array.isArray(s) || s.includes(typeof it === 'string' ? it : it.cat);
+  }
+  /** null = everything. */
+  setSeguir(id, cats) {
+    const p = this.state.perfiles.find((x) => x.id === id);
+    if (!p) return;
+    const v = cleanSeguir(cats);
+    if (v.seguir) p.seguir = v.seguir; else delete p.seguir;
+    this.emit('seguir');
+  }
+
+  /** Deletes a playthrough. The only one is replaced by an empty first playthrough (starting over); returns 'reset' then. */
   deleteProfile(id) {
-    if (this.state.perfiles.length <= 1) return false;
+    if (this.indexOf(id) < 0) return false;
+    if (this.state.perfiles.length <= 1) {
+      const nuevo = 'p' + Date.now().toString(36);
+      this.state.perfiles = [{ id: nuevo, nombre: PARTIDAS.ng, partida: 'ng', checked: {} }];
+      this.state.perfilActivo = nuevo;
+      this.emit('perfil');
+      return 'reset';
+    }
     this.state.perfiles = this.state.perfiles.filter((p) => p.id !== id);
     if (this.state.perfilActivo === id) this.state.perfilActivo = this.state.perfiles[0].id;
     this.emit('perfil');

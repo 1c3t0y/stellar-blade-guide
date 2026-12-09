@@ -1,22 +1,34 @@
 import { app } from '../app.js';
 import { h, t, clear, toast, download, copyText, ask } from '../lib/dom.js';
+import { lang } from '../i18n/index.js';
 import { PARTIDAS, profileName } from '../core/progress.js';
 import { exportCorrections } from './map.js';
+import { ATAJOS, categoriasConItems, normalizar, pulsarAtajo, cambiarCategoria, atajoActivo, describir } from '../core/seguimiento.js';
 
 let root;
 
 export function initSettings(el) {
   root = el;
   app.on('guardado', () => { if (app.ui.vista === 'mas') renderStatus(); });
-  app.on('progreso', () => { if (app.ui.vista === 'mas') renderProfiles(); });
+  app.on('progreso', () => { if (app.ui.vista === 'mas') { renderProfiles(); renderSeguir(); } });
+  // Shortcuts from other screens ("Cambiar qué sigo", "¿Ya llevas progreso?"): open this screen on that card.
+  app.on('ir-mas', (id) => {
+    app.emit('ir', 'mas');
+    const h2 = root?.querySelector(`#${id} h2`);
+    if (!h2) return;
+    h2.setAttribute('tabindex', '-1');
+    h2.closest('.card').scrollIntoView({ block: 'start' });
+    h2.focus({ preventScroll: true });
+  });
 }
 
 export function render() {
   if (!root) return;
   clear(root);
   root.append(
-    h('section', { class: 'card', id: 'sec-importar' }),
     h('section', { class: 'card', id: 'sec-perfiles' }),
+    h('section', { class: 'card', id: 'sec-seguir' }),
+    h('section', { class: 'card', id: 'sec-importar' }),
     h('section', { class: 'card', id: 'sec-guardado' }),
     h('section', { class: 'card', id: 'sec-spoilers' }),
     h('section', { class: 'card', id: 'sec-tema' }),
@@ -24,11 +36,15 @@ export function render() {
   );
   renderImport();
   renderProfiles();
+  renderSeguir();
   renderStatus();
   renderSpoilers();
   renderTheme();
   renderAbout();
 }
+
+// Playthroughs: one simple card each (name, type, marks) with Use / Edit / Delete; name, type and order only show while editing.
+let editando = null;
 
 function renderProfiles() {
   const sec = root.querySelector('#sec-perfiles');
@@ -36,41 +52,123 @@ function renderProfiles() {
   const p = app.progress;
   const destino = root.querySelector('#imp-destino');
   if (destino) destino.textContent = profileName(p.active);
-  clear(sec).append(h('h2', null, t('perfil.titulo')), h('p', { class: 'small' }, t('perfil.guardasolo')), h('p', { class: 'small muted' }, t('perfil.ayuda')));
+  const tipoNombre = (k) => profileName({ nombre: PARTIDAS[k] });
+  const tipos = (attrs, valor) => {
+    const sel = h('select', attrs, Object.keys(PARTIDAS).map((k) => h('option', { value: k }, tipoNombre(k))));
+    sel.value = valor;
+    return sel;
+  };
+  const enfocar = (sel) => root.querySelector(sel)?.focus({ preventScroll: true }); // the card gets re-rendered
+  clear(sec).append(h('h2', null, t('perfil.titulo')), h('p', { class: 'small' }, t('perfil.intro')));
+  if (!p.perfiles.some((pf) => pf.id === editando)) editando = null;
+  const unica = p.perfiles.length === 1;
   const ul = h('ul', { class: 'profiles' });
   p.perfiles.forEach((pf, i) => {
     const activo = pf.id === p.active.id;
-    const nombre = h('input', { type: 'text', value: profileName(pf), maxlength: '60' });
-    nombre.id = `pf-nombre-${i}`;
-    nombre.addEventListener('change', () => { p.updateProfile(pf.id, { nombre: nombre.value }); toast(t('perfil.guardada')); });
-    const tipo = h('select', null, Object.entries(PARTIDAS).map(([k, v]) => h('option', { value: k }, profileName({ nombre: v }))));
-    tipo.value = pf.partida;
-    tipo.id = `pf-tipo-${i}`;
-    tipo.addEventListener('change', () => {
-      p.updateProfile(pf.id, { partida: tipo.value });
-      root.querySelector(`#pf-tipo-${i}`)?.focus({ preventScroll: true }); // the card gets re-rendered
-      toast(t('perfil.guardada'));
-    });
+    const nombre = profileName(pf);
     const n = Object.keys(pf.checked).length;
-    ul.append(h('li', { class: 'profile' + (activo ? ' active' : '') },
-      h('div', { class: 'row two' },
-        h('label', { class: 'field' }, h('span', null, t('perfil.nombre')), nombre),
-        h('label', { class: 'field' }, h('span', null, t('perfil.tipo')), tipo)),
+    const abierto = editando === pf.id;
+    const borrar = async () => {
+      const texto = t(unica ? 'perfil.borrar.unica' : 'perfil.borrar.confirmar', { nombre, n }) + (n ? ' ' + t('perfil.borrar.respaldo') : '');
+      if (!(await ask({ texto, si: t(unica ? 'perfil.borrar.unica.si' : 'perfil.borrar.si'), peligro: true }))) return;
+      const r = p.deleteProfile(pf.id);
+      toast(t(r === 'reset' ? 'perfil.reiniciada' : 'perfil.borrada'));
+      enfocar('#sec-perfiles h2');
+    };
+    const li = h('li', { class: 'profile' + (activo ? ' active' : '') },
+      h('div', { class: 'profile-head' },
+        h('div', { class: 'profile-info' },
+          h('strong', { class: 'profile-name' }, nombre),
+          h('span', { class: 'small muted' }, t('perfil.tipo.de', { tipo: tipoNombre(pf.partida) })),
+          h('span', { class: 'small muted' }, t('perfil.marcas', { n }))),
+        activo ? h('span', { class: 'badge ok' }, '✓ ' + t('perfil.enuso'))
+          : h('button', { type: 'button', class: 'btn small primary', 'aria-label': t('perfil.usar.de', { nombre }), onclick: () => { p.setActive(pf.id); toast(t('perfil.activa') + ': ' + nombre); } }, t('perfil.usar'))),
       h('div', { class: 'row-btns' },
-        activo ? h('span', { class: 'badge ok' }, t('perfil.enuso')) : h('button', { type: 'button', class: 'btn small', onclick: () => p.setActive(pf.id) }, t('perfil.usar')),
-        h('span', { class: 'muted small' }, t('perfil.marcas', { n })),
-        h('button', { type: 'button', class: 'btn small', 'aria-label': t('perfil.subir'), disabled: i === 0, onclick: () => p.moveProfile(pf.id, -1) }, '↑'),
-        h('button', { type: 'button', class: 'btn small', 'aria-label': t('perfil.bajar'), disabled: i === p.perfiles.length - 1, onclick: () => p.moveProfile(pf.id, 1) }, '↓'),
-        h('button', { type: 'button', class: 'btn small danger', disabled: p.perfiles.length <= 1, onclick: async () => { if (await ask({ texto: t('perfil.borrar.confirmar', { nombre: profileName(pf) }), si: t('perfil.borrar'), peligro: true })) p.deleteProfile(pf.id); } }, t('perfil.borrar')))));
+        h('button', { type: 'button', class: 'btn small', id: `pf-editar-${i}`, 'aria-expanded': String(abierto), 'aria-controls': `pf-edit-${i}`, 'aria-label': t('perfil.editar.de', { nombre }),
+          onclick: () => { editando = abierto ? null : pf.id; renderProfiles(); enfocar(abierto ? `#pf-editar-${i}` : `#pf-nombre-${i}`); } }, '✎ ' + t('perfil.editar')),
+        h('button', { type: 'button', class: 'btn small danger', id: `pf-borrar-${i}`, 'aria-label': t('perfil.borrar.de', { nombre }), onclick: borrar }, '🗑 ' + t('perfil.borrar'))));
+    if (abierto) {
+      const campo = h('input', { type: 'text', value: nombre, maxlength: '60', id: `pf-nombre-${i}` });
+      campo.addEventListener('change', () => { p.updateProfile(pf.id, { nombre: campo.value }); toast(t('perfil.guardada')); });
+      const tipo = tipos({ id: `pf-tipo-${i}` }, pf.partida);
+      tipo.addEventListener('change', () => { p.updateProfile(pf.id, { partida: tipo.value }); enfocar(`#pf-tipo-${i}`); toast(t('perfil.guardada')); });
+      const mover = (dir) => { p.moveProfile(pf.id, dir); const j = i + dir; enfocar(`#pf-${dir < 0 ? 'subir' : 'bajar'}-${j}`) || enfocar(`#pf-${dir < 0 ? 'bajar' : 'subir'}-${j}`); };
+      li.append(h('div', { class: 'profile-edit', id: `pf-edit-${i}` },
+        h('div', { class: 'row two' },
+          h('label', { class: 'field' }, h('span', null, t('perfil.nombre')), campo),
+          h('label', { class: 'field' }, h('span', null, t('perfil.tipo')), tipo)),
+        h('div', { class: 'field', role: 'group', 'aria-labelledby': `pf-orden-${i}` },
+          h('span', { id: `pf-orden-${i}` }, t('perfil.orden')),
+          h('div', { class: 'row-btns' },
+            h('button', { type: 'button', class: 'btn small', id: `pf-subir-${i}`, disabled: i === 0, onclick: () => mover(-1) }, t('perfil.subir')),
+            h('button', { type: 'button', class: 'btn small', id: `pf-bajar-${i}`, disabled: i === p.perfiles.length - 1, onclick: () => mover(1) }, t('perfil.bajar'))),
+          h('p', { class: 'small muted' }, t('perfil.orden.ayuda'))),
+        h('button', { type: 'button', class: 'btn small', onclick: () => { editando = null; renderProfiles(); enfocar(`#pf-editar-${i}`); } }, t('perfil.listo'))));
+    }
+    ul.append(li);
   });
-  const nuevoTipo = h('select', { 'aria-label': t('perfil.tipo') }, Object.entries(PARTIDAS).map(([k, v]) => h('option', { value: k }, profileName({ nombre: v }))));
-  const idx = Math.min(p.perfiles.length, 3);
-  nuevoTipo.value = Object.keys(PARTIDAS)[idx];
-  sec.append(ul, h('div', { class: 'row-btns' }, nuevoTipo,
-    h('button', { type: 'button', class: 'btn primary', onclick: () => { p.addProfile(PARTIDAS[nuevoTipo.value], nuevoTipo.value); toast(t('perfil.creada')); } }, '＋ ' + t('perfil.nuevo'))));
+  const nuevoTipo = tipos({ id: 'pf-nuevo-tipo' }, Object.keys(PARTIDAS)[Math.min(p.perfiles.length, 3)]);
+  sec.append(ul,
+    h('div', { class: 'profile-new' },
+      h('h3', null, t('perfil.nueva.titulo')),
+      h('p', { class: 'small muted' }, t('perfil.nueva.ayuda')),
+      h('div', { class: 'row-btns' },
+        h('label', { class: 'field' }, h('span', null, t('perfil.nueva.tipo')), nuevoTipo),
+        h('button', { type: 'button', class: 'btn primary', onclick: () => { p.addProfile(PARTIDAS[nuevoTipo.value], nuevoTipo.value); toast(t('perfil.creada')); enfocar('#sec-perfiles .profile.active button, #sec-perfiles h2'); } }, '＋ ' + t('perfil.nuevo')))),
+    h('details', { class: 'profile-help' }, h('summary', null, t('perfil.comofunciona')),
+      h('p', { class: 'small' }, t('perfil.ayuda')),
+      h('p', { class: 'small' }, t('perfil.ayuda.2')),
+      h('p', { class: 'small' }, t('perfil.ayuda.3'))));
 }
 
-// Import gets its own card at the very top: it's the first thing people with existing progress look for.
+// What the playthrough in use tracks: shortcuts (everything, platinum, outfits) and single categories.
+let segAbierto = null;
+function renderSeguir() {
+  const sec = root.querySelector('#sec-seguir');
+  if (!sec) return;
+  const p = app.progress;
+  const todas = categoriasConItems(app.catalog);
+  const actual = normalizar(p.seguidas, todas);
+  const items = app.catalog.items.filter((i) => app.visible(i));
+  const cuantos = (cats) => items.filter((i) => cats == null || cats.includes(i.cat)).length;
+  const aplicar = (nuevo, foco) => {
+    if (nuevo === false) { toast(t('seguir.minimo'), { error: true }); renderSeguir(); root.querySelector(foco)?.focus({ preventScroll: true }); return; }
+    p.setSeguir(p.active.id, nuevo); // re-renders this card
+    app.emit('seguimiento');
+    root.querySelector(foco)?.focus({ preventScroll: true });
+    toast(t('seguir.guardado', { lista: describir(nuevo, app.catalog) }));
+  };
+  const atajos = [{ id: 'todo', cats: null }, ...ATAJOS].map((a) => {
+    const on = atajoActivo(actual, a.id, todas);
+    const ayuda = a.id === 'todo' ? t('seguir.atajo.todo.ayuda', { n: cuantos(null).toLocaleString(lang()) }) : t(`seguir.atajo.${a.id}.ayuda`);
+    return h('button', { type: 'button', class: 'atajo', id: `seg-${a.id}`, 'aria-pressed': String(on), onclick: () => aplicar(pulsarAtajo(actual, a.id, todas), `#seg-${a.id}`) },
+      h('strong', null, (on ? '✓ ' : '') + (a.id === 'todo' ? t('seguir.todo') : t(`seguir.atajo.${a.id}`))),
+      h('span', { class: 'small' }, ayuda));
+  });
+  const cats = app.catalog.categorias.filter((c) => todas.includes(c.id)).map((c) => {
+    const cb = h('input', { type: 'checkbox', id: `seg-cat-${c.id}`, value: c.id });
+    cb.checked = actual == null || actual.includes(c.id);
+    cb.addEventListener('change', () => aplicar(cambiarCategoria(actual, c.id, cb.checked, todas), `#seg-cat-${c.id}`));
+    const n = app.progress.counts(items.filter((i) => i.cat === c.id));
+    return h('label', { class: 'toggle' }, cb, h('span', { class: 'dot', style: { '--c': c.color }, 'aria-hidden': 'true' }), h('span', null, c.nombre), h('small', { class: 'muted' }, `${n.done}/${n.total}`));
+  });
+  // The single categories open by themselves when the selection isn't exactly a shortcut; after that, as the player leaves them.
+  const suelta = actual != null && !ATAJOS.some((a) => atajoActivo(actual, a.id, todas) && a.cats.filter((c) => todas.includes(c)).length === actual.length);
+  const detalle = h('details', { class: 'seg-detalle', open: (segAbierto ?? suelta) ? true : undefined },
+    h('summary', null, t('seguir.categorias')),
+    h('fieldset', null, h('legend', { class: 'vh' }, t('seguir.categorias')), h('div', { class: 'seg-cats' }, cats)));
+  detalle.addEventListener('toggle', () => { segAbierto = detalle.open; });
+  clear(sec).append(...[
+    h('h2', null, t('seguir.titulo')),
+    h('p', { class: 'small' }, t('seguir.intro', { partida: profileName(p.active) })),
+    h('div', { class: 'atajos', role: 'group', 'aria-label': t('seguir.atajos') }, atajos),
+    atajoActivo(actual, 'platino', todas) ? h('p', { class: 'note small' }, t('seguir.platino.nota')) : null,
+    detalle,
+    h('p', { class: 'small', role: 'status' }, h('strong', null, t('seguir.resumen', { lista: describir(actual, app.catalog), n: cuantos(actual).toLocaleString(lang()) }))),
+  ].filter(Boolean));
+}
+
+// Import gets its own card right after the playthroughs: it's the first thing people with existing progress look for.
 function renderImport() {
   const sec = root.querySelector('#sec-importar');
   const ta = h('textarea', { id: 'imp-text', rows: '5', placeholder: '{"checked": {"c-starwell": true}}', 'aria-label': t('mas.importar.pegar') });

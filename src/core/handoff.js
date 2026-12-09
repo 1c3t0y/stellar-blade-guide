@@ -3,6 +3,7 @@
 import { nearby, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
 import { fullName } from './catalog.js';
 import { PARTIDAS, profileName } from './progress.js';
+import { describir } from './seguimiento.js';
 import { t } from '../i18n/index.js';
 
 export const MAX_CHARS = 14000;
@@ -21,13 +22,15 @@ export const CLAUDE_URL = 'https://claude.ai/new';
  */
 export function buildHandoffText(o) {
   const { catalog, progress } = o;
-  const visible = o.visible || (() => true);
+  // Only what the playthrough tracks (if it chose): nearby, summary and pending items.
+  const visible = (it) => (o.visible ? o.visible(it) : true) && progress.sigue(it);
   const reg = o.region ? catalog.REG.get(o.region) : null;
   const lines = [];
   lines.push(t('txt.hola'));
   lines.push('');
   lines.push(t('txt.partida'));
   lines.push(t('txt.perfil', { nombre: profileName(progress.active), tipo: profileName({ nombre: PARTIDAS[progress.active.partida] }) }));
+  if (progress.seguidas) lines.push('- ' + t('txt.seguir', { lista: describir(progress.seguidas, catalog) }));
   if (reg) lines.push(t('txt.region', { region: reg.nombre }));
   let res = null;
   if (reg && (o.origen || o.campamento)) {
@@ -61,8 +64,9 @@ export function buildHandoffText(o) {
   }
   if (reg) {
     const prio = ['traje', 'lata', 'campamento', 'beta-core', 'pez', 'lagrima', 'contrasena', 'foto'];
-    const pend = items.filter((i) => catalog.inRegion(i, reg.id) && prio.includes(i.cat) && !progress.isDone(i.id))
-      .sort((a, b) => prio.indexOf(a.cat) - prio.indexOf(b.cat)).slice(0, 30);
+    const orden = (c) => { const i = prio.indexOf(c); return i < 0 ? prio.length : i; };
+    const pend = items.filter((i) => catalog.inRegion(i, reg.id) && (progress.seguidas || prio.includes(i.cat)) && !progress.isDone(i.id))
+      .sort((a, b) => orden(a.cat) - orden(b.cat)).slice(0, 30);
     if (pend.length) {
       lines.push('');
       lines.push(t('txt.pendientes', { region: reg.nombre }));

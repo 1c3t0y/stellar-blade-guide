@@ -11,6 +11,7 @@ Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar 
 - **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, modo edición para corregir puntos y agregar pines, y la opción de ver los puntos encima de tu propia captura del mapa del juego.
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
+- **Elige qué seguir** en cada partida: todo (100%), solo el platino, todos los trajes o las categorías que quieras (por ejemplo, platino + Body Cores). La Lista, el Mapa, Cerca y el Progreso muestran solo eso; si buscas algo por nombre, aparece igual.
 - **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.
 - **Modo sin spoilers**: eliges hasta qué región vas y se ocultan jefes, regiones y finales posteriores.
 
@@ -54,7 +55,7 @@ Guardar tu progreso en un artifact pide un plan de pago de Claude.
 1. Sube **solo `index.html`** a un chat normal de Claude, sin el zip, y pide: *"Publica este archivo tal como está, como artifact con las capacidades `db`, `user`, `sample` y `downloads`."*
 2. Abre el artifact. Empieza privado: solo tú lo ves.
 3. **Si ya tenías progreso en otro lado:**
-   1. Primero, en **Más → Partidas → Tipo de partida**, elige la tuya (por ejemplo, **NG+ o posterior**). Las marcas entran en la partida activa.
+   1. Primero, en **Más → Tus partidas → Editar → Tipo de partida**, elige la tuya (por ejemplo, **NG+ o posterior**). Las marcas entran en la partida activa.
    2. Luego, en **Más → Importar progreso**, elige tu archivo.
 
 El progreso se guarda en tu cuenta, en `data/users/<tu id>/progress`. Si el chat no puede publicar el archivo, pide lo mismo en [Claude Code](https://code.claude.com/docs/en/artifacts), desde la carpeta donde lo tengas.

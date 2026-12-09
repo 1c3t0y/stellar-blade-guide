@@ -352,6 +352,7 @@ function drawMarkers() {
   for (const it of app.catalog.items) {
     if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
+    if (it.cat !== 'campamento' && !app.progress.sigue(it)) continue; // camps always: they're how you find your way
     const pos = effectivePos(it, app.puntos.mover, app.catalog);
     if (!pos || pos.viaCampamento) continue;
     const done = app.progress.isDone(it.id);
@@ -375,7 +376,7 @@ function drawSpots(force) {
   let n = 0;
   for (const l of app.catalog.lugares) {
     if (l.region !== currentRegion || markerById.has(l.id)) continue;
-    if (cats && !cats.has('pez') && l.id !== force) continue;
+    if ((cats && !cats.has('pez')) || !app.progress.sigue('pez')) { if (l.id !== force) continue; }
     const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
     const faltan = peces.filter((p) => !app.progress.isDone(p.id)).length;
     const title = t(faltan ? 'mapa.pesca.faltan' : 'mapa.pesca.completo', { lugar: l.nombre, n: faltan });
@@ -518,7 +519,7 @@ export function updateNearby() {
   let res = null;
   if (c.region === currentRegion && (c.origen || c.campamento)) {
     try {
-      res = nearby(app.catalog, app.progress, { region: currentRegion, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it), overrides: app.puntos.mover });
+      res = nearby(app.catalog, app.progress, { region: currentRegion, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it) && (app.progress.sigue(it) || (c.cats || []).includes(it.cat)), overrides: app.puntos.mover });
       originMarker = L.marker(ll(res.origen, c.campamento), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin me"></span>', iconSize: [30, 30], iconAnchor: [15, 15] }), title: t('mapa.aqui'), keyboard: false, interactive: false }).addTo(map);
     } catch { res = null; }
   }
@@ -578,7 +579,7 @@ export function showItems(sel) {
 }
 
 function fillCapas(panel) {
-  const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id && (i.pos || i.lugares)));
+  const cats = app.catalog.categorias.filter((c) => (c.id === 'campamento' || app.progress.sigue(c.id)) && app.catalog.items.some((i) => i.cat === c.id && (i.pos || i.lugares)));
   const sel = visibleCats();
   const quick = (val) => () => { app.ui.mapa.capas = val; app.saveUI(); drawMarkers(); fillCapas(panel); };
   clear(panel).append(h('div', { class: 'row-btns' },

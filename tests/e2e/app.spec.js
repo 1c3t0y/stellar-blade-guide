@@ -87,9 +87,77 @@ test('manifest with original icons', async ({ request }) => {
 test('playthroughs: choosing the type changes the name and saves by itself', async ({ page }) => {
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mas]');
-  await page.getByLabel('Tipo de partida').first().selectOption('ngp');
+  await page.getByRole('button', { name: 'Editar «Primera partida»' }).click();
+  await page.getByRole('combobox', { name: 'Tipo de partida', exact: true }).selectOption('ngp');
   await expect(page.getByLabel('Nombre')).toHaveValue('NG+');
+  await expect(page.locator('#sec-perfiles .profile-name')).toHaveText('NG+');
   await page.reload();
-  await expect(page.getByLabel('Nombre')).toHaveValue('NG+');
   await expect(page.locator('#perfil')).toContainText('NG+');
+  await page.click('.tabs button[data-view=mas]');
+  await expect(page.locator('#sec-perfiles .profile-name')).toHaveText('NG+');
+});
+
+test('playthroughs: deleting asks first; the only one starts over', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.evaluate(() => localStorage.setItem('sbg.progreso.v1', JSON.stringify({ perfiles: [
+    { id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 'c-starwell': true } },
+    { id: 'p2', nombre: 'NG+', partida: 'ngp', checked: { 'c-liquid-fire': true } }], perfilActivo: 'p2' })));
+  await page.reload();
+  await page.click('.tabs button[data-view=mas]');
+  const tarjetas = page.locator('#sec-perfiles .profile-name');
+  await expect(tarjetas).toHaveText(['Primera partida', 'NG+']);
+  // Cancel keeps everything.
+  await page.getByRole('button', { name: 'Borrar «NG+»' }).click();
+  await expect(page.locator('dialog.ask')).toContainText('¿Borrar la partida «NG+»?');
+  await page.locator('dialog.ask').getByRole('button', { name: 'Cancelar' }).click();
+  await expect(tarjetas).toHaveText(['Primera partida', 'NG+']);
+  // Confirming deletes it, and the other one is the one in use.
+  await page.getByRole('button', { name: 'Borrar «NG+»' }).click();
+  await page.locator('dialog.ask').getByRole('button', { name: 'Sí, borrar' }).click();
+  await expect(tarjetas).toHaveText(['Primera partida']);
+  await expect(page.locator('#toast')).toContainText('Partida borrada');
+  await expect(page.locator('#perfil option')).toHaveCount(1);
+  await expect(page.locator('#sec-perfiles .profile.active')).toContainText('Marcadas en esta partida: 1');
+  // The only one: it warns and starts over with an empty playthrough.
+  await page.getByRole('button', { name: 'Borrar «Primera partida»' }).click();
+  await expect(page.locator('dialog.ask')).toContainText('es tu única partida');
+  await page.locator('dialog.ask').getByRole('button', { name: 'Borrar y empezar de cero' }).click();
+  await expect(page.locator('#sec-perfiles .profile.active')).toContainText('Marcadas en esta partida: 0');
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
+  expect(st.perfiles).toHaveLength(1);
+  expect(st.perfiles[0].checked).toEqual({});
+});
+
+test('what to track: platinum hides what no trophy asks for, a search still finds it, and it is kept per playthrough', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mas]');
+  await expect(page.locator('#seg-todo')).toHaveAttribute('aria-pressed', 'true');
+  await page.click('#seg-platino');
+  await expect(page.locator('#seg-platino')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('#seg-todo')).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.locator('#sec-seguir')).toContainText('bastan 30 trajes');
+  await expect(page.locator('#seg-platino')).toBeFocused();
+  // The list: no requests, but searching by name finds one.
+  await page.click('.tabs button[data-view=lista]');
+  await expect(page.locator('#view-lista .cat-chips')).not.toContainText('Peticiones del tablón');
+  await expect(page.locator('.list-summary')).toContainText('que no sigues');
+  await page.fill('#f-q', 'Lurker Hunt');
+  await expect(page.locator('[data-open="r-lurker-hunt"]').first()).toBeVisible();
+  await page.fill('#f-q', '');
+  await expect(page.locator('#f-cat optgroup')).toHaveAttribute('label', 'No las sigues');
+  // Progress counts only that, and links back to the choice.
+  await page.click('.tabs button[data-view=progreso]');
+  await expect(page.locator('#view-progreso')).toContainText('Sigues: Platino.');
+  await page.click('#prog-seguir');
+  await expect(page.locator('#sec-seguir h2')).toBeFocused();
+  // Kept after reloading, and only in this playthrough's data.
+  await page.reload();
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
+  expect(st.perfiles[0].seguir).toContain('trofeo');
+  expect(st.perfiles[0].seguir).not.toContain('peticion');
+  // Back to everything.
+  await page.click('.tabs button[data-view=mas]');
+  await page.click('#seg-todo');
+  await page.click('.tabs button[data-view=lista]');
+  await expect(page.locator('.list-summary')).not.toContainText('que no sigues');
 });

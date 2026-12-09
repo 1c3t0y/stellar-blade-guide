@@ -371,7 +371,7 @@ textarea.pregunta { font-family: inherit; font-size: 1rem; }
 .toc { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 0 12px; padding-bottom: 4px; }
 .toc a { flex: none; }
 .toc a { font-size: .85rem; padding: 6px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--text); min-height: 36px; display: inline-flex; align-items: center; }
-.mech, #prog-trofeos { scroll-margin-top: 120px; }
+.mech, #prog-trofeos, #view-mas .card { scroll-margin-top: 120px; }
 input[type="number"] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 8rem; }
 
 .pin.spot { width: 28px; height: 28px; margin: 2px; background: #00838f; }
@@ -385,3 +385,29 @@ input[type="number"] { font: inherit; color: var(--text); background: var(--surf
 #ir-importar { margin-top: 10px; }
 #sec-importar summary { min-height: 44px; display: list-item; padding: 10px 0; cursor: pointer; }
 .file-btn { position: relative; }
+.profile { padding: 10px 12px; }
+.profile-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.profile-info { display: grid; gap: 2px; min-width: 0; }
+.profile-name { font-size: 1.05rem; overflow-wrap: anywhere; }
+.profile .row-btns { margin: 8px 0 0; }
+.profile-edit { border-top: 1px solid var(--border); margin-top: 10px; padding-top: 10px; display: grid; gap: 10px; }
+.profile-edit .row-btns { margin: 4px 0; }
+.profile-edit > .btn { justify-self: start; }
+.profile-new { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 4px; }
+.profile-new .row-btns { align-items: flex-end; }
+.profile-new .field { margin: 0; }
+.profile-help { margin-top: 12px; }
+.profile-help summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; }
+.profile-head > .btn, .profile-head > .badge { flex: none; white-space: nowrap; }
+/* What to track */
+.atajos { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin: 10px 0; }
+.atajo { display: grid; gap: 4px; align-content: start; text-align: left; padding: 10px 12px; min-height: 44px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+.atajo .small { color: var(--muted); }
+.atajo[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-soft); }
+.atajo[aria-pressed="true"] .small { color: var(--text); }
+.seg-detalle summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 600; }
+.seg-detalle fieldset { border: 0; padding: 0; margin: 0; }
+.seg-cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 2px 12px; }
+.seg-cats .toggle { display: flex; align-items: center; gap: 8px; min-height: 40px; }
+.seg-cats .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
+.seg-cats small { margin-left: auto; }
