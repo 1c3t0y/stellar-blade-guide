@@ -1,6 +1,6 @@
 import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
-import { progressBar, plainName, nameNodes } from './common.js';
+import { progressBar, plainName, nameNodes, plegar } from './common.js';
 import { openDetail } from './detail.js';
 import { renderMechanics } from './mechanics.js';
 import { profileName } from '../core/progress.js';
@@ -44,12 +44,17 @@ export function render() {
   const items = app.catalog.items.filter((i) => app.visible(i) && app.progress.sigue(i));
   const all = app.progress.counts(items);
   const secs = (app.catalog.mecanicas?.secciones || []).filter((x) => !x.region || app.regionVisible(x.region));
-  root.append(h('nav', { class: 'toc', 'aria-label': t('progreso.secciones') },
+  const toc = h('nav', { class: 'toc', 'aria-label': t('progreso.secciones') },
     h('a', { href: '#prog-trofeos' }, t('progreso.trofeos')), h('a', { href: '#mec-lily-registro' }, t('lily.titulo')),
-    secs.map((x) => h('a', { href: '#mec-' + x.id }, app.sinSpoilers(x.titulo)))));
+    secs.map((x) => h('a', { href: '#mec-' + x.id }, app.sinSpoilers(x.titulo))));
+  root.append(toc);
+  plegar(toc, 'progreso-temas');
+  // Total, bar and percentage on one aligned line.
   root.append(h('h2', null, t('progreso.titulo') + ' · ' + profileName(app.progress.active)),
-    h('p', { class: 'big-num' }, h('strong', null, `${all.done} / ${all.total}`), ` (${all.total ? Math.round((all.done / all.total) * 100) : 0}%)`),
-    progressBar(all.done, all.total),
+    h('div', { class: 'avance avance-total' },
+      h('strong', { class: 'avance-num' }, `${all.done} / ${all.total}`),
+      progressBar(all.done, all.total),
+      h('span', { class: 'avance-pct' }, `${all.total ? Math.round((all.done / all.total) * 100) : 0}%`)),
     h('p', { class: 'small seguir-linea' }, t('seguir.progreso', { nombre: app.progress.seguimiento.nombre }), ' ',
       h('button', { type: 'button', class: 'linklike', id: 'prog-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))));
 
@@ -62,8 +67,8 @@ export function render() {
     catList.append(h('li', null,
       h('button', { type: 'button', class: 'linklike', onclick: () => { Object.assign(app.ui.filtro, { cat: c.id, region: '', q: '' }); app.saveUI(); app.emit('ir', 'lista'); } },
         h('span', { class: 'dot', style: { '--c': c.color }, 'aria-hidden': 'true' }), c.nombre),
-      h('span', { class: 'count' }, `${n.done} / ${n.total}`),
-      progressBar(n.done, n.total, `${c.nombre}: ${t('comun.de', { n: n.done, total: n.total })}`)));
+      progressBar(n.done, n.total, `${c.nombre}: ${t('comun.de', { n: n.done, total: n.total })}`),
+      h('span', { class: 'count' }, `${n.done} / ${n.total}`)));
   }
   root.append(h('h3', null, t('progreso.porcategoria')), catList);
 

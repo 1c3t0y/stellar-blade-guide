@@ -112,6 +112,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-09.
 
 ## Log
 
+- 2026-12-09: the chip strips (categories in the List, Nearby and Home; topics in Progress) no longer run off the screen: they go in aligned rows and, if they don't fit in 2–3 rows, the last chip is "Show all (N)"; the chosen one always shows. The List summary and the Progress total are one line (count, bar, %), and each Progress category is name, bar and count in aligned columns (two columns on desktop).
 - 2026-12-09: after opening the List from Progress (or Home), the chips and selects stopped filtering and the filter couldn't be cleared: those screens replaced the filters object and the List kept changing the old one. Now they change it in place, the List reads the filters when it uses them and its controls show the filter in use.
 - 2026-12-09: marking something in the List or Nearby no longer sends the page back to the top: it stays where it was and the focus stays on the checkbox (or the one now in its place).
 - 2026-12-09: **Home** is a permanent tab, the first in the bar. Tabs take the width of their label so all seven fit from 320px.

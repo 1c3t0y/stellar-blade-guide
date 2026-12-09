@@ -509,4 +509,6 @@ export default {
   'tool.fuera.marcar': 'They aren\'t in the player\'s tracking profile ({nombre}) and weren\'t changed: {nombres}. Tell them their profile doesn\'t include them.',
   'tool.fuera.mapa': 'Those items aren\'t in the player\'s tracking profile ({nombre}), so the map doesn\'t show them.',
   'mapa.centrar': 'Center the map: see the whole region',
+  'chips.todas': 'Show all ({n})',
+  'chips.menos': 'Show fewer',
 };

@@ -2,7 +2,7 @@
 import { app } from '../app.js';
 import { h, t, clear, sinSaltar } from '../lib/dom.js';
 import { nearby, distanceLabel, directionLabel, nearestCamp } from '../core/nearby.js';
-import { plainName, catOf } from './common.js';
+import { plainName, catOf, plegar } from './common.js';
 import { openDetail } from './detail.js';
 
 let root;
@@ -75,8 +75,9 @@ function fill() {
     if (!app.progress.sigue(cat.id)) continue; // only what the tracking profile includes
     if (!app.catalog.items.some((i) => i.cat === cat.id && app.catalog.inRegion(i, c.region) && (i.pos || i.lugares || i.campamento))) continue;
     chips.append(h('button', { type: 'button', class: 'chip' + (sel.has(cat.id) ? ' on' : ''), 'data-cat': cat.id, 'aria-pressed': String(sel.has(cat.id)), style: { '--c': cat.color } },
-      h('span', { class: 'dot', 'aria-hidden': 'true' }), cat.nombre));
+      h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', { class: 'chip-txt' }, cat.nombre)));
   }
+  plegar(chips, 'cerca');
   renderResults();
 }
 

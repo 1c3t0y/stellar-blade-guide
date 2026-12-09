@@ -139,7 +139,7 @@ export function render() {
         h('h3', { id: 'inicio-falta-h' }, t('inicio.pendiente', { region: app.regionName(region) })),
         porCat.length
           ? h('div', { class: 'cat-chips' }, porCat.map(([c, n]) => h('button', { type: 'button', class: 'chip', style: { '--c': c.color }, onclick: irLista(c.id, region) },
-            h('span', { class: 'dot', 'aria-hidden': 'true' }), c.nombre, ' ', h('small', null, String(n)))))
+            h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', { class: 'chip-txt' }, c.nombre), h('small', null, String(n)))))
           : h('p', null, t('inicio.pendiente.nada', { region: app.regionName(region) }))));
     }
 

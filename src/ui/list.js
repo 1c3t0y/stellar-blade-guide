@@ -2,7 +2,7 @@ import { app } from '../app.js';
 import { h, t, clear, sinSaltar } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { plain } from '../core/slug.js';
-import { nameNodes, itemBadges, progressBar, counter, plainName } from './common.js';
+import { nameNodes, itemBadges, progressBar, counter, plainName, plegar } from './common.js';
 import { openDetail } from './detail.js';
 import { profileName } from '../core/progress.js';
 
@@ -132,16 +132,24 @@ export function render() {
     if (!ofCat.length) continue;
     const cnt = app.progress.counts(ofCat);
     chips.append(h('button', { type: 'button', class: 'chip' + (f.cat === c.id ? ' on' : ''), 'data-cat': c.id, 'aria-pressed': f.cat === c.id ? 'true' : 'false', style: { '--c': c.color } },
-      h('span', { class: 'dot', 'aria-hidden': 'true' }), c.nombre, ' ', h('small', null, `${cnt.done}/${cnt.total}`)));
+      h('span', { class: 'dot', 'aria-hidden': 'true' }), h('span', { class: 'chip-txt' }, c.nombre), h('small', null, `${cnt.done}/${cnt.total}`)));
   }
+  plegar(chips, 'lista');
 
+  // One aligned line: count, bar, percentage. What's left out goes on the line below.
   const summary = root.querySelector('.list-summary');
-  clear(summary).append(
-    h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos'), ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null,
-      noSigue ? h('span', { class: 'muted' }, ' · ' + t('seguir.fuera', { n: noSigue.toLocaleString(lang()) }) + ' · ') : null,
-      noSigue ? h('button', { type: 'button', class: 'linklike', id: 'ir-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar')) : null),
-    progressBar(done, total, t('lista.resumen', { n: done, total })),
-  );
+  const notas = [
+    ocultosSpoiler ? t('lista.ocultos', { n: ocultosSpoiler }) : null,
+    noSigue ? t('seguir.fuera', { n: noSigue.toLocaleString(lang()) }) : null,
+  ].filter(Boolean);
+  clear(summary).append(...[
+    h('div', { class: 'avance' },
+      h('span', { class: 'avance-num' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos')),
+      progressBar(done, total, t('lista.resumen', { n: done, total })),
+      h('span', { class: 'avance-pct' }, `${total ? Math.round((done / total) * 100) : 0}%`)),
+    notas.length ? h('p', { class: 'small muted sum-notas' }, notas.join(' · '),
+      noSigue ? [' · ', h('button', { type: 'button', class: 'linklike', id: 'ir-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))] : null) : null,
+  ].filter(Boolean));
 
   if (app.progress.perfiles.every((p) => !Object.keys(p.checked).length)) {
     summary.append(h('button', { type: 'button', class: 'btn wide', id: 'ir-importar', onclick: () => app.emit('ir-mas', 'sec-importar') }, '📂 ' + t('lista.importar')));

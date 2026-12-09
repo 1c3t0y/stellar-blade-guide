@@ -112,6 +112,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-09.
 
 ## Bitácora
 
+- 2026-12-09: las tiras de chips (categorías en Lista, Cerca e Inicio; temas en Progreso) ya no se salen de la pantalla: van en renglones alineados y, si no caben en 2–3 renglones, el último chip es «Ver todas (N)»; el elegido siempre se ve. El resumen de la Lista y el total de Progreso son una sola línea (cuenta, barra, %), y cada categoría de Progreso es nombre, barra y cuenta en columnas alineadas (dos columnas en escritorio).
 - 2026-12-09: al entrar a la Lista desde Progreso (o desde el Inicio), los chips y selectores dejaban de filtrar y no se podía quitar el filtro: esas pantallas reemplazaban el objeto de filtros y la Lista seguía modificando el anterior. Ahora lo cambian en su lugar, la Lista lee los filtros al usarlos y sus controles muestran el filtro en uso.
 - 2026-12-09: marcar algo en la Lista o en Cerca ya no regresa la página hasta arriba: se queda donde estaba y el foco sigue en la casilla (o en la que quedó en su lugar).
 - 2026-12-09: **Inicio** es una pestaña fija, la primera de la barra. Las pestañas toman el ancho de su texto para que las siete quepan desde 320 px.

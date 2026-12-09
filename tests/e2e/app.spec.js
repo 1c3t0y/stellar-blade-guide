@@ -315,6 +315,7 @@ test('from Progress to the List: the filter applies, the chips change and clear 
   await page.click('#view-lista .cat-chips button[data-cat=lata]');
   await expect(page.locator('#f-cat')).toHaveValue('');
   expect((await ids()).some((id) => !id.startsWith('c-'))).toBe(true);
+  if (!(await page.locator('#view-lista .cat-chips button[data-cat=pez]').isVisible())) await page.click('#view-lista .cat-chips .chip-mas'); // folded on phones
   await page.click('#view-lista .cat-chips button[data-cat=pez]');
   await expect(page.locator('#f-cat')).toHaveValue('pez');
   expect((await ids()).every((id) => id.startsWith('p-'))).toBe(true);
@@ -326,4 +327,37 @@ test('from Progress to the List: the filter applies, the chips change and clear 
   await expect(page.locator('#f-region')).toHaveValue('');
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.ui.v1')).filtro);
   expect(st.region).toBe('');
+});
+
+test('chip groups fold into aligned rows with "Show all", and the summary bar is one line', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=lista]');
+  const chips = page.locator('#view-lista .cat-chips');
+  const mas = chips.locator('.chip-mas');
+  await expect(mas).toHaveText(/Ver todas \(\d+\)/);
+  await expect(mas).toHaveAttribute('aria-expanded', 'false');
+  const visibles = await chips.locator('button[data-cat]:visible').count();
+  expect(visibles).toBeLessThan(await chips.locator('button[data-cat]').count());
+  // Every row starts at the same x: a grid, not a strip that runs off the screen.
+  const xs = await chips.locator('button:visible').evaluateAll((els) => els.map((e) => Math.round(e.getBoundingClientRect().right)));
+  expect(Math.max(...xs)).toBeLessThanOrEqual(390);
+  await mas.click();
+  await expect(mas).toHaveText('Ver menos');
+  await expect(mas).toBeFocused();
+  expect(await chips.locator('button[data-cat]:visible').count()).toBe(await chips.locator('button[data-cat]').count());
+  await mas.click();
+  // A category picked in the select shows even when its chip would be folded.
+  await page.selectOption('#f-cat', 'documento');
+  await expect(chips.locator('button[data-cat=documento]')).toBeVisible();
+  await expect(chips.locator('button[data-cat=documento]')).toHaveAttribute('aria-pressed', 'true');
+  // The summary: count, bar and percentage, nothing else.
+  await expect(page.locator('#view-lista .list-summary')).not.toContainText('null');
+  await expect(page.locator('#view-lista .avance-pct')).toHaveText(/^\d+%$/);
+  // Progress: the topics fold too, and each category is name, bar and count on one line.
+  await page.click('.tabs button[data-view=progreso]');
+  await expect(page.locator('#view-progreso .toc .chip-mas')).toBeVisible();
+  const fila = page.locator('#view-progreso .cat-progress li').first();
+  const tops = await fila.locator(':scope > *').evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }));
+  expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(6);
 });

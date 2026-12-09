@@ -129,7 +129,13 @@ input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--accent)
 .filters .row.two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .filters .toggles { display: flex; flex-wrap: wrap; gap: 4px 16px; }
 .toggle { display: inline-flex; gap: 10px; align-items: center; min-height: 44px; cursor: pointer; }
-.cat-chips { display: flex; gap: 6px; overflow-x: auto; padding: 4px 0 8px; scrollbar-width: thin; }
+/* Chips in aligned rows, all the same width; the count goes to the right. plegar() folds them to a few rows. */
+.cat-chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr)); gap: 6px; padding: 4px 0 10px; }
+.cat-chips .chip { width: 100%; border-radius: 10px; text-align: left; }
+.chip-txt { min-width: 0; }
+.chip small { margin-left: auto; padding-left: 4px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.cat-chips .chip-mas { justify-content: center; color: var(--accent); font-weight: 600; }
+.chip[hidden], .toc > [hidden] { display: none; }
 .chip {
   flex: none; font: inherit; font-size: .85rem; min-height: 40px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
   background: var(--surface); color: var(--text); border: 1px solid var(--border); display: inline-flex; align-items: center; gap: 6px;
@@ -139,7 +145,12 @@ input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--accent)
 .dot { width: 12px; height: 12px; border-radius: 50%; background: var(--c, var(--muted)); display: inline-block; flex: none; }
 
 .list-summary { margin: 4px 0 12px; }
-.sum-line { margin-bottom: 4px; }
+/* Count, bar and percentage on one line (List and Progress). */
+.avance { display: grid; grid-template-columns: auto minmax(3rem, 1fr) auto; gap: 10px; align-items: center; }
+.avance-pct { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
+.avance-total { margin: 0 0 8px; font-size: 1.1rem; grid-template-columns: auto minmax(3rem, 1fr) 4.6rem; }
+.avance-total .bar { height: 12px; }
+.sum-notas { margin: 4px 0 0; }
 .bar { height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
 .bar-fill { display: block; height: 100%; background: var(--accent); border-radius: 999px; transition: width .2s; }
 .count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: .875rem; margin-left: auto; }
@@ -258,9 +269,14 @@ body:has(#view-mapa.alineando:not([hidden])) .fab { display: none; }
 
 /* Progress */
 .big-num { font-size: 1.1rem; margin: 0 0 6px; }
-.cat-progress { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
-.cat-progress li { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: center; }
-.cat-progress .bar { grid-column: 1 / -1; }
+.cat-progress { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 25rem), 1fr)); gap: 6px 36px; }
+/* Name, bar and count in the same three columns on every row. */
+.cat-progress li { display: grid; grid-template-columns: minmax(0, 10.5rem) minmax(3rem, 1fr) 4.6rem; gap: 10px; align-items: center; min-height: 36px; }
+.cat-progress .linklike { text-align: left; }
+.cat-progress .count { text-align: right; font-variant-numeric: tabular-nums; }
+@media (min-width: 600px) {
+  .cat-progress li { grid-template-columns: minmax(0, 14rem) minmax(3rem, 1fr) 4.6rem; }
+}
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: var(--radius); margin: 12px 0; background: var(--surface); }
 .grid-table { border-collapse: collapse; font-size: .8rem; min-width: 100%; }
 .grid-table caption { text-align: left; padding: 8px 10px; font-weight: 600; }
@@ -368,9 +384,9 @@ body.con-chat[data-view="claude"] .foot { display: none; }
 
 textarea.pregunta { font-family: inherit; font-size: 1rem; }
 
-.toc { display: flex; flex-wrap: nowrap; overflow-x: auto; gap: 6px; margin: 0 0 12px; padding-bottom: 4px; }
-.toc a { flex: none; }
-.toc a { font-size: .85rem; padding: 6px 10px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--text); min-height: 36px; display: inline-flex; align-items: center; }
+.toc { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 6px; margin: 0 0 14px; }
+.toc a, .toc .chip-mas { font-size: .85rem; padding: 6px 10px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--text); min-height: 40px; display: flex; align-items: center; }
+.toc .chip-mas { justify-content: center; color: var(--accent); font-weight: 600; font-family: inherit; cursor: pointer; }
 .mech, #prog-trofeos, #view-mas .card { scroll-margin-top: 120px; }
 input[type="number"] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 8rem; }
 
@@ -430,6 +446,5 @@ input[type="number"] { font: inherit; color: var(--text); background: var(--surf
 .inicio-avance .big-num { margin: 4px 0; }
 .inicio-marcas { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; gap: 6px; }
 #view-inicio .card h3 { margin: 0 0 8px; }
-#view-inicio .cat-chips { flex-wrap: wrap; overflow: visible; }
 .map-centrar { width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 4px; background: #fff; color: #222; font-size: 22px; line-height: 1; cursor: pointer; padding: 0; }
 .map-centrar:hover { background: #f4f4f4; }

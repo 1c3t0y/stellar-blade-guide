@@ -509,4 +509,6 @@ export default {
   'tool.fuera.marcar': 'No están en el perfil de seguimiento del jugador ({nombre}) y no se cambiaron: {nombres}. Dile que su perfil no los incluye.',
   'tool.fuera.mapa': 'Esos objetos no están en el perfil de seguimiento del jugador ({nombre}), así que el mapa no los muestra.',
   'mapa.centrar': 'Centrar el mapa: ver toda la región',
+  'chips.todas': 'Ver todas ({n})',
+  'chips.menos': 'Ver menos',
 };
