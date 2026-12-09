@@ -24,7 +24,7 @@ Second open area. The game has no map of this region, so this guide's schematic 
 ## Fishing and Clyde's rewards
 Fishing unlocks with the quest Looking Glass at the Oasis in the Great Desert. Clyde sells bait and upgrades in exchange for fishing points.
 - Bait: Small Shrimp (small fish), Wriggling Insect (medium), Fish Slice (large), Special Bait (giant) and Fantastic Bait (jumbo, only with this bait; unlocked by the request Where Is The Fantastic Bait). Strange Bait raises the chance of catching boxes and items.
-- The 7 fishing spots: Oasis (Great Desert), the pond on the way from Xion to Wasteland, the cave north of the Solar Tower and the Plant (Wasteland), the giant clock and the sewer (Eidos 7), and the Atelier (Eidos 9). On the map, each one lists its fish and the bait.
+- The 7 fishing spots: Oasis (Great Desert), the pond on the way from Xion to Wasteland, the cave north of the Solar Tower and the Plant (Wasteland), the giant clock and the sewer (Eidos 7; only GamesRadar lists the sewer), and the Atelier (Eidos 9). On the map, each one lists its fish and the bait.
 - Player tip: with fish of 2 stars or more, exclamation marks appear when they bite. If you're after a rare one, don't pull until you see them; that way you don't waste bait.
 - Fishing upgrades at Clyde's shop: Fishing Data (200 points), Advanced Fishing Data (600) and Fantastic Fishing Data (1,200). Best Fishing Data is the reward for the request A Gift for a Fishing Maniac. If one doesn't show up, fish more and come back.
 - It's worth turning on "Fishing Controls Replacement" in the accessibility settings: you just hold the button instead of pressing it repeatedly.
