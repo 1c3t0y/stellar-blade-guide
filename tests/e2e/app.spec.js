@@ -225,7 +225,9 @@ test('map: the center button brings back the whole region after zooming in', asy
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mapa]');
   const mapa = page.locator('#leaflet');
+  await page.waitForTimeout(400); // the map fits the region a moment after it shows
   const inicial = await mapa.getAttribute('data-zoom');
+  expect(inicial).not.toBe('cerca');
   for (let i = 0; i < 6; i++) { await page.click('.leaflet-control-zoom-in'); await page.waitForTimeout(350); } // Leaflet ignores clicks mid-animation
   await expect(mapa).toHaveAttribute('data-zoom', 'cerca');
   await page.click('#m-centrar');
