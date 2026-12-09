@@ -97,6 +97,12 @@ test('align: the points are on the image right away; the area and a few camps ma
   expect(await page.locator('#m-alinear-ref').inputValue()).not.toBe(antes);
   await ubicar(page, 4);
   await expect(page.locator('#m-alinear-panel')).toContainText('4 acomodados');
+  // The last one, undone and placed again.
+  await page.click('#m-deshacer');
+  await expect(page.locator('.pin.ref.puesto')).toHaveCount(3);
+  await expect(page.locator('#m-alinear-panel')).toContainText('3 acomodados');
+  await tocar(page, real(CAMPS[await page.locator('#m-alinear-ref').inputValue()].pos));
+  await expect(page.locator('#m-alinear-panel')).toContainText('4 acomodados');
   await page.click('#m-alinear-listo');
   expect(await error(page, 'Starwell', real(LATAS['c-starwell'].pos))).toBeLessThan(0.02);
   // "Cerca de mí" measures from the tapped spot of the image.
@@ -164,9 +170,22 @@ test('align: a point dragged on the image stays there, also corrects the schemat
   const pos = sola.pos;
   expect(st.mover[sola.id].x).toBeLessThan(pos.x);
   expect(st.mover[sola.id].y).toBeGreaterThan(pos.y);
+  const corregidos = () => page.evaluate(() => { const p = JSON.parse(localStorage.getItem('sbg.puntos.v1')); return [Object.keys(p.mover), Object.keys(p.alin['great-desert'].fijos)]; });
+  // A move by accident: "Deshacer" puts everything back as it was, the point included.
+  await page.click('#m-deshacer');
+  await expect(page.locator('#toast')).toContainText('Cambio deshecho');
+  expect(await corregidos()).toEqual([[], []]);
+  const vuelta = await pin.boundingBox();
+  expect(Math.hypot(vuelta.x - m.x, vuelta.y - m.y)).toBeLessThan(2);
+  // The point's own card also puts it back where the guide has it.
+  await page.mouse.move(x, y);
+  await page.mouse.down();
+  await page.mouse.move(x - 30, y + 20, { steps: 5 });
+  await page.mouse.up();
+  expect((await corregidos())[0]).toEqual([sola.id]);
   await pin.click();
-  await page.getByRole('button', { name: 'Deshacer' }).click();
-  expect(await page.evaluate(() => { const p = JSON.parse(localStorage.getItem('sbg.puntos.v1')); return [Object.keys(p.mover), Object.keys(p.alin['great-desert'].fijos)]; })).toEqual([[], []]);
+  await page.getByRole('button', { name: 'Volver a la posición de la guía' }).click();
+  expect(await corregidos()).toEqual([[], []]);
 });
 
 test('align: Xion uses its shops and places, the account keeps the alignment but never the image', async ({ page }) => {

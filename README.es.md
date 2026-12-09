@@ -140,6 +140,8 @@ La guía no incluye imágenes del juego, pero puedes usar las tuyas. Xion, Waste
 
 Con 3 o 4 campamentos acomodados cerca de donde andas, esa zona queda bastante bien.
 
+**Si mueves algo sin querer,** toca **Deshacer**, arriba a la derecha del mapa. Revierte los cambios de puntos uno por uno mientras sigas en esa región. En **Modo edición**, la ficha de un punto movido también tiene **Volver a la posición de la guía**.
+
 La imagen se queda en tu dispositivo. En el artifact, la alineación se guarda en tu cuenta: en otro dispositivo solo cargas la misma imagen.
 
 ## Idioma y progreso

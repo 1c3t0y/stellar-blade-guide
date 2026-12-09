@@ -140,6 +140,8 @@ The guide doesn't include images of the game, but you can use your own. Xion, Wa
 
 With 3 or 4 camps placed near where you are, that area gets quite accurate.
 
+**If you move something by accident,** tap **Undo**, at the top right of the map. It reverts changes to the points one at a time while you stay in that region. In **Edit mode**, a moved point's card also has **Back to the guide's position**.
+
 The image stays on your device. In the artifact, the alignment is saved in your account: on another device, just load the same image.
 
 ## Language and progress

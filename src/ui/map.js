@@ -73,6 +73,13 @@ function build() {
     attributionControl: false, zoomControl: false, maxBounds: BOUNDS.pad(0.6), maxBoundsViscosity: 0.8, fadeAnimation: false,
   });
   L.control.zoom({ position: 'bottomleft' }).addTo(map); // at the top it covered the popups on a phone
+  const Undo = L.Control.extend({ onAdd: () => {
+    const b = h('button', { type: 'button', class: 'btn small map-undo', id: 'm-deshacer', title: t('mapa.deshacer.ayuda'), 'aria-label': t('mapa.deshacer.ayuda'), onclick: deshacer }, '↶ ' + t('mapa.deshacer.ultimo'));
+    b.hidden = !historial.length;
+    L.DomEvent.disableClickPropagation(b);
+    return b;
+  } });
+  new Undo({ position: 'topright' }).addTo(map);
   map.fitBounds(BOUNDS);
   const zoomClass = () => { mapEl.dataset.zoom = map.getZoom() < -0.75 ? 'lejos' : map.getZoom() < 0.5 ? 'medio' : 'cerca'; };
   map.on('zoomend', zoomClass);
@@ -118,6 +125,7 @@ export function mapShown() {
 export async function setRegion(regionId) {
   if (!app.regionVisible(regionId)) regionId = app.catalog.regiones.find((r) => app.regionVisible(r.id))?.id || 'eidos-7';
   if (mode === 'alinear') setMode('ver');
+  if (regionId !== currentRegion) historial.length = 0;
   currentRegion = regionId;
   if (bg) URL.revokeObjectURL(bg.url);
   bg = alin = null;
@@ -235,6 +243,36 @@ function esquema(latlng) {
   return { x: clamp(p.x), y: clamp(p.y) };
 }
 
+// ---------- Undo ----------
+// Every change to the points (a drag, a camp placed, a pin, the map's area...) can be undone, one at a time, while
+// the player stays in the region: a point moved by accident doesn't have to stay there.
+const historial = []; // app.puntos as it was before each change
+function antes() {
+  historial.push(JSON.stringify({ mover: app.puntos.mover, pines: app.puntos.pines, alin: app.puntos.alin }));
+  if (historial.length > 50) historial.shift();
+}
+function deshacer() {
+  const s = historial.pop();
+  if (!s) return;
+  const prev = JSON.parse(s);
+  const ahora = Date.now();
+  for (const [r, a] of Object.entries(app.puntos.alin)) {
+    if (JSON.stringify(prev.alin[r]) === JSON.stringify(a)) continue;
+    // The account keeps the most recent alignment of each region: the restored one has to be the newest.
+    prev.alin[r] = { ...(prev.alin[r] || { w: a.w, h: a.h, huella: a.huella, marco: null, pares: {}, fijos: {} }), t: ahora };
+  }
+  Object.assign(app.puntos, prev);
+  marcando = 0;
+  app.savePuntos();
+  app.emit('alineacion');
+  refreshFondo();
+  toast(t('mapa.deshecho'));
+}
+function updateUndo() {
+  const b = root.querySelector('#m-deshacer');
+  if (b) b.hidden = !historial.length;
+}
+
 function saveAlin() {
   app.puntos.alin[currentRegion].t = Date.now();
   app.savePuntos();
@@ -243,6 +281,7 @@ function saveAlin() {
 
 /** The player dragged a point to where it really is. */
 function corregir(id, latlng) {
+  antes();
   const m = raw(latlng);
   if (alin && esReferencia(id)) {
     alinNueva().pares[id] = { x: Math.round(m.x), y: Math.round(m.y) }; // a camp: its neighbors follow it
@@ -252,6 +291,14 @@ function corregir(id, latlng) {
   app.puntos.mover[id] = e;
   if (alin) { alinNueva().fijos[id] = { x: Math.round(m.x), y: Math.round(m.y), ex: e.x, ey: e.y }; return saveAlin(); }
   return soltar(id);
+}
+/** Back to where the guide puts it: forgets the player's corrections of that point. */
+function aSuLugar(id) {
+  antes();
+  delete app.puntos.mover[id];
+  const a = alinData();
+  if (a && (a.pares[id] || a.fijos[id])) { delete a.pares[id]; delete a.fijos[id]; return saveAlin(); }
+  app.savePuntos();
 }
 /** Forgets where the point was on the image. */
 function soltar(id) {
@@ -279,6 +326,7 @@ function iconFor(it, done, pos) {
 }
 
 function drawMarkers() {
+  updateUndo();
   markersLayer.clearLayers();
   markerById.clear();
   if (mode === 'alinear') { drawRefs(); return; }
@@ -368,7 +416,7 @@ function openPopup(it, m) {
     h('div', { class: 'popup-actions' },
       h('label', { class: 'toggle' }, cb, h('span', null, t('item.conseguido'))),
       h('button', { type: 'button', class: 'btn small', onclick: () => { m.closePopup(); openDetail(it.id); } }, t('item.detalles')),
-      mode === 'editar' && app.puntos.mover[it.id] ? h('button', { type: 'button', class: 'btn small', onclick: () => { delete app.puntos.mover[it.id]; soltar(it.id); } }, t('mapa.deshacer')) : null));
+      mode === 'editar' && (app.puntos.mover[it.id] || alinData()?.pares[it.id] || alinData()?.fijos[it.id]) ? h('button', { type: 'button', class: 'btn small', onclick: () => { m.closePopup(); aSuLugar(it.id); } }, t('mapa.deshacer')) : null));
   m.unbindPopup();
   m.bindPopup(content, { maxWidth: 280, autoPanPadding: [20, 20] }).openPopup();
 }
@@ -386,11 +434,11 @@ function drawPins() {
     const m = L.marker(alin && p.img?.de === bg.huella ? toLL(p.img) : ll(p), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin user">★</span>', iconSize: [26, 26], iconAnchor: [13, 13] }), title: p.nota || t('mapa.pin'), keyboard: true, draggable: mode === 'editar' });
     m.on('click', () => {
       const content = h('div', { class: 'popup' }, h('strong', null, t('mapa.pin')), h('p', null, p.nota || t('mapa.pin.sinnota')),
-        h('button', { type: 'button', class: 'btn small', onclick: () => { app.puntos.pines = app.puntos.pines.filter((x) => x !== p); app.savePuntos(); } }, t('mapa.pin.borrar')));
+        h('button', { type: 'button', class: 'btn small', onclick: () => { antes(); app.puntos.pines = app.puntos.pines.filter((x) => x !== p); app.savePuntos(); } }, t('mapa.pin.borrar')));
       m.unbindPopup();
       m.bindPopup(content).openPopup();
     });
-    m.on('dragend', () => { ponerPin(p, m.getLatLng()); app.savePuntos(); });
+    m.on('dragend', () => { antes(); ponerPin(p, m.getLatLng()); app.savePuntos(); });
     m.addTo(pinsLayer);
   }
 }
@@ -434,6 +482,7 @@ async function onMapClick(e) {
     ponerPin(pin, e.latlng);
     const nota = await ask({ texto: t('mapa.pin.nota'), si: t('mapa.pin.agregar'), campo: true });
     if (nota === null) return;
+    antes();
     app.puntos.pines.push({ ...pin, nota: nota.slice(0, 300) });
     app.savePuntos();
   }
@@ -559,11 +608,13 @@ function placeRef(latlng) {
   if (marcando === 2) {
     const marco = { x0: Math.min(esquina.x, m.x), y0: Math.min(esquina.y, m.y), x1: Math.max(esquina.x, m.x), y1: Math.max(esquina.y, m.y) };
     if (marco.x1 - marco.x0 < 30 || marco.y1 - marco.y0 < 30) return; // too small: a second tap on the same corner
+    antes();
     alinNueva().marco = marco;
     marcando = 0;
     return saveAlin();
   }
   if (!refActual) return;
+  antes();
   alinNueva().pares[refActual] = m;
   refActual = siguiente();
   saveAlin();
@@ -598,6 +649,7 @@ function drawRefs() {
 }
 
 function corregirRef(id, latlng, avanzar = false) {
+  antes();
   const m = raw(latlng);
   if (bounds().contains(latlng)) alinNueva().pares[id] = { x: Math.round(m.x), y: Math.round(m.y) };
   if (avanzar) refActual = siguiente();
@@ -622,16 +674,17 @@ function fillAlign(refs, puestos) {
     h('div', { class: 'row-btns' },
       h('button', { type: 'button', class: 'btn primary', id: 'm-alinear-listo', onclick: endAlign }, t('mapa.alinear.listo')),
       marcando ? null : puestos[refActual]
-        ? h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { delete puestos[refActual]; saveAlin(); } }, t('mapa.alinear.quitar'))
+        ? h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { antes(); delete puestos[refActual]; saveAlin(); } }, t('mapa.alinear.quitar'))
         : h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { refActual = siguiente(); drawMarkers(); } }, t('mapa.alinear.saltar'))),
     n < PARES_IDEAL && !marcando ? h('div', { class: 'small' },
       a?.marco || n ? null : h('p', { class: 'muted' }, t('mapa.alinear.marco.ayuda')),
       h('div', { class: 'row-btns' },
         h('button', { type: 'button', class: 'btn small', id: 'm-marco', onclick: () => { marcando = 1; drawMarkers(); } }, t('mapa.alinear.marco')),
-        a?.marco ? h('button', { type: 'button', class: 'btn small', onclick: () => { a.marco = null; saveAlin(); } }, t('mapa.alinear.marco.quitar')) : null)) : null,
+        a?.marco ? h('button', { type: 'button', class: 'btn small', onclick: () => { antes(); a.marco = null; saveAlin(); } }, t('mapa.alinear.marco.quitar')) : null)) : null,
     marcando ? h('button', { type: 'button', class: 'btn small', onclick: () => { marcando = 0; drawMarkers(); } }, t('comun.cancelar')) : null,
     n || a?.marco ? h('button', { type: 'button', class: 'linklike small', id: 'm-alinear-borrar', onclick: async () => {
       if (!await ask({ texto: t('mapa.alinear.borrar.confirmar'), si: t('mapa.alinear.borrar'), peligro: true })) return;
+      antes();
       Object.assign(alinNueva(), { marco: null, pares: {} });
       saveAlin();
     } }, t('mapa.alinear.borrar')) : null].filter(Boolean));
@@ -702,6 +755,7 @@ function fillFondo(panel) {
       h('button', { type: 'button', class: 'btn', onclick: exportCorrections, disabled: !(nMov || nPin) }, t('mapa.correcciones.exportar')),
       h('button', { type: 'button', class: 'btn danger', disabled: !(nMov || nPin), onclick: async () => {
         if (!await ask({ texto: t('mapa.correcciones.confirmar'), si: t('mapa.correcciones.descartar'), peligro: true })) return;
+        antes();
         app.puntos.mover = {};
         app.puntos.pines = [];
         for (const a of Object.values(app.puntos.alin)) if (Object.keys(a.fijos).length) { a.fijos = {}; a.t = Date.now(); }
