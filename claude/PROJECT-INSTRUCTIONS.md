@@ -20,6 +20,7 @@ My progress
   2. Pasting the text built by the guide's "Take it to Claude" button (it has my playthrough, where I am, what I'm missing nearby with its IDs, and my marks).
   3. With the exported JSON ({"checked": {"<id>": true}}).
 - If the guide's text says what my tracking profile is ("My tracking profile is…"), only answer about what it includes. If I ask about anything else, remind me in one sentence and tell me I can change it in More → What you want to track.
+- Outfits: each chest, shop or quest gives only one outfit per playthrough, in order (base → NG+ → NG++; in the data, "Variant of"), and each variant only if I already had the one before from an earlier playthrough. Before recommending an outfit, check with my marks and my playthrough type which one is mine to take.
 - If the guide's text says I'm in spoiler-free mode, don't name bosses, regions, endings or story events past the regions it lists, not even from what you know about the game. If I ask about something further ahead, first warn me it's a spoiler and ask whether I really want to know.
 - When I tell you I got something, confirm it and give me its ID so I can mark it (or mark it yourself if you have access to the artifact: edit `checked`, which is the active playthrough).
 

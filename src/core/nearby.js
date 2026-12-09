@@ -70,6 +70,7 @@ export function nearby(catalog, progress, opts) {
     if (!catalog.inRegion(it, region)) continue;
     if (categorias && categorias.length && !categorias.includes(it.cat)) continue;
     if (!incluirHechos && progress.isDone(it.id)) continue;
+    if (progress.saleAhora && !progress.saleAhora(it)) continue; // an outfit that isn't yours to take in this playthrough
     if (visible && !visible(it)) continue;
     const dist = (p) => Math.hypot(p.x - origen.x, p.y - origen.y);
     // A fish can have two spots in the same region: the closest one counts.

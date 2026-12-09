@@ -11,7 +11,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-planet-diving-suit-7th` Planet Diving Suit (7th) · Starting outfit. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-raven-suit` Raven Suit · Received when you start NG+. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-skin-suit` Skin Suit · Starting outfit. · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-ngp-pink-bear` Pink Bear · Variant of Fluffy Bear. Memories in the Doll. · Req.: NG+ · [g8-trajes, gr-trajes]
+- `s-ngp-pink-bear` Pink Bear · Variant of Fluffy Bear. Memories in the Doll. · Req.: NG+ · Variant of `s-base-fluffy-bear` · [g8-trajes, gr-trajes]
 - `s-extra-crimson-wings` Crimson Wings · Automatic gift from update 1.011. · [g8-trajes, gr-trajes, steam-iron]
 - `s-extra-cyber-illusionist` Cyber Illusionist · Boss Challenge: defeat Raven on Hard. · [g8-trajes, gr-trajes]
 - `s-extra-neurolink-suit` Neurolink Suit · Boss Challenge: all 19 bosses on Normal or Hard. · [g8-trajes, gr-trajes, steam-iron]

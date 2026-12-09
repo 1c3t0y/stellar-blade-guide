@@ -2,6 +2,7 @@ import { app } from '../app.js';
 import { h, t } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { fullName } from '../core/catalog.js';
+import { PARTIDAS } from '../core/progress.js';
 
 export const plainName = fullName;
 
@@ -82,6 +83,15 @@ export function nameNodes(it) {
 
 export function badge(text, cls = '') {
   return h('span', { class: 'badge ' + cls }, text);
+}
+
+/** Why an item isn't yours to take in the active playthrough (outfit chains, playthrough type), or null. */
+export function notaPartida(it) {
+  const e = app.progress.enPartida(it);
+  if (e.estado === 'usado') return t('var.usado', { nombre: app.sinSpoilers(e.otro.nombre) });
+  if (e.estado === 'antes') return t('var.antes', { nombre: app.sinSpoilers(e.otro.nombre) });
+  if (e.estado === 'partida') return PARTIDAS[e.desde] && e.desde !== 'ng' ? t('var.partida', { partida: PARTIDAS[e.desde] }) : t('item.nodisponible');
+  return null;
 }
 
 export function itemBadges(it) {

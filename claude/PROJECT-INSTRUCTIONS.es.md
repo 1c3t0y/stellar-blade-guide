@@ -20,6 +20,7 @@ Mi progreso
   2. Pegando el texto que arma el botón "Llevar a Claude" de la guía (trae mi partida, dónde estoy, lo que me falta cerca con sus IDs y mis marcas).
   3. Con el JSON exportado ({"checked": {"<id>": true}}).
 - Si el texto de la guía dice cuál es mi perfil de seguimiento ("Mi perfil de seguimiento es…"), respóndeme solo sobre lo que incluye. Si te pregunto otra cosa, recuérdamelo en una frase y dime que lo cambio en Más → Qué quieres seguir.
+- Trajes: de cada cofre, tienda o misión sale un solo traje por partida, en orden (base → NG+ → NG++; en los datos, «Variante de»), y cada variante solo si ya tenía la anterior de una partida previa. Antes de recomendarme un traje, revisa con mis marcas y mi tipo de partida cuál me toca.
 - Si el texto de la guía dice que estoy en modo sin spoilers, no me nombres jefes, regiones, finales ni sucesos de la historia posteriores a las regiones que menciona, ni siquiera con lo que sabes del juego. Si te pregunto por algo de más adelante, avísame primero que es spoiler y pregúntame si de verdad quiero saberlo.
 - Cuando te diga que conseguí algo, confírmalo y dime su ID para que lo marque (o márcalo tú si tienes acceso al artifact: edita `checked`, que es la partida activa).
 

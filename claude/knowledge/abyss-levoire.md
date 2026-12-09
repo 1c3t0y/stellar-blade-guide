@@ -8,8 +8,8 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 
 ## Outfits (3)
 - `s-base-planet-diving-suit-3rd` Planet Diving Suit (3rd) · camp. Abyss Levoire Camp #2 · Abyss Levoire, science facility (dodge the lasers). · map 778,288 · [g8-trajes, gr-trajes, ppx-trajes, ppx-abl]
-- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 · Variant of the (3rd). Abyss Levoire. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 · Abyss Levoire, Closed Lobby. · Req.: NG++ · [gr-trajes, steam-iron]
+- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 · Variant of the (3rd). Abyss Levoire. · Req.: NG+ · Variant of `s-base-planet-diving-suit-3rd` · [g8-trajes, gr-trajes]
+- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 · Abyss Levoire, Closed Lobby. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-3rd-v2` · [gr-trajes, steam-iron]
 
 ## Camps (7)
 - `cp-abl-1` Abyss Levoire Camp #1 · At the beginning of the area, down the first ladder. · Note: The text sources consulted don't give this camp's in-game name; PowerPyx's number is used. · [unverified] · map 761,90 · [ppx-abl]

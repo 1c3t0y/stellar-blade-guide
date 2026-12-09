@@ -362,6 +362,7 @@ function drawMarkers() {
     if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
     if (it.cat !== 'campamento' && !app.progress.sigue(it)) continue; // camps always: they're how you find your way
+    if (!editing && !app.progress.saleAhora(it)) continue; // of a chest's outfits, only the one this playthrough gives
     const pos = effectivePos(it, app.puntos.mover, app.catalog);
     if (!pos || pos.viaCampamento) continue;
     const done = app.progress.isDone(it.id);

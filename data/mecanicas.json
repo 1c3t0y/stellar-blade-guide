@@ -85,7 +85,7 @@
    "resumen": "Al terminar el juego se abre NG+ (y el modo Difícil). Pasan a la siguiente partida las habilidades, el equipo, los objetos y los registros del banco de datos.",
    "puntos": [
     "Al empezar NG+ recibes el Raven Suit; también hay mejoras nuevas del dron y 12 habilidades exclusivas de NG+ (trofeo Hoja infinita).",
-    "Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. Si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+.",
+    "Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. De cada cofre, tienda o misión sale un solo traje por partida: si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+. La guía lo calcula con tus partidas: en la Lista, Cerca, el Mapa y con Claude solo te sugiere el traje que te toca en la partida activa.",
     "En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos y peces se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.",
     "Las latas de partidas anteriores cuentan para Coleccionista de latas; se revisan en la máquina del refugio de Xion."
    ],

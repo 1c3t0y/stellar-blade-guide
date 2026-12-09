@@ -10,12 +10,12 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-motivation` Motivation · camp. Eidos 9 Camp #5 · Eidos 9, after destroying the 6 cocoons. · map 219,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
 - `s-base-planet-diving-suit-6th` Planet Diving Suit (6th) · Pre-order bonus, or red box in Eidos 9 (Fallen Overpass, behind the door). · map 716,109 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, ppx-e9]
 - `s-base-punk-top` Punk Top · camp. Eidos 9 Camp #2 · Eidos 9: from the roof of the multi-story parking garage, jump to the fence and go down to the ground. The chest is there. · map 69,422 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
-- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 · NG+ variant of the Planet Diving Suit (6th). It comes from the same Eidos 9 box if you already had the base outfit from an earlier playthrough. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-punk-style` Punk Style · NG+ variant of Punk Top. It comes from the same Eidos 9 chest if you already had the base outfit from an earlier playthrough. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-resonance` Resonance · camp. Eidos 9 Camp #5 · Variant of Motivation. Eidos 9. · Req.: NG+ · map 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-ngpp-hydrangea` Hydrangea · Variant of Punk Style. Eidos 9, Sector 2, near the collapsed parking garage. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 · Eidos 9, Sector 1. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-war-suit` War Suit · camp. Eidos 9 Camp #5 · Variant of Resonance. Eidos 9, roller coaster. · Req.: NG++ · map 219,682 · [gr-trajes, steam-iron]
+- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 · NG+ variant of the Planet Diving Suit (6th). It comes from the same Eidos 9 box if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-planet-diving-suit-6th` · [g8-trajes, gr-trajes]
+- `s-ngp-punk-style` Punk Style · NG+ variant of Punk Top. It comes from the same Eidos 9 chest if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-punk-top` · [g8-trajes, gr-trajes]
+- `s-ngp-resonance` Resonance · camp. Eidos 9 Camp #5 · Variant of Motivation. Eidos 9. · Req.: NG+ · Variant of `s-base-motivation` · map 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
+- `s-ngpp-hydrangea` Hydrangea · Variant of Punk Style. Eidos 9, Sector 2, near the collapsed parking garage. · Req.: NG++ · Variant of `s-ngp-punk-style` · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 · Eidos 9, Sector 1. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-6th-v2` · [gr-trajes, steam-iron]
+- `s-ngpp-war-suit` War Suit · camp. Eidos 9 Camp #5 · Variant of Resonance. Eidos 9, roller coaster. · Req.: NG++ · Variant of `s-ngp-resonance` · map 219,682 · [gr-trajes, steam-iron]
 
 ## Camps (6)
 - `cp-e9-1` Eidos 9 Camp #1 · To the left of the highway, on the way to section 2. · Note: The text sources consulted don't give this camp's in-game name; PowerPyx's number is used. · [unverified] · map 817,295 · [ppx-e9]

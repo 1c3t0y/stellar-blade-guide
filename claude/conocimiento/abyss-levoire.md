@@ -8,8 +8,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 
 ## Trajes (3)
 - `s-base-planet-diving-suit-3rd` Planet Diving Suit (3rd) (Traje de buceo planetario (3º)) · camp. Abyss Levoire Camp #2 · Abyss Levoire, instalación científica (esquiva los láseres). · mapa 778,288 · [g8-trajes, gr-trajes, ppx-trajes, ppx-abl]
-- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 (Traje de buceo planetario (3º) V2) · Variante del (3º). Abyss Levoire. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 (Traje de protección de buceo planetario (7º) V2) · Abyss Levoire, Closed Lobby. · Req.: NG++ · [gr-trajes, steam-iron]
+- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 (Traje de buceo planetario (3º) V2) · Variante del (3º). Abyss Levoire. · Req.: NG+ · Variante de `s-base-planet-diving-suit-3rd` · [g8-trajes, gr-trajes]
+- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 (Traje de protección de buceo planetario (7º) V2) · Abyss Levoire, Closed Lobby. · Req.: NG++ · Variante de `s-ngp-planet-diving-suit-3rd-v2` · [gr-trajes, steam-iron]
 
 ## Campamentos (7)
 - `cp-abl-1` Abyss Levoire Camp #1 · Al principio de la zona, bajando la primera escalera. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 761,90 · [ppx-abl]

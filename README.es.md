@@ -11,6 +11,7 @@ Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar 
 - **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, modo edición para corregir puntos y agregar pines, y la opción de ver los puntos encima de tu propia captura del mapa del juego.
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
+- **Variantes de trajes:** de cada cofre, tienda o misión sale un traje por partida (base → NG+ → NG++). La guía calcula con tus partidas cuál te toca y solo te sugiere ese.
 - **Pantalla de inicio** al abrir la guía: tu avance, lo último que marcaste, dónde te quedaste y qué te falta por ahí, con un botón para seguir donde te quedaste. Tiene su pestaña fija, **Inicio**; también se llega tocando el título de la guía.
 - **Perfiles de seguimiento**: cada partida sigue un perfil. La guía trae Todo (100%), Platino, Todos los trajes y Banco de datos de EVE, y puedes crear los tuyos con nombre, descripción y las categorías que quieras, o hacer tu versión de uno de la guía. La Lista, el Mapa, Cerca, el Progreso, el Inicio y Claude muestran solo lo que incluye el perfil.
 - **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.

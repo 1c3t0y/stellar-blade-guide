@@ -10,11 +10,11 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-black-rose` Black Rose · camp. Spire 4 Camp #7 · Spire 4, main room of the aerospace center (dodge the lasers). · map 556,546 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-base-orca-engineer` Orca Engineer · camp. Spire 4 Camp #3 · Spire 4: right after defeating Belial, climb the metal stairs to the camp. The small red box is behind it. · map 796,260 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-base-photogenic` Photogenic · camp. Spire 4 Camp #12 · Spire 4, after the fight with Karakuri. · map 507,887 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-ngp-angelic-rose` Angelic Rose · camp. Spire 4 Camp #7 · Variant of Black Rose. Spire 4. · Req.: NG+ · map 556,546 · [g8-trajes, gr-trajes]
-- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-telegenic` Telegenic · camp. Spire 4 Camp #12 · Variant of Photogenic. Spire 4. · Req.: NG+ · map 507,887 · [g8-trajes, gr-trajes]
-- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-ultimate-bunny` Ultimate Bunny · camp. Spire 4 Camp #7 · Variant of Angelic Rose. Spire 4, laser trap room. · Req.: NG++ · map 556,546 · [gr-trajes, steam-iron]
+- `s-ngp-angelic-rose` Angelic Rose · camp. Spire 4 Camp #7 · Variant of Black Rose. Spire 4. · Req.: NG+ · Variant of `s-base-black-rose` · map 556,546 · [g8-trajes, gr-trajes]
+- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-orca-engineer` · [g8-trajes, gr-trajes]
+- `s-ngp-telegenic` Telegenic · camp. Spire 4 Camp #12 · Variant of Photogenic. Spire 4. · Req.: NG+ · Variant of `s-base-photogenic` · map 507,887 · [g8-trajes, gr-trajes]
+- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · Variant of `s-ngp-orca-techie` · [gr-trajes, steam-iron]
+- `s-ngpp-ultimate-bunny` Ultimate Bunny · camp. Spire 4 Camp #7 · Variant of Angelic Rose. Spire 4, laser trap room. · Req.: NG++ · Variant of `s-ngp-angelic-rose` · map 556,546 · [gr-trajes, steam-iron]
 
 ## Cans (4)
 - `c-milky-pop` Milky Pop · camp. Spire 4 Camp #3 · After the first fight with Belial, go past the supply camp, around the wall and on to the end. · Lily+ · map 816,325 · [ppx-latas, ppx-s4, g8-latas]

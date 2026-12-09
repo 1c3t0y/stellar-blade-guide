@@ -48,7 +48,7 @@ They're decided in the quest Selection of Species, in the Nest: whether or not y
 ## NG+ and NG++
 Finishing the game unlocks NG+ (and Hard mode). Skills, gear, items and data bank records carry over to the next playthrough.
 - When you start NG+ you receive the Raven Suit; there are also new drone upgrades and 12 NG+ exclusive skills (Infinite Blade trophy).
-- Outfit variants: in NG+ they come from the same chest, shop or quest as the base outfit, only if you already had that outfit from an earlier playthrough. If you get the base one in the current playthrough, the variant slips to the next. NG++ works the same way with the NG+ variants.
+- Outfit variants: in NG+ they come from the same chest, shop or quest as the base outfit, only if you already had that outfit from an earlier playthrough. Each chest, shop or quest gives only one outfit per playthrough: if you get the base one in the current playthrough, the variant slips to the next. NG++ works the same way with the NG+ variants. The guide works it out from your playthroughs: in the List, Nearby, the Map and with Claude it only suggests the outfit that is yours to take in the active playthrough.
 - In this guide, each playthrough is a profile. Cans, camps, outfits, data bank and fish carry over to later playthroughs; trophies and Boss Challenge count for the whole account.
 - Cans from earlier playthroughs count toward Can Collector; check them at the display in the Xion safehouse.
 - SOURCES DISAGREE: The previous version of this guide says camp progress carries over between playthroughs; a comment by PowerPyx's author says camps you reactivate in NG+ don't count toward the trophy (unconfirmed).

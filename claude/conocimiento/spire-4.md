@@ -10,11 +10,11 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-base-black-rose` Black Rose (Rosa negra) · camp. Spire 4 Camp #7 · Spire 4, sala principal del centro aeroespacial (esquiva los láseres). · mapa 556,546 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-base-orca-engineer` Orca Engineer (Ingeniera de Orca) · camp. Spire 4 Camp #3 · Spire 4: justo después de vencer a Belial, sube la escalera metálica al campamento. La caja roja pequeña está detrás de él. · mapa 796,260 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-base-photogenic` Photogenic (Fotogénico) · camp. Spire 4 Camp #12 · Spire 4, después de la pelea con Karakuri. · mapa 507,887 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-ngp-angelic-rose` Angelic Rose (Rosa angelical) · camp. Spire 4 Camp #7 · Variante de Rosa negra. Spire 4. · Req.: NG+ · mapa 556,546 · [g8-trajes, gr-trajes]
-- `s-ngp-orca-techie` Orca Techie (Tecnóloga de Orca) · Variante NG+ de Orca Engineer. Sale de la misma caja roja tras vencer a Belial en Spire 4 si ya tenías el traje base de una partida anterior. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-telegenic` Telegenic (Telegénico) · camp. Spire 4 Camp #12 · Variante de Fotogénico. Spire 4. · Req.: NG+ · mapa 507,887 · [g8-trajes, gr-trajes]
-- `s-ngpp-silver-kunoichi` Silver Kunoichi (Kunoichi plateada) · Variante de Tecnóloga de Orca. Spire 4, entrada del Space Logistics Complex. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-ultimate-bunny` Ultimate Bunny (Conejita definitiva) · camp. Spire 4 Camp #7 · Variante de Rosa angelical. Spire 4, sala de la trampa láser. · Req.: NG++ · mapa 556,546 · [gr-trajes, steam-iron]
+- `s-ngp-angelic-rose` Angelic Rose (Rosa angelical) · camp. Spire 4 Camp #7 · Variante de Rosa negra. Spire 4. · Req.: NG+ · Variante de `s-base-black-rose` · mapa 556,546 · [g8-trajes, gr-trajes]
+- `s-ngp-orca-techie` Orca Techie (Tecnóloga de Orca) · Variante NG+ de Orca Engineer. Sale de la misma caja roja tras vencer a Belial en Spire 4 si ya tenías el traje base de una partida anterior. · Req.: NG+ · Variante de `s-base-orca-engineer` · [g8-trajes, gr-trajes]
+- `s-ngp-telegenic` Telegenic (Telegénico) · camp. Spire 4 Camp #12 · Variante de Fotogénico. Spire 4. · Req.: NG+ · Variante de `s-base-photogenic` · mapa 507,887 · [g8-trajes, gr-trajes]
+- `s-ngpp-silver-kunoichi` Silver Kunoichi (Kunoichi plateada) · Variante de Tecnóloga de Orca. Spire 4, entrada del Space Logistics Complex. · Req.: NG++ · Variante de `s-ngp-orca-techie` · [gr-trajes, steam-iron]
+- `s-ngpp-ultimate-bunny` Ultimate Bunny (Conejita definitiva) · camp. Spire 4 Camp #7 · Variante de Rosa angelical. Spire 4, sala de la trampa láser. · Req.: NG++ · Variante de `s-ngp-angelic-rose` · mapa 556,546 · [gr-trajes, steam-iron]
 
 ## Latas (4)
 - `c-milky-pop` Milky Pop · camp. Spire 4 Camp #3 · Tras la primera pelea con Belial, pasa el supply camp, rodea el muro y sigue hasta el final. · Lily+ · mapa 816,325 · [ppx-latas, ppx-s4, g8-latas]

@@ -2,7 +2,6 @@
 import { catalog, localizeCatalog } from './data.js';
 import { t, lang, setLang, LANGS } from './i18n/index.js';
 import { Progress, emptyState } from './core/progress.js';
-import { availableIn } from './core/catalog.js';
 import { mergeAligns } from './core/align.js';
 import { readJSON, writeJSON, KEYS, storageAvailable } from './lib/storage.js';
 
@@ -112,7 +111,6 @@ export const app = {
     return out;
   },
 
-  disponible(it) { return availableIn(it, this.progress.active.partida); },
 
   posOverride(id) { return this.puntos.mover[id] || null; },
 };

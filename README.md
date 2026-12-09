@@ -11,6 +11,7 @@ An interactive guide, in English and Spanish, to reach 100% in Stellar Blade: th
 - **Original schematic maps** of every region, with each point marked as approximate or confirmed, an edit mode to fix points and add pins, and the option to see the points on top of your own screenshot of the in-game map.
 - **"Near me"**: tap the map or pick a camp and it lists what you're missing around you, closest first.
 - **Several playthroughs** (first, NG+, NG++…) with separate progress; whatever carries over between them (cans, camps, outfits, data bank, fish) is counted automatically.
+- **Outfit variants:** each chest, shop or quest gives one outfit per playthrough (base → NG+ → NG++). The guide works out from your playthroughs which one is yours and only suggests that one.
 - **Home screen** when you open the guide: your progress, the last things you marked, where you left off and what's still missing around there, with a button to pick up where you left off. It has its own permanent tab, **Home**; tapping the guide's title also opens it.
 - **Tracking profiles**: each playthrough follows one profile. The guide brings Everything (100%), Platinum, All outfits and Banco de datos de EVE, and you can make your own with a name, a description and the categories you want, or make your version of one of the guide's. The List, Map, Nearby, Progress, Home and Claude only show what the profile includes.
 - **English and Spanish**: the **ES / EN** button at the top switches the whole guide, with no reload and without touching your progress.

@@ -101,6 +101,21 @@ for (const it of [...all, ...[...LUGAR.values()].map((l) => ({ ...l, _file: 'lug
   }
   for (const r of it.relacion || []) if (!ids.has(r)) err(`${it._file} → ${it.id}: unknown relation "${r}"`);
 }
+// Outfit chains (base → NG+ → NG++): the earlier one exists, is an outfit of an earlier tier, and there are no loops.
+{
+  const BY = new Map(all.map((it) => [it.id, it]));
+  const nivel = (it) => ({ cualquiera: 1, primera: 1, ngp: 2, ngpp: 3, ng3: 4 })[it.requisitos?.partida || 'cualquiera'] || 1;
+  const hijos = new Map();
+  for (const it of all) {
+    if (!it.variante_de) continue;
+    const p = BY.get(it.variante_de);
+    if (!p) { err(`${it._file} → ${it.id}: unknown variante_de "${it.variante_de}"`); continue; }
+    if (p._cat !== it._cat) err(`${it._file} → ${it.id}: variante_de "${p.id}" is another category`);
+    if (nivel(p) >= nivel(it)) err(`${it._file} → ${it.id}: variante_de "${p.id}" isn't from an earlier playthrough`);
+    if (hijos.has(p.id)) err(`${it._file} → ${it.id}: "${p.id}" already has a variant (${hijos.get(p.id)})`);
+    hijos.set(p.id, it.id);
+  }
+}
 if (fs.existsSync(path.join(DATA, 'mecanicas.json'))) {
   for (const s of read('mecanicas.json').secciones) for (const f of s.fuentes) {
     if (!FUENTE.has(f)) err(`mecanicas.json → ${s.id}: unknown source "${f}"`);

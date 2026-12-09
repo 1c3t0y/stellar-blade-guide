@@ -71,7 +71,7 @@ export function buildHandoffText(o) {
   if (reg) {
     const prio = ['traje', 'lata', 'campamento', 'beta-core', 'pez', 'lagrima', 'contrasena', 'foto'];
     const orden = (c) => { const i = prio.indexOf(c); return i < 0 ? prio.length : i; };
-    const pend = items.filter((i) => catalog.inRegion(i, reg.id) && (progress.seguidas || prio.includes(i.cat)) && !progress.isDone(i.id))
+    const pend = items.filter((i) => catalog.inRegion(i, reg.id) && (progress.seguidas || prio.includes(i.cat)) && !progress.isDone(i.id) && progress.saleAhora(i))
       .sort((a, b) => orden(a.cat) - orden(b.cat)).slice(0, 30);
     if (pend.length) {
       lines.push('');

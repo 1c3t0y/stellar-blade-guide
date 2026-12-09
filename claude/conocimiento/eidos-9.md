@@ -10,12 +10,12 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-base-motivation` Motivation (Motivación) · camp. Eidos 9 Camp #5 · Eidos 9, tras destruir las 6 crisálidas. · mapa 219,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
 - `s-base-planet-diving-suit-6th` Planet Diving Suit (6th) (Traje de buceo planetario (6º)) · Bono de preventa, o caja roja en Eidos 9 (Fallen Overpass, detrás de la puerta). · mapa 716,109 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, ppx-e9]
 - `s-base-punk-top` Punk Top (Parte de arriba punk) · camp. Eidos 9 Camp #2 · Eidos 9: desde la azotea del estacionamiento de varios pisos, salta a la reja y baja hasta el suelo. Ahí está el cofre. · mapa 69,422 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
-- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 (Traje de buceo planetario (6º) V2) · Variante NG+ del Planet Diving Suit (6th). Sale de la misma caja de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-punk-style` Punk Style (Estilo punk) · Variante NG+ de Punk Top. Sale del mismo cofre de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · [g8-trajes, gr-trajes]
-- `s-ngp-resonance` Resonance (Resonancia) · camp. Eidos 9 Camp #5 · Variante de Motivación. Eidos 9. · Req.: NG+ · mapa 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-ngpp-hydrangea` Hydrangea (Hortensia) · Variante de Estilo punk. Eidos 9, Sector 2, cerca del estacionamiento derrumbado. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 (Traje de buceo planetario (6º) V3) · Eidos 9, Sector 1. · Req.: NG++ · [gr-trajes, steam-iron]
-- `s-ngpp-war-suit` War Suit (Traje de guerra) · camp. Eidos 9 Camp #5 · Variante de Resonancia. Eidos 9, montaña rusa. · Req.: NG++ · mapa 219,682 · [gr-trajes, steam-iron]
+- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 (Traje de buceo planetario (6º) V2) · Variante NG+ del Planet Diving Suit (6th). Sale de la misma caja de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · Variante de `s-base-planet-diving-suit-6th` · [g8-trajes, gr-trajes]
+- `s-ngp-punk-style` Punk Style (Estilo punk) · Variante NG+ de Punk Top. Sale del mismo cofre de Eidos 9 si ya tenías el traje base de una partida anterior. · Req.: NG+ · Variante de `s-base-punk-top` · [g8-trajes, gr-trajes]
+- `s-ngp-resonance` Resonance (Resonancia) · camp. Eidos 9 Camp #5 · Variante de Motivación. Eidos 9. · Req.: NG+ · Variante de `s-base-motivation` · mapa 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
+- `s-ngpp-hydrangea` Hydrangea (Hortensia) · Variante de Estilo punk. Eidos 9, Sector 2, cerca del estacionamiento derrumbado. · Req.: NG++ · Variante de `s-ngp-punk-style` · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 (Traje de buceo planetario (6º) V3) · Eidos 9, Sector 1. · Req.: NG++ · Variante de `s-ngp-planet-diving-suit-6th-v2` · [gr-trajes, steam-iron]
+- `s-ngpp-war-suit` War Suit (Traje de guerra) · camp. Eidos 9 Camp #5 · Variante de Resonancia. Eidos 9, montaña rusa. · Req.: NG++ · Variante de `s-ngp-resonance` · mapa 219,682 · [gr-trajes, steam-iron]
 
 ## Campamentos (6)
 - `cp-e9-1` Eidos 9 Camp #1 · A la izquierda de la autopista, camino a la sección 2. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 817,295 · [ppx-e9]

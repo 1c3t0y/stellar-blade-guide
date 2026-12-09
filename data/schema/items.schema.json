@@ -216,6 +216,10 @@
             "type": "string"
           }
         },
+        "variante_de": {
+          "type": "string",
+          "description": "Outfits: the outfit this one is a variant of (same chest, shop or quest, one playthrough later)."
+        },
         "relacion": {
           "type": "array",
           "items": {

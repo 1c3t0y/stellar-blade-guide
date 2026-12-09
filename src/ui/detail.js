@@ -1,6 +1,7 @@
 import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
-import { nameNodes, itemBadges, plainName, catOf } from './common.js';
+import { nameNodes, itemBadges, plainName, catOf, notaPartida } from './common.js';
+import { cadena } from '../core/variantes.js';
 import { effectivePos } from '../core/nearby.js';
 import { profileName } from '../core/progress.js';
 
@@ -79,6 +80,17 @@ function fill(id) {
     if (req.mision?.length) reqRows.push([t('item.mision'), req.mision.join(', ')]);
     if (req.otros?.length) reqRows.push([t('item.otros'), req.otros.join(', ')]);
     body.push(h('h3', null, t('item.requisitos')), h('dl', { class: 'facts' }, reqRows.flatMap(([k, v]) => [h('dt', null, k), h('dd', null, S(v))])));
+    // Outfit chain: the chest's outfits in order, which ones you have and what this playthrough gives.
+    const c = cadena(app.catalog, it);
+    if (c) {
+      const nota = st.done ? null : notaPartida(it);
+      body.push(h('h3', null, t('var.titulo')), h('p', { class: 'small muted' }, t('var.ayuda')),
+        h('ol', { class: 'cadena' }, c.map((x) => h('li', { class: x.id === it.id ? 'actual' : null },
+          x.id === it.id ? h('strong', null, S(x.nombre)) : h('button', { type: 'button', class: 'linklike', onclick: () => openDetail(x.id) }, S(x.nombre)),
+          ' · ' + (x.grupo === 'base' ? t('var.base') : x.grupo === 'ngpp' ? 'NG++' : 'NG+'),
+          app.progress.isDone(x.id) ? h('span', { class: 'badge inh' }, '✓ ' + t('var.tienes')) : null))),
+        st.done ? null : h('p', { class: 'note' + (nota ? ' warn' : ''), role: 'note' }, nota ? nota + '.' : t('var.ahora')));
+    }
     if (it.premio) body.push(h('h3', null, t('item.premio')), h('p', null, S(it.premio)));
     if (it.contrasena) body.push(h('h3', null, t('item.contrasena')), h('p', { class: 'code' }, it.contrasena));
     if (it.discrepancia) body.push(h('div', { class: 'note warn', role: 'note' }, h('strong', null, t('item.discrepancia') + ': '), S(it.discrepancia)));

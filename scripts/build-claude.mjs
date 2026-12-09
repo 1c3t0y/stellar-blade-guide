@@ -21,7 +21,7 @@ const ES = {
   formato: 'Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).',
   global: 'Objetos sin una región concreta: trajes de premio, DLC y parches, trofeos.',
   codigo: 'código', mision: 'misión', carnada: 'Carnada', lugares: 'Lugares (guías que coinciden, de 4)', contrasena: 'Contraseña', premio: 'Premio',
-  discrepancia: 'FUENTES NO COINCIDEN', nota: 'Nota', sinVerificar: 'sin verificar', mapa: 'mapa', fuentes: 'Fuentes', objetos: 'objetos',
+  discrepancia: 'FUENTES NO COINCIDEN', variante: 'Variante de', nota: 'Nota', sinVerificar: 'sin verificar', mapa: 'mapa', fuentes: 'Fuentes', objetos: 'objetos',
   mecanicas: 'Mecánicas', categorias: 'Categorías y si se acumulan entre partidas', prefijo: 'prefijo de ID',
   acumula: 'Se acumula entre partidas.', porPartida: 'Cuenta por partida.', regiones: 'Regiones (orden de la historia)',
   leeme: ['# Conocimiento para un proyecto de Claude', '',
@@ -36,7 +36,7 @@ const EN = {
   formato: 'Format: `id` name · nearby camp · how to get there · requirements · passcode · reward · warnings · [sources]. "Lily+" = raises Lily\'s bar according to guides. "map x,y" = approximate point on the guide\'s schematic (1000x1000, north up).',
   global: 'Items without a specific region: reward, DLC and patch outfits, trophies.',
   codigo: 'code', mision: 'quest', carnada: 'Bait', lugares: 'Spots (guides that agree, out of 4)', contrasena: 'Passcode', premio: 'Reward',
-  discrepancia: 'SOURCES DISAGREE', nota: 'Note', sinVerificar: 'unverified', mapa: 'map', fuentes: 'Sources', objetos: 'items',
+  discrepancia: 'SOURCES DISAGREE', variante: 'Variant of', nota: 'Note', sinVerificar: 'unverified', mapa: 'map', fuentes: 'Sources', objetos: 'items',
   mecanicas: 'Mechanics', categorias: 'Categories and whether they carry over between playthroughs', prefijo: 'ID prefix',
   acumula: 'Carries over between playthroughs.', porPartida: 'Counts per playthrough.', regiones: 'Regions (story order)',
   leeme: ['# Knowledge for a Claude project', '',
@@ -69,6 +69,7 @@ function generate(T, cat) {
     if (it.contrasena) parts.push(`${T.contrasena}: ${it.contrasena}`);
     if (it.premio) parts.push(`${T.premio}: ${it.premio}`);
     if (it.lily) parts.push('Lily+');
+    if (it.variante_de) parts.push(`${T.variante} \`${it.variante_de}\``);
     if (it.discrepancia) parts.push(`${T.discrepancia}: ${it.discrepancia}`);
     if (it.notas) parts.push(`${T.nota}: ${it.notas}`);
     if (!it.verificado) parts.push(`[${T.sinVerificar}]`);

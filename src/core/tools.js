@@ -2,7 +2,7 @@
 // `sample(..., { tools })`. They return small pieces of data (or throw) and never HTML.
 import { plain } from './slug.js';
 import { nearby, effectivePos, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
-import { profileName } from './progress.js';
+import { profileName, PARTIDAS } from './progress.js';
 import { nombresCats } from './seguimiento.js';
 import { t } from '../i18n/index.js';
 
@@ -76,6 +76,11 @@ export function createTools(ctx) {
     if (it.discrepancia) out.discrepancia = it.discrepancia;
     if (it.lily) out.sube_lily = true;
     out.fuentes = (it.fuentes || []).map((f) => catalog.FUENTE.get(f)?.url).filter(Boolean).slice(0, 3);
+    const e = st.done ? null : progress.enPartida(it); // outfit chains: one per chest per playthrough
+    if (e?.estado === 'usado') out.en_esta_partida = t('tool.var.usado', { nombre: nombre(e.otro) });
+    else if (e?.estado === 'antes') out.en_esta_partida = t('tool.var.antes', { nombre: nombre(e.otro) });
+    else if (e?.estado === 'partida') out.en_esta_partida = t('tool.var.partida', { partida: PARTIDAS[e.desde] || e.desde });
+    if (it.variante_de) out.variante_de = nombre(catalog.BY_ID.get(it.variante_de));
     return out;
   };
 
@@ -183,7 +188,7 @@ export function createTools(ctx) {
         const prioritarias = ['traje', 'lata', 'campamento', 'beta-core', 'pez', 'lagrima', 'bone-wrench', 'mision', 'contrasena', 'foto', 'body-core'];
         const orden = (c) => { const i = prioritarias.indexOf(c); return i < 0 ? prioritarias.length : i; };
         const pendientes = items
-          .filter((i) => (progress.seguidas || prioritarias.includes(i.cat)) && !progress.isDone(i.id))
+          .filter((i) => (progress.seguidas || prioritarias.includes(i.cat)) && !progress.isDone(i.id) && progress.saleAhora(i))
           .sort((a, b) => orden(a.cat) - orden(b.cat))
           .slice(0, MAX.pendientes)
           .map((i) => ({ id: i.id, nombre: nombre(i), categoria: catalog.CAT.get(i.cat).singular, region: catalog.REG.get(i.region)?.nombre || t('region.general') }));

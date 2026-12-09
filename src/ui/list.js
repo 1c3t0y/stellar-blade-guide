@@ -2,7 +2,7 @@ import { app } from '../app.js';
 import { h, t, clear, sinSaltar } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { plain } from '../core/slug.js';
-import { nameNodes, itemBadges, progressBar, counter, plainName, plegar } from './common.js';
+import { nameNodes, itemBadges, progressBar, counter, plainName, plegar, notaPartida } from './common.js';
 import { openDetail } from './detail.js';
 import { profileName } from '../core/progress.js';
 
@@ -193,17 +193,17 @@ export function render() {
 
 function row(it) {
   const st = app.progress.status(it.id);
-  const disp = app.disponible(it);
+  const nota = st.done ? null : notaPartida(it); // an outfit that isn't yours to take in this playthrough
   const cb = h('input', { type: 'checkbox', 'data-id': it.id, id: 'cb-' + it.id, 'aria-label': t('item.marcar', { nombre: plainName(it) }) });
   cb.checked = st.done;
   if (st.done && !st.own) { cb.disabled = true; cb.title = t('perfil.heredado', { perfil: profileName(st.desde) }); }
-  return h('li', { class: 'item' + (st.done ? ' done' : '') + (disp ? '' : ' unavailable') },
+  return h('li', { class: 'item' + (st.done ? ' done' : '') + (nota ? ' unavailable' : '') },
     h('span', { class: 'check' }, cb),
     h('button', { type: 'button', class: 'item-body', 'data-open': it.id, 'aria-label': t('item.detallesde', { nombre: plainName(it) }) },
       h('span', { class: 'names' }, nameNodes(it)),
       h('span', { class: 'meta' }, itemBadges(it),
         st.done && !st.own ? h('span', { class: 'badge inh' }, t('perfil.heredado', { perfil: profileName(st.desde) })) : null,
-        !disp ? h('span', { class: 'badge ng' }, t('item.nodisponible')) : null),
+        nota ? h('span', { class: 'badge ng var' }, nota) : null),
       it.pasos?.length && app.visible(it) ? h('span', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),
   );
 }

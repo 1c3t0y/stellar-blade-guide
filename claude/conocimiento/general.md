@@ -11,7 +11,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-base-planet-diving-suit-7th` Planet Diving Suit (7th) (Traje de buceo planetario (7º)) · Traje inicial. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-raven-suit` Raven Suit (Traje de cuervo) · Se recibe al empezar NG+. · [g8-trajes, gr-trajes, ppx-trajes]
 - `s-base-skin-suit` Skin Suit (Traje de piel) · Traje inicial. · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-ngp-pink-bear` Pink Bear (Oso rosa) · Variante de Oso blandito. Memories in the Doll. · Req.: NG+ · [g8-trajes, gr-trajes]
+- `s-ngp-pink-bear` Pink Bear (Oso rosa) · Variante de Oso blandito. Memories in the Doll. · Req.: NG+ · Variante de `s-base-fluffy-bear` · [g8-trajes, gr-trajes]
 - `s-extra-crimson-wings` Crimson Wings (Conjunto Alas carmesí) · Regalo automático de la actualización 1.011. · [g8-trajes, gr-trajes, steam-iron]
 - `s-extra-cyber-illusionist` Cyber Illusionist (Ciberilusionista) · Boss Challenge: vence a Raven en Difícil. · [g8-trajes, gr-trajes]
 - `s-extra-neurolink-suit` Neurolink Suit (Traje Neurolink) · Boss Challenge: los 19 jefes en Normal o Difícil. · [g8-trajes, gr-trajes, steam-iron]

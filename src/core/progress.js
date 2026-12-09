@@ -8,6 +8,7 @@
 //  - "partida" (playthrough): the rest (cores, modules, requests, photos...). Each profile keeps its own count.
 import { t } from '../i18n/index.js';
 import { limpiarCats, limpiarPropios, esPredefinido, predefinidoIgual, resolver } from './seguimiento.js';
+import { enPartida } from './variantes.js';
 
 // Default playthrough names. They are saved as they are, in any language; profileName shows them translated.
 export const PARTIDAS = {
@@ -233,6 +234,11 @@ export class Progress {
   }
 
   isDone(id) { return this.status(id).done; }
+
+  /** What an item is in the active playthrough (outfit chains and playthrough type): see variantes.js. */
+  enPartida(it) { return enPartida(this, it); }
+  /** Can it be taken now, or is it already done? Pending suggestions (Nearby, Map, Claude) only show these. */
+  saleAhora(it) { const e = enPartida(this, it).estado; return e === 'ahora' || e === 'hecho'; }
 
   set(id, value) {
     const c = this.active.checked;

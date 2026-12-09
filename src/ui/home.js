@@ -133,7 +133,7 @@ export function render() {
 
     // What's still missing in that region, by category (only what is tracked).
     if (region && app.regionVisible(region)) {
-      const faltan = items.filter((i) => app.catalog.inRegion(i, region) && !p.isDone(i.id));
+      const faltan = items.filter((i) => app.catalog.inRegion(i, region) && !p.isDone(i.id) && p.saleAhora(i));
       const porCat = app.catalog.categorias.map((c) => [c, faltan.filter((i) => i.cat === c.id).length]).filter(([, n]) => n);
       parts.push(h('section', { class: 'card', 'aria-labelledby': 'inicio-falta-h' },
         h('h3', { id: 'inicio-falta-h' }, t('inicio.pendiente', { region: app.regionName(region) })),

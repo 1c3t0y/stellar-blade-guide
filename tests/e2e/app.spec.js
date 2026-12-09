@@ -361,3 +361,48 @@ test('chip groups fold into aligned rows with "Show all", and the summary bar is
   const tops = await fila.locator(':scope > *').evaluateAll((els) => els.map((e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; }));
   expect(Math.max(...tops) - Math.min(...tops)).toBeLessThan(6);
 });
+
+test('outfit chains: the List, the detail and Nearby follow what each playthrough gives', async ({ page }) => {
+  const estado = (perfiles, activo) => ({ version: 1, perfiles, perfilActivo: activo, updatedAt: 1 });
+  const ponerPartidas = (st) => page.evaluate((s) => { localStorage.setItem('sbg.progreso.v1', JSON.stringify(s)); sessionStorage.setItem('sbg.inicio', '1'); }, st);
+  await page.goto(SINGLE);
+  await ponerPartidas(estado([{ id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: {} }], 'p1'));
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Wave');
+  const fila = (id) => page.locator('#lista-items li.item').filter({ has: page.locator(`[data-open="${id}"]`) });
+  // First playthrough: Black Wave is the one; Wild Wave waits for it.
+  await expect(fila('s-base-black-wave').locator('.badge.var')).toHaveCount(0);
+  await expect(fila('s-ngp-wild-wave').locator('.badge.var')).toHaveText('Ahí primero te toca Black Wave');
+  // Taking Black Wave: this playthrough is done with that chest.
+  await page.locator('#cb-s-base-black-wave').check();
+  await expect(fila('s-ngp-wild-wave').locator('.badge.var')).toHaveText('En esta partida ya sacaste Black Wave de ahí');
+  // The detail shows the chain in order and what you have.
+  await page.locator('[data-open="s-ngp-wild-wave"]').click();
+  const cad = page.locator('dialog .cadena li');
+  await expect(cad).toHaveCount(3);
+  await expect(cad.nth(0)).toContainText('Black Wave');
+  await expect(cad.nth(0)).toContainText('ya lo tienes');
+  await expect(cad.nth(1)).toHaveClass(/actual/);
+  await expect(cad.nth(2)).toContainText('War Aegis');
+  await page.keyboard.press('Escape');
+  // NG+ after a first playthrough with Black Wave: Wild Wave is the one, War Aegis waits for it.
+  await ponerPartidas(estado([
+    { id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 's-base-black-wave': true } },
+    { id: 'p2', nombre: 'NG+', partida: 'ngp', checked: {} }], 'p2'));
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Wild Wave');
+  await expect(fila('s-ngp-wild-wave').locator('.badge.var')).toHaveCount(0);
+  await page.fill('#f-q', 'War Aegis');
+  await expect(fila('s-ngpp-war-aegis').locator('.badge.var')).toHaveText('Ahí primero te toca Wild Wave');
+  // Nearby: Wild Wave yes, War Aegis no.
+  await page.click('.tabs button[data-view=cerca]');
+  await page.selectOption('#c-region', 'great-desert');
+  await page.selectOption('#c-camp', 'cp-oasis-supply-camp');
+  await page.click('#c-cats button[data-cat=traje]'); // only outfits, so they all fit
+  const cerca = page.locator('#c-results');
+  await expect(cerca).toContainText('Wild Wave');
+  await expect(cerca).not.toContainText('War Aegis');
+  await expect(cerca).not.toContainText('Black Wave (Ola negra)'); // already had: its name, not the "variant of" text
+});
