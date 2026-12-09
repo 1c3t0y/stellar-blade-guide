@@ -22,12 +22,12 @@ You set up two things once: a **project**, so Claude knows the guide, and the **
 
 ### 1. Download two files
 
-From the [latest Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest), under **Assets**:
+They're in the repository's [`descargas`](https://github.com/1c3t0y/stellar-blade-guide/tree/main/descargas) folder ("downloads"):
 
-- [`knowledge.zip`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/knowledge.zip): what Claude needs to know about the guide. Unzip it: it holds 12 `.md` files.
-- [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/index.html): the whole guide in one file. No need to unzip it.
+- [`knowledge.zip`](https://github.com/1c3t0y/stellar-blade-guide/raw/main/descargas/knowledge.zip): what Claude needs to know about the guide. The link downloads it right away. Unzip it: it holds 12 `.md` files.
+- [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/blob/main/descargas/index.html): the whole guide in one file. When the link opens, tap the download button (the down arrow, *Download raw file*), at the top right. No need to unzip it.
 
-You don't need a GitHub account or to clone anything. While the repository is private, only people with access can download them.
+They're the same files every [Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest) has, if you'd rather get them there. You don't need a GitHub account or to clone anything. While the repository is private, only people with access can download them.
 
 ### 2. Create the project
 
@@ -90,12 +90,12 @@ To stop sharing it, go back to **Share** and choose **Only you**.
 - **They can't save their progress:** someone who only views an artifact can read its data but not write it.
 - **The assistant probably won't work for them.** The help says the parts that use Claude don't work for people opening the link from outside your organization, and on a personal plan that's everyone but you. Another help page says each person uses it with their own account. I haven't tested it.
 
-**For them to use all of it,** each person follows steps 1 to 3 with the files from the Release. Their progress and yours never mix.
+**For them to use all of it,** each person follows steps 1 to 3 with the files in the `descargas` folder. Their progress and yours never mix.
 
 ### 6. When a new version comes out
 
 1. First, just in case, save a backup with **More → Export all playthroughs**.
-2. Download `index.html` from the [latest Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest).
+2. Download [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/blob/main/descargas/index.html) from the `descargas` folder (download button, at the top right).
 3. Upload it to a Claude chat and ask: *"Publish this file as a new version of my artifact <your artifact's link>, without changing its capabilities."* If that chat can't, ask in [Claude Code](https://code.claude.com/docs/en/artifacts).
 4. The link stays the same and what you already saved is kept.
 5. If you shared it, people with your link keep seeing the previous version until, in **Share**, you move the shared version to the new one.
@@ -160,7 +160,7 @@ Is a point in the wrong place, or is something missing?
 
 Content rules:
 - Text inside `data/*.json` is written in Spanish, and its English goes in `data/i18n/en.json` (`"Spanish text": "English text"`). `npm run validate` says what's missing. If you only write one of the two, say so in the PR.
-- Don't copy images, icons, text or coordinates from other sites: read them and write in your own words.
+- Don't copy images, icons or text from other sites: read them and write in your own words. Coordinates from other maps can be used to place points; note the source.
 - If the sources disagree, note it in `discrepancia`.
 - Anything you can't verify goes with `"verificado": false`.
 
@@ -181,7 +181,7 @@ npx playwright install chromium && npm run test:e2e   # browser tests (after the
 node scripts/maps.mjs  # regenerates the SVG schematics from maps/spec/
 ```
 
-To publish a Release with `index.html` and the knowledge files, push a version tag: `git tag v1.1.0 && git push origin v1.1.0`. The `.github/workflows/release.yml` workflow does the rest.
+To put out a version: run `npm run descargas` and commit the `descargas/` folder (CI fails if it's out of date). Then push a version tag, `git tag v1.1.0 && git push origin v1.1.0`, and the `.github/workflows/release.yml` workflow publishes those same files as a Release.
 
 Structure:
 - `data/`: one JSON per category, plus regions, categories, sources and mechanics, with their JSON Schema in `data/schema/`. File and field names are in Spanish. `data/i18n/en.json` translates their texts.

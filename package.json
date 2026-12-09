@@ -10,6 +10,7 @@
     "build": "vite build",
     "build:single": "vite build --mode single",
     "build:claude": "node scripts/build-claude.mjs",
+    "descargas": "npm run build:single && npm run build:claude && node scripts/descargas.mjs",
     "build:all": "npm run validate && npm run build && npm run build:single && npm run build:claude",
     "validate": "node scripts/validate.mjs",
     "status": "node scripts/status.mjs",

@@ -22,12 +22,12 @@ Se preparan dos cosas, una sola vez: un **proyecto**, para que Claude conozca la
 
 ### 1. Descarga dos archivos
 
-Del [último Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest), en **Assets**:
+Están en la carpeta [`descargas`](https://github.com/1c3t0y/stellar-blade-guide/tree/main/descargas) del repositorio:
 
-- [`conocimiento.zip`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/conocimiento.zip): lo que Claude necesita saber de la guía. Descomprímelo: son 12 archivos `.md`.
-- [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/index.html): la guía completa en un solo archivo. No hay que descomprimirlo.
+- [`conocimiento.zip`](https://github.com/1c3t0y/stellar-blade-guide/raw/main/descargas/conocimiento.zip): lo que Claude necesita saber de la guía. El enlace lo descarga directo. Descomprímelo: son 12 archivos `.md`.
+- [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/blob/main/descargas/index.html): la guía completa en un solo archivo. Al abrir el enlace, toca el botón de descarga (la flecha hacia abajo, *Download raw file*), arriba a la derecha. No hay que descomprimirlo.
 
-No necesitas cuenta de GitHub ni clonar nada. Mientras el repositorio sea privado, solo quien tenga acceso puede descargarlos.
+Son los mismos archivos que trae cada [Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest), por si prefieres bajarlos de ahí. No necesitas cuenta de GitHub ni clonar nada. Mientras el repositorio sea privado, solo quien tenga acceso puede descargarlos.
 
 ### 2. Crea el proyecto
 
@@ -90,12 +90,12 @@ Para dejar de compartirla, vuelve a **Share** y elige **Only you**.
 - **No pueden guardar su progreso:** quien solo ve un artifact puede leer los datos, pero no escribirlos.
 - **El asistente probablemente no les funcione.** La ayuda dice que las partes que usan Claude no funcionan para quien abre el enlace desde fuera de tu organización, y en un plan personal eso es cualquiera menos tú. Otra página de la ayuda dice que cada quien lo usa con su cuenta. No lo he probado.
 
-**Para que la usen completa,** que cada quien siga los pasos 1 a 3 con los archivos del Release. Su progreso y el tuyo nunca se mezclan.
+**Para que la usen completa,** que cada quien siga los pasos 1 a 3 con los archivos de la carpeta `descargas`. Su progreso y el tuyo nunca se mezclan.
 
 ### 6. Cuando salga una versión nueva
 
 1. Antes, por si acaso, guarda un respaldo con **Más → Exportar todas las partidas**.
-2. Descarga el `index.html` del [último Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest).
+2. Descarga el [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/blob/main/descargas/index.html) de la carpeta `descargas` (botón de descarga, arriba a la derecha).
 3. Súbelo a un chat de Claude y pide: *"Publica este archivo como versión nueva de mi artifact <enlace de tu artifact>, sin cambiar sus capacidades."* Si ese chat no puede, pídelo en [Claude Code](https://code.claude.com/docs/en/artifacts).
 4. El enlace es el mismo y lo que ya guardaste se conserva.
 5. Si lo compartiste, quien tenga tu enlace sigue viendo la versión anterior hasta que, en **Share**, pases la versión compartida a la nueva.
@@ -160,7 +160,7 @@ La imagen se queda en tu dispositivo. En el artifact, la alineación se guarda e
 
 Reglas de contenido:
 - Los textos de `data/*.json` van en español y su inglés va en `data/i18n/en.json` (`"texto en español": "texto en inglés"`). `npm run validate` dice lo que falta. Si solo escribes uno de los dos, dilo en el PR.
-- No copies imágenes, íconos, textos ni coordenadas de otros sitios: léelos y escribe con tus palabras.
+- No copies imágenes, íconos ni textos de otros sitios: léelos y escribe con tus palabras. Las coordenadas de otros mapas sí se pueden usar para ubicar puntos; anota la fuente.
 - Si las fuentes no coinciden, anótalo en `discrepancia`.
 - Lo que no puedas verificar va con `"verificado": false`.
 
@@ -181,7 +181,7 @@ npx playwright install chromium && npm run test:e2e   # pruebas en navegador (de
 node scripts/maps.mjs  # regenera los esquemas SVG desde maps/spec/
 ```
 
-Para publicar un Release con `index.html` y los archivos de conocimiento, sube una etiqueta de versión: `git tag v1.1.0 && git push origin v1.1.0`. El flujo `.github/workflows/release.yml` hace el resto.
+Para sacar una versión: corre `npm run descargas` y haz commit de la carpeta `descargas/` (la integración continua falla si quedó desactualizada). Después sube una etiqueta de versión, `git tag v1.1.0 && git push origin v1.1.0`, y el flujo `.github/workflows/release.yml` publica esos mismos archivos como Release.
 
 Estructura:
 - `data/`: un JSON por categoría, más regiones, categorías, fuentes y mecánicas, con su JSON Schema en `data/schema/`.

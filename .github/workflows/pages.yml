@@ -1,5 +1,5 @@
 # Validates the data, runs the tests and publishes the guide to GitHub Pages.
-# Also keeps the single-file index.html (for the Claude artifact) as a downloadable artifact.
+# Also checks that descargas/ (the files players download from the repository) matches the code.
 name: Validate and publish
 
 on:
@@ -36,15 +36,14 @@ jobs:
           npm run build
           npm run build:single
           npm run build:claude
+      - name: descargas/ is up to date
+        run: |
+          node scripts/descargas.mjs
+          git diff --exit-code --stat -- descargas/ || { echo "::error::descargas/ is out of date: run npm run descargas and commit the result"; exit 1; }
       - name: Browser tests
         run: |
           npx playwright install --with-deps chromium
           npm run test:e2e
-      - name: Save the single-file index.html
-        uses: actions/upload-artifact@v4
-        with:
-          name: single-file-guide
-          path: dist-single/index.html
       - name: Prepare Pages
         if: github.event_name != 'pull_request' && !github.event.repository.private
         uses: actions/upload-pages-artifact@v3
