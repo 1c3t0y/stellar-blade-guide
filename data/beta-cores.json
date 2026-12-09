@@ -12,14 +12,15 @@
     "El Beta Core está en un cuerpo al final del paso elevado."
    ],
    "pos": {
-    "x": 776,
-    "y": 899,
+    "x": 773,
+    "y": 850,
     "precision": "aprox"
    },
    "num": 1,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -32,13 +33,14 @@
     "En un cuerpo dentro del edificio roto, junto al generador verde."
    ],
    "pos": {
-    "x": 750,
-    "y": 414,
+    "x": 760,
+    "y": 468,
     "precision": "aprox"
    },
    "num": 2,
    "fuentes": [
-    "ppx-gd"
+    "ppx-gd",
+    "wand-gd"
    ],
    "verificado": false
   },
@@ -51,14 +53,15 @@
     "Desde la caja #55, déjate caer por el borde sureste del acantilado: el Beta Core está en un cuerpo."
    ],
    "pos": {
-    "x": 196,
-    "y": 305,
+    "x": 342,
+    "y": 466,
     "precision": "aprox"
    },
    "num": 3,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -166,8 +169,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 677,
-    "y": 377,
+    "x": 680,
+    "y": 368,
     "precision": "aprox"
    },
    "pasos": [
@@ -185,7 +188,7 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 841,
+    "x": 843,
     "y": 356,
     "precision": "aprox"
    },
@@ -204,8 +207,8 @@
    "region": "wasteland",
    "campamento": "cp-junkyard-supply-camp",
    "pos": {
-    "x": 679,
-    "y": 644,
+    "x": 714,
+    "y": 624,
     "precision": "aprox"
    },
    "pasos": [
@@ -218,7 +221,8 @@
     ]
    },
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false
   },
@@ -229,7 +233,7 @@
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
     "x": 278,
-    "y": 932,
+    "y": 934,
     "precision": "aprox"
    },
    "pasos": [

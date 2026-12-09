@@ -11,8 +11,8 @@
     "Lo suelta el robot detrás del muro de cajas, junto al carro de Scavenger 388's Plea."
    ],
    "pos": {
-    "x": 815,
-    "y": 630,
+    "x": 810,
+    "y": 745,
     "precision": "aprox"
    },
    "num": 1,
@@ -31,8 +31,8 @@
     "En las ruinas al este del campamento Twin Rocks (el mismo edificio del documento Ark-tech pioneers): desde la roca de afuera, sube hasta arriba y déjate caer."
    ],
    "pos": {
-    "x": 421,
-    "y": 227,
+    "x": 424,
+    "y": 228,
     "precision": "aprox"
    },
    "discrepancia": "PowerPyx cuenta 3 módulos del dron en el desierto; Game8 lista 4 y un comentario de PowerPyx señala uno más en este edificio, cerca de la caja que se rompe en la cornisa de la entrada.",
@@ -51,8 +51,8 @@
     "Lo suelta el robot que da vueltas alrededor de la estatua del ángel, al oeste del campamento Twin Rocks."
    ],
    "pos": {
-    "x": 315,
-    "y": 203,
+    "x": 297,
+    "y": 177,
     "precision": "aprox"
    },
    "num": 2,
@@ -71,8 +71,8 @@
     "Encima del hipertubo, cerca del campamento Abyss Levoire Entrance."
    ],
    "pos": {
-    "x": 642,
-    "y": 327,
+    "x": 646,
+    "y": 328,
     "precision": "aprox"
    },
    "num": 3,
@@ -149,7 +149,7 @@
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
     "x": 539,
-    "y": 831,
+    "y": 827,
     "precision": "aprox"
    },
    "pasos": [
@@ -167,8 +167,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 828,
-    "y": 409,
+    "x": 829,
+    "y": 410,
     "precision": "aprox"
    },
    "pasos": [
@@ -186,8 +186,8 @@
    "region": "wasteland",
    "campamento": "cp-junkyard-supply-camp",
    "pos": {
-    "x": 774,
-    "y": 584,
+    "x": 780,
+    "y": 575,
     "precision": "aprox"
    },
    "pasos": [

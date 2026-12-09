@@ -11,8 +11,8 @@
     "Escanéalo o derrótalo en la colina al sur del Tetrapod, junto a la caja #3."
    ],
    "pos": {
-    "x": 375,
-    "y": 601,
+    "x": 352,
+    "y": 551,
     "precision": "aprox"
    },
    "fuentes": [
@@ -30,8 +30,8 @@
     "Aparece al abrir la caja #3, al sur del Tetrapod. Derrótalo para registrarlo."
    ],
    "pos": {
-    "x": 379,
-    "y": 610,
+    "x": 346,
+    "y": 537,
     "precision": "aprox"
    },
    "fuentes": [
@@ -49,8 +49,8 @@
     "Escanéalo o derrótalo en el acantilado al este de Way to the Solar Tower (caja #21)."
    ],
    "pos": {
-    "x": 847,
-    "y": 814,
+    "x": 867,
+    "y": 860,
     "precision": "aprox"
    },
    "fuentes": [
@@ -68,8 +68,8 @@
     "Jefe opcional de la misión Encounter, en la zona en forma de ojo de la esquina noroeste."
    ],
    "pos": {
-    "x": 364,
-    "y": 415,
+    "x": 165,
+    "y": 206,
     "precision": "aprox"
    },
    "requisitos": {
@@ -79,7 +79,8 @@
    },
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -412,8 +413,8 @@
    "region": "wasteland",
    "campamento": "cp-hidden-path-supply-camp",
    "pos": {
-    "x": 307,
-    "y": 653,
+    "x": 290,
+    "y": 394,
     "precision": "aprox"
    },
    "pasos": [
@@ -434,8 +435,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 151,
-    "y": 768,
+    "x": 311,
+    "y": 726,
     "precision": "aprox"
    },
    "pasos": [
@@ -456,8 +457,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 218,
-    "y": 538,
+    "x": 245,
+    "y": 622,
     "precision": "aprox"
    },
    "pasos": [
@@ -478,8 +479,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 108,
-    "y": 697,
+    "x": 265,
+    "y": 638,
     "precision": "aprox"
    },
    "pasos": [
@@ -500,8 +501,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 284,
-    "y": 643,
+    "x": 231,
+    "y": 731,
     "precision": "aprox"
    },
    "pasos": [
@@ -523,7 +524,7 @@
    "campamento": "cp-central-scrap-plains-supply-camp",
    "pos": {
     "x": 585,
-    "y": 449,
+    "y": 448,
     "precision": "aprox"
    },
    "pasos": [
@@ -542,7 +543,7 @@
    "campamento": "cp-central-scrap-plains-supply-camp",
    "pos": {
     "x": 587,
-    "y": 471,
+    "y": 472,
     "precision": "aprox"
    },
    "pasos": [
@@ -560,7 +561,7 @@
    "region": "wasteland",
    "campamento": "cp-central-scrap-plains-supply-camp",
    "pos": {
-    "x": 574,
+    "x": 572,
     "y": 379,
     "precision": "aprox"
    },
@@ -579,8 +580,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 530,
-    "y": 67,
+    "x": 532,
+    "y": 66,
     "precision": "aprox"
    },
    "pasos": [
@@ -601,8 +602,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 620,
-    "y": 882,
+    "x": 617,
+    "y": 883,
     "precision": "aprox"
    },
    "pasos": [
@@ -620,7 +621,7 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 640,
+    "x": 639,
     "y": 816,
     "precision": "aprox"
    },
@@ -639,8 +640,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 661,
-    "y": 880,
+    "x": 660,
+    "y": 881,
     "precision": "aprox"
    },
    "pasos": [
@@ -658,7 +659,7 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 598,
+    "x": 596,
     "y": 842,
     "precision": "aprox"
    },

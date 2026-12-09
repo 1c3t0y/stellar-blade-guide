@@ -12,11 +12,17 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "premio": "Primera parte de la historia de Kaya (trofeo Amor de hermana).",
-   "notas": "Cuenta para el trofeo Amor de hermana."
+   "notas": "Cuenta para el trofeo Amor de hermana.",
+   "pos": {
+    "x": 326,
+    "y": 565,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-urgent-information",
@@ -49,12 +55,18 @@
    "fuentes": [
     "ppx-misiones",
     "g8-misiones",
-    "g8-lily"
+    "g8-lily",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "premio": "Sube la barra de Lily. Parte de la historia de Enya y Su (trofeo Más allá del destino).",
    "lily": true,
-   "notas": "Cuenta para el trofeo Más allá del destino."
+   "notas": "Cuenta para el trofeo Más allá del destino.",
+   "pos": {
+    "x": 273,
+    "y": 517,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-first-customer",
@@ -66,10 +78,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa.",
+   "pos": {
+    "x": 412,
+    "y": 474,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-life-of-the-scavengers",
@@ -86,8 +104,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 895,
-    "y": 547,
+    "x": 928,
+    "y": 522,
     "precision": "aprox"
    },
    "premio": "Pelea contra el Brute (trofeo Bestia), traje Sporty Yellow, Damaged Weapon Core, memory stick Tommy's Testament y la contraseña de la caja #9 de Xion."
@@ -102,10 +120,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa.",
+   "pos": {
+    "x": 518,
+    "y": 452,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-stolen-treasure",
@@ -163,11 +187,17 @@
    "fuentes": [
     "ppx-misiones",
     "g8-misiones",
-    "g8-lily"
+    "g8-lily",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "premio": "Sube la barra de Lily. Documentos :::WARNING::: y The Lost 72 Years 4; según un comentario de PowerPyx, también hace aparecer Luther's Revelation en el Great Desert.",
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 726,
+    "y": 757,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-an-unknown-present",
@@ -179,10 +209,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Junto con CnL abre la petición Strange Signal (Ocean String), según la guía de Steam de Iron."
+   "premio": "Junto con CnL abre la petición Strange Signal (Ocean String), según la guía de Steam de Iron.",
+   "pos": {
+    "x": 441,
+    "y": 485,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-keeping-secrets",
@@ -214,8 +250,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 717,
-    "y": 472,
+    "x": 701,
+    "y": 573,
     "precision": "aprox"
    },
    "premio": "Memory sticks July's Memory, May's Memory y August's Memory."
@@ -230,10 +266,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Traje Fluffy Bear."
+   "premio": "Traje Fluffy Bear.",
+   "pos": {
+    "x": 276,
+    "y": 425,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-an-eye-for-an-eye-a-tooth-for-a-tooth",
@@ -249,8 +291,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 804,
-    "y": 479,
+    "x": 805,
+    "y": 472,
     "precision": "aprox"
    },
    "premio": "6 memory sticks y un Damaged Weapon Core."
@@ -269,8 +311,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 357,
-    "y": 576,
+    "x": 207,
+    "y": 409,
     "precision": "aprox"
    },
    "premio": "Acceso al hipertubo: cajas #65 y #66, Chapter of Trial 4 y varios documentos."
@@ -289,8 +331,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 369,
-    "y": 424,
+    "x": 193,
+    "y": 282,
     "precision": "aprox"
    },
    "premio": "Traje Sky Ace, Damaged Weapon Core y trofeo Mastodonte. Termina la historia de Kaya (trofeo Amor de hermana).",
@@ -306,10 +348,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Body Core #1 de Xion."
+   "premio": "Body Core #1 de Xion.",
+   "pos": {
+    "x": 525,
+    "y": 526,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-i-won-t-forget-you",
@@ -321,10 +369,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa.",
+   "pos": {
+    "x": 624,
+    "y": 655,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-lost-ark",
@@ -336,12 +390,13 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 429,
-    "y": 319,
+    "x": 181,
+    "y": 292,
     "precision": "aprox"
    },
    "premio": "Documentos del Arca y 4 memory sticks."
@@ -360,8 +415,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 381,
-    "y": 523,
+    "x": 233,
+    "y": 353,
     "precision": "aprox"
    },
    "premio": "Documentos To my allies, Truth of the Cradle y The Truth Under The City Of Xion; memory stick Echo's Lament."
@@ -380,8 +435,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 595,
-    "y": 404,
+    "x": 599,
+    "y": 401,
     "precision": "aprox"
    },
    "premio": "Documentos I Heard It, I Saw It y Damaged Legacy; memory stick I Felt It."
@@ -396,11 +451,17 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "premio": "Termina la historia de Enya y Su (trofeo Más allá del destino). Es requisito para Ocean String.",
-   "notas": "Cuenta para el trofeo Más allá del destino."
+   "notas": "Cuenta para el trofeo Más allá del destino.",
+   "pos": {
+    "x": 749,
+    "y": 659,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-stubbornness",
@@ -412,10 +473,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-xion"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa.",
+   "pos": {
+    "x": 284,
+    "y": 173,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-barry-and-wine",
@@ -446,8 +513,8 @@
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 167,
-    "y": 335,
+    "x": 128,
+    "y": 409,
     "precision": "aprox"
    },
    "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
@@ -462,10 +529,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-wl"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Activa los campamentos de Wasteland (los que tocaste antes se activan solos)."
+   "premio": "Activa los campamentos de Wasteland (los que tocaste antes se activan solos).",
+   "pos": {
+    "x": 337,
+    "y": 410,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-plan-to-clean-the-earth",
@@ -477,12 +550,13 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-wl"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 723,
-    "y": 85,
+    "x": 571,
+    "y": 385,
     "precision": "aprox"
    },
    "premio": "Primera parte de la historia de D1G-g2r (trofeo ¡Bip!); abre su tienda.",
@@ -498,12 +572,13 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-wl"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 723,
-    "y": 85,
+    "x": 639,
+    "y": 98,
     "precision": "aprox"
    },
    "premio": "Termina la historia de D1G-g2r (trofeo ¡Bip!), documento I'm Leaving y requisito de Ocean String.",
@@ -519,10 +594,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-wl"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Memory stick Go's Memory."
+   "premio": "Memory stick Go's Memory.",
+   "pos": {
+    "x": 833,
+    "y": 855,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-reboot-great-desert",
@@ -534,10 +615,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-gd"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "premio": "Activa los campamentos del Great Desert."
+   "premio": "Activa los campamentos del Great Desert.",
+   "pos": {
+    "x": 438,
+    "y": 461,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-fallen-angel",
@@ -549,10 +636,16 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-gd"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
-   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa."
+   "notas": "Las fuentes consultadas solo la mencionan en la lista de misiones; no dan detalles de su recompensa.",
+   "pos": {
+    "x": 887,
+    "y": 784,
+    "precision": "aprox"
+   }
   },
   {
    "id": "q-looking-glass",
@@ -564,12 +657,13 @@
    "verificado": true,
    "fuentes": [
     "ppx-misiones",
-    "g8-misiones"
+    "g8-misiones",
+    "wand-gd"
    ],
    "perdible": "Se pierde al pasar el primer punto de no retorno (misión Orcal's Testimony, al terminar Abyss Levoire). Se puede repetir en NG+.",
    "pos": {
-    "x": 672,
-    "y": 406,
+    "x": 616,
+    "y": 481,
     "precision": "aprox"
    },
    "premio": "Abre la pesca y la tienda de Clyde. En NG+ hay que repetirla para que Clyde te dé Ocean Maid."

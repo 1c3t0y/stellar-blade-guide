@@ -12,8 +12,8 @@
     "Abre el cofre sumergido del Oasis (caja #53), donde está Cybernetic Bondage."
    ],
    "pos": {
-    "x": 400,
-    "y": 569,
+    "x": 367,
+    "y": 603,
     "precision": "aprox"
    },
    "contrasena": "λλλλαθ",
@@ -23,7 +23,8 @@
    ],
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true,
    "alias": [
@@ -40,8 +41,8 @@
     "Abre una de las cajas de lo alto de la Solar Tower (caja #16)."
    ],
    "pos": {
-    "x": 675,
-    "y": 813,
+    "x": 607,
+    "y": 793,
     "precision": "aprox"
    },
    "contrasena": "μηζεεγ",
@@ -50,7 +51,8 @@
    ],
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true,
    "alias": [
@@ -67,13 +69,14 @@
     "Abre la reja cerrada de Xion junto a las escaleras que bajan a Sisters' Junk."
    ],
    "pos": {
-    "x": 791,
-    "y": 943,
+    "x": 740,
+    "y": 904,
     "precision": "aprox"
    },
    "contrasena": "ηαεδγγ",
    "fuentes": [
-    "ppx-gd"
+    "ppx-gd",
+    "wand-gd"
    ],
    "verificado": false,
    "alias": [
@@ -90,8 +93,8 @@
     "Abre la caja #47, en un edificio roto al sureste del campamento North of Buried Ruins."
    ],
    "pos": {
-    "x": 820,
-    "y": 447,
+    "x": 819,
+    "y": 457,
     "precision": "aprox"
    },
    "contrasena": "ηηαμμδ",
@@ -100,7 +103,8 @@
    ],
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true,
    "alias": [
@@ -117,8 +121,8 @@
     "Abre la caja #56."
    ],
    "pos": {
-    "x": 789,
-    "y": 343,
+    "x": 740,
+    "y": 370,
     "precision": "aprox"
    },
    "contrasena": "λβιιδα",
@@ -127,7 +131,8 @@
    ],
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true,
    "alias": [
@@ -275,8 +280,8 @@
    "nombre_en": "Box #6 Passcode",
    "region": "xion",
    "pos": {
-    "x": 289,
-    "y": 189,
+    "x": 386,
+    "y": 115,
     "precision": "aprox"
    },
    "pasos": [
@@ -284,7 +289,8 @@
    ],
    "contrasena": "θθκκκε",
    "fuentes": [
-    "ppx-xion"
+    "ppx-xion",
+    "wand-xion"
    ],
    "verificado": false,
    "alias": [
@@ -297,8 +303,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 128,
-    "y": 869,
+    "x": 141,
+    "y": 886,
     "precision": "aprox"
    },
    "pasos": [
@@ -306,7 +312,8 @@
    ],
    "contrasena": "θηγγγζ",
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false,
    "alias": [
@@ -319,8 +326,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 543,
-    "y": 48,
+    "x": 467,
+    "y": 303,
     "precision": "aprox"
    },
    "pasos": [
@@ -329,7 +336,8 @@
    "contrasena": "μλκιαβ",
    "discrepancia": "PowerPyx repite los números 25 y 26 de caja en esta zona; aquí se cuentan como cajas distintas, según el orden de su recorrido.",
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false,
    "relacion": [
@@ -345,8 +353,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 808,
-    "y": 344,
+    "x": 882,
+    "y": 405,
     "precision": "aprox"
    },
    "pasos": [
@@ -354,7 +362,8 @@
    ],
    "contrasena": "γβθαλα",
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false,
    "alias": [
@@ -367,8 +376,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 892,
-    "y": 535,
+    "x": 792,
+    "y": 444,
     "precision": "aprox"
    },
    "pasos": [
@@ -381,7 +390,8 @@
     ]
    },
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false,
    "alias": [

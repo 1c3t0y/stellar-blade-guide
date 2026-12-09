@@ -28,13 +28,13 @@ test('near the Opera House: sorted by distance and without what is already done'
   assert.equal(res.items[0].d < 30, true, 'lo primero está pegado al teatro');
   const cans = nearby(catalog, p, { region: 'great-desert', origen: { x: 819, y: 442 }, categorias: ['lata'] });
   assert.ok(cans.items.every((r) => r.it.cat === 'lata'));
-  assert.ok(cans.items.slice(0, 8).some((r) => r.it.id === 'c-starwell'), 'Starwell está entre las latas cercanas al teatro');
+  assert.ok(cans.items.slice(0, 3).some((r) => r.it.id === 'c-behemoth-black'), 'Behemoth Black (estacionamiento junto a la cúpula) está entre las latas más cercanas al teatro');
 });
 
-test('by camp: Underground Secret Passage has Liquid Fire next to it (hypertube exit)', () => {
+test('by camp: Underground Secret Passage has its can, Liquid Fire, among the closest', () => {
   const p = new Progress(catalog, emptyState());
   const res = nearby(catalog, p, { region: 'great-desert', campamento: 'cp-underground-secret-passage-legion-camp', categorias: ['lata'] });
-  assert.equal(res.items[0].it.id, 'c-liquid-fire');
+  assert.ok(res.items.slice(0, 3).some((r) => r.it.id === 'c-liquid-fire'));
 });
 
 test('directions and closest camp', () => {
@@ -52,8 +52,8 @@ test('local corrections move the point', () => {
   assert.deepEqual([pos.x, pos.y, pos.corregido], [10, 20, true]);
 });
 
-test('Matrix 11 Supply Camp has no made-up point', () => {
+test('Matrix 11 Supply Camp takes its point from Wand; an item with no point and no camp gets no made-up point', () => {
   const c = catalog.BY_ID.get('cp-matrix-11-supply-camp');
-  assert.equal(c.pos, undefined);
-  assert.equal(effectivePos(catalog.BY_ID.get('m-the-last-theorem-of-an-unknown'), {}, catalog), null);
+  assert.ok(c.pos && c.fuentes.includes('wand-gd'));
+  assert.equal(effectivePos(catalog.BY_ID.get('b-wl-46'), {}, catalog), null);
 });

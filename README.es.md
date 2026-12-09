@@ -111,7 +111,7 @@ El estado detallado, con lo que falta y lo que no se pudo verificar, está en [d
 - **Nombres:** objetos, lugares y campamentos en inglés, como aparecen en el juego, con el español al lado. Los trofeos usan su nombre oficial en español (el de España; los latinoamericanos no se pudieron verificar).
 - **"Sin verificar":** solo una fuente lo menciona, o las fuentes no coinciden. Cada ficha lo dice y enlaza sus fuentes.
 - **"Las fuentes no coinciden":** la ficha explica en qué difieren, en lugar de elegir una versión en silencio.
-- **Puntos del mapa:** son aproximados. En Great Desert, Wasteland y Xion, el esquema sigue la forma del mapa del juego (un contorno propio, simplificado a partir de capturas), los campamentos se ubicaron a ojo sobre capturas del mapa y el resto de los puntos va junto a su campamento. En las demás regiones, los dibujé a mano sobre esquemas propios a partir de descripciones de texto. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
+- **Puntos del mapa:** son aproximados. En Great Desert, Wasteland y Xion, el esquema sigue la forma del mapa del juego (un contorno propio, simplificado a partir de capturas), los campamentos, varios lugares y los objetos que se pudieron emparejar usan las coordenadas del mapa interactivo de [Wand](https://wand.com/maps/stellar-blade/great-desert), convertidas al esquema, y el resto de los puntos va junto a su campamento. En las demás regiones, los dibujé a mano sobre esquemas propios a partir de descripciones de texto. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
 
 ## Otras formas: computadora y celular
 

@@ -67,8 +67,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 340,
-    "y": 111,
+    "x": 452,
+    "y": 340,
     "precision": "aprox"
    }
   },
@@ -88,8 +88,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 461,
-    "y": 392,
+    "x": 299,
+    "y": 510,
     "precision": "aprox"
    }
   },
@@ -109,8 +109,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 339,
-    "y": 262,
+    "x": 312,
+    "y": 177,
     "precision": "aprox"
    }
   },
@@ -130,8 +130,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 387,
-    "y": 434,
+    "x": 496,
+    "y": 404,
     "precision": "aprox"
    }
   },
@@ -152,8 +152,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 782,
-    "y": 651,
+    "x": 640,
+    "y": 655,
     "precision": "aprox"
    }
   },
@@ -173,8 +173,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 441,
-    "y": 648,
+    "x": 453,
+    "y": 480,
     "precision": "aprox"
    }
   },
@@ -194,8 +194,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 485,
-    "y": 509,
+    "x": 316,
+    "y": 523,
     "precision": "aprox"
    }
   },
@@ -215,8 +215,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 465,
-    "y": 585,
+    "x": 448,
+    "y": 600,
     "precision": "aprox"
    }
   },
@@ -236,8 +236,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 736,
-    "y": 974,
+    "x": 740,
+    "y": 820,
     "precision": "aprox"
    }
   },
@@ -257,8 +257,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 798,
-    "y": 690,
+    "x": 759,
+    "y": 692,
     "precision": "aprox"
    }
   },
@@ -280,7 +280,7 @@
    ],
    "pos": {
     "x": 142,
-    "y": 861,
+    "y": 894,
     "precision": "aprox"
    }
   },
@@ -300,8 +300,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 185,
-    "y": 406,
+    "x": 129,
+    "y": 718,
     "precision": "aprox"
    }
   },
@@ -321,8 +321,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 121,
-    "y": 343,
+    "x": 66,
+    "y": 694,
     "precision": "aprox"
    }
   },
@@ -342,8 +342,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 520,
-    "y": 76,
+    "x": 453,
+    "y": 86,
     "precision": "aprox"
    }
   },
@@ -364,7 +364,7 @@
    ],
    "pos": {
     "x": 918,
-    "y": 431,
+    "y": 522,
     "precision": "aprox"
    }
   },
@@ -384,8 +384,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 674,
-    "y": 444,
+    "x": 759,
+    "y": 464,
     "precision": "aprox"
    }
   },
@@ -405,8 +405,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 722,
-    "y": 623,
+    "x": 697,
+    "y": 589,
     "precision": "aprox"
    }
   },
@@ -426,8 +426,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 895,
-    "y": 547,
+    "x": 855,
+    "y": 469,
     "precision": "aprox"
    }
   },
@@ -447,8 +447,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 595,
-    "y": 381,
+    "x": 574,
+    "y": 313,
     "precision": "aprox"
    }
   },
@@ -468,8 +468,8 @@
     "silic-fotos"
    ],
    "pos": {
-    "x": 852,
-    "y": 773,
+    "x": 906,
+    "y": 771,
     "precision": "aprox"
    }
   },
@@ -489,8 +489,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 676,
-    "y": 431,
+    "x": 612,
+    "y": 504,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -513,8 +513,8 @@
    ],
    "campamento": "cp-central-great-desert-supply-camp",
    "pos": {
-    "x": 646,
-    "y": 804,
+    "x": 653,
+    "y": 612,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -536,8 +536,8 @@
    ],
    "campamento": "cp-northern-great-desert-legion-camp",
    "pos": {
-    "x": 403,
-    "y": 561,
+    "x": 359,
+    "y": 592,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -558,8 +558,8 @@
    ],
    "campamento": "cp-hypertube-legion-camp",
    "pos": {
-    "x": 353,
-    "y": 554,
+    "x": 190,
+    "y": 400,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -581,8 +581,8 @@
    ],
    "campamento": "cp-twin-rocks-supply-camp",
    "pos": {
-    "x": 382,
-    "y": 443,
+    "x": 202,
+    "y": 160,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -604,8 +604,8 @@
    ],
    "campamento": "cp-abandoned-overpass-supply-camp",
    "pos": {
-    "x": 694,
-    "y": 889,
+    "x": 644,
+    "y": 752,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -627,8 +627,8 @@
    ],
    "campamento": "cp-debris-filled-entryway-supply-camp",
    "pos": {
-    "x": 774,
-    "y": 516,
+    "x": 853,
+    "y": 649,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -650,8 +650,8 @@
    ],
    "campamento": "cp-north-of-buried-ruins-legion-camp",
    "pos": {
-    "x": 773,
-    "y": 400,
+    "x": 723,
+    "y": 484,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -673,8 +673,8 @@
    ],
    "campamento": "cp-crumbling-rooftop-legion-camp",
    "pos": {
-    "x": 812,
-    "y": 444,
+    "x": 772,
+    "y": 432,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."
@@ -697,7 +697,7 @@
    "campamento": "cp-north-of-buried-ruins-legion-camp",
    "pos": {
     "x": 847,
-    "y": 388,
+    "y": 425,
     "precision": "aprox"
    },
    "notas": "Son grafitis de peces, no peces de verdad: la selfie se toma sola al estar en el lugar correcto. Si no aparece el círculo verde, acomoda a EVE para ver mejor el dibujo."

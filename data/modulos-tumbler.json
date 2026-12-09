@@ -12,8 +12,8 @@
     "Está en lo más profundo de las ruinas al este de Debris-filled Entryway."
    ],
    "pos": {
-    "x": 786,
-    "y": 524,
+    "x": 861,
+    "y": 648,
     "precision": "aprox"
    },
    "num": 1,
@@ -104,8 +104,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 327,
-    "y": 581,
+    "x": 224,
+    "y": 725,
     "precision": "aprox"
    },
    "pasos": [

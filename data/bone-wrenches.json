@@ -8,8 +8,8 @@
    "region": "wasteland",
    "num": 1,
    "pos": {
-    "x": 350,
-    "y": 735,
+    "x": 339,
+    "y": 565,
     "precision": "aprox"
    },
    "pasos": [
@@ -35,8 +35,8 @@
    "region": "wasteland",
    "num": 2,
    "pos": {
-    "x": 360,
-    "y": 736,
+    "x": 347,
+    "y": 560,
     "precision": "aprox"
    },
    "pasos": [
@@ -61,8 +61,8 @@
    "region": "wasteland",
    "num": 3,
    "pos": {
-    "x": 372,
-    "y": 737,
+    "x": 359,
+    "y": 557,
     "precision": "aprox"
    },
    "pasos": [
@@ -87,8 +87,8 @@
    "region": "wasteland",
    "num": 4,
    "pos": {
-    "x": 384,
-    "y": 736,
+    "x": 372,
+    "y": 556,
     "precision": "aprox"
    },
    "pasos": [
@@ -113,8 +113,8 @@
    "region": "wasteland",
    "num": 5,
    "pos": {
-    "x": 398,
-    "y": 734,
+    "x": 386,
+    "y": 557,
     "precision": "aprox"
    },
    "pasos": [

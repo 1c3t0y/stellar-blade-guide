@@ -48,8 +48,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 410,
-    "y": 793,
+    "x": 438,
+    "y": 759,
     "precision": "aprox"
    },
    "campamento": "cp-central-great-canyon-legion-camp",
@@ -75,8 +75,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 281,
-    "y": 178,
+    "x": 350,
+    "y": 169,
     "precision": "aprox"
    }
   },
@@ -99,8 +99,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 818,
-    "y": 538,
+    "x": 767,
+    "y": 591,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp"
@@ -151,8 +151,8 @@
    "lily": true,
    "campamento": "cp-exile-s-passage-supply-camp",
    "pos": {
-    "x": 470,
-    "y": 748,
+    "x": 457,
+    "y": 781,
     "precision": "aprox"
    }
   },
@@ -197,8 +197,8 @@
    "lily": true,
    "campamento": "cp-great-desert-supply-camp",
    "pos": {
-    "x": 338,
-    "y": 440,
+    "x": 327,
+    "y": 462,
     "precision": "aprox"
    },
    "relacion": [
@@ -220,7 +220,12 @@
     "wand-xion",
     "g8-latas"
    ],
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 458,
+    "y": 401,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-the-machinetta-cafe-latte",
@@ -240,8 +245,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 911,
-    "y": 792,
+    "x": 887,
+    "y": 815,
     "precision": "aprox"
    },
    "campamento": "cp-eastern-great-canyon-legion-camp",
@@ -267,8 +272,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 405,
-    "y": 350,
+    "x": 439,
+    "y": 206,
     "precision": "aprox"
    }
   },
@@ -290,8 +295,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 152,
-    "y": 810,
+    "x": 129,
+    "y": 889,
     "precision": "aprox"
    },
    "campamento": "cp-western-great-canyon-supply-camp"
@@ -339,8 +344,8 @@
    "lily": true,
    "campamento": "cp-great-desert-outskirts-supply-camp",
    "pos": {
-    "x": 427,
-    "y": 464,
+    "x": 224,
+    "y": 238,
     "precision": "aprox"
    },
    "relacion": [
@@ -366,8 +371,8 @@
    "lily": true,
    "campamento": "cp-abyss-levoire-entrance-supply-camp",
    "pos": {
-    "x": 767,
-    "y": 327,
+    "x": 722,
+    "y": 353,
     "precision": "aprox"
    },
    "relacion": [
@@ -393,8 +398,8 @@
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
    "pos": {
-    "x": 860,
-    "y": 381,
+    "x": 815,
+    "y": 384,
     "precision": "aprox"
    },
    "relacion": [
@@ -425,7 +430,12 @@
    "lily": true,
    "relacion": [
     "b-wl-46"
-   ]
+   ],
+   "pos": {
+    "x": 286,
+    "y": 539,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-graint-barley",
@@ -445,8 +455,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 658,
-    "y": 803,
+    "x": 594,
+    "y": 841,
     "precision": "aprox"
    },
    "campamento": "cp-altess-levoire-entrance-supply-camp",
@@ -472,8 +482,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 722,
-    "y": 786,
+    "x": 652,
+    "y": 662,
     "precision": "aprox"
    },
    "relacion": [
@@ -498,8 +508,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 736,
-    "y": 615,
+    "x": 601,
+    "y": 550,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp"
@@ -527,8 +537,8 @@
    },
    "lily": true,
    "pos": {
-    "x": 552,
-    "y": 887,
+    "x": 504,
+    "y": 854,
     "precision": "aprox"
    },
    "campamento": "cp-central-great-canyon-legion-camp",
@@ -555,8 +565,8 @@
    "lily": true,
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 444,
-    "y": 437,
+    "x": 589,
+    "y": 540,
     "precision": "aprox"
    }
   },
@@ -601,8 +611,8 @@
    "lily": true,
    "campamento": "cp-northern-great-desert-legion-camp",
    "pos": {
-    "x": 403,
-    "y": 553,
+    "x": 376,
+    "y": 602,
     "precision": "aprox"
    },
    "relacion": [
@@ -657,7 +667,12 @@
      "Doble salto"
     ]
    },
-   "lily": true
+   "lily": true,
+   "pos": {
+    "x": 692,
+    "y": 333,
+    "precision": "aprox"
+   }
   },
   {
    "id": "c-behemoth-red",
@@ -677,8 +692,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 334,
-    "y": 298,
+    "x": 312,
+    "y": 454,
     "precision": "aprox"
    }
   },
@@ -700,8 +715,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 312,
-    "y": 919,
+    "x": 256,
+    "y": 875,
     "precision": "aprox"
    },
    "campamento": "cp-western-great-canyon-supply-camp",
@@ -728,8 +743,8 @@
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
    "pos": {
-    "x": 871,
-    "y": 395,
+    "x": 861,
+    "y": 415,
     "precision": "aprox"
    }
   },
@@ -752,8 +767,8 @@
    "lily": true,
    "campamento": "cp-underground-secret-passage-legion-camp",
    "pos": {
-    "x": 750,
-    "y": 326,
+    "x": 843,
+    "y": 315,
     "precision": "aprox"
    },
    "relacion": [
@@ -802,8 +817,8 @@
    "lily": true,
    "campamento": "cp-buried-ruins-outskirts-supply-camp",
    "pos": {
-    "x": 734,
-    "y": 380,
+    "x": 860,
+    "y": 504,
     "precision": "aprox"
    },
    "relacion": [
@@ -851,8 +866,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 111,
-    "y": 426,
+    "x": 112,
+    "y": 672,
     "precision": "aprox"
    },
    "campamento": "cp-solar-tower-entrance-supply-camp",
@@ -879,8 +894,8 @@
    "lily": true,
    "campamento": "cp-north-of-buried-ruins-legion-camp",
    "pos": {
-    "x": 760,
-    "y": 401,
+    "x": 704,
+    "y": 484,
     "precision": "aprox"
    },
    "relacion": [
@@ -905,8 +920,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 406,
-    "y": 475,
+    "x": 526,
+    "y": 468,
     "precision": "aprox"
    }
   },
@@ -952,8 +967,8 @@
    "lily": true,
    "campamento": "cp-crumbling-rooftop-legion-camp",
    "pos": {
-    "x": 728,
-    "y": 468,
+    "x": 691,
+    "y": 528,
     "precision": "aprox"
    },
    "relacion": [
@@ -979,8 +994,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 455,
-    "y": 399,
+    "x": 308,
+    "y": 585,
     "precision": "aprox"
    }
   },
@@ -1003,8 +1018,8 @@
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
    "pos": {
-    "x": 884,
-    "y": 510,
+    "x": 858,
+    "y": 433,
     "precision": "aprox"
    },
    "relacion": [
@@ -1034,8 +1049,8 @@
    },
    "lily": true,
    "pos": {
-    "x": 325,
-    "y": 866,
+    "x": 351,
+    "y": 759,
     "precision": "aprox"
    },
    "campamento": "cp-western-great-canyon-supply-camp",
@@ -1061,8 +1076,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 878,
-    "y": 437,
+    "x": 853,
+    "y": 469,
     "precision": "aprox"
    },
    "campamento": "cp-bus-stop-legion-camp"
@@ -1086,8 +1101,8 @@
    "lily": true,
    "campamento": "cp-middle-path-between-ruins-legion-camp",
    "pos": {
-    "x": 917,
-    "y": 448,
+    "x": 737,
+    "y": 508,
     "precision": "aprox"
    },
    "relacion": [
@@ -1111,8 +1126,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 689,
-    "y": 415,
+    "x": 681,
+    "y": 220,
     "precision": "aprox"
    },
    "campamento": "cp-bus-stop-legion-camp"
@@ -1134,8 +1149,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 454,
-    "y": 552,
+    "x": 522,
+    "y": 535,
     "precision": "aprox"
    }
   },
@@ -1157,8 +1172,8 @@
    ],
    "lily": true,
    "pos": {
-    "x": 510,
-    "y": 35,
+    "x": 437,
+    "y": 207,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -1208,7 +1223,7 @@
    "lily": true,
    "campamento": "cp-debris-filled-entryway-supply-camp",
    "pos": {
-    "x": 865,
+    "x": 877,
     "y": 707,
     "precision": "aprox"
    },
@@ -1235,8 +1250,8 @@
    "lily": true,
    "campamento": "cp-crumbling-rooftop-legion-camp",
    "pos": {
-    "x": 777,
-    "y": 479,
+    "x": 787,
+    "y": 461,
     "precision": "aprox"
    }
   }

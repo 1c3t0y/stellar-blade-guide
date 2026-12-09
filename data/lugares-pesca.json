@@ -7,8 +7,8 @@
    "nombre_es": "Oasis del Great Desert",
    "region": "great-desert",
    "pos": {
-    "x": 555,
-    "y": 506,
+    "x": 584,
+    "y": 471,
     "precision": "aprox"
    },
    "como": "El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
@@ -16,7 +16,8 @@
     "ppx-peces",
     "g8-pesca",
     "gradar-pesca",
-    "pci-pesca"
+    "pci-pesca",
+    "wand-gd"
    ],
    "campamento": "cp-oasis-supply-camp"
   },
@@ -26,8 +27,8 @@
    "nombre_es": "Estanque del camino de Xion a Wasteland",
    "region": "xion",
    "pos": {
-    "x": 744,
-    "y": 987,
+    "x": 787,
+    "y": 857,
     "precision": "aprox"
    },
    "como": "En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
@@ -35,7 +36,8 @@
     "ppx-peces",
     "g8-pesca",
     "gradar-pesca",
-    "pci-pesca"
+    "pci-pesca",
+    "wand-xion"
    ]
   },
   {
@@ -44,8 +46,8 @@
    "nombre_es": "Lago de la cueva al norte de la Solar Tower",
    "region": "wasteland",
    "pos": {
-    "x": 172,
-    "y": 341,
+    "x": 133,
+    "y": 414,
     "precision": "aprox"
    },
    "como": "En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
@@ -53,7 +55,8 @@
     "ppx-peces",
     "g8-pesca",
     "gradar-pesca",
-    "pci-pesca"
+    "pci-pesca",
+    "wand-wl"
    ],
    "campamento": "cp-solar-tower-entrance-supply-camp"
   },
@@ -63,8 +66,8 @@
    "nombre_es": "Zona inundada de la Plant (sureste)",
    "region": "wasteland",
    "pos": {
-    "x": 891,
-    "y": 779,
+    "x": 900,
+    "y": 808,
     "precision": "aprox"
    },
    "como": "La zona inundada de la Plant, en la esquina sureste de Wasteland.",
@@ -72,7 +75,8 @@
     "ppx-peces",
     "g8-pesca",
     "gradar-pesca",
-    "pci-pesca"
+    "pci-pesca",
+    "wand-wl"
    ],
    "campamento": "cp-junkyard-supply-camp"
   },

@@ -65,7 +65,7 @@ function box(x, y, w, h, anchor) {
 const hit = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
 function placeLabel(x, y, text, opts = {}, sub = null) {
   const size = opts.size || 16;
-  const w = Math.max(text.length, sub ? sub.length * 0.8 : 0) * size * 0.56;
+  const w = Math.max(text.length, sub ? sub.length * 0.8 : 0) * size * 0.6;
   const h = size + (sub ? 16 : 0);
   const cands = [[0, 26, 'middle'], [0, -14 - (sub ? 16 : 0), 'middle'], [16, 6, 'start'], [-16, 6, 'end'], [0, 44, 'middle'], [0, -32 - (sub ? 16 : 0), 'middle']];
   let pick = cands[0];

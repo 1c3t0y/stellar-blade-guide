@@ -59,9 +59,9 @@ test('progreso and mostrar_en_mapa', () => {
   const r = T.progreso.execute({ region: 'Great Desert' });
   assert.match(r.conteos.Latas, /^0\/16$/);
   assert.ok(r.pendientes_prioritarios.length > 0);
-  const m = T.mostrar_en_mapa.execute({ ids: ['c-starwell', 'cp-matrix-11-supply-camp'] });
-  assert.deepEqual(shown[0], ['c-starwell', 'cp-matrix-11-supply-camp']);
-  assert.deepEqual(m.sin_punto, ['cp-matrix-11-supply-camp']);
+  const m = T.mostrar_en_mapa.execute({ ids: ['c-starwell', 'b-wl-46'] });
+  assert.deepEqual(shown[0], ['c-starwell', 'b-wl-46']);
+  assert.deepEqual(m.sin_punto, ['b-wl-46']);
 });
 
 test('the "Llevar a Claude" text has playthrough, place, pending items with IDs and question, and stays under 14,000', () => {

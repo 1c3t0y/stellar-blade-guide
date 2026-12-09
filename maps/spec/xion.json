@@ -2,7 +2,7 @@
  "region": "xion",
  "titulo": "Xion",
  "fondo": "ciudad",
- "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno se sacó, simplificado, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Xion no tiene campamentos: los lugares (tiendas, tablón, salidas) se ubicaron por la forma de la ciudad y están sin verificar. El resto de los puntos se movió junto con esos lugares: todos son aproximados.",
+ "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno se sacó, simplificado, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Las salidas, la entrada al Arca, el elevador de la Cámara de Presencia, el tablón, la tienda de Lyle, la biblioteca, el bar de Enya, el helipuerto (Tetrapod) y los objetos que se pudieron emparejar con el mapa interactivo de Wand usan su posición, convertida a este esquema (fuente wand-xion). Mannequin store, Elevator, Memory Square, Giant statue, Xion center, Sisters' Junk y Gwen's Hair Salon se ubicaron por la forma de la ciudad y están sin verificar. Todos los puntos son aproximados.",
  "titulo_pos": [16, 988, "start"],
  "area": {
   "x0": 155,
@@ -399,29 +399,29 @@
  ],
  "referencias": [
   {
-   "x": 790,
-   "y": 665,
+   "x": 763,
+   "y": 678,
    "en": "Tetrapod",
    "es": "Nave",
    "size": 13
   },
   {
-   "x": 732,
-   "y": 967,
+   "x": 705,
+   "y": 916,
    "en": "Wasteland",
    "es": "Cueva y estanque (pesca)",
    "size": 13
   },
   {
-   "x": 278,
-   "y": 521,
+   "x": 417,
+   "y": 649,
    "en": "Bookstore",
    "es": "Librería",
    "size": 12
   },
   {
-   "x": 454,
-   "y": 552,
+   "x": 498,
+   "y": 537,
    "en": "Lyle's shop",
    "es": "Tienda de Lyle",
    "size": 13
@@ -434,8 +434,8 @@
    "size": 12
   },
   {
-   "x": 405,
-   "y": 470,
+   "x": 521,
+   "y": 508,
    "en": "Bulletin Board",
    "es": "Tablón y Roxanne",
    "size": 13
@@ -448,8 +448,8 @@
    "size": 13
   },
   {
-   "x": 340,
-   "y": 330,
+   "x": 318,
+   "y": 336,
    "en": "Xion center",
    "es": "Centro",
    "size": 13
@@ -476,10 +476,10 @@
    "size": 12
   },
   {
-   "x": 320,
-   "y": 56,
+   "x": 424,
+   "y": 324,
    "en": "Great Desert",
-   "es": "Elevador norte",
+   "es": "Salida al desierto",
    "size": 12
   },
   {
@@ -490,11 +490,25 @@
    "size": 13
   },
   {
-   "x": 463,
-   "y": 390,
+   "x": 277,
+   "y": 513,
    "en": "The Last Gulp",
    "es": "Bar de Enya",
    "size": 12
+  },
+  {
+   "x": 342,
+   "y": 118,
+   "en": "The Ark",
+   "es": "Entrada al Arca",
+   "size": 12
+  },
+  {
+   "x": 182,
+   "y": 292,
+   "en": "Presence Chamber",
+   "es": "Elevador (historia)",
+   "size": 11
   }
  ]
 }

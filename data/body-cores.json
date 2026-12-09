@@ -12,14 +12,15 @@
     "El Body Core está en un cuerpo al final."
    ],
    "pos": {
-    "x": 595,
-    "y": 608,
+    "x": 593,
+    "y": 712,
     "precision": "aprox"
    },
    "num": 1,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -32,14 +33,15 @@
     "En un cuerpo dentro del edificio roto, en las ruinas al este del campamento Debris-filled Entryway."
    ],
    "pos": {
-    "x": 757,
-    "y": 524,
+    "x": 844,
+    "y": 633,
     "precision": "aprox"
    },
    "num": 2,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -52,14 +54,15 @@
     "En un cuerpo al final del camino que pasa el estacionamiento."
    ],
    "pos": {
-    "x": 900,
-    "y": 418,
+    "x": 899,
+    "y": 389,
     "precision": "aprox"
    },
    "num": 3,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -180,8 +183,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 495,
-    "y": 766,
+    "x": 493,
+    "y": 743,
     "precision": "aprox"
    },
    "pasos": [
@@ -199,8 +202,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 545,
-    "y": 50,
+    "x": 498,
+    "y": 47,
     "precision": "aprox"
    },
    "pasos": [
@@ -213,7 +216,8 @@
     ]
    },
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false,
    "relacion": [
@@ -226,8 +230,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 787,
-    "y": 900,
+    "x": 786,
+    "y": 902,
     "precision": "aprox"
    },
    "pasos": [

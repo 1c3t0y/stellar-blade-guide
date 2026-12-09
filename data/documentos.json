@@ -12,9 +12,15 @@
    ],
    "lily": true,
    "fuentes": [
-    "ppx-gd"
+    "ppx-gd",
+    "wand-gd"
    ],
-   "verificado": false
+   "verificado": false,
+   "pos": {
+    "x": 752,
+    "y": 651,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-the-xion-4",
@@ -25,15 +31,16 @@
     "Lo suelta el robot escondido detrás de las rocas, al suroeste del desierto."
    ],
    "pos": {
-    "x": 324,
-    "y": 799,
+    "x": 398,
+    "y": 794,
     "precision": "aprox"
    },
    "num": 4,
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -47,14 +54,15 @@
    ],
    "pos": {
     "x": 703,
-    "y": 829,
+    "y": 831,
     "precision": "aprox"
    },
    "discrepancia": "Varios jugadores dicen en los comentarios de PowerPyx que solo aparece después de recoger las tres notas anteriores (Notes on EVE Protocol 1 a 3); PowerPyx no lo confirma.",
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": false
   },
@@ -67,14 +75,15 @@
     "En el robot amarillo descompuesto dentro de un edificio roto, junto a un muro que se rompe disparando al barril rojo."
    ],
    "pos": {
-    "x": 773,
-    "y": 670,
+    "x": 770,
+    "y": 743,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -87,14 +96,15 @@
     "Dentro del puesto de periódicos junto al campamento South of Buried Ruins."
    ],
    "pos": {
-    "x": 793,
-    "y": 648,
+    "x": 782,
+    "y": 762,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -108,8 +118,8 @@
     "Game8 lo ubica en un edificio cerca del Collapsed Overpass al que se entra disparando a un barril explosivo atorado en la pared."
    ],
    "pos": {
-    "x": 804,
-    "y": 613,
+    "x": 797,
+    "y": 757,
     "precision": "aprox"
    },
    "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
@@ -119,7 +129,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -132,14 +143,15 @@
     "En el robot de mantenimiento descompuesto, cerca del campamento West of Buried Ruins."
    ],
    "pos": {
-    "x": 749,
-    "y": 451,
+    "x": 744,
+    "y": 510,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -152,14 +164,15 @@
     "En el puesto de periódicos junto a la cúpula gigante (Opera House)."
    ],
    "pos": {
-    "x": 830,
-    "y": 412,
+    "x": 813,
+    "y": 440,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -172,8 +185,8 @@
     "Acepta en Xion la misión Let There be Light Again; está en el cuerpo de Felix durante la misión."
    ],
    "pos": {
-    "x": 595,
-    "y": 404,
+    "x": 401,
+    "y": 517,
     "precision": "aprox"
    },
    "requisitos": {
@@ -184,7 +197,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -197,8 +211,8 @@
     "En el segundo piso del edificio roto del noreste, en la caja #58."
    ],
    "pos": {
-    "x": 825,
-    "y": 298,
+    "x": 745,
+    "y": 265,
     "precision": "aprox"
    },
    "notas": "Es uno de los 6 Chapters of Trial para la petición Recruit Passcode Specialists (La Vie en Rose).",
@@ -208,7 +222,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -221,14 +236,15 @@
     "En un cuerpo en el segundo piso de un edificio roto; entra saltando desde el acantilado de al lado."
    ],
    "pos": {
-    "x": 544,
-    "y": 306,
+    "x": 435,
+    "y": 211,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -241,8 +257,8 @@
     "Acepta la misión Let There be Light Again; está en la cápsula caída a mitad del desierto."
    ],
    "pos": {
-    "x": 526,
-    "y": 641,
+    "x": 119,
+    "y": 347,
     "precision": "aprox"
    },
    "requisitos": {
@@ -253,7 +269,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -267,8 +284,8 @@
     "Da la contraseña λλλλλλ para la caja #63, detrás de la estatua."
    ],
    "pos": {
-    "x": 357,
-    "y": 621,
+    "x": 205,
+    "y": 362,
     "precision": "aprox"
    },
    "contrasena": "λλλλλλ",
@@ -278,7 +295,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -291,14 +309,15 @@
     "Lo suelta el robot junto a la estatua gigante del oeste (al este del campamento Great Desert Outskirts)."
    ],
    "pos": {
-    "x": 312,
-    "y": 479,
+    "x": 154,
+    "y": 430,
     "precision": "aprox"
    },
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -311,8 +330,8 @@
     "Durante la misión A United People Cannot be Defeated, en la estatua gigante."
    ],
    "pos": {
-    "x": 382,
-    "y": 525,
+    "x": 85,
+    "y": 424,
     "precision": "aprox"
    },
    "requisitos": {
@@ -323,7 +342,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -336,8 +356,8 @@
     "Durante la misión A United People Cannot be Defeated, en la estatua gigante."
    ],
    "pos": {
-    "x": 384,
-    "y": 530,
+    "x": 77,
+    "y": 425,
     "precision": "aprox"
    },
    "requisitos": {
@@ -348,7 +368,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -362,8 +383,8 @@
     "En un cuerpo dentro del agua, en la cueva al final del hipertubo."
    ],
    "pos": {
-    "x": 712,
-    "y": 301,
+    "x": 749,
+    "y": 352,
     "precision": "aprox"
    },
    "requisitos": {
@@ -374,7 +395,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -388,8 +410,8 @@
     "En la caja del altar de la cueva (caja #66)."
    ],
    "pos": {
-    "x": 701,
-    "y": 294,
+    "x": 751,
+    "y": 371,
     "precision": "aprox"
    },
    "requisitos": {
@@ -404,7 +426,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -417,8 +440,8 @@
     "Durante la misión Let There be Light Again, junto al cuerpo de Felix encima del hipertubo cerca de Abyss Levoire."
    ],
    "pos": {
-    "x": 654,
-    "y": 335,
+    "x": 630,
+    "y": 369,
     "precision": "aprox"
    },
    "requisitos": {
@@ -429,7 +452,8 @@
    "lily": true,
    "fuentes": [
     "ppx-gd",
-    "g8-gd"
+    "g8-gd",
+    "wand-gd"
    ],
    "verificado": true
   },
@@ -590,8 +614,8 @@
    "nombre_en": "Notes on EVE Protocol 1",
    "region": "xion",
    "pos": {
-    "x": 431,
-    "y": 647,
+    "x": 657,
+    "y": 672,
     "precision": "aprox"
    },
    "pasos": [
@@ -600,7 +624,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -609,8 +634,8 @@
    "nombre_en": "Xion Freedom Liberation Alliance Flyer",
    "region": "xion",
    "pos": {
-    "x": 446,
-    "y": 602,
+    "x": 314,
+    "y": 451,
     "precision": "aprox"
    },
    "pasos": [
@@ -619,7 +644,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -628,8 +654,8 @@
    "nombre_en": "Book of Faith and Wisdom 2:1-4",
    "region": "xion",
    "pos": {
-    "x": 282,
-    "y": 523,
+    "x": 423,
+    "y": 653,
     "precision": "aprox"
    },
    "pasos": [
@@ -638,7 +664,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -647,8 +674,8 @@
    "nombre_en": "The Lost 72 Years 3",
    "region": "xion",
    "pos": {
-    "x": 300,
-    "y": 546,
+    "x": 416,
+    "y": 653,
     "precision": "aprox"
    },
    "pasos": [
@@ -657,7 +684,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -666,8 +694,8 @@
    "nombre_en": "How to Speak with Style",
    "region": "xion",
    "pos": {
-    "x": 275,
-    "y": 493,
+    "x": 418,
+    "y": 652,
     "precision": "aprox"
    },
    "pasos": [
@@ -676,7 +704,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -685,8 +714,8 @@
    "nombre_en": "Curse the Heaven's Royalty!",
    "region": "xion",
    "pos": {
-    "x": 348,
-    "y": 593,
+    "x": 334,
+    "y": 513,
     "precision": "aprox"
    },
    "pasos": [
@@ -695,7 +724,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -704,8 +734,8 @@
    "nombre_en": "The Lost 72 Years 1",
    "region": "xion",
    "pos": {
-    "x": 415,
-    "y": 488,
+    "x": 521,
+    "y": 513,
     "precision": "aprox"
    },
    "pasos": [
@@ -714,7 +744,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true,
    "relacion": [
@@ -726,8 +757,8 @@
    "nombre_en": "THE TRUTH, Article 2",
    "region": "xion",
    "pos": {
-    "x": 422,
-    "y": 509,
+    "x": 431,
+    "y": 495,
     "precision": "aprox"
    },
    "pasos": [
@@ -736,7 +767,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -745,8 +777,8 @@
    "nombre_en": "Help Wanted",
    "region": "xion",
    "pos": {
-    "x": 494,
-    "y": 569,
+    "x": 393,
+    "y": 507,
     "precision": "aprox"
    },
    "pasos": [
@@ -755,7 +787,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -764,8 +797,8 @@
    "nombre_en": "Funding Announcement: Colony-bound Rocket",
    "region": "xion",
    "pos": {
-    "x": 454,
-    "y": 552,
+    "x": 385,
+    "y": 494,
     "precision": "aprox"
    },
    "pasos": [
@@ -773,7 +806,8 @@
    ],
    "lily": true,
    "fuentes": [
-    "ppx-xion"
+    "ppx-xion",
+    "wand-xion"
    ],
    "verificado": false
   },
@@ -782,8 +816,8 @@
    "nombre_en": "For You Dimwits Still Believing in Mother Sphere",
    "region": "xion",
    "pos": {
-    "x": 495,
-    "y": 535,
+    "x": 385,
+    "y": 560,
     "precision": "aprox"
    },
    "pasos": [
@@ -792,7 +826,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -801,8 +836,8 @@
    "nombre_en": "Prayer Meeting Guide",
    "region": "xion",
    "pos": {
-    "x": 490,
-    "y": 518,
+    "x": 304,
+    "y": 576,
     "precision": "aprox"
    },
    "pasos": [
@@ -811,7 +846,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -820,8 +856,8 @@
    "nombre_en": "The Lost 72 Years 2",
    "region": "xion",
    "pos": {
-    "x": 501,
-    "y": 547,
+    "x": 320,
+    "y": 573,
     "precision": "aprox"
    },
    "pasos": [
@@ -830,7 +866,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -839,8 +876,8 @@
    "nombre_en": "Plastic Hearts, Vol. 5",
    "region": "xion",
    "pos": {
-    "x": 432,
-    "y": 635,
+    "x": 442,
+    "y": 400,
     "precision": "aprox"
    },
    "pasos": [
@@ -849,7 +886,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -858,8 +896,8 @@
    "nombre_en": "Attention, Citizens! 2",
    "region": "xion",
    "pos": {
-    "x": 346,
-    "y": 337,
+    "x": 380,
+    "y": 442,
     "precision": "aprox"
    },
    "pasos": [
@@ -868,7 +906,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -877,8 +916,8 @@
    "nombre_en": "Attention, Citizens! 1",
    "region": "xion",
    "pos": {
-    "x": 355,
-    "y": 351,
+    "x": 389,
+    "y": 362,
     "precision": "aprox"
    },
    "pasos": [
@@ -887,7 +926,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -896,8 +936,8 @@
    "nombre_en": "Angels Are Rigged",
    "region": "xion",
    "pos": {
-    "x": 378,
-    "y": 375,
+    "x": 308,
+    "y": 460,
     "precision": "aprox"
    },
    "pasos": [
@@ -906,7 +946,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -915,8 +956,8 @@
    "nombre_en": "The Xion #5",
    "region": "xion",
    "pos": {
-    "x": 343,
-    "y": 318,
+    "x": 270,
+    "y": 507,
     "precision": "aprox"
    },
    "pasos": [
@@ -925,7 +966,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -934,8 +976,8 @@
    "nombre_en": "The Xion #1",
    "region": "xion",
    "pos": {
-    "x": 406,
-    "y": 344,
+    "x": 424,
+    "y": 203,
     "precision": "aprox"
    },
    "pasos": [
@@ -944,7 +986,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -953,8 +996,8 @@
    "nombre_en": "The Xion #3",
    "region": "xion",
    "pos": {
-    "x": 441,
-    "y": 201,
+    "x": 197,
+    "y": 252,
     "precision": "aprox"
    },
    "pasos": [
@@ -963,7 +1006,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -991,8 +1035,8 @@
    "nombre_en": "DB372-25",
    "region": "xion",
    "pos": {
-    "x": 744,
-    "y": 987,
+    "x": 779,
+    "y": 835,
     "precision": "aprox"
    },
    "pasos": [
@@ -1006,7 +1050,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -1015,8 +1060,8 @@
    "nombre_en": "Kasim's Memo",
    "region": "xion",
    "pos": {
-    "x": 441,
-    "y": 647,
+    "x": 420,
+    "y": 489,
     "precision": "aprox"
    },
    "pasos": [
@@ -1025,7 +1070,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -1034,8 +1080,8 @@
    "nombre_en": "Aaron's Journal",
    "region": "xion",
    "pos": {
-    "x": 399,
-    "y": 453,
+    "x": 469,
+    "y": 377,
     "precision": "aprox"
    },
    "pasos": [
@@ -1044,7 +1090,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true,
    "relacion": [
@@ -1061,17 +1108,23 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
-   "verificado": true
+   "verificado": true,
+   "pos": {
+    "x": 548,
+    "y": 610,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-introducing-the-ark-tech-s-ark",
    "nombre_en": "Introducing the Ark-Tech's Ark!",
    "region": "xion",
    "pos": {
-    "x": 429,
-    "y": 319,
+    "x": 404,
+    "y": 157,
     "precision": "aprox"
    },
    "pasos": [
@@ -1085,7 +1138,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -1094,8 +1148,8 @@
    "nombre_en": "Experience Ark-Tech's Ark!",
    "region": "xion",
    "pos": {
-    "x": 432,
-    "y": 319,
+    "x": 357,
+    "y": 118,
     "precision": "aprox"
    },
    "pasos": [
@@ -1104,7 +1158,8 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
    "verificado": true
   },
@@ -1118,9 +1173,15 @@
    "lily": true,
    "fuentes": [
     "ppx-xion",
-    "g8-xion"
+    "g8-xion",
+    "wand-xion"
    ],
-   "verificado": true
+   "verificado": true,
+   "pos": {
+    "x": 337,
+    "y": 15,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-to-my-allies",
@@ -1131,17 +1192,23 @@
    ],
    "lily": true,
    "fuentes": [
-    "ppx-xion"
+    "ppx-xion",
+    "wand-xion"
    ],
-   "verificado": false
+   "verificado": false,
+   "pos": {
+    "x": 446,
+    "y": 519,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-the-lost-72-years-4",
    "nombre_en": "The Lost 72 Years 4",
    "region": "xion",
    "pos": {
-    "x": 441,
-    "y": 652,
+    "x": 733,
+    "y": 766,
     "precision": "aprox"
    },
    "pasos": [
@@ -1149,7 +1216,8 @@
    ],
    "lily": true,
    "fuentes": [
-    "ppx-xion"
+    "ppx-xion",
+    "wand-xion"
    ],
    "verificado": false
   },
@@ -1158,8 +1226,8 @@
    "nombre_en": "Information: Solar Tower",
    "region": "xion",
    "pos": {
-    "x": 396,
-    "y": 451,
+    "x": 501,
+    "y": 487,
     "precision": "aprox"
    },
    "pasos": [
@@ -1176,8 +1244,8 @@
    "nombre_en": "Information: Can",
    "region": "xion",
    "pos": {
-    "x": 398,
-    "y": 453,
+    "x": 494,
+    "y": 488,
     "precision": "aprox"
    },
    "pasos": [
@@ -1194,8 +1262,8 @@
    "nombre_en": "Information: Crazy Drone",
    "region": "xion",
    "pos": {
-    "x": 403,
-    "y": 456,
+    "x": 480,
+    "y": 486,
     "precision": "aprox"
    },
    "pasos": [
@@ -1212,8 +1280,8 @@
    "nombre_en": "Information: Prayer",
    "region": "xion",
    "pos": {
-    "x": 411,
-    "y": 460,
+    "x": 466,
+    "y": 481,
     "precision": "aprox"
    },
    "pasos": [
@@ -1230,8 +1298,8 @@
    "nombre_en": "Information: Personal Link with Orcal",
    "region": "xion",
    "pos": {
-    "x": 391,
-    "y": 436,
+    "x": 493,
+    "y": 476,
     "precision": "aprox"
    },
    "pasos": [
@@ -1248,8 +1316,8 @@
    "nombre_en": "The Xion #6",
    "region": "xion",
    "pos": {
-    "x": 394,
-    "y": 439,
+    "x": 488,
+    "y": 480,
     "precision": "aprox"
    },
    "pasos": [
@@ -1266,8 +1334,8 @@
    "nombre_en": "Plastic Hearts, Vol. 1",
    "region": "xion",
    "pos": {
-    "x": 399,
-    "y": 441,
+    "x": 462,
+    "y": 477,
     "precision": "aprox"
    },
    "pasos": [
@@ -1284,8 +1352,8 @@
    "nombre_en": "Notes on EVE Protocol 3",
    "region": "xion",
    "pos": {
-    "x": 406,
-    "y": 443,
+    "x": 449,
+    "y": 471,
     "precision": "aprox"
    },
    "pasos": [
@@ -1302,8 +1370,8 @@
    "nombre_en": "Information: Oasis",
    "region": "xion",
    "pos": {
-    "x": 383,
-    "y": 422,
+    "x": 465,
+    "y": 479,
     "precision": "aprox"
    },
    "pasos": [
@@ -1320,8 +1388,8 @@
    "nombre_en": "Information: Hypertube",
    "region": "xion",
    "pos": {
-    "x": 383,
-    "y": 424,
+    "x": 454,
+    "y": 473,
     "precision": "aprox"
    },
    "pasos": [
@@ -1338,8 +1406,8 @@
    "nombre_en": "Information: Fantastic Bait",
    "region": "xion",
    "pos": {
-    "x": 384,
-    "y": 427,
+    "x": 439,
+    "y": 466,
     "precision": "aprox"
    },
    "pasos": [
@@ -1356,8 +1424,8 @@
    "nombre_en": "Light of the Colony",
    "region": "xion",
    "pos": {
-    "x": 423,
-    "y": 513,
+    "x": 503,
+    "y": 533,
     "precision": "aprox"
    },
    "pasos": [
@@ -1374,8 +1442,8 @@
    "nombre_en": "Angel Accepting Shed Tears",
    "region": "xion",
    "pos": {
-    "x": 414,
-    "y": 488,
+    "x": 521,
+    "y": 524,
     "precision": "aprox"
    },
    "pasos": [
@@ -1392,8 +1460,8 @@
    "nombre_en": "For a Better World",
    "region": "xion",
    "pos": {
-    "x": 415,
-    "y": 491,
+    "x": 521,
+    "y": 525,
     "precision": "aprox"
    },
    "pasos": [
@@ -1410,8 +1478,8 @@
    "nombre_en": "Book of Quotes 1",
    "region": "xion",
    "pos": {
-    "x": 416,
-    "y": 494,
+    "x": 519,
+    "y": 524,
     "precision": "aprox"
    },
    "pasos": [
@@ -1428,8 +1496,8 @@
    "nombre_en": "Eidos Company Promotion",
    "region": "xion",
    "pos": {
-    "x": 417,
-    "y": 498,
+    "x": 510,
+    "y": 524,
     "precision": "aprox"
    },
    "pasos": [
@@ -1446,8 +1514,8 @@
    "nombre_en": "Tattered Report",
    "region": "xion",
    "pos": {
-    "x": 407,
-    "y": 474,
+    "x": 520,
+    "y": 510,
     "precision": "aprox"
    },
    "pasos": [
@@ -1464,8 +1532,8 @@
    "nombre_en": "Notes on EVE Protocol 2",
    "region": "xion",
    "pos": {
-    "x": 408,
-    "y": 477,
+    "x": 519,
+    "y": 512,
     "precision": "aprox"
    },
    "pasos": [
@@ -1483,8 +1551,8 @@
    "region": "wasteland",
    "campamento": "cp-hidden-path-supply-camp",
    "pos": {
-    "x": 323,
-    "y": 664,
+    "x": 353,
+    "y": 416,
     "precision": "aprox"
    },
    "pasos": [
@@ -1493,7 +1561,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true
   },
@@ -1503,8 +1572,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 372,
-    "y": 799,
+    "x": 348,
+    "y": 876,
     "precision": "aprox"
    },
    "pasos": [
@@ -1513,7 +1582,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true,
    "relacion": [
@@ -1526,8 +1596,8 @@
    "region": "wasteland",
    "campamento": "cp-central-scrap-plains-supply-camp",
    "pos": {
-    "x": 598,
-    "y": 404,
+    "x": 627,
+    "y": 471,
     "precision": "aprox"
    },
    "pasos": [
@@ -1536,7 +1606,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true
   },
@@ -1546,8 +1617,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 713,
-    "y": 336,
+    "x": 655,
+    "y": 235,
     "precision": "aprox"
    },
    "pasos": [
@@ -1556,7 +1627,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true
   },
@@ -1566,8 +1638,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 746,
-    "y": 376,
+    "x": 756,
+    "y": 412,
     "precision": "aprox"
    },
    "pasos": [
@@ -1576,7 +1648,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true
   },
@@ -1586,8 +1659,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 694,
-    "y": 825,
+    "x": 773,
+    "y": 802,
     "precision": "aprox"
    },
    "pasos": [
@@ -1596,7 +1669,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true,
    "relacion": [
@@ -1609,8 +1683,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 626,
-    "y": 892,
+    "x": 746,
+    "y": 837,
     "precision": "aprox"
    },
    "pasos": [
@@ -1619,7 +1693,8 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true
   },
@@ -1633,9 +1708,15 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
-   "verificado": true
+   "verificado": true,
+   "pos": {
+    "x": 79,
+    "y": 655,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-search-record",
@@ -1647,9 +1728,15 @@
    "lily": true,
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
-   "verificado": true
+   "verificado": true,
+   "pos": {
+    "x": 182,
+    "y": 615,
+    "precision": "aprox"
+   }
   },
   {
    "id": "d-arin-s-journal",
@@ -1671,8 +1758,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 140,
-    "y": 893,
+    "x": 141,
+    "y": 837,
     "precision": "aprox"
    },
    "pasos": [
@@ -1687,7 +1774,8 @@
    "notas": "La contraseña del contenedor es βθαλδζ (sale al juntar los 6 Chapters of Trial).",
    "fuentes": [
     "ppx-wl",
-    "g8-wl"
+    "g8-wl",
+    "wand-wl"
    ],
    "verificado": true,
    "relacion": [
@@ -1701,8 +1789,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 723,
-    "y": 85,
+    "x": 661,
+    "y": 98,
     "precision": "aprox"
    },
    "pasos": [
@@ -1715,7 +1803,8 @@
    },
    "lily": true,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "verificado": false
   },
@@ -1725,8 +1814,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 736,
-    "y": 252,
+    "x": 733,
+    "y": 245,
     "precision": "aprox"
    },
    "pasos": [
@@ -1749,8 +1838,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 761,
-    "y": 299,
+    "x": 760,
+    "y": 298,
     "precision": "aprox"
    },
    "pasos": [

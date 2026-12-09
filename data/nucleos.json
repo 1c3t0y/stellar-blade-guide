@@ -11,8 +11,8 @@
     "Lo suelta el Stalker que aparece al entrar a la zona de la Solar Tower."
    ],
    "pos": {
-    "x": 770,
-    "y": 918,
+    "x": 769,
+    "y": 916,
     "precision": "aprox"
    },
    "num": 1,
@@ -30,8 +30,8 @@
     "Lo suelta el Abaddon de la misión An Eye for an Eye, a Tooth for a Tooth, en la azotea de las ruinas."
    ],
    "pos": {
-    "x": 808,
-    "y": 483,
+    "x": 809,
+    "y": 477,
     "precision": "aprox"
    },
    "num": 2,
@@ -54,8 +54,8 @@
     "Acepta en Xion la misión Encounter y ve a la zona en forma de ojo de la esquina noroeste: ahí aparece el Behemoth, que lo suelta."
    ],
    "pos": {
-    "x": 350,
-    "y": 396,
+    "x": 189,
+    "y": 261,
     "precision": "aprox"
    },
    "num": 3,
@@ -145,8 +145,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 611,
-    "y": 68,
+    "x": 609,
+    "y": 67,
     "precision": "aprox"
    },
    "pasos": [
@@ -169,8 +169,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 809,
-    "y": 168,
+    "x": 814,
+    "y": 161,
     "precision": "aprox"
    },
    "pasos": [

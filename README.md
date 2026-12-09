@@ -111,7 +111,7 @@ The detailed status, with what's missing and what couldn't be verified, is in [d
 - **Names:** as they appear in the game in English. With the guide in Spanish, the Spanish name goes next to it, and trophies use their official name from Spain (the Latin American ones couldn't be verified).
 - **"Unverified":** only one source mentions it, or the sources disagree. Every entry says so and links its sources.
 - **"Sources disagree":** the entry explains how they differ instead of silently picking one version.
-- **Map points:** they are approximate. In the Great Desert, Wasteland and Xion, the schematic follows the in-game map's shape (an outline of our own, simplified from screenshots), the camps were placed by eye on screenshots of the map, and every other point goes next to its camp. In the other regions, I placed them by hand on original schematics, from text descriptions. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
+- **Map points:** they are approximate. In the Great Desert, Wasteland and Xion, the schematic follows the in-game map's shape (an outline of our own, simplified from screenshots), the camps, several places and the items that could be paired use the coordinates from [Wand](https://wand.com/maps/stellar-blade/great-desert)'s interactive map, converted to the schematic, and every other point goes next to its camp. In the other regions, I placed them by hand on original schematics, from text descriptions. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
 
 ## Other ways: computer and phone
 

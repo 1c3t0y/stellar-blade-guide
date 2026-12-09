@@ -2,7 +2,7 @@
  "region": "wasteland",
  "titulo": "Wasteland",
  "fondo": "arena",
- "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno de cañones y mesetas se sacó, simplificado, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Los 11 campamentos se ubicaron a ojo sobre una captura, tomada por el jugador, de un mapa interactivo de fans con íconos (solo la posición que se ve; no se usaron datos ni coordenadas del sitio); qué campamento es cada ícono se dedujo de las descripciones de texto y está sin verificar. El resto de los puntos se movió junto con sus campamentos: todos son aproximados.",
+ "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno de cañones y mesetas se sacó, simplificado, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Los campamentos, varios lugares (Xion, Altess Levoire, los dos lugares de pesca) y los objetos que se pudieron emparejar con el mapa interactivo de Wand usan su posición, convertida a este esquema (fuente wand-wl). Los demás puntos van junto a su campamento. Todos son aproximados.",
  "titulo_pos": [16, 988, "start"],
  "area": {
   "x0": 28,
@@ -741,22 +741,22 @@
    "size": 14
   },
   {
-   "x": 172,
-   "y": 341,
+   "x": 133,
+   "y": 414,
    "en": "Cave lake",
    "es": "Lago de la cueva (pesca)",
    "size": 12
   },
   {
-   "x": 149,
-   "y": 849,
+   "x": 132,
+   "y": 879,
    "en": "Wrecked ship",
    "es": "Barco naufragado",
    "size": 13
   },
   {
-   "x": 419,
-   "y": 834,
+   "x": 416,
+   "y": 835,
    "en": "Plus-shaped area",
    "es": "Zona en cruz",
    "size": 12
@@ -769,15 +769,15 @@
    "size": 12
   },
   {
-   "x": 891,
-   "y": 779,
+   "x": 900,
+   "y": 808,
    "en": "Lake",
    "es": "Lago (pesca)",
    "size": 12
   },
   {
-   "x": 683,
-   "y": 935,
+   "x": 638,
+   "y": 956,
    "en": "Altess Levoire",
    "es": "Entrada",
    "size": 13
@@ -791,10 +791,17 @@
   },
   {
    "x": 710,
-   "y": 387,
+   "y": 384,
    "en": "Fast travel",
    "es": "Viaje rápido",
    "size": 11
+  },
+  {
+   "x": 290,
+   "y": 398,
+   "en": "Xion",
+   "es": "Túnel a Xion",
+   "size": 13
   }
  ]
 }

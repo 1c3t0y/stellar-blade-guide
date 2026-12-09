@@ -16,7 +16,12 @@
     "ppx-gd",
     "wand-gd"
    ],
-   "notas": "Sin punto en el mapa: las fuentes de texto consultadas no dicen en qué parte del desierto está la entrada a Matrix 11. Si la ubicas, corrígela en el modo edición y exporta la sugerencia."
+   "notas": "El punto viene del mapa interactivo de Wand, convertido a este esquema; es aproximado.",
+   "pos": {
+    "x": 744,
+    "y": 651,
+    "precision": "aprox"
+   }
   },
   {
    "id": "cp-great-desert-supply-camp",
@@ -34,8 +39,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 249,
-    "y": 313,
+    "x": 437,
+    "y": 473,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -56,8 +61,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 146,
-    "y": 271,
+    "x": 409,
+    "y": 527,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -78,8 +83,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 328,
-    "y": 822,
+    "x": 327,
+    "y": 823,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -100,8 +105,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 575,
-    "y": 600,
+    "x": 582,
+    "y": 701,
     "precision": "aprox"
    }
   },
@@ -121,8 +126,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 711,
-    "y": 833,
+    "x": 712,
+    "y": 832,
     "precision": "aprox"
    }
   },
@@ -143,7 +148,7 @@
    ],
    "pos": {
     "x": 798,
-    "y": 830,
+    "y": 829,
     "precision": "aprox"
    }
   },
@@ -163,8 +168,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 789,
-    "y": 654,
+    "x": 782,
+    "y": 772,
     "precision": "aprox"
    }
   },
@@ -184,8 +189,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 721,
-    "y": 528,
+    "x": 791,
+    "y": 653,
     "precision": "aprox"
    },
    "relacion": [
@@ -208,8 +213,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 737,
-    "y": 431,
+    "x": 723,
+    "y": 529,
     "precision": "aprox"
    }
   },
@@ -230,7 +235,7 @@
    ],
    "pos": {
     "x": 783,
-    "y": 458,
+    "y": 451,
     "precision": "aprox"
    }
   },
@@ -250,8 +255,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 758,
-    "y": 402,
+    "x": 757,
+    "y": 400,
     "precision": "aprox"
    }
   },
@@ -271,8 +276,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 865,
-    "y": 482,
+    "x": 864,
+    "y": 483,
     "precision": "aprox"
    }
   },
@@ -293,7 +298,7 @@
    ],
    "pos": {
     "x": 555,
-    "y": 441,
+    "y": 440,
     "precision": "aprox"
    }
   },
@@ -313,8 +318,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 785,
-    "y": 371,
+    "x": 738,
+    "y": 432,
     "precision": "aprox"
    }
   },
@@ -334,8 +339,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 732,
-    "y": 350,
+    "x": 784,
+    "y": 367,
     "precision": "aprox"
    }
   },
@@ -356,7 +361,7 @@
    ],
    "pos": {
     "x": 585,
-    "y": 335,
+    "y": 337,
     "precision": "aprox"
    }
   },
@@ -376,8 +381,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 380,
-    "y": 203,
+    "x": 381,
+    "y": 201,
     "precision": "aprox"
    }
   },
@@ -397,8 +402,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 214,
-    "y": 419,
+    "x": 144,
+    "y": 270,
     "precision": "aprox"
    }
   },
@@ -418,8 +423,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 365,
-    "y": 584,
+    "x": 216,
+    "y": 418,
     "precision": "aprox"
    }
   },
@@ -699,11 +704,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 340,
-    "y": 668,
+    "x": 332,
+    "y": 408,
     "precision": "aprox"
    }
   },
@@ -717,11 +723,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 181,
-    "y": 726,
+    "x": 338,
+    "y": 670,
     "precision": "aprox"
    }
   },
@@ -735,11 +742,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 319,
-    "y": 400,
+    "x": 183,
+    "y": 727,
     "precision": "aprox"
    }
   },
@@ -753,11 +761,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
     "x": 289,
-    "y": 889,
+    "y": 890,
     "precision": "aprox"
    }
   },
@@ -771,11 +780,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 519,
-    "y": 876,
+    "x": 518,
+    "y": 873,
     "precision": "aprox"
    }
   },
@@ -789,11 +799,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 594,
-    "y": 429,
+    "x": 593,
+    "y": 428,
     "precision": "aprox"
    }
   },
@@ -807,11 +818,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
     "x": 677,
-    "y": 66,
+    "y": 68,
     "precision": "aprox"
    }
   },
@@ -825,10 +837,11 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 805,
+    "x": 806,
     "y": 379,
     "precision": "aprox"
    }
@@ -843,11 +856,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 734,
-    "y": 688,
+    "x": 732,
+    "y": 683,
     "precision": "aprox"
    }
   },
@@ -861,11 +875,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
     "x": 864,
-    "y": 871,
+    "y": 872,
     "precision": "aprox"
    }
   },
@@ -879,11 +894,12 @@
    ],
    "verificado": false,
    "fuentes": [
-    "ppx-wl"
+    "ppx-wl",
+    "wand-wl"
    ],
    "pos": {
-    "x": 637,
-    "y": 849,
+    "x": 638,
+    "y": 854,
     "precision": "aprox"
    }
   },

@@ -2,7 +2,7 @@
  "region": "great-desert",
  "titulo": "Great Desert",
  "fondo": "arena",
- "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno, el lago y las rocas se sacaron, simplificados, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Los campamentos se ubicaron a ojo sobre una captura, tomada por el jugador, de un mapa interactivo de fans con íconos (solo la posición que se ve; no se usaron datos ni coordenadas del sitio); Great Desert Supply Camp y Central Great Desert Supply Camp no se veían y quedaron estimados por las descripciones (sin verificar), igual que qué campamento de las Buried Ruins es cada ícono. El resto de los puntos se movió junto con sus campamentos: todos son aproximados.",
+ "notas": "Esquema propio y simplificado que sigue la forma del mapa del juego: el contorno, el lago y las rocas se sacaron, simplificados, de capturas del mapa que tomó el jugador; no incluye imágenes del juego. Los campamentos, varios lugares (Xion, Matrix 11, el hipertubo, Abyss Levoire, Clyde) y los objetos que se pudieron emparejar con el mapa interactivo de Wand usan su posición, convertida a este esquema (fuente wand-gd). Los demás puntos van junto a su campamento. Todos son aproximados.",
  "titulo_pos": [16, 988, "start"],
  "area": {
   "x0": 0,
@@ -893,8 +893,8 @@
  ],
  "referencias": [
   {
-   "x": 227,
-   "y": 291,
+   "x": 455,
+   "y": 451,
    "en": "Tetrapod",
    "es": "Nave de EVE"
   },
@@ -905,15 +905,15 @@
    "es": "Teatro (cúpula)"
   },
   {
-   "x": 627,
-   "y": 468,
+   "x": 615,
+   "y": 492,
    "en": "Clyde",
    "es": "Pesca y tienda",
    "size": 14
   },
   {
-   "x": 414,
-   "y": 549,
+   "x": 194,
+   "y": 386,
    "en": "Hypertube",
    "es": "Hipertubo",
    "size": 15
@@ -934,28 +934,28 @@
   },
   {
    "x": 605,
-   "y": 334,
+   "y": 333,
    "en": "Abyss Levoire",
    "es": "Entrada",
    "size": 15
   },
   {
-   "x": 313,
-   "y": 197,
+   "x": 295,
+   "y": 171,
    "en": "Angel statue",
    "es": "Estatua del ángel",
    "size": 13
   },
   {
-   "x": 314,
-   "y": 480,
+   "x": 267,
+   "y": 420,
    "en": "Giant statue",
    "es": "Estatua gigante",
    "size": 13
   },
   {
-   "x": 377,
-   "y": 553,
+   "x": 276,
+   "y": 441,
    "en": "Maintenance robots",
    "es": "Muro de los robots",
    "size": 12
@@ -975,24 +975,38 @@
    "size": 15
   },
   {
-   "x": 764,
-   "y": 746,
+   "x": 774,
+   "y": 771,
    "en": "Quicksand",
    "es": "Arenas movedizas",
    "size": 12
   },
   {
    "x": 613,
-   "y": 801,
+   "y": 808,
    "en": "Petlos Plaza",
    "es": "Espectacular",
    "size": 12
   },
   {
-   "x": 860,
-   "y": 805,
+   "x": 868,
+   "y": 861,
    "en": "Lesser Behemoth",
    "es": "Acantilado",
+   "size": 12
+  },
+  {
+   "x": 692,
+   "y": 649,
+   "en": "Matrix 11",
+   "es": "Entrada",
+   "size": 13
+  },
+  {
+   "x": 728,
+   "y": 353,
+   "en": "Hypertube exit",
+   "es": "Salida del hipertubo",
    "size": 12
   }
  ]
