@@ -112,6 +112,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-09.
 
 ## Log
 
+- 2026-12-09: marking something in the List or Nearby no longer sends the page back to the top: it stays where it was and the focus stays on the checkbox (or the one now in its place).
 - 2026-12-09: **Home** is a permanent tab, the first in the bar. Tabs take the width of their label so all seven fit from 320px.
 - 2026-12-09: inside Claude, Home also opens when the marks arrive from the account after the guide opens (the browser's storage may start empty), if the player hasn't started doing something. The repository is public and the guide is published on GitHub Pages.
 - 2026-12-09: **tracking profiles**. Each playthrough follows a single profile (before, Platinum and All outfits could be added together, and picking Platinum marked the outfits one too). The guide brings Everything, Platinum, All outfits and Banco de datos de EVE (trophies, outfits, cans, Stellar Tears, photo challenges and fish); the player creates, edits and deletes their own (name, description, categories) or makes their version of one of the guide's. They're saved with the progress and synced. The filter is now strict: the search and the List no longer show what's left out, and Claude only answers about what the profile includes (its tools only return that and don't mark the rest). Camps stay on the map as a reference. Selections in the old format become the matching guide profile or one of the player's own, "My selection".

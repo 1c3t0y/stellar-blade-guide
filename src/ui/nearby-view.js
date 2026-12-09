@@ -1,6 +1,6 @@
 // "Near me": the player picks a camp or taps the map and sees what's missing, sorted by distance.
 import { app } from '../app.js';
-import { h, t, clear } from '../lib/dom.js';
+import { h, t, clear, sinSaltar } from '../lib/dom.js';
 import { nearby, distanceLabel, directionLabel, nearestCamp } from '../core/nearby.js';
 import { plainName, catOf } from './common.js';
 import { openDetail } from './detail.js';
@@ -9,7 +9,7 @@ let root;
 
 export function initNearbyView(el) {
   root = el;
-  app.on('progreso', () => { if (app.ui.vista === 'cerca') renderResults(); });
+  app.on('progreso', () => { if (app.ui.vista === 'cerca') sinSaltar(root.querySelector('#c-results'), renderResults); }); // marking keeps the player where they were
   app.on('spoiler', fill);
   app.on('seguimiento', fill);
   app.on('idioma', build);

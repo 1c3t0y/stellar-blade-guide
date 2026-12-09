@@ -1,5 +1,5 @@
 import { app } from '../app.js';
-import { h, t, clear } from '../lib/dom.js';
+import { h, t, clear, sinSaltar } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { plain } from '../core/slug.js';
 import { nameNodes, itemBadges, progressBar, counter, plainName } from './common.js';
@@ -12,7 +12,7 @@ let root;
 
 export function initList(el) {
   root = el;
-  app.on('progreso', () => { if (app.ui.vista === 'lista') render(); });
+  app.on('progreso', () => { if (app.ui.vista === 'lista') sinSaltar(root, render); }); // marking keeps the player where they were
   app.on('spoiler', () => { fillSelects(); render(); });
   app.on('seguimiento', () => { fillSelects(); render(); });
   app.on('idioma', build);

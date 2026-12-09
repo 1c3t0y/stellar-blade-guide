@@ -270,3 +270,27 @@ test('home: a new visit with progress opens a summary, "last time" and the way b
   await p3.goto(SINGLE);
   await expect(p3.locator('#view-inicio')).toBeHidden();
 });
+
+test('marking in the List or Nearby keeps the page where it was, with the focus on the checkbox', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=lista]');
+  const cb = page.locator('#lista-items input[type=checkbox]').nth(40);
+  const id = await cb.getAttribute('id');
+  await cb.scrollIntoViewIfNeeded();
+  const antes = await page.evaluate(() => scrollY);
+  expect(antes).toBeGreaterThan(1000);
+  await cb.check();
+  await expect(page.locator('#' + id)).toBeChecked();
+  expect(Math.abs(await page.evaluate(() => scrollY) - antes)).toBeLessThan(5);
+  await expect(page.locator('#' + id)).toBeFocused();
+  await page.click('.tabs button[data-view=cerca]');
+  await page.selectOption('#c-region', 'great-desert');
+  await page.selectOption('#c-camp', 'cp-oasis-supply-camp');
+  const nc = page.locator('#c-results .near-item input[type=checkbox]').nth(8);
+  await nc.scrollIntoViewIfNeeded();
+  const a2 = await page.evaluate(() => scrollY);
+  await nc.focus();
+  await page.keyboard.press('Space');
+  await expect(page.locator('#c-results .near-item input:focus')).toHaveCount(1); // the one now in its place
+  expect(Math.abs(await page.evaluate(() => scrollY) - a2)).toBeLessThan(5);
+});

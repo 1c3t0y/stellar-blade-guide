@@ -69,6 +69,30 @@ export function hideToast() {
 }
 
 /** Running as a Claude artifact? confirm, prompt, window.open and normal downloads don't work there. */
+/**
+ * Redraws part of the page without moving it: keeps the scroll position and the focused control (found again by
+ * its id or, if it's gone, the one now in its place). While it redraws, the part keeps its height, so the page
+ * doesn't shrink and jump to the top.
+ */
+export function sinSaltar(el, fn) {
+  const y = window.scrollY;
+  const controles = () => (el ? [...el.querySelectorAll('input, button, select, a[href]')] : []);
+  const activo = el && el.contains(document.activeElement) ? document.activeElement : null;
+  const foco = activo ? { id: activo.id, i: controles().indexOf(activo) } : null;
+  if (el) el.style.minHeight = el.offsetHeight + 'px';
+  try {
+    fn();
+  } finally {
+    if (el) el.style.minHeight = '';
+    window.scrollTo(0, y);
+    if (foco) {
+      const otros = controles();
+      const destino = (foco.id && document.getElementById(foco.id)) || (foco.i >= 0 ? otros[Math.min(foco.i, otros.length - 1)] : null);
+      destino?.focus({ preventScroll: true });
+    }
+  }
+}
+
 export function enArtifact() { return !!window.claude && typeof window.claude.use === 'function'; }
 
 /**
