@@ -18,6 +18,11 @@ export function landmarks(regionId) {
   return (spec?.referencias || []).map((r) => ({ id: 'ref:' + r.en, nombre: r.es && lang() === 'es' ? `${r.en} (${r.es})` : r.en, pos: { x: r.x, y: r.y } }));
 }
 
+/** The rectangle of the schematic that a full screenshot of the in-game map covers (the whole schematic if unknown). */
+export function mapArea(regionId) {
+  return Object.values(specs).find((s) => s.region === regionId)?.area || { x0: 0, y0: 0, x1: 1000, y1: 1000 };
+}
+
 const svgs = import.meta.glob('../maps/*.svg', { eager: true, query: '?raw', import: 'default' });
 /** A region's schematic SVG as text, or null if it doesn't exist yet. */
 export function mapSvg(regionId) {

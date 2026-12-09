@@ -88,17 +88,21 @@ export function fitAlign(pares) {
   return { to, from };
 }
 
-/** The schematic's corners on the frame: what's known before any spot is placed. */
-export function framePairs(marco) {
+/** Whole schematic: the part of it a full screenshot of the map covers, unless the region says otherwise. */
+export const AREA_TODO = { x0: 0, y0: 0, x1: 1000, y1: 1000 };
+
+/** The corners of the schematic's map area on the frame: what's known before any spot is placed. */
+export function framePairs(marco, area = AREA_TODO) {
   const { x0, y0, x1, y1 } = marco;
-  return [[0, 0, x0, y0], [1000, 0, x1, y0], [0, 1000, x0, y1], [1000, 1000, x1, y1]].map(([ex, ey, mx, my]) => ({ e: { x: ex, y: ey }, m: { x: mx, y: my } }));
+  const a = area;
+  return [[a.x0, a.y0, x0, y0], [a.x1, a.y0, x1, y0], [a.x0, a.y1, x0, y1], [a.x1, a.y1, x1, y1]].map(([ex, ey, mx, my]) => ({ e: { x: ex, y: ey }, m: { x: mx, y: my } }));
 }
 
 /** Schematic ↔ image from the frame and the placed spots. The frame counts less with each spot; from PARES_IDEAL on, not at all. */
-export function alignWith(marco, puestos) {
+export function alignWith(marco, puestos, area = AREA_TODO) {
   const w = Math.max(0, 1 - puestos.length / PARES_IDEAL);
-  const marcoPares = w ? framePairs(marco).map((p) => ({ ...p, w, fijo: false })) : [];
-  return fitAlign([...marcoPares, ...puestos]) || fitAlign(framePairs(marco));
+  const marcoPares = w ? framePairs(marco, area).map((p) => ({ ...p, w, fijo: false })) : [];
+  return fitAlign([...marcoPares, ...puestos]) || fitAlign(framePairs(marco, area));
 }
 
 /** Sorts the spots so that the first ones cover the whole region: each one is the farthest from those before it. */

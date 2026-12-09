@@ -69,6 +69,14 @@ test('alignments from two devices: the most recent wins in each region and malfo
   assert.equal(cleanAlign({ t: 1, marco: { x0: 10, y0: 20, x1: 12, y1: 'a' } }).marco, null);
 });
 
+test('a region can say which part of the schematic a full screenshot covers: that part goes onto the frame', () => {
+  const marco = { x0: 0, y0: 0, x1: 689, y1: 1000 };
+  const a = alignWith(marco, [], { x0: 155, y0: 0, x1: 844, y1: 1000 });
+  near(a.to({ x: 155, y: 0 }), { x: 0, y: 0 }, 0.01);
+  near(a.to({ x: 500, y: 500 }), { x: 345, y: 500 }, 0.01);
+  near(a.to({ x: 844, y: 1000 }), { x: 689, y: 1000 }, 0.01);
+});
+
 test('before any spot is placed, the schematic fills the frame; placed spots take over little by little', () => {
   const marco = { x0: 100, y0: 50, x1: 900, y1: 450 };
   const a = alignWith(marco, []);

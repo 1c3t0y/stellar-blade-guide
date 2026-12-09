@@ -1,7 +1,7 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { app } from '../app.js';
-import { mapSvg, landmarks } from '../data.js';
+import { mapSvg, landmarks, mapArea } from '../data.js';
 import { h, t, clear, toast, hideToast, download, ask, enArtifact } from '../lib/dom.js';
 import { fondos } from '../lib/idb.js';
 import { readImage } from '../lib/image.js';
@@ -209,7 +209,7 @@ function pares() {
 }
 function ajuste() {
   const { w, h: alto } = imgSize();
-  return alignWith(alinData()?.marco || { x0: 0, y0: 0, x1: w, y1: alto }, pares());
+  return alignWith(alinData()?.marco || { x0: 0, y0: 0, x1: w, y1: alto }, pares(), mapArea(currentRegion));
 }
 
 /** Puts on screen the schematic, or the image if it's aligned (or being aligned). */

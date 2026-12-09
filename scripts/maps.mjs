@@ -1,6 +1,8 @@
 // Generates the schematic maps maps/<region>.svg from maps/spec/<region>.json and the camps in
-// data/campamentos.json. All the artwork is original: outlines and landmarks drawn by hand from
-// text descriptions, without tracing maps from other sites.
+// data/campamentos.json. All the artwork is original: outlines and landmarks drawn by hand from text
+// descriptions, without tracing maps from other sites. Great Desert, Wasteland and Xion follow the shape of
+// the in-game map: their outline ("contorno") was taken, simplified, from the player's own screenshots, and
+// "area" is the rectangle of the schematic that a full screenshot of that map covers.
 // The text is in Spanish. In English the app drops the lines with class "es" and translates the rest with
 // data/i18n/en.json (see mapSvg in src/data.js), piece by piece between " · ".
 // Usage: node scripts/maps.mjs
@@ -17,6 +19,8 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 const PALETA = {
   arena: '#e9dcc0', ciudad: '#dcdde2', industrial: '#d6d8d0', subterraneo: '#cfd2d8', base: '#e3e1dc',
 };
+// Outside the map's outline, where there is nothing to walk on.
+const FUERA = '#8f8b84';
 const CLASES = {
   agua: { fill: '#9ccbe0', stroke: '#5f97b3', sw: 2 },
   roca: { fill: '#c7b08b', stroke: '#8c7656', sw: 2 },
@@ -98,7 +102,12 @@ function build(spec, camps) {
   const parts = [];
   parts.push(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${S} ${S}" width="${S}" height="${S}" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">`);
   parts.push(`<title>${esc(spec.titulo)} · esquema no oficial</title>`);
-  parts.push(`<rect width="${S}" height="${S}" fill="${PALETA[spec.fondo] || PALETA.base}"/>`);
+  const suelo = PALETA[spec.fondo] || PALETA.base;
+  parts.push(`<rect width="${S}" height="${S}" fill="${spec.contorno ? FUERA : suelo}"/>`);
+  if (spec.contorno) {
+    const d = spec.contorno.flatMap((c) => [c.puntos, ...(c.huecos || [])]).map((r) => 'M' + r.map((p) => p.join(' ')).join('L') + 'Z').join('');
+    parts.push(`<path d="${d}" fill="${suelo}" fill-rule="evenodd" stroke="#4b4842" stroke-width="3" stroke-linejoin="round"/>`);
+  }
   parts.push(grid());
   for (const f of spec.formas || []) parts.push(shape(f));
   placed = [];
@@ -122,7 +131,8 @@ function build(spec, camps) {
   }
   // Compass rose and legend
   parts.push(`<g transform="translate(950 70)"><circle r="30" fill="#fff" fill-opacity=".8" stroke="#3b3730"/><path d="M0 -24 L8 4 L0 -2 L-8 4 Z" fill="#a8361a"/><text y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#3b3730">N</text></g>`);
-  parts.push(label(500, 985, `${spec.titulo} · esquema aproximado, no oficial`, { size: 15, weight: 600, color: '#3b3730' }));
+  const [tx, ty, anchor] = spec.titulo_pos || [500, 985, 'middle'];
+  parts.push(label(tx, ty, `${spec.titulo} · esquema aproximado, no oficial`, { size: 15, weight: 600, color: '#3b3730', anchor }));
   parts.push('</svg>');
   return parts.join('\n');
 }
