@@ -19,6 +19,7 @@ export async function initClaude() {
   app.on('sin-asistente', (q) => { pregunta = q; setTimeout(renderTab); });
   app.on('vista', (v) => { if (v === 'claude') renderTab(); });
   app.on('spoiler', renderTab);
+  app.on('idioma', renderTab); // also while hidden: it shouldn't keep the other language until it's opened
   await initAssistant();
   listo = true;
   renderTab();

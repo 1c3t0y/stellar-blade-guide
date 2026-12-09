@@ -502,7 +502,7 @@ export default {
   'inicio.pendiente.nada': 'En {region} ya tienes todo lo que sigues. 🎉',
   'inicio.progreso': 'Ver todo mi progreso',
   'inicio.mostrar': 'Mostrar esta pantalla al abrir la guía',
-  'inicio.volver': 'Para volver aquí, toca el título de la guía, arriba.',
+  'inicio.volver': 'Para volver aquí, toca la pestaña Inicio o el título de la guía.',
   'inicio.recien': 'hace un momento',
   'tool.fuera': 'Hay {n} resultados más que no están en el perfil de seguimiento del jugador ({nombre}). No los nombres; si busca eso, dile que su perfil no lo incluye.',
   'tool.fuera.cats': 'Esas categorías no están en el perfil de seguimiento del jugador ({nombre}). Dile que su perfil no las incluye y que puede cambiarlo en Más → Qué quieres seguir.',

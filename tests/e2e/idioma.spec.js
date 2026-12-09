@@ -2,7 +2,7 @@ import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { SINGLE, watch } from './helpers.js';
 
-const VISTAS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VISTAS = ['inicio', 'claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 // Spanish letters or words that never appear in the English interface.
 const ESPANOL = /[áéíóúñ¿¡]|\b(de|la|el|los|las|una?|con|sin|para|en|del|por|al|junto|listad[oa])\b/i;
 // Fine in English: proper names, the button that offers Spanish and Spanish names quoted in a note.

@@ -4,7 +4,7 @@ import path from 'node:path';
 import AxeBuilder from '@axe-core/playwright';
 import { SINGLE, PAGES, ROOT, watch } from './helpers.js';
 
-const VISTAS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VISTAS = ['inicio', 'claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 
 for (const [nombre, url] of [['un solo archivo', SINGLE], ['GitHub Pages', PAGES]]) {
   test(`${nombre}: every view loads with no errors or external requests`, async ({ page }) => {

@@ -502,7 +502,7 @@ export default {
   'inicio.pendiente.nada': 'You have everything you track in {region}. 🎉',
   'inicio.progreso': 'See all my progress',
   'inicio.mostrar': 'Show this screen when opening the guide',
-  'inicio.volver': 'To come back here, tap the guide\'s title at the top.',
+  'inicio.volver': 'To come back here, tap the Home tab or the guide\'s title.',
   'inicio.recien': 'just now',
   'tool.fuera': 'There are {n} more results that aren\'t in the player\'s tracking profile ({nombre}). Don\'t name them; if that\'s what they want, tell them their profile doesn\'t include it.',
   'tool.fuera.cats': 'Those categories aren\'t in the player\'s tracking profile ({nombre}). Tell them their profile doesn\'t include them and that they can change it in More → What you want to track.',
