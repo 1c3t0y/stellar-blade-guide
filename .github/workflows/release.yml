@@ -1,0 +1,45 @@
+# Publishes the files a player needs, as a GitHub Release, when a version tag (v1.2.0) is pushed:
+# index.html (the guide in one file, for the Claude artifact) and the project knowledge in each language.
+# Anyone who can see the repository downloads them without a GitHub account, and they don't expire.
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Validate data and run the unit tests
+        run: |
+          npm run validate
+          npm test
+      - name: Build
+        run: |
+          npm run build:single
+          npm run build:claude
+      - name: Files for the release
+        run: |
+          mkdir out
+          cp dist-single/index.html out/index.html
+          (cd claude/conocimiento && zip -q ../../out/conocimiento.zip *.md -x LEEME.md)
+          (cd claude/knowledge && zip -q ../../out/knowledge.zip *.md -x README.md)
+          unzip -l out/conocimiento.zip
+          unzip -l out/knowledge.zip
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" out/index.html out/conocimiento.zip out/knowledge.zip \
+            --title "$GITHUB_REF_NAME" \
+            --notes "**index.html**: the guide in one file, to publish as a Claude artifact / la guía en un solo archivo, para publicarla como artifact de Claude. **knowledge.zip** (English) / **conocimiento.zip** (español): the files for the Claude project / los archivos del proyecto de Claude. Instructions / Instrucciones: README.md, README.es.md."

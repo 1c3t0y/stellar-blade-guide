@@ -36,6 +36,6 @@ Mistakes already corrected (don't repeat them)
 
 ## How to share your progress with the project
 
-1. **Artifact** (recommended): share its link in the project's chat. The [README](../README.md#2-publish-the-guide-as-an-artifact) explains how to publish it. Progress is saved at `data/users/<your id>/progress`.
+1. **Artifact** (recommended): share its link in the project's chat. The [README](../README.md#3-publish-the-guide-as-an-artifact) explains how to publish it. Progress is saved at `data/users/<your id>/progress`.
 2. **"Take it to Claude"**: if the chat can't open the artifact, or you use the guide without it, tap the button, type your question, choose "Copy only" and paste the text into the project's chat. "Copy and open Claude" opens a new chat outside the project.
 3. **File**: in "More" → "Export progress", download the JSON and upload it to the chat.

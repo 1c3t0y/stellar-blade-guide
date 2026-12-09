@@ -110,6 +110,8 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 
 ## Bitácora
 
+- 2026-12-08: instalación en Claude corregida tras una prueba desde cero. Los archivos se descargan de un Release de GitHub (`index.html`, `conocimiento.zip`, `knowledge.zip`), sin cuenta de GitHub ni Actions. Ahora explica los dos tipos de proyecto de Claude, aclara que se sube solo `index.html`, dice que hay que elegir el tipo de partida antes de importar y explica cómo compartir la guía. Confirmado: un chat normal de Claude publica el artifact.
+- 2026-12-08: el modo alinear ya no pide lugares de memoria. Al cargar la captura, los puntos aparecen encima de inmediato, con el esquema estirado sobre la imagen o sobre el área que marques. Cada campamento que acomodes, primero los que ya activaste, corrige sus vecinos. Corregido: el mapa podía quedar corrido después de encuadrarse.
 - 2026-12-08: modo alinear. La captura del mapa del juego que cargue cada quien, con sus proporciones reales, y los puntos de la guía encima, acomodados a partir de 3 o más lugares conocidos. No encontré ningún mapa del juego con licencia libre (Wikimedia Commons, Openverse, wiki de Fandom), así que la guía no incluye ninguno.
 - 2026-12-08: pestaña Claude, la primera. Como artifact, la guía abre ahí, con el chat, dónde estás y preguntas sugeridas; en la web tiene "Llevar a Claude" y la guía sigue abriendo en la lista. Las fichas y "Cerca" tienen un botón para preguntarle a Claude. Corregido: el primer "Ver en el mapa" no acercaba el mapa al punto.
 - 2026-12-08: las instrucciones ponen primero el uso en Claude (proyecto y artifact); el navegador y la app instalada quedan después, como otras formas de usar la guía.

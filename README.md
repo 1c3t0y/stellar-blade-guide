@@ -20,35 +20,57 @@ No backend, no ads and no tracking. It also works [without Claude](#other-ways-c
 
 You set up two things once: a **project**, so Claude knows the guide, and the **artifact**, which is the guide itself with its maps, your progress and an assistant. Each one also works without the other. Afterwards you can open both in Claude on the web, the desktop app and the mobile app.
 
-### 1. Create the project
+### 1. Download two files
 
-1. In claude.ai, create a **Project** (for example, "Stellar Blade 100%").
-2. Add the knowledge, in one of these two ways:
-   - **With GitHub:** in the project knowledge, tap **+** → **GitHub**, pick this repository and select the `claude/knowledge/` folder. When the guide changes, use **Sync now**. It only works in private projects, and if the repository is private you have to give the Claude GitHub App access to it.
-   - **By hand:** upload the files in [`claude/knowledge/`](claude/knowledge/).
-3. Copy the block from [`claude/PROJECT-INSTRUCTIONS.md`](claude/PROJECT-INSTRUCTIONS.md) into the project's instructions.
+From the [latest Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest), under **Assets**:
 
-Add only one language: the Spanish files, in `claude/conocimiento/`, have the same content.
+- [`knowledge.zip`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/knowledge.zip): what Claude needs to know about the guide. Unzip it: it holds 12 `.md` files.
+- [`index.html`](https://github.com/1c3t0y/stellar-blade-guide/releases/latest/download/index.html): the whole guide in one file. No need to unzip it.
 
-### 2. Publish the guide as an artifact
+You don't need a GitHub account or to clone anything. While the repository is private, only people with access can download them.
+
+### 2. Create the project
+
+Do it on a computer, at [claude.ai/projects](https://claude.ai/projects) → **New project**. Claude has two kinds of project, and the screen depends on which one you get:
+
+| | New project (beta) | Classic project |
+|---|---|---|
+| **How to tell** | It has a **Context** tab | It has a **Project knowledge** section on the right |
+| **Where the 12 files go** | **Context** → **Add context** | **+** in Project knowledge → upload the files |
+| **Where the instructions go** | The project's gear → **Project settings → Memory → Project instructions** | **Set project instructions** → **Save instructions** |
+
+If you see a **Project coordinator** switch when creating it, turning it off creates a classic project. According to [Claude's documentation](https://code.claude.com/docs/en/claude-projects), new projects use up your plan faster.
+
+The instructions are the gray block in [`claude/PROJECT-INSTRUCTIONS.md`](claude/PROJECT-INSTRUCTIONS.md). GitHub has a copy button in its corner.
+
+**Check it:** open a chat in the project and ask *"Where is Ocean String?"*. It should mention the Rotten Labyrinth.
+
+Add only one language: `conocimiento.zip`, in Spanish, has the same content. If you'd rather sync from GitHub than upload files, connect this repository and choose the `claude/knowledge/` folder (you need to install the Claude GitHub App).
+
+### 3. Publish the guide as an artifact
 
 Saving your progress in an artifact needs a paid Claude plan.
 
-1. Get `index.html`: on GitHub, open **Actions**, choose the latest successful run, download `single-file-guide` and unzip it. Or generate it with `npm run build:single` (it ends up in `dist-single/`).
-2. Upload it to a Claude chat and ask: *"Publish this file as it is, as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
-3. If that chat can't publish the file, ask for the same thing in [Claude Code](https://code.claude.com/docs/en/artifacts), from the folder where you have it. Claude's documentation doesn't say whether a regular chat can publish an HTML file you upload.
-4. Open the artifact. It starts private: only you can see it.
-5. If you already had progress somewhere else, bring it in with **More → Import progress**.
+1. Upload **only `index.html`** to a regular Claude chat, not the zip, and ask: *"Publish this file as it is, as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
+2. Open the artifact. It starts private: only you can see it.
+3. **If you already had progress somewhere else:**
+   1. First, in **More → Playthroughs → Playthrough type**, choose yours (for example, **NG+ or later**). Marks go into the active playthrough.
+   2. Then, in **More → Import progress**, choose your file.
 
-Progress is saved in your account, at `data/users/<your id>/progress`.
+Progress is saved in your account, at `data/users/<your id>/progress`. If the chat can't publish the file, ask for the same thing in [Claude Code](https://code.claude.com/docs/en/artifacts), from the folder where you have it.
 
-### 3. While you play
+### 4. While you play
 
 - **In the project's chat:** say where you are or what you just got: *"I'm at the Oasis in the Great Desert, what am I missing nearby?"*. Share the artifact's link so Claude can check your progress and mark what you collect.
 - **If that chat can't open the artifact:** in the guide, choose where you are in "Nearby" or on the map, tap **Take it to Claude**, then **Copy only**, and paste the text into the project's chat. It has your playthrough, where you are and what you're missing nearby, with its IDs.
 - **Inside the artifact:** the guide opens in the **Claude** tab. Choose where you are and tap one of the suggested questions or write your own. You can also ask from any other tab with **Ask the guide**, from an item's entry or from "Nearby". The first time, Claude asks for your permission, and it counts toward your plan's usage. This assistant has no web search: it answers from the guide's data and your progress, and asks for confirmation before saving any change.
 
 **No setup:** in any version of the guide, **Take it to Claude → Copy and open Claude** (on the web, it's in the **Claude** tab) opens a new chat with that text (inside the artifact, you then tap **Open Claude**). If the chat shows up empty, paste it; it's already copied.
+
+### 5. Share it
+
+- **Your artifact:** share it from Claude. Each person opens it with their own account: their progress is saved apart from yours (not even you can see it), and their questions to the assistant count toward their plan. They don't need GitHub.
+- **Their own copy:** they follow these same steps with the files from the Release.
 
 ## What it covers
 
@@ -75,12 +97,18 @@ Once installed, open it one time while online; after that it works offline.
 
 ## See the points on the real map
 
-The guide doesn't include images of the game, but you can use your own:
+The guide doesn't include images of the game, but you can use your own. Xion, Wasteland and the Great Desert have an in-game map.
 
-1. Take a screenshot of the in-game map, zoomed out as far as it goes. Xion, Wasteland and the Great Desert have one.
-2. In **Map → Own background**, load the image.
-3. The guide names a place: tap where it is on your image. If you can't find it, skip it. Three are enough; with six, well spread out, it gets better.
-4. Tap **Done**. If a point is out of place, drag it in **Edit mode**.
+1. Take a screenshot of the in-game map, zoomed out as far as it goes.
+2. In **Map → Own background**, load it. The points show up on top right away, approximately.
+3. **Optional:** if your screenshot has borders or menus, tap **Adjust points → Mark the map's area** and tap two corners of the map.
+4. **While you play:** when you recognize a camp on your image, place it. You can do it in two ways:
+   - in **Adjust points**, pick it and tap where it is;
+   - in **Edit mode**, drag its point.
+
+   Each camp also corrects the points around it. The list shows the ones you've activated first, because those are the ones your map shows.
+
+With 3 or 4 camps placed near where you are, that area gets quite accurate.
 
 The image stays on your device. In the artifact, the alignment is saved in your account: on another device, just load the same image.
 
@@ -120,6 +148,8 @@ npm run status         # updates the table in docs/STATUS.md and docs/STATUS.es.
 npx playwright install chromium && npm run test:e2e   # browser tests (after the builds)
 node scripts/maps.mjs  # regenerates the SVG schematics from maps/spec/
 ```
+
+To publish a Release with `index.html` and the knowledge files, push a version tag: `git tag v1.1.0 && git push origin v1.1.0`. The `.github/workflows/release.yml` workflow does the rest.
 
 Structure:
 - `data/`: one JSON per category, plus regions, categories, sources and mechanics, with their JSON Schema in `data/schema/`. File and field names are in Spanish. `data/i18n/en.json` translates their texts.
