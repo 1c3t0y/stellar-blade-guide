@@ -60,7 +60,7 @@ export function render() {
     const arr = items.filter((i) => i.cat === c.id);
     const n = app.progress.counts(arr);
     catList.append(h('li', null,
-      h('button', { type: 'button', class: 'linklike', onclick: () => { app.ui.filtro = { ...app.ui.filtro, cat: c.id, region: '' }; app.saveUI(); app.emit('ir', 'lista'); } },
+      h('button', { type: 'button', class: 'linklike', onclick: () => { Object.assign(app.ui.filtro, { cat: c.id, region: '', q: '' }); app.saveUI(); app.emit('ir', 'lista'); } },
         h('span', { class: 'dot', style: { '--c': c.color }, 'aria-hidden': 'true' }), c.nombre),
       h('span', { class: 'count' }, `${n.done} / ${n.total}`),
       progressBar(n.done, n.total, `${c.nombre}: ${t('comun.de', { n: n.done, total: n.total })}`)));
@@ -80,7 +80,7 @@ export function render() {
         if (!arr.length) return h('td', { class: 'na' }, '·');
         const n = app.progress.counts(arr);
         return h('td', { class: n.done === n.total ? 'full' : '' },
-          h('button', { type: 'button', class: 'cell', 'aria-label': t('progreso.catregion', { cat: c.nombre, region: app.regionName(rid), n: n.done, total: n.total }), onclick: () => { app.ui.filtro = { ...app.ui.filtro, cat: c.id, region: rid }; app.saveUI(); app.emit('ir', 'lista'); } }, `${n.done}/${n.total}`));
+          h('button', { type: 'button', class: 'cell', 'aria-label': t('progreso.catregion', { cat: c.nombre, region: app.regionName(rid), n: n.done, total: n.total }), onclick: () => { Object.assign(app.ui.filtro, { cat: c.id, region: rid, q: '' }); app.saveUI(); app.emit('ir', 'lista'); } }, `${n.done}/${n.total}`));
       }));
     })));
   root.append(h('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': t('progreso.tabla') }, table));

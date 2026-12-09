@@ -72,7 +72,7 @@ function campDe(it) {
   return n && app.visible(n.c) ? n.c : null;
 }
 
-const irLista = (cat, region) => () => { app.ui.filtro = { ...app.ui.filtro, cat, region, q: '' }; app.saveUI(); app.emit('ir', 'lista'); };
+const irLista = (cat, region) => () => { Object.assign(app.ui.filtro, { cat, region, q: '' }); app.saveUI(); app.emit('ir', 'lista'); };
 
 export function render() {
   if (!root) return;

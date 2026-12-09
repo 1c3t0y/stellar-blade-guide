@@ -41,17 +41,18 @@ function build() {
   const list = h('div', { class: 'list', id: 'lista-items' });
   root.replaceChildren(root.querySelector('h2'), filters, chips, summary, list);
 
+  // The filters are read when used, never kept: other screens (Progress, Home) open the List with their own.
+  const F = () => app.ui.filtro;
   const upd = () => { shown = PAGE; app.saveUI(); render(); };
-  q.addEventListener('input', () => { f.q = q.value; upd(); });
-  regionSel.addEventListener('change', () => { f.region = regionSel.value; upd(); });
-  catSel.addEventListener('change', () => { f.cat = catSel.value; upd(); });
-  ocultar.addEventListener('change', () => { f.ocultar = ocultar.checked; upd(); });
-  sinVer.addEventListener('change', () => { f.sinVerificar = sinVer.checked; upd(); });
+  q.addEventListener('input', () => { F().q = q.value; upd(); });
+  regionSel.addEventListener('change', () => { F().region = regionSel.value; upd(); });
+  catSel.addEventListener('change', () => { F().cat = catSel.value; upd(); });
+  ocultar.addEventListener('change', () => { F().ocultar = ocultar.checked; upd(); });
+  sinVer.addEventListener('change', () => { F().sinVerificar = sinVer.checked; upd(); });
   chips.addEventListener('click', (e) => {
     const b = e.target.closest('button[data-cat]');
     if (!b) return;
-    f.cat = f.cat === b.dataset.cat ? '' : b.dataset.cat;
-    catSel.value = f.cat;
+    F().cat = F().cat === b.dataset.cat ? '' : b.dataset.cat;
     upd();
   });
 
@@ -105,9 +106,20 @@ export function filteredItems() {
   return { items: out, ocultosSpoiler, noSigue };
 }
 
+/** The controls show the filters in use, also when another screen changed them. */
+function syncControls(f) {
+  const set = (sel, prop, v) => { const el = root.querySelector(sel); if (el && el[prop] !== v) el[prop] = v; };
+  set('#f-q', 'value', f.q || '');
+  set('#f-region', 'value', f.region || '');
+  set('#f-cat', 'value', f.cat || '');
+  set('#f-ocultar', 'checked', !!f.ocultar);
+  set('#f-sinver', 'checked', !!f.sinVerificar);
+}
+
 export function render() {
   if (!root) return;
   const f = app.ui.filtro;
+  syncControls(f);
   const { items, ocultosSpoiler, noSigue } = filteredItems();
   const { done, total } = app.progress.counts(items);
 

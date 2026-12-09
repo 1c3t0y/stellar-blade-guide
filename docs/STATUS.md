@@ -112,6 +112,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-09.
 
 ## Log
 
+- 2026-12-09: after opening the List from Progress (or Home), the chips and selects stopped filtering and the filter couldn't be cleared: those screens replaced the filters object and the List kept changing the old one. Now they change it in place, the List reads the filters when it uses them and its controls show the filter in use.
 - 2026-12-09: marking something in the List or Nearby no longer sends the page back to the top: it stays where it was and the focus stays on the checkbox (or the one now in its place).
 - 2026-12-09: **Home** is a permanent tab, the first in the bar. Tabs take the width of their label so all seven fit from 320px.
 - 2026-12-09: inside Claude, Home also opens when the marks arrive from the account after the guide opens (the browser's storage may start empty), if the player hasn't started doing something. The repository is public and the guide is published on GitHub Pages.

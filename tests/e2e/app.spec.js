@@ -294,3 +294,36 @@ test('marking in the List or Nearby keeps the page where it was, with the focus 
   await expect(page.locator('#c-results .near-item input:focus')).toHaveCount(1); // the one now in its place
   expect(Math.abs(await page.evaluate(() => scrollY) - a2)).toBeLessThan(5);
 });
+
+test('from Progress to the List: the filter applies, the chips change and clear it, and marks can be undone', async ({ page }) => {
+  await page.goto(SINGLE);
+  // Opened the List once first, so its controls already exist when Progress changes the filters.
+  await page.click('.tabs button[data-view=lista]');
+  await page.click('.tabs button[data-view=progreso]');
+  await page.locator('#view-progreso .cat-progress button.linklike', { hasText: 'Latas' }).click();
+  await expect(page.locator('#view-lista')).toBeVisible();
+  await expect(page.locator('#f-cat')).toHaveValue('lata');
+  const ids = () => page.$$eval('#lista-items [data-open]', (els) => els.map((e) => e.dataset.open));
+  expect((await ids()).every((id) => id.startsWith('c-'))).toBe(true);
+  // Mark and unmark one.
+  const cb = page.locator('#cb-c-starwell');
+  await cb.check();
+  await expect(cb).toBeChecked();
+  await cb.uncheck();
+  await expect(cb).not.toBeChecked();
+  // The chip of the same category clears the filter; another chip filters by it.
+  await page.click('#view-lista .cat-chips button[data-cat=lata]');
+  await expect(page.locator('#f-cat')).toHaveValue('');
+  expect((await ids()).some((id) => !id.startsWith('c-'))).toBe(true);
+  await page.click('#view-lista .cat-chips button[data-cat=pez]');
+  await expect(page.locator('#f-cat')).toHaveValue('pez');
+  expect((await ids()).every((id) => id.startsWith('p-'))).toBe(true);
+  // From a cell of the table: category and region; the region select clears it.
+  await page.click('.tabs button[data-view=progreso]');
+  await page.locator('#view-progreso button.cell').first().click();
+  await expect(page.locator('#f-region')).not.toHaveValue('');
+  await page.selectOption('#f-region', '');
+  await expect(page.locator('#f-region')).toHaveValue('');
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.ui.v1')).filtro);
+  expect(st.region).toBe('');
+});

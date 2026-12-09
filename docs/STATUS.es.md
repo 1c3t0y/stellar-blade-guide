@@ -112,6 +112,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-09.
 
 ## Bitácora
 
+- 2026-12-09: al entrar a la Lista desde Progreso (o desde el Inicio), los chips y selectores dejaban de filtrar y no se podía quitar el filtro: esas pantallas reemplazaban el objeto de filtros y la Lista seguía modificando el anterior. Ahora lo cambian en su lugar, la Lista lee los filtros al usarlos y sus controles muestran el filtro en uso.
 - 2026-12-09: marcar algo en la Lista o en Cerca ya no regresa la página hasta arriba: se queda donde estaba y el foco sigue en la casilla (o en la que quedó en su lugar).
 - 2026-12-09: **Inicio** es una pestaña fija, la primera de la barra. Las pestañas toman el ancho de su texto para que las siete quepan desde 320 px.
 - 2026-12-09: dentro de Claude, el Inicio también se abre cuando las marcas llegan de la cuenta después de abrir la guía (el almacenamiento del navegador puede empezar vacío), si el jugador no ha empezado a hacer algo. El repositorio es público y la guía se publica en GitHub Pages.
