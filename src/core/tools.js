@@ -3,7 +3,7 @@
 import { plain } from './slug.js';
 import { nearby, effectivePos, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
 import { profileName } from './progress.js';
-import { describir } from './seguimiento.js';
+import { nombresCats } from './seguimiento.js';
 import { t } from '../i18n/index.js';
 
 const MAX = { buscar: 8, cerca: 12, pendientes: 20 };
@@ -24,6 +24,9 @@ export function createTools(ctx) {
   const { catalog, progress } = ctx;
   const overrides = () => (ctx.overrides ? ctx.overrides() : {});
   const visible = (it) => (ctx.visible ? ctx.visible(it) : true);
+  // Claude only works with what the tracking profile includes: the rest is counted, never shown.
+  const sigue = (it) => progress.sigue(it);
+  const fuera = (n) => (n ? { fuera_del_perfil: n, nota: t('tool.fuera', { n, nombre: progress.seguimiento.nombre }) } : {});
   const regionId = (r) => {
     if (!r) return null;
     const p = plain(r).replace(/\s+/g, '-');
@@ -91,17 +94,19 @@ export function createTools(ctx) {
         const r = regionId(input.region);
         const c = catId(input.categoria);
         const hits = [];
+        let otros = 0;
         for (const it of catalog.items) {
           if (r && !catalog.inRegion(it, r)) continue;
           if (c && it.cat !== c) continue;
           if (!visible(it)) continue;
           if (!words.every((w) => it._q.includes(w))) continue;
+          if (!sigue(it)) { otros++; continue; }
           hits.push(it);
         }
         // Exact name match first.
         const q = plain(input.texto);
         hits.sort((a, b) => (plain(b.nombre_en) === q) - (plain(a.nombre_en) === q));
-        return { total: hits.length, resultados: hits.slice(0, MAX.buscar).map(resumen) };
+        return { total: hits.length, resultados: hits.slice(0, MAX.buscar).map(resumen), ...fuera(otros) };
       },
     },
     {
@@ -137,10 +142,10 @@ export function createTools(ctx) {
         } else {
           throw new Error(t('tool.cerca.falta'));
         }
-        const cats = (input.categorias || []).map(catId).filter(Boolean);
-        // Without categories, only what the playthrough tracks; if Claude asks for some, those.
-        const vis = cats.length ? visible : (it) => visible(it) && progress.sigue(it);
-        const res = nearby(catalog, progress, { region: r, origen, categorias: cats, visible: vis, overrides: overrides(), limite: MAX.cerca });
+        const pedidas = (input.categorias || []).map(catId).filter(Boolean);
+        const cats = pedidas.filter((c) => sigue(c));
+        if (pedidas.length && !cats.length) throw new Error(t('tool.fuera.cats', { nombre: progress.seguimiento.nombre }));
+        const res = nearby(catalog, progress, { region: r, origen, categorias: cats, visible: (it) => visible(it) && sigue(it), overrides: overrides(), limite: MAX.cerca });
         return {
           desde,
           total_pendientes_con_punto: res.total,
@@ -178,7 +183,7 @@ export function createTools(ctx) {
         return {
           perfil: profileName(progress.active),
           partida: progress.active.partida,
-          sigue: describir(progress.seguidas, catalog),
+          sigue: progress.seguimiento.nombre + (progress.seguidas ? ` (${nombresCats(progress.seguidas, catalog)})` : ''),
           region: r ? catalog.REG.get(r).nombre : t('tool.todas'),
           conteos,
           pendientes_prioritarios: pendientes,
@@ -206,8 +211,9 @@ export function createTools(ctx) {
       description: t('tool.mapa'),
       inputSchema: { type: 'object', properties: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'] },
       execute(input) {
-        const ids = (input?.ids || []).map((x) => catalog.resolve(x)).filter(Boolean);
-        if (!ids.length) throw new Error(t('tool.ids'));
+        const todos = (input?.ids || []).map((x) => catalog.resolve(x)).filter(Boolean);
+        const ids = todos.filter((id) => sigue(catalog.BY_ID.get(id)));
+        if (!ids.length) throw new Error(todos.length ? t('tool.fuera.mapa', { nombre: progress.seguimiento.nombre }) : t('tool.ids'));
         const sinPunto = ids.filter((id) => !effectivePos(catalog.BY_ID.get(id), overrides(), catalog));
         const r = ctx.show(ids);
         return { ...r, sin_punto: sinPunto };
@@ -219,14 +225,16 @@ export function createTools(ctx) {
     const raw = Array.isArray(input?.ids) ? input.ids.slice(0, 50) : [];
     const ids = [];
     const desconocidos = [];
+    const otros = []; // not in the tracking profile: not changed
     for (const x of raw) {
       const id = catalog.resolve(String(x));
-      if (id) ids.push(id); else desconocidos.push(String(x));
+      if (id && sigue(catalog.BY_ID.get(id))) ids.push(id); else if (id) otros.push(nombre(catalog.BY_ID.get(id))); else desconocidos.push(String(x));
     }
+    if (!ids.length && otros.length) throw new Error(t('tool.fuera.marcar', { nombres: otros.join(', '), nombre: progress.seguimiento.nombre }));
     if (!ids.length) throw new Error(`${t('tool.ids')} ${desconocidos.join(', ')}`);
     const ok = await ctx.confirm(ids, value);
     if (!ok) return { ok: false, motivo: t('tool.noconfirmo'), desconocidos };
     const r = progress.setMany(ids, value);
-    return { ok: true, cambiados: r.cambiados.map((id) => nombre(catalog.BY_ID.get(id))), ya_estaban: ids.length - r.cambiados.length, desconocidos };
+    return { ok: true, cambiados: r.cambiados.map((id) => nombre(catalog.BY_ID.get(id))), ya_estaban: ids.length - r.cambiados.length, desconocidos, ...(otros.length ? { fuera_del_perfil: otros } : {}) };
   }
 }

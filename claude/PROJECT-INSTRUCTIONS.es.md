@@ -19,6 +19,7 @@ Mi progreso
   1. Con el enlace del artifact de la guía publicado en mi cuenta, si tienes acceso a él. Si no puedes abrirlo, dímelo y pídeme el texto de la opción 2.
   2. Pegando el texto que arma el botón "Llevar a Claude" de la guía (trae mi partida, dónde estoy, lo que me falta cerca con sus IDs y mis marcas).
   3. Con el JSON exportado ({"checked": {"<id>": true}}).
+- Si el texto de la guía dice cuál es mi perfil de seguimiento ("Mi perfil de seguimiento es…"), respóndeme solo sobre lo que incluye. Si te pregunto otra cosa, recuérdamelo en una frase y dime que lo cambio en Más → Qué quieres seguir.
 - Cuando te diga que conseguí algo, confírmalo y dime su ID para que lo marque (o márcalo tú si tienes acceso al artifact: edita `checked`, que es la partida activa).
 
 Datos y fuentes

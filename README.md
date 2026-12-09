@@ -12,7 +12,7 @@ An interactive guide, in English and Spanish, to reach 100% in Stellar Blade: th
 - **"Near me"**: tap the map or pick a camp and it lists what you're missing around you, closest first.
 - **Several playthroughs** (first, NG+, NG++…) with separate progress; whatever carries over between them (cans, camps, outfits, data bank, fish) is counted automatically.
 - **Home screen** when you open the guide: your progress, the last things you marked, where you left off and what's still missing around there, with a button to pick up where you left off. To come back to it, tap the guide's title.
-- **Choose what to track** in each playthrough: everything (100%), just the platinum, all outfits or the categories you want (for example, platinum + Body Cores). The List, Map, Nearby and Progress only show that; if you search for something by name, it still shows up.
+- **Tracking profiles**: each playthrough follows one profile. The guide brings Everything (100%), Platinum, All outfits and Banco de datos de EVE, and you can make your own with a name, a description and the categories you want, or make your version of one of the guide's. The List, Map, Nearby, Progress, Home and Claude only show what the profile includes.
 - **English and Spanish**: the **ES / EN** button at the top switches the whole guide, with no reload and without touching your progress.
 - **Spoiler-free mode**: choose how far you've got and later bosses, regions and endings are hidden.
 
@@ -104,7 +104,7 @@ To stop sharing it, go back to **Share** and choose **Only you**.
 
 ## What it covers
 
-About 1,260 items: 45 trophies, 130 outfits, 49 cans, 89 camps, 20 Beta Cores, 20 Body Cores, 12 exospines, 15 Tumbler modules, 26 drone modules, weapon cores, 23 passcodes, 112 documents, 186 memory sticks, around 300 supply boxes, Naytiba data, 25 fish in 7 fishing spots, 31 challenge photos, 15 Stellar Tears, 35 side quests, 28 bulletin board requests, the NIKKE quests and the Boss Challenge, plus the points of no return, the 3 endings and Lily's bar.
+About 1,260 items: 45 trophies, 130 outfits, 49 cans, 90 camps (89 for the trophy, plus Xion Helipad), 20 Beta Cores, 20 Body Cores, 12 exospines, 15 Tumbler modules, 26 drone modules, weapon cores, 23 passcodes, 112 documents, 186 memory sticks, around 300 supply boxes, Naytiba data, 25 fish in 7 fishing spots, 31 challenge photos, 15 Stellar Tears, 35 side quests, 28 bulletin board requests, the NIKKE quests and the Boss Challenge, plus the points of no return, the 3 endings and Lily's bar.
 
 The detailed status, with what's missing and what couldn't be verified, is in [docs/STATUS.md](docs/STATUS.md).
 

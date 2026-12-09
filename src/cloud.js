@@ -1,5 +1,5 @@
 // Sync with the Claude account when the guide runs as an artifact.
-// Document data/users/<uid>/progress: {checked, perfiles, perfilActivo, updatedAt}. `checked` is the active
+// Document data/users/<uid>/progress: {checked, perfiles, perfilActivo, seguimientos, updatedAt}. `checked` is the active
 // playthrough, in the "Banco de datos de EVE" format, and Claude can edit it from a chat.
 //
 // Every save is read → merge → write. It merges against the last state synced on this device (the "base"),
@@ -17,7 +17,7 @@ let timer = null;
 let inflight = false;
 let dirty = false;
 
-const clone = (s) => JSON.parse(JSON.stringify({ perfiles: s.perfiles, perfilActivo: s.perfilActivo }));
+const clone = (s) => JSON.parse(JSON.stringify({ perfiles: s.perfiles, perfilActivo: s.perfilActivo, seguimientos: s.seguimientos || [] }));
 
 function setBase(state) {
   base = clone(state);

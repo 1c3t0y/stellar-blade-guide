@@ -3,7 +3,7 @@
 import { nearby, distanceLabel, directionLabel, nearestCamp } from './nearby.js';
 import { fullName } from './catalog.js';
 import { PARTIDAS, profileName } from './progress.js';
-import { describir } from './seguimiento.js';
+import { nombresCats } from './seguimiento.js';
 import { t } from '../i18n/index.js';
 
 export const MAX_CHARS = 14000;
@@ -30,7 +30,8 @@ export function buildHandoffText(o) {
   lines.push('');
   lines.push(t('txt.partida'));
   lines.push(t('txt.perfil', { nombre: profileName(progress.active), tipo: profileName({ nombre: PARTIDAS[progress.active.partida] }) }));
-  if (progress.seguidas) lines.push('- ' + t('txt.seguir', { lista: describir(progress.seguidas, catalog) }));
+  const seg = progress.seguimiento;
+  if (seg.cats) lines.push('- ' + t('txt.seguir', { nombre: seg.nombre, lista: nombresCats(seg.cats, catalog) }));
   if (reg) lines.push(t('txt.region', { region: reg.nombre }));
   let res = null;
   if (reg && (o.origen || o.campamento)) {

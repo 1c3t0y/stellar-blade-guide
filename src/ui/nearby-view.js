@@ -69,9 +69,10 @@ function fill() {
   campSel.value = c.campamento || '';
   const chips = root.querySelector('#c-cats');
   clear(chips);
+  if ((c.cats || []).some((x) => !app.progress.sigue(x))) { c.cats = c.cats.filter((x) => app.progress.sigue(x)); app.saveUI(); } // left from another profile
   const sel = new Set(c.cats || []);
   for (const cat of app.catalog.categorias) {
-    if (!app.progress.sigue(cat.id) && !sel.has(cat.id)) continue; // only what the playthrough tracks
+    if (!app.progress.sigue(cat.id)) continue; // only what the tracking profile includes
     if (!app.catalog.items.some((i) => i.cat === cat.id && app.catalog.inRegion(i, c.region) && (i.pos || i.lugares || i.campamento))) continue;
     chips.append(h('button', { type: 'button', class: 'chip' + (sel.has(cat.id) ? ' on' : ''), 'data-cat': cat.id, 'aria-pressed': String(sel.has(cat.id)), style: { '--c': cat.color } },
       h('span', { class: 'dot', 'aria-hidden': 'true' }), cat.nombre));
@@ -84,7 +85,7 @@ function renderResults() {
   let res = null;
   if (c.origen || c.campamento) {
     try {
-      res = nearby(app.catalog, app.progress, { region: c.region, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it) && (app.progress.sigue(it) || (c.cats || []).includes(it.cat)), overrides: app.puntos.mover });
+      res = nearby(app.catalog, app.progress, { region: c.region, origen: c.origen, campamento: c.campamento, categorias: (c.cats || []).filter((x) => app.progress.sigue(x)), visible: (it) => app.visible(it) && app.progress.sigue(it), overrides: app.puntos.mover });
     } catch { res = null; }
   }
   renderNearby(root.querySelector('#c-results'), res, { region: c.region, enMapa: false });

@@ -10,7 +10,7 @@ import { app } from '../app.js';
 import { h, t, clear, toast } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { profileName } from '../core/progress.js';
-import { describir } from '../core/seguimiento.js';
+import { nombresCats } from '../core/seguimiento.js';
 import { createTools } from '../core/tools.js';
 import { effectivePos } from '../core/nearby.js';
 import { plainName } from '../ui/common.js';
@@ -130,7 +130,8 @@ function contexto() {
   const reg = app.catalog.REG.get(app.ui.vista === 'mapa' ? app.ui.mapa.region : c.region);
   const lines = [t('ctx.titulo')];
   lines.push(t('ctx.partida', { nombre: profileName(app.progress.active), tipo: app.progress.active.partida }));
-  if (app.progress.seguidas) lines.push(t('ctx.seguir', { lista: describir(app.progress.seguidas, app.catalog) }));
+  const seg = app.progress.seguimiento;
+  if (seg.cats) lines.push(t('ctx.seguir', { nombre: seg.nombre, lista: nombresCats(seg.cats, app.catalog) }));
   if (reg) lines.push(t('ctx.region', { region: reg.nombre }));
   if (c.campamento && c.region === reg?.id) lines.push(t('ctx.campamento', { camp: app.catalog.BY_ID.get(c.campamento)?.nombre_en }));
   else if (c.origen && c.region === reg?.id) lines.push(t('ctx.punto', c.origen));

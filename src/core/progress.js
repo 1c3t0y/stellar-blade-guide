@@ -7,6 +7,7 @@
 //    Anything marked in an earlier playthrough counts in the following ones.
 //  - "partida" (playthrough): the rest (cores, modules, requests, photos...). Each profile keeps its own count.
 import { t } from '../i18n/index.js';
+import { limpiarCats, limpiarPropios, esPredefinido, predefinidoIgual, resolver } from './seguimiento.js';
 
 // Default playthrough names. They are saved as they are, in any language; profileName shows them translated.
 export const PARTIDAS = {
@@ -40,18 +41,56 @@ function cleanChecked(obj) {
   return out;
 }
 
-/** What the playthrough tracks: a list of category IDs, or nothing (everything). */
-function cleanSeguir(v) {
-  if (!Array.isArray(v)) return {};
-  const cats = [...new Set(v.filter((c) => typeof c === 'string' && c.length > 0 && c.length < 40))].slice(0, 60);
-  return cats.length ? { seguir: cats } : {};
+/** What the playthrough tracks: the ID of a tracking profile; nothing means everything. */
+function cleanSeguir(v, propios) {
+  if (typeof v !== 'string' || v === 'todo') return {};
+  return esPredefinido(v) || propios.some((x) => x.id === v) ? { seguir: v } : {};
 }
-const sameSeguir = (a, b) => (a || []).join() === (b || []).join();
+const sameSeguir = (a, b) => (a || 'todo') === (b || 'todo');
+const sameJSON = (a, b) => JSON.stringify(a ?? null) === JSON.stringify(b ?? null);
+
+/**
+ * Until 2026-12-09 a playthrough kept a list of categories. It becomes the built-in profile with the same
+ * categories, or a profile of the player's own ("Mi selección").
+ */
+function migrarSeguir(perfiles, propios) {
+  for (const p of perfiles) {
+    if (!Array.isArray(p.seguir)) continue;
+    const cats = limpiarCats(p.seguir);
+    const igual = cats.length ? predefinidoIgual(cats) : 'todo';
+    if (igual) { p.seguir = igual; continue; }
+    const id = 'u-' + p.id.replace(/[^\w-]/g, '').slice(0, 30);
+    if (!propios.some((x) => x.id === id)) propios.push({ id, nombre: t('seguir.migrado'), descripcion: '', cats });
+    p.seguir = id;
+  }
+}
+
+/** Own tracking profiles: what changed on this device wins; deleted here stays deleted unless changed elsewhere. */
+function mergeSeguimientos(base, remote, local) {
+  const map = (s) => new Map((s?.seguimientos || []).map((x) => [x.id, x]));
+  const B = map(base);
+  const R = map(remote);
+  const L = map(local);
+  const out = [];
+  for (const r of remote.seguimientos || []) {
+    const l = L.get(r.id);
+    const b = B.get(r.id);
+    if (!l) { if (!b || !sameJSON(b, r)) out.push(r); continue; }
+    out.push(b && !sameJSON(l, b) ? l : r);
+  }
+  for (const l of local.seguimientos || []) {
+    if (R.has(l.id)) continue;
+    const b = B.get(l.id);
+    if (!b || !sameJSON(b, l)) out.push(l);
+  }
+  return out;
+}
 
 /** Accepts the guide's full state or the "Banco de datos de EVE" format ({checked}). */
 export function normalizeState(raw) {
   if (!raw || typeof raw !== 'object') return emptyState();
   if (Array.isArray(raw.perfiles) && raw.perfiles.length) {
+    const propios = limpiarPropios(raw.seguimientos);
     const perfiles = raw.perfiles
       .filter((p) => p && typeof p === 'object' && typeof p.id === 'string')
       .map((p) => ({
@@ -59,16 +98,18 @@ export function normalizeState(raw) {
         nombre: typeof p.nombre === 'string' && p.nombre.trim() ? p.nombre.slice(0, 60) : PARTIDAS[p.partida] || 'Partida',
         partida: PARTIDAS[p.partida] ? p.partida : 'ng',
         checked: cleanChecked(p.checked),
-        ...cleanSeguir(p.seguir),
+        seguir: p.seguir,
       }));
     if (!perfiles.length) return emptyState();
+    migrarSeguir(perfiles, propios);
+    for (const p of perfiles) { const v = cleanSeguir(p.seguir, propios); if (v.seguir) p.seguir = v.seguir; else delete p.seguir; }
     // Previously, changing the type left the name as "Primera partida".
     for (const p of perfiles) if (p.nombre === PARTIDAS.ng && p.partida !== 'ng') p.nombre = PARTIDAS[p.partida];
     const activo = perfiles.some((p) => p.id === raw.perfilActivo) ? raw.perfilActivo : perfiles[0].id;
     // The guide always writes `checked` equal to the active playthrough's. If it arrives different, someone edited
     // it from outside (for example, Claude marking something from a chat): that edit wins.
     if (raw.checked && typeof raw.checked === 'object') perfiles.find((p) => p.id === activo).checked = cleanChecked(raw.checked);
-    return { version: 1, perfilActivo: activo, perfiles, updatedAt: Number(raw.updatedAt) || 0 };
+    return { version: 1, perfilActivo: activo, perfiles, ...(propios.length ? { seguimientos: propios } : {}), updatedAt: Number(raw.updatedAt) || 0 };
   }
   if (raw.checked) {
     const s = emptyState();
@@ -87,7 +128,7 @@ const sameChecked = (a, b) => {
 export function hasMarks(s) { return s.perfiles.some((p) => Object.keys(p.checked).length > 0); }
 
 export function sameState(a, b) {
-  return a.perfilActivo === b.perfilActivo && a.perfiles.length === b.perfiles.length
+  return a.perfilActivo === b.perfilActivo && a.perfiles.length === b.perfiles.length && sameJSON(a.seguimientos || [], b.seguimientos || [])
     && a.perfiles.every((p, i) => {
       const q = b.perfiles[i];
       return p.id === q.id && p.nombre === q.nombre && p.partida === q.partida && sameSeguir(p.seguir, q.seguir) && sameChecked(p.checked, q.checked);
@@ -122,7 +163,7 @@ export function merge3(base, remote, local) {
       nombre: b && l.nombre !== b.nombre ? l.nombre : r.nombre,
       partida: b && l.partida !== b.partida ? l.partida : r.partida,
       checked,
-      ...cleanSeguir(seguir),
+      ...(seguir && seguir !== 'todo' ? { seguir } : {}),
     });
   }
   for (const l of local.perfiles) {
@@ -138,7 +179,8 @@ export function merge3(base, remote, local) {
     out.sort((a, b) => pos(a.id) - pos(b.id));
   }
   const quiere = base && local.perfilActivo !== base.perfilActivo ? local.perfilActivo : remote.perfilActivo;
-  return { version: 1, perfilActivo: out.some((p) => p.id === quiere) ? quiere : out[0].id, perfiles: out, updatedAt: Date.now() };
+  const seguimientos = mergeSeguimientos(base, remote, local);
+  return { version: 1, perfilActivo: out.some((p) => p.id === quiere) ? quiere : out[0].id, perfiles: out, ...(seguimientos.length ? { seguimientos } : {}), updatedAt: Date.now() };
 }
 
 export class Progress {
@@ -268,6 +310,7 @@ export class Progress {
     if (todo) {
       out.perfiles = this.state.perfiles.map((p) => ({ ...p, checked: { ...p.checked } }));
       out.perfilActivo = this.state.perfilActivo;
+      if (this.seguimientos.length) out.seguimientos = this.seguimientos.map((x) => ({ ...x, cats: [...x.cats] }));
     }
     return out;
   }
@@ -275,7 +318,7 @@ export class Progress {
   addProfile(nombre, partida) {
     const id = 'p' + Date.now().toString(36);
     // A new playthrough tracks the same as the one in use: usually the goal doesn't change.
-    this.state.perfiles.push({ id, nombre: (nombre || PARTIDAS[partida] || 'Partida').slice(0, 60), partida: PARTIDAS[partida] ? partida : 'ngp', checked: {}, ...cleanSeguir(this.active?.seguir) });
+    this.state.perfiles.push({ id, nombre: (nombre || PARTIDAS[partida] || 'Partida').slice(0, 60), partida: PARTIDAS[partida] ? partida : 'ngp', checked: {}, ...(this.active?.seguir ? { seguir: this.active.seguir } : {}) });
     this.state.perfilActivo = id;
     this.emit('perfil');
     return id;
@@ -294,20 +337,50 @@ export class Progress {
   }
 
   // ---------- What it tracks ----------
+  /** The player's own tracking profiles. */
+  get seguimientos() { return this.state.seguimientos || []; }
+  /** The tracking profile of the playthrough in use ({id, nombre, descripcion, cats, propio}). */
+  get seguimiento() { return resolver(this.active.seguir, this.seguimientos); }
   /** The categories the playthrough in use tracks, or null if it tracks everything. */
-  get seguidas() { return Array.isArray(this.active.seguir) ? this.active.seguir : null; }
+  get seguidas() { return this.seguimiento.cats; }
   /** Does the playthrough in use track this item (or category ID)? */
   sigue(it) {
-    const s = this.active.seguir;
-    return !Array.isArray(s) || s.includes(typeof it === 'string' ? it : it.cat);
+    const cats = this.seguidas;
+    return !cats || cats.includes(typeof it === 'string' ? it : it.cat);
   }
-  /** null = everything. */
-  setSeguir(id, cats) {
-    const p = this.state.perfiles.find((x) => x.id === id);
+  /** Picks the tracking profile of a playthrough ('todo', 'platino', 'trajes' or one of the player's). */
+  setSeguir(perfilId, segId) {
+    const p = this.state.perfiles.find((x) => x.id === perfilId);
     if (!p) return;
-    const v = cleanSeguir(cats);
+    const v = cleanSeguir(segId, this.seguimientos);
     if (v.seguir) p.seguir = v.seguir; else delete p.seguir;
     this.emit('seguir');
+  }
+  /** Creates a profile of the player's own. @returns its ID, or null if the name or the categories are missing. */
+  crearSeguimiento({ nombre, descripcion, cats }) {
+    const id = 'u-' + Date.now().toString(36);
+    const [s] = limpiarPropios([{ id, nombre, descripcion, cats }]);
+    if (!s || this.seguimientos.length >= 30) return null;
+    this.state.seguimientos = [...this.seguimientos, s];
+    this.emit('seguir');
+    return id;
+  }
+  editarSeguimiento(id, { nombre, descripcion, cats }) {
+    const i = this.seguimientos.findIndex((x) => x.id === id);
+    const [s] = limpiarPropios([{ id, nombre, descripcion, cats }]);
+    if (i < 0 || !s) return false;
+    this.state.seguimientos = this.seguimientos.map((x, j) => (j === i ? s : x));
+    this.emit('seguir');
+    return true;
+  }
+  /** Deletes a profile of the player's own: the playthroughs that used it go back to everything. */
+  borrarSeguimiento(id) {
+    if (!this.seguimientos.some((x) => x.id === id)) return false;
+    this.state.seguimientos = this.seguimientos.filter((x) => x.id !== id);
+    if (!this.state.seguimientos.length) delete this.state.seguimientos;
+    for (const p of this.state.perfiles) if (p.seguir === id) delete p.seguir;
+    this.emit('seguir');
+    return true;
   }
 
   /** Deletes a playthrough. The only one is replaced by an empty first playthrough (starting over); returns 'reset' then. */

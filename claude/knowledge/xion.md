@@ -52,6 +52,9 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `c-mountain-sparkle-mont-blanc` Mountain Sparkle Mont Blanc · Vending machine above Sisters' Junk. · Lily+ · map 308,585 · [ppx-latas, ppx-xion, wand-xion, g8-xion, g8-latas]
 - `c-bayern-weissbier-dunkel` Bayern Weissbier Dunkel · Alley behind the building that will become Lyle's shop. · Lily+ · map 522,535 · [ppx-latas, ppx-xion, wand-xion, g8-latas]
 
+## Camps (1)
+- `cp-xion-helipad-supply-camp` Xion Helipad Supply Camp · On Xion's landing pad, where the Tetrapod sets down. It has a shop, a repair console, music selection and fast travel. · Note: The Meticulous Explorer trophy asks for 89 camps and this guide already has 89 without Xion. One trophy guide counts 91 in total, 2 of them in Xion, and assumes Xion's don't count for the trophy: unverified. The point comes from Wand's interactive map. · [unverified] · map 763,678 · [wand-xion, th-explorer]
+
 ## Body Cores (1)
 - `bd-xi-1` Body Core #1 · Reward for finishing the quest An Offer You Can't Refuse. · [unverified] · [ppx-xion]
 
@@ -193,6 +196,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-xion: https://game8.co/games/Stellar-Blade/archives/452409
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309
+- th-explorer: https://trophieshunter.com/games/stellar-blade-ps5/achievements/meticulous-explorer
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
 - gradar-pesca: https://www.gamesradar.com/games/action/stellar-blade-fishing/

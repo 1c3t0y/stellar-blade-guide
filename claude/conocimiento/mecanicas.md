@@ -98,7 +98,7 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 ## Categorías y si se acumulan entre partidas
 - Trajes (prefijo de ID `s-`): Nanotrajes de EVE: base, variantes NG+ y NG++, DLC, parches y colaboraciones. Una vez conseguido, el traje se queda en las partidas siguientes. Se acumula entre partidas.
 - Latas (prefijo de ID `c-`): 49 latas. Las de partidas anteriores cuentan para el trofeo; se revisan en la máquina del refugio en Xion. Se acumula entre partidas.
-- Campamentos (prefijo de ID `cp-`): 89 campamentos. Según la versión anterior de esta guía, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas). Se acumula entre partidas.
+- Campamentos (prefijo de ID `cp-`): 89 campamentos para el trofeo, más Xion Helipad, que quizá no cuente (sin verificar). Según la versión anterior de esta guía, el progreso se acumula entre partidas; una fuente lo pone en duda (ver mecánicas). Se acumula entre partidas.
 - Beta Cores (prefijo de ID `bc-`): 20 Beta Cores para mejorar la energía beta. Cuenta por partida.
 - Body Cores (prefijo de ID `bd-`): 20 Body Cores para mejorar la salud. Cuenta por partida.
 - Peces (prefijo de ID `p-`): 25 especies en 7 lugares de pesca. La pesca se abre en el Great Desert. Se acumula entre partidas.

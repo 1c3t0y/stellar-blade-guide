@@ -12,7 +12,7 @@ Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar 
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
 - **Pantalla de inicio** al abrir la guía: tu avance, lo último que marcaste, dónde te quedaste y qué te falta por ahí, con un botón para seguir donde te quedaste. Para volver a ella, toca el título de la guía.
-- **Elige qué seguir** en cada partida: todo (100%), solo el platino, todos los trajes o las categorías que quieras (por ejemplo, platino + Body Cores). La Lista, el Mapa, Cerca y el Progreso muestran solo eso; si buscas algo por nombre, aparece igual.
+- **Perfiles de seguimiento**: cada partida sigue un perfil. La guía trae Todo (100%), Platino, Todos los trajes y Banco de datos de EVE, y puedes crear los tuyos con nombre, descripción y las categorías que quieras, o hacer tu versión de uno de la guía. La Lista, el Mapa, Cerca, el Progreso, el Inicio y Claude muestran solo lo que incluye el perfil.
 - **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.
 - **Modo sin spoilers**: eliges hasta qué región vas y se ocultan jefes, regiones y finales posteriores.
 
@@ -104,7 +104,7 @@ Para dejar de compartirla, vuelve a **Share** y elige **Only you**.
 
 ## Qué cubre
 
-Unos 1,260 objetos: 45 trofeos, 130 trajes, 49 latas, 89 campamentos, 20 Beta Cores, 20 Body Cores, 12 exospinas, 15 módulos del Tumbler, 26 módulos del dron, núcleos de arma, 23 contraseñas, 112 documentos, 186 memory sticks, unas 300 cajas, datos de Naytiba, 25 peces en 7 lugares de pesca, 31 fotos de retos, 15 Stellar Tears, 35 misiones secundarias, 28 peticiones del tablón, las misiones de NIKKE y el Boss Challenge, además de los puntos de no retorno, los 3 finales y la barra de Lily.
+Unos 1,260 objetos: 45 trofeos, 130 trajes, 49 latas, 90 campamentos (89 para el trofeo, más Xion Helipad), 20 Beta Cores, 20 Body Cores, 12 exospinas, 15 módulos del Tumbler, 26 módulos del dron, núcleos de arma, 23 contraseñas, 112 documentos, 186 memory sticks, unas 300 cajas, datos de Naytiba, 25 peces en 7 lugares de pesca, 31 fotos de retos, 15 Stellar Tears, 35 misiones secundarias, 28 peticiones del tablón, las misiones de NIKKE y el Boss Challenge, además de los puntos de no retorno, los 3 finales y la barra de Lily.
 
 El estado detallado, con lo que falta y lo que no se pudo verificar, está en [docs/STATUS.es.md](docs/STATUS.es.md).
 

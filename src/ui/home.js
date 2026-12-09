@@ -6,7 +6,6 @@ import { lang } from '../i18n/index.js';
 import { progressBar, plainName } from './common.js';
 import { openDetail } from './detail.js';
 import { profileName } from '../core/progress.js';
-import { describir } from '../core/seguimiento.js';
 import { effectivePos, nearestCamp } from '../core/nearby.js';
 
 let root;
@@ -101,7 +100,7 @@ export function render() {
       h('h3', { id: 'inicio-avance-h' }, t('inicio.avance') + ' · ' + profileName(p.active)),
       h('p', { class: 'big-num' }, h('strong', null, `${all.done.toLocaleString(lang())} / ${all.total.toLocaleString(lang())}`), ` (${pct}%)`),
       progressBar(all.done, all.total),
-      h('p', { class: 'small' }, t('seguir.progreso', { lista: describir(p.seguidas, app.catalog) }), ' ',
+      h('p', { class: 'small' }, t('seguir.progreso', { nombre: p.seguimiento.nombre }), ' ',
         h('button', { type: 'button', class: 'linklike', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))),
       h('p', { class: 'small' }, [
         all.total > all.done ? t('inicio.faltan', { n: (all.total - all.done).toLocaleString(lang()) }) : null,

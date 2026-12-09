@@ -4,7 +4,6 @@ import { progressBar, plainName, nameNodes } from './common.js';
 import { openDetail } from './detail.js';
 import { renderMechanics } from './mechanics.js';
 import { profileName } from '../core/progress.js';
-import { describir } from '../core/seguimiento.js';
 
 let root;
 
@@ -51,7 +50,7 @@ export function render() {
   root.append(h('h2', null, t('progreso.titulo') + ' · ' + profileName(app.progress.active)),
     h('p', { class: 'big-num' }, h('strong', null, `${all.done} / ${all.total}`), ` (${all.total ? Math.round((all.done / all.total) * 100) : 0}%)`),
     progressBar(all.done, all.total),
-    h('p', { class: 'small seguir-linea' }, t('seguir.progreso', { lista: describir(app.progress.seguidas, app.catalog) }), ' ',
+    h('p', { class: 'small seguir-linea' }, t('seguir.progreso', { nombre: app.progress.seguimiento.nombre }), ' ',
       h('button', { type: 'button', class: 'linklike', id: 'prog-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))));
 
   // By category

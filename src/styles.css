@@ -400,13 +400,25 @@ input[type="number"] { font: inherit; color: var(--text); background: var(--surf
 .profile-help summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; }
 .profile-head > .btn, .profile-head > .badge { flex: none; white-space: nowrap; }
 /* What to track */
-.atajos { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; margin: 10px 0; }
-.atajo { display: grid; gap: 4px; align-content: start; text-align: left; padding: 10px 12px; min-height: 44px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
-.atajo .small { color: var(--muted); }
-.atajo[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-soft); }
-.atajo[aria-pressed="true"] .small { color: var(--text); }
-.seg-detalle summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; font-weight: 600; }
-.seg-detalle fieldset { border: 0; padding: 0; margin: 0; }
+.seg-lista { border: 0; padding: 0; margin: 10px 0; }
+.seg-perfiles { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.seg-perfil { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; background: var(--surface); display: grid; gap: 4px; }
+.seg-perfil.activo { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-soft); }
+.seg-perfil-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.seg-perfil-head label { display: flex; align-items: center; gap: 10px; min-height: 40px; cursor: pointer; flex: 1 1 auto; }
+.seg-perfil-head input[type=radio] { width: 20px; height: 20px; margin: 0; accent-color: var(--accent); flex: none; }
+.seg-perfil-txt p { margin: 0; }
+.seg-perfil-txt p + p { margin-top: 2px; }
+.seg-perfil.activo .muted { color: var(--text); }
+.badge.suave { background: transparent; }
+.seg-editor { display: grid; gap: 6px; margin-top: 8px; padding-top: 10px; border-top: 1px solid var(--border); }
+.seg-editor h3 { margin: 0 0 4px; font-size: 1rem; }
+.seg-editor input[type=text], .seg-editor textarea { width: 100%; font: inherit; }
+.seg-editor fieldset { border: 0; padding: 0; margin: 6px 0 0; }
+.seg-editor legend { font-weight: 600; margin-bottom: 4px; }
+.seg-editor .error:empty { display: none; }
+.seg-editor .error { color: var(--danger); font-weight: 600; margin: 0; }
+#seg-crear { margin-top: 4px; }
 .seg-cats { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 2px 12px; }
 .seg-cats .toggle { display: flex; align-items: center; gap: 8px; min-height: 40px; }
 .seg-cats .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c); flex: none; }
@@ -419,3 +431,5 @@ input[type="number"] { font: inherit; color: var(--text); background: var(--surf
 .inicio-marcas { list-style: none; padding: 0; margin: 4px 0 8px; display: grid; gap: 6px; }
 #view-inicio .card h3 { margin: 0 0 8px; }
 #view-inicio .cat-chips { flex-wrap: wrap; overflow: visible; }
+.map-centrar { width: 40px; height: 40px; display: grid; place-items: center; border: 0; border-radius: 4px; background: #fff; color: #222; font-size: 22px; line-height: 1; cursor: pointer; padding: 0; }
+.map-centrar:hover { background: #f4f4f4; }

@@ -5,7 +5,7 @@ Archivos generados con `npm run build:claude` a partir de `data/*.json`. No los 
 Súbelos al conocimiento de tu proyecto de Claude junto con las instrucciones de `claude/PROJECT-INSTRUCTIONS.es.md`.
 
 - eidos-7.md: 183 objetos
-- xion.md: 152 objetos
+- xion.md: 153 objetos
 - wasteland.md: 252 objetos
 - altess-levoire.md: 26 objetos
 - matrix-11.md: 137 objetos

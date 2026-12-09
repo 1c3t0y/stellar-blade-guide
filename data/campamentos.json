@@ -695,6 +695,26 @@
    }
   },
   {
+   "id": "cp-xion-helipad-supply-camp",
+   "nombre_en": "Xion Helipad Supply Camp",
+   "region": "xion",
+   "num": 1,
+   "pasos": [
+    "En la plataforma de aterrizaje de Xion, donde baja el Tetrapod. Tiene tienda, consola de reparación, selección de música y viaje rápido."
+   ],
+   "verificado": false,
+   "fuentes": [
+    "wand-xion",
+    "th-explorer"
+   ],
+   "notas": "El trofeo Meticulous Explorer pide 89 campamentos y esta guía ya tiene 89 sin contar Xion. Una guía de trofeos cuenta 91 en total, 2 de ellos en Xion, y supone que los de Xion no cuentan para el trofeo: sin verificar. El punto viene del mapa interactivo de Wand.",
+   "pos": {
+    "x": 763,
+    "y": 678,
+    "precision": "aprox"
+   }
+  },
+  {
    "id": "cp-hidden-path-supply-camp",
    "nombre_en": "Hidden Path Supply Camp",
    "region": "wasteland",

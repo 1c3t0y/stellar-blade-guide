@@ -98,7 +98,7 @@ Emil drives around Wasteland and the Great Desert in a small cart playing music;
 ## Categories and whether they carry over between playthroughs
 - Outfits (ID prefix `s-`): EVE's Nano Suits: base, NG+ and NG++ variants, DLC, patches and collaborations. Once obtained, an outfit stays with you in later playthroughs. Carries over between playthroughs.
 - Cans (ID prefix `c-`): 49 cans. Those from earlier playthroughs count toward the trophy; check them at the display in the Xion safehouse. Carries over between playthroughs.
-- Camps (ID prefix `cp-`): 89 camps. According to the previous version of this guide, progress carries over between playthroughs; one source questions it (see mechanics). Carries over between playthroughs.
+- Camps (ID prefix `cp-`): 89 camps for the trophy, plus Xion Helipad, which may not count (unverified). According to the previous version of this guide, progress carries over between playthroughs; one source questions it (see mechanics). Carries over between playthroughs.
 - Beta Cores (ID prefix `bc-`): 20 Beta Cores to upgrade beta energy. Counts per playthrough.
 - Body Cores (ID prefix `bd-`): 20 Body Cores to upgrade health. Counts per playthrough.
 - Fish (ID prefix `p-`): 25 species in 7 fishing spots. Fishing unlocks in the Great Desert. Carries over between playthroughs.

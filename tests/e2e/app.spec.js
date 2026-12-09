@@ -129,38 +129,108 @@ test('playthroughs: deleting asks first; the only one starts over', async ({ pag
   expect(st.perfiles[0].checked).toEqual({});
 });
 
-test('what to track: platinum hides what no trophy asks for, a search still finds it, and it is kept per playthrough', async ({ page }) => {
+test('what to track: one profile at a time, and it filters the List, Progress and the search', async ({ page }) => {
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mas]');
-  await expect(page.locator('#seg-todo')).toHaveAttribute('aria-pressed', 'true');
-  await page.click('#seg-platino');
-  await expect(page.locator('#seg-platino')).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.locator('#seg-todo')).toHaveAttribute('aria-pressed', 'false');
-  await expect(page.locator('#sec-seguir')).toContainText('bastan 30 trajes');
-  await expect(page.locator('#seg-platino')).toBeFocused();
-  // The list: no requests, but searching by name finds one.
+  await expect(page.locator('#seg-p-todo')).toBeChecked();
+  await page.check('#seg-p-platino');
+  await expect(page.locator('#seg-p-platino')).toBeChecked();
+  await expect(page.locator('#seg-p-trajes')).not.toBeChecked(); // platinum includes the outfits, but it's its own profile
+  await expect(page.locator('#seg-p-todo')).not.toBeChecked();
+  await expect(page.locator('.seg-perfil.activo')).toContainText('bastan 30 trajes');
+  await expect(page.locator('.seg-perfil.activo')).toContainText('Incluye: ');
+  await expect(page.locator('#seg-p-platino')).toBeFocused();
+  // The list: no requests at all, not even when searching for one by name.
   await page.click('.tabs button[data-view=lista]');
   await expect(page.locator('#view-lista .cat-chips')).not.toContainText('Peticiones del tablón');
-  await expect(page.locator('.list-summary')).toContainText('que no sigues');
+  await expect(page.locator('#f-cat option[value=peticion]')).toHaveCount(0);
+  await expect(page.locator('.list-summary')).toContainText('fuera de tu perfil');
   await page.fill('#f-q', 'Lurker Hunt');
-  await expect(page.locator('[data-open="r-lurker-hunt"]').first()).toBeVisible();
+  await expect(page.locator('[data-open="r-lurker-hunt"]')).toHaveCount(0);
+  await expect(page.locator('.list-summary')).toContainText('1 fuera de tu perfil');
   await page.fill('#f-q', '');
-  await expect(page.locator('#f-cat optgroup')).toHaveAttribute('label', 'No las sigues');
   // Progress counts only that, and links back to the choice.
   await page.click('.tabs button[data-view=progreso]');
   await expect(page.locator('#view-progreso')).toContainText('Sigues: Platino.');
   await page.click('#prog-seguir');
   await expect(page.locator('#sec-seguir h2')).toBeFocused();
-  // Kept after reloading, and only in this playthrough's data.
+  // Kept after reloading, in this playthrough's data.
   await page.reload();
   const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
-  expect(st.perfiles[0].seguir).toContain('trofeo');
-  expect(st.perfiles[0].seguir).not.toContain('peticion');
+  expect(st.perfiles[0].seguir).toBe('platino');
+  // The Banco de datos de EVE: Stellar Tears and photos, no camps.
+  await page.click('.tabs button[data-view=mas]');
+  await page.check('#seg-p-eve');
+  await page.click('.tabs button[data-view=lista]');
+  await expect(page.locator('#view-lista .cat-chips')).toContainText('Stellar Tears');
+  await expect(page.locator('#view-lista .cat-chips')).toContainText('Retos de fotos');
+  await expect(page.locator('#view-lista .cat-chips')).not.toContainText('Campamentos');
   // Back to everything.
   await page.click('.tabs button[data-view=mas]');
-  await page.click('#seg-todo');
+  await page.check('#seg-p-todo');
   await page.click('.tabs button[data-view=lista]');
-  await expect(page.locator('.list-summary')).not.toContainText('que no sigues');
+  await expect(page.locator('.list-summary')).not.toContainText('fuera de tu perfil');
+});
+
+test('own tracking profiles: create with a name and description, edit, copy a guide profile and delete', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mas]');
+  await page.click('#seg-crear');
+  await expect(page.locator('#seg-ed-nombre')).toBeFocused();
+  await page.click('#seg-ed-guardar');
+  await expect(page.locator('#seg-ed-error')).toHaveText('Ponle un nombre.');
+  await expect(page.locator('#seg-ed-nombre')).toBeFocused();
+  await page.fill('#seg-ed-nombre', 'Platino y trajes');
+  await page.fill('#seg-ed-desc', 'Lo que de verdad quiero sacar.');
+  await page.click('#seg-ed-guardar');
+  await expect(page.locator('#seg-ed-error')).toHaveText('Elige al menos una categoría.');
+  for (const c of ['trofeo', 'traje', 'body-core']) await page.check(`#seg-ed-cat-${c}`);
+  await expect(page.locator('.seg-editor')).toContainText('Con esto sigues');
+  const r = await new AxeBuilder({ page }).include('#sec-seguir').withTags(['wcag2a', 'wcag2aa']).analyze();
+  expect(r.violations.map((x) => x.id)).toEqual([]);
+  await page.click('#seg-ed-guardar');
+  const activo = page.locator('.seg-perfil.activo');
+  await expect(activo).toContainText('Platino y trajes');
+  await expect(activo).toContainText('Tuyo');
+  await expect(activo).toContainText('Lo que de verdad quiero sacar.');
+  await expect(activo).toContainText('Incluye: Trajes, Body Cores, Trofeos.');
+  await expect(activo.locator('input[type=radio]')).toBeFocused();
+  // Edit it.
+  await activo.getByRole('button', { name: /Editar/ }).click();
+  await expect(page.locator('#seg-ed-nombre')).toHaveValue('Platino y trajes');
+  await page.fill('#seg-ed-nombre', 'Mi platino');
+  await page.uncheck('#seg-ed-cat-body-core');
+  await page.click('#seg-ed-guardar');
+  await expect(page.locator('.seg-perfil.activo')).toContainText('Mi platino');
+  await expect(page.locator('.seg-perfil.activo')).toContainText('Incluye: Trajes, Trofeos.');
+  // A guide profile is copied, not changed.
+  await page.click('#seg-copiar-eve');
+  await expect(page.locator('#seg-ed-nombre')).toHaveValue('Banco de datos de EVE (mi versión)');
+  await expect(page.locator('#seg-ed-cat-lagrima')).toBeChecked();
+  await expect(page.locator('.seg-editor')).toContainText('Los perfiles de la guía no cambian');
+  await page.locator('.seg-editor').getByRole('button', { name: 'Cancelar' }).click();
+  await expect(page.locator('#seg-crear')).toBeFocused();
+  // Kept after reloading; deleting it asks first and goes back to everything.
+  await page.reload();
+  await page.click('.tabs button[data-view=mas]');
+  await page.locator('.seg-perfil.activo').getByRole('button', { name: /Borrar/ }).click();
+  await page.locator('dialog.ask').getByRole('button', { name: 'Borrar' }).click();
+  await expect(page.locator('#seg-p-todo')).toBeChecked();
+  await expect(page.locator('#sec-seguir')).not.toContainText('Mi platino');
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
+  expect(st.seguimientos).toBeUndefined();
+});
+
+test('map: the center button brings back the whole region after zooming in', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mapa]');
+  const mapa = page.locator('#leaflet');
+  const inicial = await mapa.getAttribute('data-zoom');
+  for (let i = 0; i < 6; i++) { await page.click('.leaflet-control-zoom-in'); await page.waitForTimeout(350); } // Leaflet ignores clicks mid-animation
+  await expect(mapa).toHaveAttribute('data-zoom', 'cerca');
+  await page.click('#m-centrar');
+  await expect(mapa).toHaveAttribute('data-zoom', inicial);
+  await expect(page.locator('#m-centrar')).toHaveAccessibleName('Centrar el mapa: ver toda la región');
 });
 
 test('home: a new visit with progress opens a summary, "last time" and the way back; reloads and the setting skip it', async ({ page, context }) => {

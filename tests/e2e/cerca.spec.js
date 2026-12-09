@@ -31,7 +31,7 @@ test('tapping the map in Near me mode measures from that point', async ({ page }
   await page.click('#m-cerca');
   const map = page.locator('#leaflet');
   const box = await map.boundingBox();
-  await page.mouse.click(box.x + box.width * 0.15, box.y + box.height * 0.8);
+  await page.mouse.click(box.x + box.width * 0.3, box.y + box.height * 0.8); // clear of the zoom and center buttons
   await expect(page.locator('#m-near .near-item').first()).toBeVisible();
   await expect(page.locator('#m-near')).toContainText('el punto que tocaste');
   await expect(page.locator('.pin.me')).toBeVisible();

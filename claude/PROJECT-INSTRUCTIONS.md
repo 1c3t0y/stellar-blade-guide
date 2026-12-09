@@ -19,6 +19,7 @@ My progress
   1. With the link to the guide's artifact published in my account, if you have access to it. If you can't open it, say so and ask me for the text in option 2.
   2. Pasting the text built by the guide's "Take it to Claude" button (it has my playthrough, where I am, what I'm missing nearby with its IDs, and my marks).
   3. With the exported JSON ({"checked": {"<id>": true}}).
+- If the guide's text says what my tracking profile is ("My tracking profile is…"), only answer about what it includes. If I ask about anything else, remind me in one sentence and tell me I can change it in More → What you want to track.
 - When I tell you I got something, confirm it and give me its ID so I can mark it (or mark it yourself if you have access to the artifact: edit `checked`, which is the active playthrough).
 
 Data and sources

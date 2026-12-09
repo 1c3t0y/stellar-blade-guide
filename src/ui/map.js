@@ -71,6 +71,15 @@ function build() {
     attributionControl: false, zoomControl: false, maxBounds: BOUNDS.pad(0.6), maxBoundsViscosity: 0.8, fadeAnimation: false,
   });
   L.control.zoom({ position: 'bottomleft' }).addTo(map); // at the top it covered the popups on a phone
+  // Back to the whole region, for when the map got lost off to one side or zoomed in too far.
+  const Centrar = L.Control.extend({ onAdd: () => {
+    const b = h('button', { type: 'button', class: 'map-centrar', id: 'm-centrar', title: t('mapa.centrar'), 'aria-label': t('mapa.centrar'),
+      onclick: () => { map.invalidateSize(); encuadrar(); } }, h('span', { 'aria-hidden': 'true' }, '⌖'));
+    const box = h('div', { class: 'leaflet-bar' }, b);
+    L.DomEvent.disableClickPropagation(box);
+    return box;
+  } });
+  new Centrar({ position: 'bottomleft' }).addTo(map);
   const Undo = L.Control.extend({ onAdd: () => {
     const b = h('button', { type: 'button', class: 'btn small map-undo', id: 'm-deshacer', title: t('mapa.deshacer.ayuda'), 'aria-label': t('mapa.deshacer.ayuda'), onclick: deshacer }, '↶ ' + t('mapa.deshacer.ultimo'));
     b.hidden = !historial.length;
@@ -519,7 +528,7 @@ export function updateNearby() {
   let res = null;
   if (c.region === currentRegion && (c.origen || c.campamento)) {
     try {
-      res = nearby(app.catalog, app.progress, { region: currentRegion, origen: c.origen, campamento: c.campamento, categorias: c.cats, visible: (it) => app.visible(it) && (app.progress.sigue(it) || (c.cats || []).includes(it.cat)), overrides: app.puntos.mover });
+      res = nearby(app.catalog, app.progress, { region: currentRegion, origen: c.origen, campamento: c.campamento, categorias: (c.cats || []).filter((x) => app.progress.sigue(x)), visible: (it) => app.visible(it) && app.progress.sigue(it), overrides: app.puntos.mover });
       originMarker = L.marker(ll(res.origen, c.campamento), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin me"></span>', iconSize: [30, 30], iconAnchor: [15, 15] }), title: t('mapa.aqui'), keyboard: false, interactive: false }).addTo(map);
     } catch { res = null; }
   }

@@ -5,7 +5,7 @@ Files generated with `npm run build:claude` from `data/*.json` and `data/i18n/en
 Upload them to your Claude project's knowledge together with the instructions in `claude/PROJECT-INSTRUCTIONS.md`.
 
 - eidos-7.md: 183 items
-- xion.md: 152 items
+- xion.md: 153 items
 - wasteland.md: 252 items
 - altess-levoire.md: 26 items
 - matrix-11.md: 137 items

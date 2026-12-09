@@ -52,6 +52,9 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `c-mountain-sparkle-mont-blanc` Mountain Sparkle Mont Blanc · Máquina expendedora arriba de Sisters' Junk. · Lily+ · mapa 308,585 · [ppx-latas, ppx-xion, wand-xion, g8-xion, g8-latas]
 - `c-bayern-weissbier-dunkel` Bayern Weissbier Dunkel · Callejón detrás del edificio que será la tienda de Lyle. · Lily+ · mapa 522,535 · [ppx-latas, ppx-xion, wand-xion, g8-latas]
 
+## Campamentos (1)
+- `cp-xion-helipad-supply-camp` Xion Helipad Supply Camp · En la plataforma de aterrizaje de Xion, donde baja el Tetrapod. Tiene tienda, consola de reparación, selección de música y viaje rápido. · Nota: El trofeo Meticulous Explorer pide 89 campamentos y esta guía ya tiene 89 sin contar Xion. Una guía de trofeos cuenta 91 en total, 2 de ellos en Xion, y supone que los de Xion no cuentan para el trofeo: sin verificar. El punto viene del mapa interactivo de Wand. · [sin verificar] · mapa 763,678 · [wand-xion, th-explorer]
+
 ## Body Cores (1)
 - `bd-xi-1` Body Core #1 · Premio por terminar la misión An Offer You Can't Refuse. · [sin verificar] · [ppx-xion]
 
@@ -193,6 +196,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-xion: https://game8.co/games/Stellar-Blade/archives/452409
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309
+- th-explorer: https://trophieshunter.com/games/stellar-blade-ps5/achievements/meticulous-explorer
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
 - gradar-pesca: https://www.gamesradar.com/games/action/stellar-blade-fishing/

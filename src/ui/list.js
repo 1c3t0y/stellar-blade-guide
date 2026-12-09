@@ -1,5 +1,6 @@
 import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
+import { lang } from '../i18n/index.js';
 import { plain } from '../core/slug.js';
 import { nameNodes, itemBadges, progressBar, counter, plainName } from './common.js';
 import { openDetail } from './detail.js';
@@ -78,12 +79,10 @@ function fillSelects() {
     h('option', { value: 'global' }, t('region.general.filtro')),
     ...app.catalog.regiones.map((r) => h('option', { value: r.id }, app.regionName(r.id))));
   regionSel.value = f.region || '';
-  const cats = app.catalog.categorias.filter((c) => app.catalog.items.some((i) => i.cat === c.id));
-  const opt = (c) => h('option', { value: c.id }, c.nombre);
-  const fuera = cats.filter((c) => !app.progress.sigue(c.id));
-  // The ones not tracked go apart, at the end: picking one shows it anyway.
-  clear(catSel).append(h('option', { value: '' }, t('filtro.categoria.todas')), ...cats.filter((c) => app.progress.sigue(c.id)).map(opt),
-    fuera.length ? h('optgroup', { label: t('seguir.nosigues.grupo') }, fuera.map(opt)) : null);
+  // Only what the tracking profile includes. A category filter left from another profile is dropped.
+  const cats = app.catalog.categorias.filter((c) => app.progress.sigue(c.id) && app.catalog.items.some((i) => i.cat === c.id));
+  if (f.cat && !cats.some((c) => c.id === f.cat)) { f.cat = ''; app.saveUI(); }
+  clear(catSel).append(h('option', { value: '' }, t('filtro.categoria.todas')), ...cats.map((c) => h('option', { value: c.id }, c.nombre)));
   catSel.value = f.cat || '';
 }
 
@@ -97,10 +96,10 @@ export function filteredItems() {
     if (f.region && !app.catalog.inRegion(it, f.region)) continue;
     if (f.cat && it.cat !== f.cat) continue;
     if (!app.visible(it)) { ocultosSpoiler++; continue; }
-    // What isn't tracked stays out, unless the player looks for it by name or picks its category.
-    if (!f.cat && !words.length && !app.progress.sigue(it)) { noSigue++; continue; }
     if (f.sinVerificar && it.verificado) continue;
     if (words.length && !words.every((w) => it._q.includes(w))) continue;
+    // Only what the tracking profile includes; the rest is just counted.
+    if (!app.progress.sigue(it)) { noSigue++; continue; }
     out.push(it);
   }
   return { items: out, ocultosSpoiler, noSigue };
@@ -116,7 +115,7 @@ export function render() {
   const chips = root.querySelector('.cat-chips');
   clear(chips);
   for (const c of app.catalog.categorias) {
-    if (!app.progress.sigue(c.id) && f.cat !== c.id) continue;
+    if (!app.progress.sigue(c.id)) continue;
     const ofCat = app.catalog.items.filter((i) => i.cat === c.id && (!f.region || app.catalog.inRegion(i, f.region)) && app.visible(i));
     if (!ofCat.length) continue;
     const cnt = app.progress.counts(ofCat);
@@ -127,7 +126,7 @@ export function render() {
   const summary = root.querySelector('.list-summary');
   clear(summary).append(
     h('div', { class: 'sum-line' }, h('strong', null, `${done} / ${total}`), ' ' + t('lista.conseguidos'), ocultosSpoiler ? h('span', { class: 'muted' }, ' · ' + t('lista.ocultos', { n: ocultosSpoiler })) : null,
-      noSigue ? h('span', { class: 'muted' }, ' · ' + t('seguir.nosigues', { n: noSigue }) + ' · ') : null,
+      noSigue ? h('span', { class: 'muted' }, ' · ' + t('seguir.fuera', { n: noSigue.toLocaleString(lang()) }) + ' · ') : null,
       noSigue ? h('button', { type: 'button', class: 'linklike', id: 'ir-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar')) : null),
     progressBar(done, total, t('lista.resumen', { n: done, total })),
   );
