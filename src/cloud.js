@@ -8,6 +8,7 @@
 import { app } from './app.js';
 import { merge3, sameState, hasMarks } from './core/progress.js';
 import { readJSON, writeJSON, remove, KEYS } from './lib/storage.js';
+import { connectMapCloud } from './cloud-map.js';
 
 let ref = null;
 let uid = null;
@@ -96,6 +97,7 @@ export async function connectCloud() {
       schedule(700);
     });
     await flush();
+    connectMapCloud(db, uid);
     ref.onSnapshot(receive, () => { /* keeps working locally */ });
     window.addEventListener('online', () => { if (dirty) schedule(200); });
     document.addEventListener('visibilitychange', () => { if (!document.hidden && dirty) schedule(200); });

@@ -110,6 +110,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-08.
 
 ## Log
 
+- 2026-12-08: align mode. The player's own screenshot of the in-game map, with its real proportions, and the guide's points on top, placed from 3 or more known spots. No openly licensed map of the game was found (Wikimedia Commons, Openverse, the Fandom wiki), so the guide doesn't include any.
 - 2026-12-08: Claude tab, the first one. As an artifact the guide opens there, with the chat, where you are and suggested questions; on the web it has "Take it to Claude" and the guide still opens in the list. Items and "Nearby" have a button to ask Claude. Fixed: the first "See on the map" didn't zoom in on the point.
 - 2026-12-08: the instructions put Claude first (project and artifact); the browser and the installed app come after, as other ways to use the guide.
 - 2026-12-08: the guide in English. ES / EN button, 1,657 data texts translated (`npm run validate` fails if one is missing), the assistant and "Take it to Claude" in the chosen language, and knowledge files for Claude projects in English (`claude/knowledge/`).

@@ -8,7 +8,7 @@ An interactive guide, in English and Spanish, to reach 100% in Stellar Blade: th
 
 - **Made to use with Claude**: a project that knows the whole guide, and the guide as an artifact, with your progress in your account and an assistant inside. [Set it up](#use-it-in-claude-recommended).
 - **Checklists** by category and region, with search, filters, "hide collected", counters and progress bars.
-- **Original schematic maps** of every region, with each point marked as approximate or confirmed, your own background (your screenshot of the in-game map) and an edit mode to fix points and add pins.
+- **Original schematic maps** of every region, with each point marked as approximate or confirmed, an edit mode to fix points and add pins, and the option to see the points on top of your own screenshot of the in-game map.
 - **"Near me"**: tap the map or pick a camp and it lists what you're missing around you, closest first.
 - **Several playthroughs** (first, NG+, NG++…) with separate progress; whatever carries over between them (cans, camps, outfits, data bank, fish) is counted automatically.
 - **English and Spanish**: the **ES / EN** button at the top switches the whole guide, with no reload and without touching your progress.
@@ -73,6 +73,17 @@ Without Claude, the guide also works as a web page. There, progress stays on eac
 
 Once installed, open it one time while online; after that it works offline.
 
+## See the points on the real map
+
+The guide doesn't include images of the game, but you can use your own:
+
+1. Take a screenshot of the in-game map, zoomed out as far as it goes. Xion, Wasteland and the Great Desert have one.
+2. In **Map → Own background**, load the image.
+3. The guide names a place: tap where it is on your image. If you can't find it, skip it. Three are enough; with six, well spread out, it gets better.
+4. Tap **Done**. If a point is out of place, drag it in **Edit mode**.
+
+The image stays on your device. In the artifact, the alignment is saved in your account: on another device, just load the same image.
+
 ## Language and progress
 
 - **Language:** the first time, the guide opens in Spanish if your browser is in Spanish and in English otherwise. Switch with **ES / EN**; it's remembered on that device.
@@ -83,7 +94,7 @@ Once installed, open it one time while online; after that it works offline.
 
 Is a point in the wrong place, or is something missing?
 
-- **Map points:** turn on **Edit mode** on the map and drag the point to its place. If you like, load a screenshot of the in-game map as the background. Then use **Export corrections** and attach the `map-corrections.json` file to an issue. Corrections stay on your device until you send them.
+- **Map points:** turn on **Edit mode** on the map and drag the point to its place. It's easier on top of [your own screenshot](#see-the-points-on-the-real-map). Then use **Export corrections** and attach the `map-corrections.json` file to an issue. Corrections stay on your device until you send them.
 - **Data:** open an issue with the "Data correction" template, in English or Spanish, or a pull request that edits `data/*.json`, always with at least one source (URL).
 - Before sending a PR, run `npm run validate` and `npm test`.
 

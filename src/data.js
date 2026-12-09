@@ -10,6 +10,14 @@ export const catalog = {};
 export function localizeCatalog() { Object.assign(catalog, buildCatalog(files, DICT[lang()])); }
 localizeCatalog();
 
+const specs = import.meta.glob('../maps/spec/*.json', { eager: true, import: 'default' });
+/** Named places drawn on an open region's schematic (shops, towers...), to align the player's image. */
+export function landmarks(regionId) {
+  if (catalog.REG.get(regionId)?.tipo !== 'abierta') return [];
+  const spec = Object.values(specs).find((s) => s.region === regionId);
+  return (spec?.referencias || []).map((r) => ({ id: 'ref:' + r.en, nombre: r.es && lang() === 'es' ? `${r.en} (${r.es})` : r.en, pos: { x: r.x, y: r.y } }));
+}
+
 const svgs = import.meta.glob('../maps/*.svg', { eager: true, query: '?raw', import: 'default' });
 /** A region's schematic SVG as text, or null if it doesn't exist yet. */
 export function mapSvg(regionId) {

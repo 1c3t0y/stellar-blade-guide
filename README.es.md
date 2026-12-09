@@ -8,7 +8,7 @@ Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar 
 
 - **Hecha para usarse con Claude**: un proyecto que conoce toda la guía, y la guía como artifact, con tu progreso en tu cuenta y un asistente adentro. [Prepárala](#úsala-en-claude-recomendado).
 - **Checklists** por categoría y por región, con buscador, filtros, "Ocultar conseguidos", contadores y barras de progreso.
-- **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, fondo propio (tu captura del mapa del juego) y modo edición para corregir puntos y agregar pines.
+- **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, modo edición para corregir puntos y agregar pines, y la opción de ver los puntos encima de tu propia captura del mapa del juego.
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
 - **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.
@@ -73,6 +73,17 @@ Sin Claude, la guía también funciona como página web. Ahí el progreso se que
 
 Ya instalada, ábrela una vez con internet; después funciona sin conexión.
 
+## Ve los puntos sobre el mapa real
+
+La guía no incluye imágenes del juego, pero puedes usar las tuyas:
+
+1. Toma una captura del mapa del juego, lo más alejado que se pueda. Xion, Wasteland y Great Desert tienen mapa.
+2. En **Mapa → Fondo propio**, carga la imagen.
+3. La guía te dice un lugar: toca dónde está en tu imagen. Si no lo encuentras, sáltalo. Bastan 3; con 6 bien repartidos queda mejor.
+4. Toca **Listo**. Si un punto quedó corrido, arrástralo en **Modo edición**.
+
+La imagen se queda en tu dispositivo. En el artifact, la alineación se guarda en tu cuenta: en otro dispositivo solo cargas la misma imagen.
+
 ## Idioma y progreso
 
 - **Idioma:** la primera vez, la guía abre en español si tu navegador está en español, y en inglés si no. Cámbialo con **ES / EN**; se recuerda en ese dispositivo.
@@ -83,7 +94,7 @@ Ya instalada, ábrela una vez con internet; después funciona sin conexión.
 
 ¿Un punto está mal ubicado o falta algo?
 
-- **Puntos del mapa:** activa el **Modo edición** en el mapa y arrastra el punto a su lugar. Si quieres, carga como fondo una captura del mapa del juego. Luego usa **Exportar correcciones** y adjunta el archivo `correcciones-mapa.json` en un issue. Las correcciones se guardan solo en tu dispositivo hasta que las envías.
+- **Puntos del mapa:** activa el **Modo edición** en el mapa y arrastra el punto a su lugar. Es más fácil sobre [tu propia captura](#ve-los-puntos-sobre-el-mapa-real). Luego usa **Exportar correcciones** y adjunta el archivo `correcciones-mapa.json` en un issue. Las correcciones se guardan solo en tu dispositivo hasta que las envías.
 - **Datos:** abre un issue con la plantilla "Corrección de datos", en inglés o en español, o un pull request que edite `data/*.json`, siempre con al menos una fuente (URL).
 - Antes de enviar un PR, corre `npm run validate` y `npm test`.
 

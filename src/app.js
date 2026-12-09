@@ -3,12 +3,13 @@ import { catalog, localizeCatalog } from './data.js';
 import { t, lang, setLang, LANGS } from './i18n/index.js';
 import { Progress, emptyState } from './core/progress.js';
 import { availableIn } from './core/catalog.js';
+import { mergeAligns } from './core/align.js';
 import { readJSON, writeJSON, KEYS, storageAvailable } from './lib/storage.js';
 
 const UI_DEFAULT = {
   vista: 'lista',
   filtro: { region: '', cat: '', q: '', ocultar: false, sinVerificar: false },
-  mapa: { region: 'great-desert', capas: null, opacidad: 1 },
+  mapa: { region: 'great-desert', capas: null, esquema: false },
   cerca: { region: 'great-desert', campamento: '', origen: null, cats: [] },
   spoiler: null, // null = no limit; number = order of the last visible region
   tema: 'auto',
@@ -27,6 +28,11 @@ function loadUI() {
   };
 }
 
+function loadPuntos() {
+  const p = readJSON(KEYS.puntos, null) || {};
+  return { mover: p.mover || {}, pines: p.pines || [], alin: mergeAligns(p.alin) };
+}
+
 // Language on the first visit: Spanish if this browser already had the guide (it used to be Spanish only) or is
 // set to Spanish; English otherwise. After that, whatever the player chose with the ES / EN button.
 const yaTenia = !!(readJSON(KEYS.ui, null) || readJSON(KEYS.progreso, null));
@@ -39,7 +45,8 @@ export const app = {
   catalog,
   progress: new Progress(catalog, readJSON(KEYS.progreso, null) || emptyState()),
   ui: loadUI(),
-  puntos: readJSON(KEYS.puntos, null) || { mover: {}, pines: [] },
+  // mover: corrected points (on the schematic) · pines: the player's pins · alin: alignment with their image, per region
+  puntos: loadPuntos(),
   localOk: storageAvailable(),
   listeners: new Map(),
   saveStatus: 'local',
