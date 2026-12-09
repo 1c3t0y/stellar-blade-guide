@@ -110,6 +110,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-08.
 
 ## Log
 
+- 2026-12-08: map icons that are easier to read. Each category has its own pictogram, white on its color, with a white edge and a dark halo so it shows on the schematic and on a dark screenshot. The legend under the map says what each icon is, only for the categories on screen. The pictograms are original, not the game's.
 - 2026-12-08: Undo button on the map. It reverts the region's point changes one at a time: dragged points and camps, placed places, the map's area and pins. Camps moved on the image had no way back; their card now has "Back to the guide's position".
 - 2026-12-08: Claude setup fixed after a from-scratch test. The files are downloaded from a GitHub Release (`index.html`, `conocimiento.zip`, `knowledge.zip`), with no GitHub account and no Actions. It now explains Claude's two kinds of project, says to upload only `index.html` and to choose the playthrough type before importing, explains what sharing your artifact gives compared with each person publishing their own copy, and how to update the artifact. Confirmed: a regular Claude chat publishes the artifact.
 - 2026-12-08: align mode no longer asks for places from memory. When the screenshot is loaded, the points show up on top right away, with the schematic stretched over the image or over the area the player marks. Each camp placed, the ones already activated first, corrects its neighbors. Fixed: the map could end up off to one side after fitting.

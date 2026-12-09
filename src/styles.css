@@ -202,21 +202,29 @@ dialog.sheet::backdrop { background: rgba(10, 12, 18, .55); }
 .panel legend { font-weight: 600; }
 .capas { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 0 12px; }
 .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: .8rem; color: var(--muted); margin: 6px 0; }
-.lg { display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 4px; vertical-align: -2px; background: #8a6fd1; }
-.lg.aprox { outline: 2px dashed #fff; border: 2px solid #222; }
-.lg.conf { border: 3px solid #111; }
-.lg.done { background: #999; opacity: .6; }
+.legend span { display: inline-flex; align-items: center; gap: 5px; }
+.lg { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--c, #6d7585); border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .6); }
+.lg svg { width: 12px; height: 12px; fill: #fff; }
+.lg.camp { border-radius: 5px; }
+.lg.aprox { border-style: dashed; }
+.lg.conf { border-width: 3px; }
+.lg.done { background: #8a8a8a; opacity: .6; }
 .editing .map { box-shadow: 0 0 0 3px var(--accent); }
 
 .pin-wrap { background: none; border: 0; }
-.pin { display: block; width: 18px; height: 18px; margin: 4px; border-radius: 50%; background: var(--c, #666); border: 2px solid #1a1a1a; box-shadow: 0 1px 3px rgba(0, 0, 0, .45); }
-.pin.aprox { outline: 2px dashed #ffffff; outline-offset: 0; }
-.map[data-zoom="lejos"] .pin:not(.me):not(.pulse):not(.camp) { width: 11px; height: 11px; margin: 7px; border-width: 1.5px; outline-width: 1px; }
-.map[data-zoom="medio"] .pin:not(.me):not(.pulse):not(.camp) { width: 15px; height: 15px; margin: 5px; }
-.pin.conf { border: 3px solid #000; }
-.pin.fixed { border-color: #ffd400; }
-.pin.camp { border-radius: 5px; width: 20px; height: 20px; margin: 3px; }
-.pin.done { background: #9a9a9a; opacity: .55; outline-color: #ddd; }
+/* Each point: the category's pictogram, white on its color, with a white edge and a dark halo so it reads on the
+   light schematic and on a dark screenshot. Dashed edge: approximate; thick edge: confirmed; yellow: corrected. */
+.pin { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin: 1px; border-radius: 50%; background: var(--c, #666); border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0, 0, 0, .6), 0 1px 4px rgba(0, 0, 0, .5); }
+.pin svg { width: 15px; height: 15px; fill: #fff; pointer-events: none; }
+.pin.aprox { border-style: dashed; }
+.pin.conf { border-width: 3px; }
+.pin.fixed { border-color: #ffd400; border-style: solid; }
+.pin.camp { border-radius: 6px; }
+.pin.done { background: #8a8a8a; opacity: .6; }
+.map[data-zoom="lejos"] .pin:not(.me):not(.pulse):not(.ref):not(.user) { width: 16px; height: 16px; margin: 5px; border-width: 1.5px; }
+.map[data-zoom="lejos"] .pin svg { width: 10px; height: 10px; }
+.map[data-zoom="medio"] .pin:not(.me):not(.pulse):not(.ref):not(.user) { width: 20px; height: 20px; margin: 3px; }
+.map[data-zoom="medio"] .pin svg { width: 13px; height: 13px; }
 .pin.user { background: #ffd400; color: #111; text-align: center; font-size: 13px; line-height: 14px; border-radius: 4px; }
 .map-undo { box-shadow: 0 2px 6px rgba(0, 0, 0, .3); }
 .map-undo[hidden] { display: none; }
@@ -366,9 +374,10 @@ textarea.pregunta { font-family: inherit; font-size: 1rem; }
 .mech, #prog-trofeos { scroll-margin-top: 120px; }
 input[type="number"] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 8rem; }
 
-.pin.spot { width: 26px; height: 26px; margin: 3px; background: #00838f; display: flex; align-items: center; justify-content: center; font-size: 14px; line-height: 1; }
-.pin.spot::after { content: "🎣"; }
-.map[data-zoom] .pin.spot:not(.me):not(.pulse):not(.camp) { width: 26px; height: 26px; margin: 3px; }
+.pin.spot { width: 28px; height: 28px; margin: 2px; background: #00838f; }
+.pin.spot svg { width: 18px; height: 18px; }
+.map[data-zoom] .pin.spot:not(.me):not(.pulse) { width: 28px; height: 28px; margin: 2px; }
+.map[data-zoom] .pin.spot svg { width: 18px; height: 18px; }
 .spot-popup ul, .fish-spots { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 4px; }
 .spot-popup li { display: grid; grid-template-columns: 24px 1fr auto; gap: 8px; align-items: center; padding: 2px 4px; border-radius: 6px; }
 .spot-popup li.hit { background: var(--accent-soft); }

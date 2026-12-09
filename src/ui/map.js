@@ -8,6 +8,7 @@ import { readImage } from '../lib/image.js';
 import { alignWith, spread, sameImage, MIN_PARES, PARES_IDEAL } from '../core/align.js';
 import { effectivePos, nearby, nearestCamp } from '../core/nearby.js';
 import { plainName, catOf } from './common.js';
+import { glyph } from './icons.js';
 import { openDetail } from './detail.js';
 import { renderNearby } from './nearby-view.js';
 
@@ -60,10 +61,7 @@ function build() {
   const fondoPanel = h('div', { class: 'panel', id: 'm-fondo-panel', hidden: true });
   const hint = h('p', { class: 'map-hint', 'aria-live': 'polite' });
   const mapEl = h('div', { id: 'leaflet', class: 'map', role: 'application', 'aria-label': t('mapa.aria') });
-  const legend = h('div', { class: 'legend', 'aria-hidden': 'true' },
-    h('span', null, h('i', { class: 'lg aprox' }), t('mapa.leyenda.aprox')),
-    h('span', null, h('i', { class: 'lg conf' }), t('mapa.leyenda.confirmada')),
-    h('span', null, h('i', { class: 'lg done' }), t('mapa.leyenda.hecho')));
+  const legend = h('div', { class: 'legend', id: 'm-leyenda', 'aria-hidden': 'true' });
   const alinPanel = h('section', { class: 'panel', id: 'm-alinear-panel', hidden: true, 'aria-label': t('mapa.alinear') });
   const nearPanel = h('section', { class: 'near-panel', id: 'm-near', hidden: true, 'aria-label': t('mapa.cerca') });
   root.replaceChildren(root.querySelector('h2'), toolbar, capasPanel, fondoPanel, alinPanel, hint, mapEl, legend, nearPanel);
@@ -322,7 +320,25 @@ function iconFor(it, done, pos) {
   const cat = catOf(it);
   const cls = ['pin', done ? 'done' : '', pos.precision === 'confirmada' ? 'conf' : 'aprox', pos.corregido ? 'fixed' : '', it.cat === 'campamento' ? 'camp' : ''].filter(Boolean).join(' ');
   const color = /^#[0-9a-f]{6}$/i.test(cat.color) ? cat.color : '#666666';
-  return L.divIcon({ className: 'pin-wrap', html: `<span class="${cls}" style="--c:${color}"></span>`, iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -10] });
+  return L.divIcon({ className: 'pin-wrap', html: `<span class="${cls}" style="--c:${color}">${glyph(it.cat)}</span>`, iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -10] });
+}
+
+/** A category's pictogram, as in the map's markers, for the legend and the layers panel. */
+function catIcon(c, extra = '') {
+  const i = h('i', { class: `lg${c.id === 'campamento' ? ' camp' : ''}${extra}`, style: { '--c': c.color } });
+  i.innerHTML = glyph(c.id); // fixed shapes from icons.js
+  return i;
+}
+/** The legend: what each pictogram is (only the categories on the map now), then how sure each point is. */
+function fillLegend(enMapa) {
+  const el = root.querySelector('#m-leyenda');
+  if (!el) return;
+  const cats = app.catalog.categorias.filter((c) => enMapa.has(c.id));
+  clear(el).append(
+    ...cats.map((c) => h('span', null, catIcon(c), c.nombre)),
+    h('span', { class: 'lg-estado' }, h('i', { class: 'lg aprox' }), t('mapa.leyenda.aprox')),
+    h('span', { class: 'lg-estado' }, h('i', { class: 'lg conf' }), t('mapa.leyenda.confirmada')),
+    h('span', { class: 'lg-estado' }, h('i', { class: 'lg done' }), t('mapa.leyenda.hecho')));
 }
 
 function drawMarkers() {
@@ -332,6 +348,7 @@ function drawMarkers() {
   if (mode === 'alinear') { drawRefs(); return; }
   const cats = visibleCats();
   const editing = mode === 'editar';
+  const enMapa = new Set();
   for (const it of app.catalog.items) {
     if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
@@ -346,13 +363,16 @@ function drawMarkers() {
     });
     m.addTo(markersLayer);
     markerById.set(it.id, m);
+    enMapa.add(it.cat);
   }
-  drawSpots();
+  if (drawSpots()) enMapa.add('pez');
+  fillLegend(enMapa);
 }
 
 // Fishing spots: one marker per spot, with its fish, the bait and a checkbox for each.
 function drawSpots(force) {
   const cats = visibleCats();
+  let n = 0;
   for (const l of app.catalog.lugares) {
     if (l.region !== currentRegion || markerById.has(l.id)) continue;
     if (cats && !cats.has('pez') && l.id !== force) continue;
@@ -361,7 +381,7 @@ function drawSpots(force) {
     const title = t(faltan ? 'mapa.pesca.faltan' : 'mapa.pesca.completo', { lugar: l.nombre, n: faltan });
     const fix = app.puntos.mover[l.id];
     const m = L.marker(ll(fix || l.pos, l.id), {
-      icon: L.divIcon({ className: 'pin-wrap', html: `<span class="pin spot aprox${faltan ? '' : ' done'}${fix ? ' fixed' : ''}"></span>`, iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -12] }),
+      icon: L.divIcon({ className: 'pin-wrap', html: `<span class="pin spot aprox${faltan ? '' : ' done'}${fix ? ' fixed' : ''}">${glyph('pez')}</span>`, iconSize: [32, 32], iconAnchor: [16, 16], popupAnchor: [0, -12] }),
       title, alt: title, keyboard: true, draggable: mode === 'editar', riseOnHover: true, zIndexOffset: 200,
     });
     m.on('click', () => openSpot(l, m));
@@ -371,7 +391,9 @@ function drawSpots(force) {
     });
     m.addTo(markersLayer);
     markerById.set(l.id, m);
+    n++;
   }
+  return n;
 }
 
 function openSpot(l, m, resaltar = []) {
@@ -573,7 +595,7 @@ function fillCapas(panel) {
         app.saveUI();
         drawMarkers();
       });
-      return h('label', { class: 'toggle' }, cb, h('span', { class: 'dot', style: { '--c': c.color }, 'aria-hidden': 'true' }), c.nombre);
+      return h('label', { class: 'toggle' }, cb, catIcon(c), c.nombre);
     }))));
 }
 
