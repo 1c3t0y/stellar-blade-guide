@@ -91,6 +91,10 @@ function handoffParts(prefix, q, getPlace) {
       catalog: app.catalog, progress: app.progress, region,
       campamento: campamento || undefined, origen: (!campamento && origen) || undefined,
       pregunta: q.value, visible: (it) => app.visible(it), overrides: app.puntos.mover,
+      ...(app.ui.spoiler != null ? {
+        sinSpoilers: app.catalog.regiones.filter((r) => app.regionVisible(r.id)).map((r) => r.nombre).join(', '),
+        tapar: (s) => app.sinSpoilers(s),
+      } : {}),
     });
     preview.value = text;
     info.textContent = t('llevar.caracteres', { n: text.length.toLocaleString(lang()), max: MAX_CHARS.toLocaleString(lang()) });

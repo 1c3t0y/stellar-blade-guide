@@ -217,6 +217,7 @@ async function send(sugerencia) {
     progress: app.progress,
     overrides: () => app.puntos.mover,
     visible: (it) => app.visible(it),
+    tapar: app.ui.spoiler != null ? (s) => app.sinSpoilers(s) : undefined,
     confirm: askConfirm,
     show: (ids) => {
       if (abierto) { app.emit('ir', 'mapa'); return showItems({ ids }); }

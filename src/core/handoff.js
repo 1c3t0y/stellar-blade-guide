@@ -19,11 +19,15 @@ export const CLAUDE_URL = 'https://claude.ai/new';
  * @param {string} [o.pregunta]
  * @param {(it:any)=>boolean} [o.visible]
  * @param {object} [o.overrides]
+ * @param {string} [o.sinSpoilers]  spoiler-free mode: the regions the player has reached (Claude is told not to go past them)
+ * @param {(s:string)=>string} [o.tapar]  hides names past that limit, as the screen does
  */
 export function buildHandoffText(o) {
   const { catalog, progress } = o;
   // Only what the playthrough tracks (if it chose): nearby, summary and pending items.
-  const visible = (it) => (o.visible ? o.visible(it) : true) && progress.sigue(it);
+  const existe = (it) => (o.visible ? o.visible(it) : true);
+  const visible = (it) => existe(it) && progress.sigue(it);
+  const S = o.tapar || ((s) => s);
   const reg = o.region ? catalog.REG.get(o.region) : null;
   const lines = [];
   lines.push(t('txt.hola'));
@@ -33,6 +37,7 @@ export function buildHandoffText(o) {
   const seg = progress.seguimiento;
   if (seg.cats) lines.push('- ' + t('txt.seguir', { nombre: seg.nombre, lista: nombresCats(seg.cats, catalog) }));
   if (reg) lines.push(t('txt.region', { region: reg.nombre }));
+  if (o.sinSpoilers) lines.push('- ' + t('txt.spoilers', { regiones: o.sinSpoilers }));
   let res = null;
   if (reg && (o.origen || o.campamento)) {
     try {
@@ -75,15 +80,14 @@ export function buildHandoffText(o) {
     }
   }
   lines.push('');
-  lines.push(t('txt.pregunta'));
-  lines.push((o.pregunta || '').trim() || t('txt.quesigue'));
-  lines.push('');
-  lines.push(t('txt.como'));
-  for (let i = 1; i <= 4; i++) lines.push(t('txt.como.' + i));
-  let text = lines.join('\n');
+  // Everything the guide wrote goes through the spoiler filter; the player's question stays as they wrote it.
+  const cola = [t('txt.pregunta'), (o.pregunta || '').trim() || t('txt.quesigue'), '', t('txt.como')];
+  for (let i = 1; i <= 4; i++) cola.push(t('txt.como.' + i));
+  let text = S(lines.join('\n')) + '\n' + cola.join('\n');
 
   // If it fits, add the IDs already marked (guide format) so Claude doesn't ask about what's already done.
-  const ids = Object.keys(progress.active.checked);
+  // Only those the player can see: in spoiler-free mode an ID can give away a later place.
+  const ids = Object.keys(progress.active.checked).filter((id) => { const it = catalog.BY_ID.get(id); return !it || existe(it); });
   if (ids.length) {
     const head = `\n\n${t('txt.ids')}\n`;
     const room = MAX_CHARS - text.length - head.length - 40;

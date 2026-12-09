@@ -17,6 +17,7 @@ const nombre = (it) => (it.nombre2 ? `${it.nombre} (${it.nombre2})` : it.nombre)
  * @param {any} ctx.progress
  * @param {() => Record<string,{x:number,y:number}>} [ctx.overrides]
  * @param {(it:any) => boolean} [ctx.visible]
+ * @param {(s:string) => string} [ctx.tapar]  spoiler-free mode: hides names of regions, bosses and endings past the limit
  * @param {(ids:string[], value:boolean) => Promise<boolean>} ctx.confirm  asks the player for confirmation
  * @param {(ids:string[]) => {mostrados:number, region?:string}} ctx.show  centers the map
  */
@@ -24,6 +25,9 @@ export function createTools(ctx) {
   const { catalog, progress } = ctx;
   const overrides = () => (ctx.overrides ? ctx.overrides() : {});
   const visible = (it) => (ctx.visible ? ctx.visible(it) : true);
+  // Spoiler-free mode: a region past the limit is never named, and its items don't exist for Claude.
+  const regionOculta = (r) => !!r && !visible({ region: r });
+  const existe = (id) => !!id && visible(catalog.BY_ID.get(id));
   // Claude only works with what the tracking profile includes: the rest is counted, never shown.
   const sigue = (it) => progress.sigue(it);
   const fuera = (n) => (n ? { fuera_del_perfil: n, nota: t('tool.fuera', { n, nombre: progress.seguimiento.nombre }) } : {});
@@ -75,7 +79,7 @@ export function createTools(ctx) {
     return out;
   };
 
-  return [
+  return tapada([
     {
       name: 'buscar',
       description: t('tool.buscar'),
@@ -92,6 +96,7 @@ export function createTools(ctx) {
         const words = plain(input?.texto || '').split(/\s+/).filter(Boolean);
         if (!words.length) throw new Error(t('tool.buscar.falta'));
         const r = regionId(input.region);
+        if (regionOculta(r)) throw new Error(t('tool.spoiler.region'));
         const c = catId(input.categoria);
         const hits = [];
         let otros = 0;
@@ -125,7 +130,8 @@ export function createTools(ctx) {
       },
       execute(input) {
         const r = regionId(input?.region);
-        if (!r) throw new Error(t('tool.cerca.desconocida', { region: input?.region, regiones: catalog.regiones.map((x) => x.nombre).join(', ') }));
+        if (regionOculta(r)) throw new Error(t('tool.spoiler.region'));
+        if (!r) throw new Error(t('tool.cerca.desconocida', { region: input?.region, regiones: catalog.regiones.filter((x) => !regionOculta(x.id)).map((x) => x.nombre).join(', ') }));
         let origen = null;
         let desde;
         const camp = findCamp(input.campamento, r);
@@ -165,6 +171,7 @@ export function createTools(ctx) {
       inputSchema: { type: 'object', properties: { region: { type: 'string', description: t('tool.progreso.region') } } },
       execute(input) {
         const r = regionId(input?.region);
+        if (regionOculta(r)) throw new Error(t('tool.spoiler.region'));
         // Only what the playthrough tracks (if it chose).
         const items = catalog.items.filter((it) => visible(it) && progress.sigue(it) && (!r || catalog.inRegion(it, r)));
         const conteos = {};
@@ -211,7 +218,7 @@ export function createTools(ctx) {
       description: t('tool.mapa'),
       inputSchema: { type: 'object', properties: { ids: { type: 'array', items: { type: 'string' } } }, required: ['ids'] },
       execute(input) {
-        const todos = (input?.ids || []).map((x) => catalog.resolve(x)).filter(Boolean);
+        const todos = (input?.ids || []).map((x) => catalog.resolve(x)).filter(existe);
         const ids = todos.filter((id) => sigue(catalog.BY_ID.get(id)));
         if (!ids.length) throw new Error(todos.length ? t('tool.fuera.mapa', { nombre: progress.seguimiento.nombre }) : t('tool.ids'));
         const sinPunto = ids.filter((id) => !effectivePos(catalog.BY_ID.get(id), overrides(), catalog));
@@ -219,7 +226,36 @@ export function createTools(ctx) {
         return { ...r, sin_punto: sinPunto };
       },
     },
-  ];
+  ]);
+
+  /**
+   * Spoiler-free mode over everything Claude reads: descriptions, results and errors go through the same filter
+   * as the screen (▒▒▒, "Region 3"). IDs and source links stay as they are: they're keys, not text to read.
+   */
+  function tapada(tools) {
+    if (!ctx.tapar) return tools;
+    const S = ctx.tapar;
+    const CLAVES = new Set(['id', 'ids', 'fuentes', 'sin_punto', 'desconocidos']);
+    const tapar = (v, k) => {
+      if (CLAVES.has(k)) return v;
+      if (typeof v === 'string') return S(v);
+      if (Array.isArray(v)) return v.map((x) => tapar(x, k));
+      if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([kk, x]) => [kk, tapar(x, kk)]));
+      return v;
+    };
+    const error = (e) => new Error(S(e?.message || String(e)));
+    return tools.map((tool) => ({
+      ...tool,
+      description: S(tool.description),
+      inputSchema: tapar(tool.inputSchema),
+      execute(input) {
+        let r;
+        try { r = tool.execute(input); } catch (e) { throw error(e); }
+        if (r && typeof r.then === 'function') return r.then((x) => tapar(x), (e) => { throw error(e); });
+        return tapar(r);
+      },
+    }));
+  }
 
   async function cambiar(input, value) {
     const raw = Array.isArray(input?.ids) ? input.ids.slice(0, 50) : [];
@@ -228,6 +264,7 @@ export function createTools(ctx) {
     const otros = []; // not in the tracking profile: not changed
     for (const x of raw) {
       const id = catalog.resolve(String(x));
+      if (!existe(id)) { desconocidos.push(String(x)); continue; } // hidden by spoiler-free mode: as if it didn't exist
       if (id && sigue(catalog.BY_ID.get(id))) ids.push(id); else if (id) otros.push(nombre(catalog.BY_ID.get(id))); else desconocidos.push(String(x));
     }
     if (!ids.length && otros.length) throw new Error(t('tool.fuera.marcar', { nombres: otros.join(', '), nombre: progress.seguimiento.nombre }));

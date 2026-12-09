@@ -112,6 +112,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-09.
 
 ## Bitácora
 
+- 2026-12-09: el modo sin spoilers llega completo a Claude. Lo que leen sus herramientas (resultados, errores y descripciones) pasa por el mismo filtro que la pantalla (▒▒▒, «Región N»); una región oculta da un error que no la nombra; no puede marcar ni mostrar objetos ocultos. «Llevar a Claude» trae la línea del modo, tapa los nombres y omite los IDs ocultos. Las instrucciones (asistente y proyecto) le piden avisar que algo es spoiler y preguntar antes de contestar.
 - 2026-12-09: las tiras de chips (categorías en Lista, Cerca e Inicio; temas en Progreso) ya no se salen de la pantalla: van en renglones alineados y, si no caben en 2–3 renglones, el último chip es «Ver todas (N)»; el elegido siempre se ve. El resumen de la Lista y el total de Progreso son una sola línea (cuenta, barra, %), y cada categoría de Progreso es nombre, barra y cuenta en columnas alineadas (dos columnas en escritorio).
 - 2026-12-09: al entrar a la Lista desde Progreso (o desde el Inicio), los chips y selectores dejaban de filtrar y no se podía quitar el filtro: esas pantallas reemplazaban el objeto de filtros y la Lista seguía modificando el anterior. Ahora lo cambian en su lugar, la Lista lee los filtros al usarlos y sus controles muestran el filtro en uso.
 - 2026-12-09: marcar algo en la Lista o en Cerca ya no regresa la página hasta arriba: se queda donde estaba y el foco sigue en la casilla (o en la que quedó en su lugar).

@@ -79,3 +79,64 @@ test('the "Llevar a Claude" text has playthrough, place, pending items with IDs 
   if (!completo) assert.match(decodeURIComponent(url), /Pega aquí/);
   assert.equal(claudeUrl('hola').completo, true);
 });
+
+// Spoiler-free mode as the app does it, for a player who has reached Xion (region 2).
+function sinSpoilers(limite) {
+  const vis = (rid) => !rid || rid === 'global' || (catalog.REG.get(rid)?.orden ?? 0) <= limite;
+  const visible = (it) => !!it && vis(it.region) && !(it.spoiler && it.region === 'global');
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const tapar = (text) => {
+    let out = String(text);
+    for (const term of catalog.mecanicas.spoilers) if (!vis(term.region)) out = out.replace(new RegExp(esc(term.termino), 'gi'), '▒▒▒');
+    for (const r of catalog.regiones) if (!vis(r.id)) out = out.replace(new RegExp(esc(r.nombre), 'gi'), `Región ${r.orden}`);
+    return out;
+  };
+  const ocultas = catalog.regiones.filter((r) => !vis(r.id)).map((r) => r.nombre);
+  return { visible, tapar, ocultas };
+}
+
+test('spoiler-free mode: Claude\'s tools never name what is past the limit, nor touch it', async () => {
+  const { visible, tapar, ocultas } = sinSpoilers(2);
+  const progress = new Progress(catalog, emptyState());
+  const tools = createTools({ catalog, progress, visible, tapar, confirm: async () => true, show: (ids) => ({ mostrados: ids.length }) });
+  const T = Object.fromEntries(tools.map((t) => [t.name, t]));
+  const nombra = (x) => ocultas.find((r) => JSON.stringify(x).includes(r));
+  // The descriptions don't use a later region as example.
+  assert.equal(nombra(tools.map(({ description, inputSchema }) => ({ description, inputSchema }))), undefined);
+  // A Xion box whose steps mention a later region: it comes covered.
+  const r = await T.buscar.execute({ texto: 'b-xi-10' });
+  assert.equal(r.resultados[0].id, 'b-xi-10');
+  assert.equal(nombra(r), undefined);
+  assert.match(JSON.stringify(r), /Región \d+/);
+  // A hidden region, asked by name: an error that doesn't repeat it.
+  for (const tool of ['buscar', 'progreso', 'pendientes_cerca']) {
+    await assert.rejects(async () => T[tool].execute({ texto: 'lata', region: 'Great Desert', campamento: 'Oasis' }), (e) => /spoiler/i.test(e.message) && !nombra(e.message));
+  }
+  // An unknown region: the list only has the ones the player has reached.
+  await assert.rejects(async () => T.pendientes_cerca.execute({ region: 'Narnia', campamento: 'x' }), (e) => /Eidos 7, Xion/.test(e.message) && !nombra(e.message));
+  // An item of a hidden region, by ID or name, can't be marked or shown: as if it didn't exist.
+  const oculto = catalog.items.find((i) => i.region === 'great-desert' && i.cat === 'lata');
+  await assert.rejects(async () => T.marcar.execute({ ids: [oculto.id, oculto.nombre_en] }), (e) => !e.message.includes(oculto.nombre_en) || e.message.includes(oculto.id));
+  assert.equal(progress.isDone(oculto.id), false);
+  await assert.rejects(async () => T.mostrar_en_mapa.execute({ ids: [oculto.id] }));
+  // Without the mode, everything as before.
+  const libres = Object.fromEntries(createTools({ catalog, progress, confirm: async () => true, show: () => ({}) }).map((t) => [t.name, t]));
+  assert.match(JSON.stringify(await libres.buscar.execute({ texto: 'b-xi-10' })), /Great Desert/);
+});
+
+test('spoiler-free mode in "Take it to Claude": it says so, covers names and leaves out hidden IDs', () => {
+  const { visible, tapar, ocultas } = sinSpoilers(2);
+  const progress = new Progress(catalog, emptyState());
+  const oculto = catalog.items.find((i) => i.region === 'great-desert' && i.cat === 'lata');
+  const vista = catalog.items.find((i) => i.region === 'eidos-7' && i.cat === 'lata');
+  progress.setMany([vista.id, oculto.id], true);
+  const text = buildHandoffText({ catalog, progress, region: 'xion', pregunta: '¿Qué hay en Great Desert?', visible, tapar, sinSpoilers: 'Eidos 7, Xion' });
+  assert.match(text, /modo sin spoilers: he llegado hasta Eidos 7, Xion/);
+  assert.match(text, /avísame primero que es spoiler/);
+  assert.match(text, /¿Qué hay en Great Desert\?/); // the player's question, as they wrote it
+  assert.equal(ocultas.find((r) => text.replace('¿Qué hay en Great Desert?', '').includes(r)), undefined);
+  assert.ok(text.includes(vista.id));
+  assert.equal(text.includes(oculto.id), false);
+  // Without the mode, no line about it.
+  assert.doesNotMatch(buildHandoffText({ catalog, progress, region: 'xion' }), /sin spoilers/);
+});

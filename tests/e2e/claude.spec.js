@@ -33,6 +33,18 @@ function mockClaude(mode = 'ok') {
           if (mode === 'not_granted') throw { code: 'not_granted', message: 'sin permiso' };
           if (mode === 'rate_limited') throw { code: 'rate_limited', message: 'espera' };
           const T = Object.fromEntries(opts.tools.map((t) => [t.name, t]));
+          if (mode === 'spoiler') {
+            // What Claude would read with the limit at Xion.
+            const err = async (f) => { try { await f(); return ''; } catch (e) { return e.message; } };
+            window.__spoiler = {
+              descripciones: JSON.stringify(opts.tools.map(({ description, inputSchema }) => ({ description, inputSchema }))),
+              caja: JSON.stringify(await T.buscar.execute({ texto: 'b-xi-10' })),
+              region: await err(() => T.progreso.execute({ region: 'Great Desert' })),
+              marcar: await err(() => T.marcar.execute({ ids: ['c-starwell'] })),
+              contexto: input[0].content,
+            };
+            return { text: 'Listo.', truncated: false };
+          }
           const r1 = await T.progreso.execute({ region: 'Great Desert' });
           const r2 = await T.pendientes_cerca.execute({ region: 'Great Desert', campamento: 'Crumbling Rooftop' });
           const r3 = await T.marcar.execute({ ids: ['c-starwell'] });
@@ -315,4 +327,34 @@ test('inside Claude, marks that arrive from the account open the home screen, un
   await p2.waitForTimeout(1000);
   await expect(p2.locator('#view-lista')).toBeVisible();
   await expect(p2.locator('#view-inicio')).toBeHidden();
+});
+
+test('spoiler-free mode reaches Claude: its tools cover what is later, and "Llevar a Claude" says so', async ({ page, context }) => {
+  await page.addInitScript(mockClaude('spoiler'), { mode: 'spoiler' });
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mas]');
+  await page.selectOption('#spoiler-sel', '2'); // up to Xion
+  await page.click('.tabs button[data-view=claude]');
+  await page.fill('#asistente textarea', '¿Qué me falta?');
+  await page.getByRole('button', { name: 'Enviar' }).click();
+  await expect(page.locator('#asistente .msg.msg-bot')).toContainText('Listo.');
+  const r = await page.evaluate(() => window.__spoiler);
+  for (const parte of [r.descripciones, r.caja, r.region, r.marcar]) {
+    for (const oculta of ['Wasteland', 'Great Desert', 'Matrix 11', 'Spire 4']) expect(parte).not.toContain(oculta);
+  }
+  expect(r.caja).toContain('b-xi-10');
+  expect(r.region).toContain('modo sin spoilers');
+  expect(r.marcar).toContain('c-starwell'); // a Great Desert can: as if it didn't exist
+  expect(r.contexto).toContain('avísale primero que es spoiler');
+  // On the web, the text for claude.ai carries the line and covers the names.
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  const web = await context.newPage();
+  await web.goto(PAGES);
+  await web.click('.tabs button[data-view=mas]');
+  await web.selectOption('#spoiler-sel', '2');
+  await web.click('.tabs button[data-view=claude]');
+  await web.selectOption('#cl-region', 'xion');
+  const texto = await web.locator('#cl-texto').inputValue();
+  expect(texto).toContain('Estoy en modo sin spoilers: he llegado hasta Eidos 7, Xion.');
+  for (const oculta of ['Wasteland', 'Great Desert', 'Matrix 11']) expect(texto).not.toContain(oculta);
 });
