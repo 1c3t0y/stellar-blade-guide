@@ -61,6 +61,13 @@ export function toast(msg, { error = false, ms = 3500 } = {}) {
   liveTimer = setTimeout(() => { el.hidden = true; }, ms);
 }
 
+/** Takes the notice away now, for example when the player moves on to something it would cover. */
+export function hideToast() {
+  const el = document.getElementById('toast');
+  if (el) el.hidden = true;
+  clearTimeout(liveTimer);
+}
+
 /** Running as a Claude artifact? confirm, prompt, window.open and normal downloads don't work there. */
 export function enArtifact() { return !!window.claude && typeof window.claude.use === 'function'; }
 

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fitAlign, spread, sameImage, mergeAligns, cleanAlign } from '../../src/core/align.js';
+import { fitAlign, alignWith, spread, sameImage, mergeAligns, cleanAlign } from '../../src/core/align.js';
 import { loadCatalog } from './helpers.mjs';
 
 const near = (a, b, tol, msg) => assert.ok(Math.hypot(a.x - b.x, a.y - b.y) <= tol, `${msg || ''} ${JSON.stringify(a)} vs ${JSON.stringify(b)}`);
@@ -64,5 +64,30 @@ test('alignments from two devices: the most recent wins in each region and malfo
   assert.deepEqual(Object.keys(m).sort(), ['wasteland', 'xion']);
   assert.equal(m.wasteland.pares.a.x, 2);
   assert.deepEqual(cleanAlign({ t: 1, huella: '<b>', pares: { a: { x: 'no', y: 1 }, b: { x: 1, y: 2 } }, fijos: { c: { x: 1, y: 1 } } }),
-    { t: 1, w: 0, h: 0, huella: '', pares: { b: { x: 1, y: 2 } }, fijos: {} });
+    { t: 1, w: 0, h: 0, huella: '', marco: null, pares: { b: { x: 1, y: 2 } }, fijos: {} });
+  assert.deepEqual(cleanAlign({ t: 1, marco: { x0: 10, y0: 20, x1: 500, y1: 300 } }).marco, { x0: 10, y0: 20, x1: 500, y1: 300 });
+  assert.equal(cleanAlign({ t: 1, marco: { x0: 10, y0: 20, x1: 12, y1: 'a' } }).marco, null);
+});
+
+test('before any spot is placed, the schematic fills the frame; placed spots take over little by little', () => {
+  const marco = { x0: 100, y0: 50, x1: 900, y1: 450 };
+  const a = alignWith(marco, []);
+  near(a.to({ x: 0, y: 0 }), { x: 100, y: 50 }, 0.01);
+  near(a.to({ x: 500, y: 500 }), { x: 500, y: 250 }, 0.01);
+  near(a.to({ x: 1000, y: 1000 }), { x: 900, y: 450 }, 0.01);
+  // One spot: it's exact and its neighbors move with it; far away, the frame still rules.
+  const uno = alignWith(marco, [{ e: { x: 500, y: 500 }, m: { x: 560, y: 280 } }]);
+  near(uno.to({ x: 500, y: 500 }), { x: 560, y: 280 }, 0.01);
+  near(uno.to({ x: 520, y: 500 }), { x: 576, y: 280 }, 6);
+  near(uno.to({ x: 0, y: 0 }), { x: 100, y: 50 }, 25);
+  // The real map isn't where the frame says: each spot brings the far corners closer; with 6, only they count.
+  const f = (p) => ({ x: 200 + 0.5 * p.x, y: 30 + 0.3 * p.y });
+  const lugares = spread([[100, 100], [900, 200], [400, 900], [800, 800], [150, 600], [550, 400]].map(([x, y]) => ({ pos: { x, y } }))).map((l) => l.pos);
+  const err = (n) => Math.hypot(alignWith(marco, lugares.slice(0, n).map((e) => ({ e, m: f(e) }))).to({ x: 0, y: 0 }).x - f({ x: 0, y: 0 }).x, 0);
+  assert.ok(err(3) < err(0) && err(0) > 90, `${err(3)} ${err(0)}`);
+  assert.ok(err(6) < 0.01);
+  for (const n of [0, 1, 3, 6]) {
+    const al = alignWith(marco, lugares.slice(0, n).map((e) => ({ e, m: f(e) })));
+    for (const p of [{ x: 300, y: 300 }, { x: 700, y: 650 }]) near(al.from(al.to(p)), p, 2, 'back');
+  }
 });

@@ -2,10 +2,10 @@ import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { app } from '../app.js';
 import { mapSvg, landmarks } from '../data.js';
-import { h, t, clear, toast, download, ask, enArtifact } from '../lib/dom.js';
+import { h, t, clear, toast, hideToast, download, ask, enArtifact } from '../lib/dom.js';
 import { fondos } from '../lib/idb.js';
 import { readImage } from '../lib/image.js';
-import { fitAlign, spread, sameImage, MIN_PARES, PARES_IDEAL } from '../core/align.js';
+import { alignWith, spread, sameImage, MIN_PARES, PARES_IDEAL } from '../core/align.js';
 import { effectivePos, nearby, nearestCamp } from '../core/nearby.js';
 import { plainName, catOf } from './common.js';
 import { openDetail } from './detail.js';
@@ -24,7 +24,9 @@ let map, root, schemaLayer, bgLayer, markersLayer, pinsLayer, highlightLayer, or
 let schemaUrl = null;
 let bg = null; // the player's image for this region: { url, w, h, huella }
 let alin = null; // schematic ↔ image, only while the aligned image is on screen
-let refActual = ''; // place being located in align mode
+let refActual = ''; // place selected in align mode
+let marcando = 0; // 1 or 2 while the player taps the corners of the map's area
+let esquina = null; // the first corner tapped
 const sesion = new Map(); // images this browser couldn't save
 let mode = 'ver'; // 'ver' | 'cerca' | 'editar' | 'alinear'
 let currentRegion = null;
@@ -109,7 +111,7 @@ export function mapShown() {
   if (!map) return;
   setTimeout(() => {
     map.invalidateSize();
-    if (!fitted) { map.fitBounds(bounds(), { animate: false }); fitted = true; }
+    if (!fitted) { encuadrar(); fitted = true; }
   }, 30);
 }
 
@@ -157,6 +159,14 @@ async function loadBackground() {
 }
 
 // ---------- Schematic or the player's image ----------
+/** Shows the whole map. Leaflet animates a pan to stay inside its limits each time the view changes, and that pan
+ * could finish after the fit and leave the image off to one side: the limits go away during the fit. */
+function encuadrar() {
+  map.setMaxBounds(null);
+  map.stop();
+  map.fitBounds(bounds(), { animate: false });
+  map.setMaxBounds(bounds().pad(0.6));
+}
 const imgSize = () => { const k = SIZE / Math.max(bg.w, bg.h); return { w: bg.w * k, h: bg.h * k }; };
 const bounds = () => {
   if (!bgLayer) return BOUNDS;
@@ -165,14 +175,22 @@ const bounds = () => {
 };
 /** This region's alignment, if it was made with the image that is loaded now. */
 const alinData = () => { const a = app.puntos.alin[currentRegion]; return a && sameImage(a, bg) ? a : null; };
-
-/** Every place that can be used to align: camps first, where there are enough of them. */
-function referencias() {
-  const camps = spread(app.catalog.camps(currentRegion).filter((c) => app.visible(c) && c.pos)
-    .map((c) => ({ id: c.id, nombre: c.nombre_en, pos: effectivePos(c, app.puntos.mover, app.catalog) })));
-  const refs = landmarks(currentRegion);
-  return camps.length >= PARES_IDEAL ? [...camps, ...spread(refs)] : spread([...camps, ...refs]);
+/** The same, created empty the first time the player changes something. */
+function alinNueva() {
+  if (!alinData()) app.puntos.alin[currentRegion] = { t: 0, w: bg.w, h: bg.h, huella: bg.huella, marco: null, pares: {}, fijos: {} };
+  return app.puntos.alin[currentRegion];
 }
+
+/** Places that can be placed on the image: first the camps the player has activated (their map shows them). */
+function referencias() {
+  const camps = app.catalog.camps(currentRegion).filter((c) => app.visible(c) && c.pos)
+    .map((c) => ({ id: c.id, nombre: c.nombre_en, pos: effectivePos(c, app.puntos.mover, app.catalog), grupo: app.progress.isDone(c.id) ? 'tuyos' : 'otros' }));
+  const refs = landmarks(currentRegion).map((l) => ({ ...l, grupo: 'lugares' }));
+  const tuyos = spread(camps.filter((c) => c.grupo === 'tuyos'));
+  const otros = camps.filter((c) => c.grupo === 'otros');
+  return otros.length >= PARES_IDEAL || !refs.length ? [...tuyos, ...spread(otros), ...spread(refs)] : [...tuyos, ...spread([...otros, ...refs])];
+}
+const esReferencia = (id) => app.catalog.BY_ID.get(id)?.cat === 'campamento' || id.startsWith('ref:');
 
 function pares() {
   const a = alinData();
@@ -183,12 +201,15 @@ function pares() {
     return { id, m, e: puestos.get(id) || (c && effectivePos(c, app.puntos.mover, app.catalog)) };
   }).filter((p) => p.e);
 }
+function ajuste() {
+  const { w, h: alto } = imgSize();
+  return alignWith(alinData()?.marco || { x0: 0, y0: 0, x1: w, y1: alto }, pares());
+}
 
 /** Puts on screen the schematic, or the image if it's aligned (or being aligned). */
 function showBase() {
-  const fit = bg && fitAlign(pares());
-  const verImagen = !!bg && (mode === 'alinear' || (!!fit && !app.ui.mapa.esquema));
-  alin = verImagen ? fit : null;
+  const verImagen = !!bg && (mode === 'alinear' || !app.ui.mapa.esquema);
+  alin = verImagen ? ajuste() : null;
   const antes = bgLayer?._url;
   if (bgLayer && (!verImagen || antes !== bg.url)) { map.removeLayer(bgLayer); bgLayer = null; }
   if (verImagen && !bgLayer) bgLayer = L.imageOverlay(bg.url, [[0, 0], [1, 1]], { alt: t('mapa.fondo') });
@@ -198,15 +219,15 @@ function showBase() {
     else if (!map.hasLayer(schemaLayer)) schemaLayer.addTo(map).bringToBack();
   }
   if (bgLayer?._url === antes) return;
-  map.setMaxBounds(bounds().pad(0.6));
   fitted = !root.hidden && map.getSize().x > 0;
-  if (fitted) map.fitBounds(bounds(), { animate: false });
+  if (fitted) encuadrar();
+  else map.setMaxBounds(bounds().pad(0.6));
 }
 
 /** Where a schematic point goes on screen. A point the player dragged on the image stays exactly there. */
 function ll(p, id) {
   if (!alin) return toLL(p);
-  return toLL(alinData().fijos[id] || alin.to(p));
+  return toLL(alinData()?.fijos[id] || alin.to(p));
 }
 /** The schematic point under a place on screen. */
 function esquema(latlng) {
@@ -222,15 +243,14 @@ function saveAlin() {
 
 /** The player dragged a point to where it really is. */
 function corregir(id, latlng) {
-  const a = alinData();
   const m = raw(latlng);
-  if (alin && a.pares[id]) {
-    a.pares[id] = { x: Math.round(m.x), y: Math.round(m.y) }; // a reference: the rest follows it
+  if (alin && esReferencia(id)) {
+    alinNueva().pares[id] = { x: Math.round(m.x), y: Math.round(m.y) }; // a camp: its neighbors follow it
     return saveAlin();
   }
   const e = esquema(latlng);
   app.puntos.mover[id] = e;
-  if (alin) { a.fijos[id] = { x: Math.round(m.x), y: Math.round(m.y), ex: e.x, ey: e.y }; return saveAlin(); }
+  if (alin) { alinNueva().fijos[id] = { x: Math.round(m.x), y: Math.round(m.y), ex: e.x, ey: e.y }; return saveAlin(); }
   return soltar(id);
 }
 /** Forgets where the point was on the image. */
@@ -356,14 +376,14 @@ function openPopup(it, m) {
 // Pins also remember their place on the image they were put on.
 const ponerPin = (p, latlng) => {
   const m = raw(latlng);
-  Object.assign(p, esquema(latlng), { img: alin ? { x: Math.round(m.x), y: Math.round(m.y), de: alinData().huella } : undefined });
+  Object.assign(p, esquema(latlng), { img: alin ? { x: Math.round(m.x), y: Math.round(m.y), de: bg.huella } : undefined });
 };
 
 function drawPins() {
   pinsLayer.clearLayers();
   if (mode === 'alinear') return;
   for (const p of app.puntos.pines.filter((x) => x.region === currentRegion)) {
-    const m = L.marker(alin && p.img?.de === alinData().huella ? toLL(p.img) : ll(p), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin user">★</span>', iconSize: [26, 26], iconAnchor: [13, 13] }), title: p.nota || t('mapa.pin'), keyboard: true, draggable: mode === 'editar' });
+    const m = L.marker(alin && p.img?.de === bg.huella ? toLL(p.img) : ll(p), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin user">★</span>', iconSize: [26, 26], iconAnchor: [13, 13] }), title: p.nota || t('mapa.pin'), keyboard: true, draggable: mode === 'editar' });
     m.on('click', () => {
       const content = h('div', { class: 'popup' }, h('strong', null, t('mapa.pin')), h('p', null, p.nota || t('mapa.pin.sinnota')),
         h('button', { type: 'button', class: 'btn small', onclick: () => { app.puntos.pines = app.puntos.pines.filter((x) => x !== p); app.savePuntos(); } }, t('mapa.pin.borrar')));
@@ -515,10 +535,12 @@ function startAlign() {
     root.querySelector(panel).hidden = true;
     root.querySelector(btn).setAttribute('aria-expanded', 'false');
   }
+  marcando = 0;
   refActual = siguiente();
+  hideToast();
   setMode('alinear');
   map.invalidateSize();
-  map.fitBounds(bounds(), { animate: false });
+  encuadrar();
   root.querySelector('#m-alinear-panel').scrollIntoView({ block: 'nearest' });
 }
 
@@ -531,69 +553,99 @@ function siguiente() {
 }
 
 function placeRef(latlng) {
-  if (!refActual) return;
   if (!bounds().contains(latlng)) { toast(t('mapa.alinear.fuera')); return; }
-  // A different image starts from zero: what was placed on the previous one no longer applies.
-  if (!alinData()) app.puntos.alin[currentRegion] = { t: 0, w: bg.w, h: bg.h, huella: bg.huella, pares: {}, fijos: {} };
-  const m = raw(latlng);
-  app.puntos.alin[currentRegion].pares[refActual] = { x: Math.round(m.x), y: Math.round(m.y) };
+  const m = { x: Math.round(raw(latlng).x), y: Math.round(raw(latlng).y) };
+  if (marcando === 1) { esquina = m; marcando = 2; drawMarkers(); return; }
+  if (marcando === 2) {
+    const marco = { x0: Math.min(esquina.x, m.x), y0: Math.min(esquina.y, m.y), x1: Math.max(esquina.x, m.x), y1: Math.max(esquina.y, m.y) };
+    if (marco.x1 - marco.x0 < 30 || marco.y1 - marco.y0 < 30) return; // too small: a second tap on the same corner
+    alinNueva().marco = marco;
+    marcando = 0;
+    return saveAlin();
+  }
+  if (!refActual) return;
+  alinNueva().pares[refActual] = m;
   refActual = siguiente();
   saveAlin();
 }
 
+const refIcon = (cls) => L.divIcon({ className: 'pin-wrap', html: `<span class="pin ref ${cls}"></span>`, iconSize: [26, 26], iconAnchor: [13, 13] });
+
+// The selected place is on the image where the guide thinks it is, with its name: the player taps where it really
+// is, drags it there, or taps it to say it's right. The ones already placed can be dragged or picked again; the rest
+// are faint dots that don't catch taps.
 function drawRefs() {
-  const refs = new Map(referencias().map((r) => [r.id, r]));
+  const refs = referencias();
   const puestos = alinData()?.pares || {};
-  for (const [id, p] of Object.entries(puestos)) {
-    const nombre = refs.get(id)?.nombre;
-    if (!nombre) continue;
-    const m = L.marker(toLL(p), { icon: L.divIcon({ className: 'pin-wrap', html: `<span class="pin ref${id === refActual ? ' sel' : ''}"></span>`, iconSize: [26, 26], iconAnchor: [13, 13] }), title: nombre, alt: nombre, draggable: true });
-    // On a phone the names would cover the image: tapping a spot picks it in the list, which says what it is.
-    if (map.getSize().x >= 600) m.bindTooltip(h('span', null, nombre), { permanent: true, direction: 'top', offset: [0, -10], className: 'ref-tip' });
-    m.on('click', () => { refActual = id; drawMarkers(); });
-    m.on('dragend', () => corregirRef(id, m.getLatLng()));
+  for (const r of refs) {
+    const sel = r.id === refActual && !marcando;
+    const donde = puestos[r.id] ? toLL(puestos[r.id]) : toLL(alin.to(r.pos));
+    if (!sel && !puestos[r.id]) { L.marker(donde, { icon: refIcon('libre'), interactive: false, keyboard: false }).addTo(markersLayer); continue; }
+    const m = L.marker(donde, { icon: refIcon([puestos[r.id] ? 'puesto' : 'libre', sel ? 'sel' : ''].join(' ')), title: r.nombre, alt: r.nombre, draggable: !marcando, zIndexOffset: sel ? 1000 : 500 });
+    if (sel) m.bindTooltip(h('span', null, r.nombre), { permanent: true, direction: 'top', offset: [0, -10], className: 'ref-tip' });
+    m.on('click', () => {
+      if (sel && !puestos[r.id]) return corregirRef(r.id, m.getLatLng(), true);
+      refActual = r.id;
+      drawMarkers();
+    });
+    m.on('dragend', () => { refActual = r.id; corregirRef(r.id, m.getLatLng()); });
     m.addTo(markersLayer);
   }
-  // With enough places, it shows where it thinks the next one is.
-  const act = refs.get(refActual);
-  if (alin && act && !puestos[refActual]) {
-    L.marker(toLL(alin.to(act.pos)), { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin pulse"></span>', iconSize: [44, 44], iconAnchor: [22, 22] }), interactive: false, keyboard: false }).addTo(markersLayer);
-  }
-  fillAlign([...refs.values()], puestos);
+  if (marcando === 2) L.marker(toLL(esquina), { icon: refIcon('sel'), interactive: false, keyboard: false }).addTo(markersLayer);
+  const a = alinData();
+  if (a?.marco && !marcando) L.rectangle([toLL({ x: a.marco.x0, y: a.marco.y0 }), toLL({ x: a.marco.x1, y: a.marco.y1 })], { color: '#ff3d00', weight: 2, dashArray: '6 6', fill: false, interactive: false }).addTo(markersLayer);
+  fillAlign(refs, puestos);
 }
 
-function corregirRef(id, latlng) {
+function corregirRef(id, latlng, avanzar = false) {
   const m = raw(latlng);
-  if (bounds().contains(latlng)) alinData().pares[id] = { x: Math.round(m.x), y: Math.round(m.y) };
+  if (bounds().contains(latlng)) alinNueva().pares[id] = { x: Math.round(m.x), y: Math.round(m.y) };
+  if (avanzar) refActual = siguiente();
   saveAlin();
 }
 
 function fillAlign(refs, puestos) {
   const n = Object.keys(puestos).length;
-  const sel = h('select', { id: 'm-alinear-ref' }, refs.map((r) => h('option', { value: r.id }, (puestos[r.id] ? '✓ ' : '') + r.nombre)));
+  const a = alinData();
+  const grupos = ['tuyos', 'otros', 'lugares'].map((g) => [g, refs.filter((r) => r.grupo === g)]).filter(([, rs]) => rs.length);
+  const sel = h('select', { id: 'm-alinear-ref' }, grupos.map(([g, rs]) => h('optgroup', { label: t('mapa.alinear.g.' + g) },
+    rs.map((r) => h('option', { value: r.id }, (puestos[r.id] ? '✓ ' : '') + r.nombre)))));
   sel.value = refActual;
   sel.addEventListener('change', () => { refActual = sel.value; drawMarkers(); });
-  const estado = n < MIN_PARES ? t('mapa.alinear.faltan', { n: MIN_PARES - n }) : t(n < PARES_IDEAL ? 'mapa.alinear.mejora' : 'mapa.alinear.bien', { n });
+  const estado = marcando ? t('mapa.alinear.marco' + marcando)
+    : n === 0 ? t('mapa.alinear.cero') : n < MIN_PARES ? t('mapa.alinear.pocos', { n }) : t('mapa.alinear.bien', { n });
   const panel = root.querySelector('#m-alinear-panel');
   const foco = panel.contains(document.activeElement) ? document.activeElement.id : '';
-  clear(panel).append(
-    h('label', { class: 'field' }, h('span', null, t('mapa.alinear.toca')), sel),
-    h('p', { class: 'small muted', role: 'status' }, estado),
+  clear(panel).append(...[
+    h('label', { class: 'field', hidden: !!marcando }, h('span', null, t('mapa.alinear.toca')), sel),
+    h('p', { class: 'small' + (marcando ? '' : ' muted'), role: 'status' }, estado),
     h('div', { class: 'row-btns' },
       h('button', { type: 'button', class: 'btn primary', id: 'm-alinear-listo', onclick: endAlign }, t('mapa.alinear.listo')),
-      puestos[refActual]
+      marcando ? null : puestos[refActual]
         ? h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { delete puestos[refActual]; saveAlin(); } }, t('mapa.alinear.quitar'))
-        : h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { refActual = siguiente(); drawMarkers(); } }, t('mapa.alinear.saltar'))));
+        : h('button', { type: 'button', class: 'btn', id: 'm-alinear-otro', onclick: () => { refActual = siguiente(); drawMarkers(); } }, t('mapa.alinear.saltar'))),
+    n < PARES_IDEAL && !marcando ? h('div', { class: 'small' },
+      a?.marco || n ? null : h('p', { class: 'muted' }, t('mapa.alinear.marco.ayuda')),
+      h('div', { class: 'row-btns' },
+        h('button', { type: 'button', class: 'btn small', id: 'm-marco', onclick: () => { marcando = 1; drawMarkers(); } }, t('mapa.alinear.marco')),
+        a?.marco ? h('button', { type: 'button', class: 'btn small', onclick: () => { a.marco = null; saveAlin(); } }, t('mapa.alinear.marco.quitar')) : null)) : null,
+    marcando ? h('button', { type: 'button', class: 'btn small', onclick: () => { marcando = 0; drawMarkers(); } }, t('comun.cancelar')) : null,
+    n || a?.marco ? h('button', { type: 'button', class: 'linklike small', id: 'm-alinear-borrar', onclick: async () => {
+      if (!await ask({ texto: t('mapa.alinear.borrar.confirmar'), si: t('mapa.alinear.borrar'), peligro: true })) return;
+      Object.assign(alinNueva(), { marco: null, pares: {} });
+      saveAlin();
+    } }, t('mapa.alinear.borrar')) : null].filter(Boolean));
   if (foco) document.getElementById(foco)?.focus({ preventScroll: true });
 }
 
 function endAlign() {
+  marcando = 0;
   app.ui.mapa.esquema = false;
   app.saveUI();
   setMode('ver');
   map.invalidateSize();
-  map.fitBounds(bounds(), { animate: false });
-  toast(t(alin ? 'mapa.alinear.hecho' : 'mapa.alinear.incompleto', { n: MIN_PARES }), { ms: 6000 });
+  encuadrar();
+  toast(t('mapa.alinear.hecho'), { ms: 6000 });
 }
 
 // ---------- "Fondo propio" panel ----------
@@ -617,12 +669,13 @@ function fillFondo(panel) {
     else { sesion.set(region, f); toast(t('mapa.fondo.sesion'), { error: true }); }
     if (region !== currentRegion) return;
     await loadBackground();
-    if (!fitAlign(pares())) { startAlign(); return; }
-    drawMarkers();
-    drawPins();
-    toast(t('mapa.fondo.reconocida'), { ms: 6000 });
+    app.ui.mapa.esquema = false;
+    app.saveUI();
+    setMode(mode === 'alinear' ? 'ver' : mode);
+    refreshFondo();
+    const a = alinData();
+    toast(t(a && (a.marco || Object.keys(a.pares).length) ? 'mapa.fondo.reconocida' : 'mapa.fondo.listo'), { ms: 7000 });
   });
-  const lista = bg && fitAlign(pares());
   const ver = h('input', { type: 'checkbox', id: 'm-ver-esquema' });
   ver.checked = !!app.ui.mapa.esquema;
   ver.addEventListener('change', () => { app.ui.mapa.esquema = ver.checked; app.saveUI(); setMode(mode); });
@@ -631,9 +684,9 @@ function fillFondo(panel) {
     h('p', { class: 'small muted', hidden: !sirve }, t('mapa.fondo.ayuda') + (enArtifact() ? ' ' + t('mapa.fondo.cuenta') : '')),
     h('label', { class: 'field', hidden: !sirve }, h('span', null, t('mapa.fondo.cargar')), file),
     ...(bg ? [
-      lista ? h('label', { class: 'toggle' }, ver, h('span', null, t('mapa.fondo.esquema'))) : '',
+      h('label', { class: 'toggle' }, ver, h('span', null, t('mapa.fondo.esquema'))),
       h('div', { class: 'row-btns' },
-        h('button', { type: 'button', class: 'btn primary', id: 'm-alinear', onclick: startAlign }, t(lista ? 'mapa.alinear.ajustar' : 'mapa.alinear')),
+        h('button', { type: 'button', class: 'btn primary', id: 'm-alinear', onclick: startAlign }, t('mapa.alinear')),
         h('button', { type: 'button', class: 'btn', id: 'm-fondo-quitar', onclick: async () => {
           sesion.delete(currentRegion);
           await fondos.del(currentRegion);

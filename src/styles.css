@@ -218,8 +218,9 @@ dialog.sheet::backdrop { background: rgba(10, 12, 18, .55); }
 .pin.camp { border-radius: 5px; width: 20px; height: 20px; margin: 3px; }
 .pin.done { background: #9a9a9a; opacity: .55; outline-color: #ddd; }
 .pin.user { background: #ffd400; color: #111; text-align: center; font-size: 13px; line-height: 14px; border-radius: 4px; }
-.pin.ref { background: #1f6feb; border: 3px solid #fff; }
-.pin.ref.sel { background: #ff3d00; }
+.pin.ref { width: 16px; height: 16px; margin: 5px; background: #8c93a8; border: 2px solid #fff; }
+.pin.ref.puesto { width: 20px; height: 20px; margin: 3px; background: #1f6feb; border-width: 3px; }
+.pin.ref.sel { width: 22px; height: 22px; margin: 2px; background: #ff3d00; border-width: 3px; box-shadow: 0 0 0 4px rgba(255, 61, 0, .35); }
 .ref-tip { padding: 2px 6px; font-size: .75rem; font-weight: 600; color: #14161f; }
 /* While aligning, the map gets the room of everything that isn't needed. */
 .alineando .map-toolbar, .alineando .legend, .alineando .map-hint { display: none !important; }

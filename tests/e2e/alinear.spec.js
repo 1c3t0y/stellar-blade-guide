@@ -25,13 +25,31 @@ async function cargar(page, file) {
   if (await page.locator('#m-fondo-panel').isHidden()) await page.click('#m-fondo');
   await page.setInputFiles('#m-fondo-file', file);
 }
+async function tocar(page, f) {
+  let b = await capa(page).boundingBox();
+  // Like a player, scroll until that part of the map is on screen.
+  const alto = page.viewportSize().height;
+  const y = b.y + f.y * b.height;
+  if (y < 60 || y > alto - 20) {
+    await page.evaluate((d) => window.scrollBy(0, d), y - alto / 2);
+    b = await capa(page).boundingBox();
+  }
+  await page.mouse.click(b.x + f.x * b.width, b.y + f.y * b.height);
+}
+/** The map's area on the made-up image: where the schematic's corners fall. */
+async function marcarArea(page) {
+  await page.click('#m-marco');
+  await expect(page.locator('#m-alinear-panel [role=status]')).toContainText('esquina de arriba a la izquierda');
+  await tocar(page, real({ x: 0, y: 0 }));
+  await expect(page.locator('#m-alinear-panel [role=status]')).toContainText('abajo a la derecha');
+  await tocar(page, real({ x: 1000, y: 1000 }));
+  await expect(page.locator('#m-alinear-panel [role=status]')).not.toContainText('esquina');
+}
 async function ubicar(page, n) {
   for (let i = 0; i < n; i++) {
     const id = await page.locator('#m-alinear-ref').inputValue();
-    const b = await capa(page).boundingBox();
-    const f = real(CAMPS[id].pos);
-    await page.mouse.click(b.x + f.x * b.width, b.y + f.y * b.height);
-    await expect(page.locator('.pin.ref')).toHaveCount(i + 1);
+    await tocar(page, real(CAMPS[id].pos));
+    await expect(page.locator('.pin.ref.puesto')).toHaveCount(i + 1);
   }
 }
 /** Distance, in fractions of the image's width, between an item's marker and where it should be. */
@@ -42,45 +60,49 @@ async function error(page, nombre, f) {
 }
 const alin = (page) => page.evaluate(() => JSON.parse(localStorage.getItem('sbg.puntos.v1')).alin['great-desert']);
 
-test('align: places camps on the image, puts the other points on top and remembers it', async ({ page }) => {
+test('align: the points are on the image right away; the area and a few camps make them fit', async ({ page }) => {
   const w = watch(page);
   await page.goto(SINGLE);
   await page.click('.tabs button[data-view=mapa]');
   await page.selectOption('#m-region', 'great-desert');
-  const png = await imagen(page);
-  await cargar(page, png);
-  // Align mode starts by itself and the image keeps its proportions.
-  await expect(page.locator('#m-alinear-panel')).toBeVisible();
+  await cargar(page, await imagen(page));
+  // No questions: the image keeps its proportions and the points are already on top.
+  await expect(page.locator('#toast')).toContainText('Tus puntos ya están sobre tu imagen');
+  await expect(capa(page)).toHaveAttribute('alt', 'Fondo propio');
   const b = await capa(page).boundingBox();
   expect(b.width / b.height).toBeCloseTo(16 / 9, 1);
-  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).exclude('.leaflet-container').analyze();
-  expect(r.violations.map((x) => x.id)).toEqual([]);
-  await ubicar(page, 2);
-  await expect(page.locator('#m-alinear-panel')).toContainText('Faltan 1');
-  // Leaving halfway goes back to the schematic without losing what was placed.
-  await page.click('#m-alinear-listo');
-  await expect(page.locator('#toast')).toContainText('Ubica al menos 3 lugares');
-  await expect(capa(page)).toHaveAttribute('alt', /Esquema/i);
+  await expect(page.locator('.leaflet-marker-icon[title^="Starwell"]')).toBeVisible();
+  const estirado = await error(page, 'Starwell', real(LATAS['c-starwell'].pos));
+  // Camps already activated come first in the list.
+  await page.evaluate(() => localStorage.setItem('sbg.progreso.v1', JSON.stringify({ perfiles: [{ id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 'cp-oasis-supply-camp': true } }], perfilActivo: 'p1' })));
+  await page.reload();
+  await page.click('.tabs button[data-view=mapa]');
   await page.click('#m-fondo');
   await page.click('#m-alinear');
-  await expect(page.locator('.pin.ref')).toHaveCount(2);
-  const antes = await page.locator('#m-alinear-ref').inputValue();
-  await page.click('#m-alinear-otro'); // skip
-  expect(await page.locator('#m-alinear-ref').inputValue()).not.toBe(antes);
-  for (let i = 2; i < 6; i++) {
-    const f = real(CAMPS[await page.locator('#m-alinear-ref').inputValue()].pos);
-    const c = await capa(page).boundingBox();
-    await page.mouse.click(c.x + f.x * c.width, c.y + f.y * c.height);
-    await expect(page.locator('.pin.ref')).toHaveCount(i + 1);
-  }
+  await expect(page.locator('#m-alinear-ref optgroup').first()).toHaveAttribute('label', 'Campamentos que ya activaste');
+  await expect(page.locator('#m-alinear-ref')).toHaveValue('cp-oasis-supply-camp');
+  const r = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).exclude('.leaflet-container').analyze();
+  expect(r.violations.map((x) => x.id)).toEqual([]);
+  // Marking the map's area is enough for this image, whose map is a straight stretch of the schematic.
+  await marcarArea(page);
   await page.click('#m-alinear-listo');
-  await expect(capa(page)).toHaveAttribute('alt', 'Fondo propio');
+  const conArea = await error(page, 'Starwell', real(LATAS['c-starwell'].pos));
+  expect(conArea).toBeLessThan(0.012);
+  expect(estirado).toBeGreaterThan(conArea * 3);
+  // Camps placed by tapping, with "Siguiente" to skip one.
+  await page.click('#m-fondo');
+  await page.click('#m-alinear');
+  const antes = await page.locator('#m-alinear-ref').inputValue();
+  await page.click('#m-alinear-otro');
+  expect(await page.locator('#m-alinear-ref').inputValue()).not.toBe(antes);
+  await ubicar(page, 4);
+  await expect(page.locator('#m-alinear-panel')).toContainText('4 acomodados');
+  await page.click('#m-alinear-listo');
   expect(await error(page, 'Starwell', real(LATAS['c-starwell'].pos))).toBeLessThan(0.02);
-  // "Ver en el mapa" and "Cerca de mí" work on the image.
+  // "Cerca de mí" measures from the tapped spot of the image.
   await page.click('#m-cerca');
-  const c = await capa(page).boundingBox();
   const vacio = { x: 90, y: 800 }; // a spot of the desert without points
-  await page.mouse.click(c.x + real(vacio).x * c.width, c.y + real(vacio).y * c.height);
+  await tocar(page, real(vacio));
   await expect(page.locator('#m-near .near-item').first()).toBeVisible();
   const origen = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.ui.v1')).cerca.origen);
   expect(Math.hypot(origen.x - vacio.x, origen.y - vacio.y)).toBeLessThan(35); // on a phone, one pixel is several units
@@ -92,12 +114,14 @@ test('align: places camps on the image, puts the other points on top and remembe
   await page.check('#m-ver-esquema');
   await expect(capa(page)).toHaveAttribute('alt', /Esquema/i);
   await page.uncheck('#m-ver-esquema');
-  // The same picture recompressed is recognized; a different one starts from zero.
+  // The same picture recompressed is recognized; a different one starts over, without asking anything.
   await cargar(page, await imagen(page, { w: 800, h: 450, tipo: 'image/jpeg' }));
   await expect(page.locator('#toast')).toContainText('Ya habías alineado esta imagen');
-  expect(Object.keys((await alin(page)).pares)).toHaveLength(6);
+  expect(Object.keys((await alin(page)).pares)).toHaveLength(4);
   await cargar(page, await imagen(page, { tono: 170 }));
-  await expect(page.locator('#m-alinear-panel')).toContainText('Faltan 3');
+  await expect(page.locator('#toast')).toContainText('Tus puntos ya están sobre tu imagen');
+  await page.click('#m-alinear');
+  await expect(page.locator('.pin.ref.puesto')).toHaveCount(0);
   await page.click('#m-alinear-listo');
   await page.click('#m-fondo');
   await page.click('#m-fondo-quitar');
@@ -115,6 +139,7 @@ test('align: a point dragged on the image stays there, also corrects the schemat
   await page.click('.tabs button[data-view=mapa]');
   await page.selectOption('#m-region', 'great-desert');
   await cargar(page, await imagen(page));
+  await page.click('#m-alinear');
   await ubicar(page, 5);
   await page.click('#m-alinear-listo');
   await page.click('#m-capas');
@@ -156,11 +181,11 @@ test('align: Xion uses its shops and places, the account keeps the alignment but
   await page.click('.tabs button[data-view=mapa]');
   await page.selectOption('#m-region', 'xion');
   await cargar(page, await imagen(page));
+  await page.click('#m-alinear');
   await expect(page.locator('#m-alinear-ref')).toContainText("Lyle's shop (Tienda de Lyle)");
-  const b = await capa(page).boundingBox();
   for (const [i, [x, y]] of [[0.2, 0.2], [0.8, 0.3], [0.5, 0.8]].entries()) {
-    await page.mouse.click(b.x + x * b.width, b.y + y * b.height);
-    await expect(page.locator('.pin.ref')).toHaveCount(i + 1);
+    await tocar(page, { x, y });
+    await expect(page.locator('.pin.ref.puesto')).toHaveCount(i + 1);
   }
   await expect.poll(() => page.evaluate(() => Object.keys(window.__docs['data/users/u1/mapa']?.alin?.xion?.pares || {}).length), { timeout: 8000 }).toBe(3);
   const doc = await page.evaluate(() => JSON.stringify(window.__docs['data/users/u1/mapa']));
