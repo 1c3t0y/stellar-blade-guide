@@ -8,7 +8,7 @@ import { readJSON, writeJSON, KEYS, storageAvailable } from './lib/storage.js';
 const UI_DEFAULT = {
   vista: 'lista',
   filtro: { region: '', cat: '', q: '', ocultar: false, sinVerificar: false },
-  mapa: { region: 'great-desert', capas: null, esquema: false },
+  mapa: { region: 'great-desert', capas: null, esquema: false, quitarHechos: false },
   cerca: { region: 'great-desert', campamento: '', origen: null, cats: [] },
   spoiler: null, // null = no limit; number = order of the last visible region
   tema: 'auto',

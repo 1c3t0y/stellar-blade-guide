@@ -406,3 +406,43 @@ test('outfit chains: the List, the detail and Nearby follow what each playthroug
   await expect(cerca).not.toContainText('War Aegis');
   await expect(cerca).not.toContainText('Black Wave (Ola negra)'); // already had: its name, not the "variant of" text
 });
+
+test('map: what you have got can be taken off the map instead of faded; camps stay', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.evaluate(() => {
+    localStorage.setItem('sbg.progreso.v1', JSON.stringify({ version: 1, perfilActivo: 'p1', perfiles: [{ id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 'c-starwell': true, 'cp-oasis-supply-camp': true } }] }));
+    sessionStorage.setItem('sbg.inicio', '1');
+  });
+  await page.reload();
+  await page.click('.tabs button[data-view=mapa]');
+  const starwell = page.locator('.leaflet-marker-icon[title^="Starwell"]');
+  const oasis = page.locator('.leaflet-marker-icon[title^="Oasis Supply Camp"]');
+  await expect(starwell.locator('.pin.done')).toHaveCount(1); // faded, as before
+  await page.click('#m-capas');
+  await page.check('#m-quitar-hechos');
+  await expect(starwell).toHaveCount(0);
+  await expect(oasis).toHaveCount(1);
+  await expect(page.locator('#m-leyenda')).not.toContainText('Conseguido');
+  // The layers still work: the new box isn't taken for a category.
+  await page.uncheck('#m-capas-panel .capas input[value=lata]');
+  await page.check('#m-capas-panel .capas input[value=lata]');
+  const mapa = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.ui.v1')).mapa);
+  expect(mapa.quitarHechos).toBe(true);
+  expect(mapa.capas).toContain('lata');
+  expect(mapa.capas).not.toContain('on');
+  // Marking from a point's popup takes it off and says how to undo it.
+  await page.click('#m-capas');
+  const otra = page.locator('.leaflet-marker-icon[title^="Milky Pop Zero"]');
+  await expect(otra).toHaveCount(1);
+  await otra.evaluate((el) => el.click()); // it may sit under the toolbar on a phone: the click is what matters
+  await page.locator('.leaflet-popup input[type=checkbox]').click(); // the point (and its popup) goes away at once
+  await expect(page.locator('#toast')).toContainText('Ya no se muestra en el mapa');
+  await expect(otra).toHaveCount(0);
+  // It's remembered; unchecking brings it back faded.
+  await page.reload();
+  await page.click('.tabs button[data-view=mapa]');
+  await expect(starwell).toHaveCount(0);
+  await page.click('#m-capas');
+  await page.uncheck('#m-quitar-hechos');
+  await expect(starwell.locator('.pin.done')).toHaveCount(1);
+});

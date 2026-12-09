@@ -524,4 +524,7 @@ export default {
   'tool.var.usado': 'No sale en esta partida: de ese cofre, tienda o misión ya sacó {nombre} en esta partida; este sale en la siguiente.',
   'tool.var.antes': 'Todavía no sale: ahí primero le toca {nombre}; este sale en una partida posterior.',
   'tool.var.partida': 'No sale en esta partida: sale desde {partida}.',
+  'mapa.quitarhechos': 'Quitar del mapa lo conseguido (en vez de atenuarlo)',
+  'mapa.quitarhechos.ayuda': 'Los campamentos se quedan: sirven para orientarte y viajar.',
+  'mapa.quitado': '{nombre}: conseguido. Ya no se muestra en el mapa; si te equivocaste, desmárcalo en la Lista.',
 };

@@ -325,6 +325,10 @@ function visibleCats() {
   return new Set(Array.isArray(capas) && capas.length ? capas : defaultCapas());
 }
 
+// What you've got: faded on the map, or taken off it if the player chose so. Camps always stay (they're how you
+// find your way and travel), and so does everything while correcting points.
+const quitarHechos = () => !!app.ui.mapa.quitarHechos && mode !== 'editar';
+
 function iconFor(it, done, pos) {
   const cat = catOf(it);
   const cls = ['pin', done ? 'done' : '', pos.precision === 'confirmada' ? 'conf' : 'aprox', pos.corregido ? 'fixed' : '', it.cat === 'campamento' ? 'camp' : ''].filter(Boolean).join(' ');
@@ -347,7 +351,7 @@ function fillLegend(enMapa) {
     ...cats.map((c) => h('span', null, catIcon(c), c.nombre)),
     h('span', { class: 'lg-estado' }, h('i', { class: 'lg aprox' }), t('mapa.leyenda.aprox')),
     h('span', { class: 'lg-estado' }, h('i', { class: 'lg conf' }), t('mapa.leyenda.confirmada')),
-    h('span', { class: 'lg-estado' }, h('i', { class: 'lg done' }), t('mapa.leyenda.hecho')));
+    quitarHechos() ? null : h('span', { class: 'lg-estado' }, h('i', { class: 'lg done' }), t('mapa.leyenda.hecho')));
 }
 
 function drawMarkers() {
@@ -366,6 +370,7 @@ function drawMarkers() {
     const pos = effectivePos(it, app.puntos.mover, app.catalog);
     if (!pos || pos.viaCampamento) continue;
     const done = app.progress.isDone(it.id);
+    if (done && it.cat !== 'campamento' && quitarHechos()) continue;
     const m = L.marker(ll(pos, it.id), { icon: iconFor(it, done, pos), title: plainName(it), alt: plainName(it), keyboard: true, draggable: editing, riseOnHover: true, zIndexOffset: it.cat === 'campamento' ? -100 : 0 });
     m.on('click', () => openPopup(it, m));
     m.on('dragend', () => {
@@ -389,6 +394,7 @@ function drawSpots(force) {
     if ((cats && !cats.has('pez')) || !app.progress.sigue('pez')) { if (l.id !== force) continue; }
     const peces = app.catalog.pecesEn(l.id).filter((p) => app.visible(p));
     const faltan = peces.filter((p) => !app.progress.isDone(p.id)).length;
+    if (!faltan && quitarHechos() && l.id !== force) continue; // every fish of this spot caught
     const title = t(faltan ? 'mapa.pesca.faltan' : 'mapa.pesca.completo', { lugar: l.nombre, n: faltan });
     const fix = app.puntos.mover[l.id];
     const m = L.marker(ll(fix || l.pos, l.id), {
@@ -440,7 +446,10 @@ function openPopup(it, m) {
   const cb = h('input', { type: 'checkbox', 'aria-label': t('item.marcar', { nombre: plainName(it) }) });
   cb.checked = st.done;
   cb.disabled = st.done && !st.own;
-  cb.addEventListener('change', () => app.progress.set(it.id, cb.checked));
+  cb.addEventListener('change', () => {
+    app.progress.set(it.id, cb.checked);
+    if (cb.checked && it.cat !== 'campamento' && quitarHechos()) toast(t('mapa.quitado', { nombre: plainName(it) }), { ms: 6000 });
+  });
   const pos = effectivePos(it, app.puntos.mover, app.catalog);
   const content = h('div', { class: 'popup' },
     h('strong', null, plainName(it)),
@@ -592,7 +601,13 @@ function fillCapas(panel) {
   const cats = app.catalog.categorias.filter((c) => (c.id === 'campamento' || app.progress.sigue(c.id)) && app.catalog.items.some((i) => i.cat === c.id && (i.pos || i.lugares)));
   const sel = visibleCats();
   const quick = (val) => () => { app.ui.mapa.capas = val; app.saveUI(); drawMarkers(); fillCapas(panel); };
-  clear(panel).append(h('div', { class: 'row-btns' },
+  const quitar = h('input', { type: 'checkbox', id: 'm-quitar-hechos', 'aria-describedby': 'm-quitar-hechos-ayuda' });
+  quitar.checked = !!app.ui.mapa.quitarHechos;
+  quitar.addEventListener('change', () => { app.ui.mapa.quitarHechos = quitar.checked; app.saveUI(); drawMarkers(); });
+  clear(panel).append(
+    h('label', { class: 'toggle' }, quitar, h('span', null, t('mapa.quitarhechos'))),
+    h('p', { class: 'small muted', id: 'm-quitar-hechos-ayuda' }, t('mapa.quitarhechos.ayuda')),
+    h('div', { class: 'row-btns' },
     h('button', { type: 'button', class: 'btn small', onclick: quick(null) }, t('mapa.capas.prio')),
     h('button', { type: 'button', class: 'btn small', onclick: quick('todas') }, t('mapa.capas.todas')),
     h('button', { type: 'button', class: 'btn small', onclick: quick(['campamento']) }, t('mapa.capas.camps'))),
@@ -601,7 +616,7 @@ function fillCapas(panel) {
       const cb = h('input', { type: 'checkbox', value: c.id });
       cb.checked = !sel || sel.has(c.id);
       cb.addEventListener('change', () => {
-        const all = [...panel.querySelectorAll('input[type=checkbox]')].filter((x) => x.checked).map((x) => x.value);
+        const all = [...panel.querySelectorAll('.capas input[type=checkbox]')].filter((x) => x.checked).map((x) => x.value);
         app.ui.mapa.capas = all.length === cats.length ? 'todas' : all;
         app.saveUI();
         drawMarkers();

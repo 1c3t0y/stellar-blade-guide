@@ -524,4 +524,7 @@ export default {
   'tool.var.usado': 'Not in this playthrough: they already got {nombre} from that chest, shop or quest in this playthrough; this one comes in the next.',
   'tool.var.antes': 'Not yet: first they get {nombre} there; this one comes in a later playthrough.',
   'tool.var.partida': 'Not in this playthrough: available from {partida} on.',
+  'mapa.quitarhechos': 'Remove what you\'ve got from the map (instead of fading it)',
+  'mapa.quitarhechos.ayuda': 'Camps stay: they help you find your way and travel.',
+  'mapa.quitado': '{nombre}: got it. It no longer shows on the map; if that was a mistake, unmark it in the List.',
 };
