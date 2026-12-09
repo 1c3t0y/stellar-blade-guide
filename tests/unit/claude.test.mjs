@@ -35,7 +35,7 @@ test('pendientes_cerca accepts a camp name and a region as text', () => {
   assert.match(r.desde, /Crumbling Rooftop/);
   assert.ok(r.items.length > 0 && r.items.length <= 12);
   assert.throws(() => T.pendientes_cerca.execute({ region: 'Marte' }), /Región desconocida/);
-  const p = T.pendientes_cerca.execute({ region: 'great-desert', x: 840, y: 365, categorias: ['lata'] });
+  const p = T.pendientes_cerca.execute({ region: 'great-desert', x: 819, y: 442, categorias: ['lata'] });
   assert.ok(p.items.every((i) => i.categoria === 'Lata'));
 });
 

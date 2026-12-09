@@ -23,8 +23,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 870,
-    "y": 405,
+    "x": 876,
+    "y": 500,
     "precision": "aprox"
    }
   },
@@ -48,8 +48,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 650,
-    "y": 445,
+    "x": 462,
+    "y": 392,
     "precision": "aprox"
    }
   },
@@ -73,8 +73,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 800,
-    "y": 290,
+    "x": 424,
+    "y": 239,
     "precision": "aprox"
    }
   },
@@ -98,8 +98,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 790,
-    "y": 280,
+    "x": 426,
+    "y": 237,
     "precision": "aprox"
    }
   },
@@ -123,8 +123,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 845,
-    "y": 300,
+    "x": 429,
+    "y": 319,
     "precision": "aprox"
    }
   },
@@ -148,8 +148,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 215,
-    "y": 930,
+    "x": 744,
+    "y": 987,
     "precision": "aprox"
    }
   },
@@ -173,8 +173,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 450,
-    "y": 480,
+    "x": 362,
+    "y": 672,
     "precision": "aprox"
    }
   },
@@ -198,8 +198,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 560,
-    "y": 70,
+    "x": 508,
+    "y": 68,
     "precision": "aprox"
    }
   },
@@ -264,8 +264,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 805,
-    "y": 300,
+    "x": 432,
+    "y": 319,
     "precision": "aprox"
    }
   },
@@ -405,8 +405,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 120,
-    "y": 760,
+    "x": 149,
+    "y": 849,
     "precision": "aprox"
    }
   },
@@ -431,8 +431,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 620,
-    "y": 660,
+    "x": 711,
+    "y": 780,
     "precision": "aprox"
    }
   },
@@ -457,8 +457,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 805,
-    "y": 765,
+    "x": 818,
+    "y": 854,
     "precision": "aprox"
    }
   },
@@ -522,8 +522,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 560,
-    "y": 440,
+    "x": 672,
+    "y": 406,
     "precision": "aprox"
    }
   },
@@ -547,8 +547,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 248,
-    "y": 922,
+    "x": 743,
+    "y": 987,
     "precision": "aprox"
    }
   },
@@ -597,8 +597,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 170,
-    "y": 250,
+    "x": 167,
+    "y": 335,
     "precision": "aprox"
    }
   },
@@ -624,8 +624,8 @@
     "gradar-pesca"
    ],
    "pos": {
-    "x": 868,
-    "y": 684,
+    "x": 906,
+    "y": 782,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp",
@@ -651,8 +651,8 @@
     "g8-peticiones"
    ],
    "pos": {
-    "x": 560,
-    "y": 440,
+    "x": 672,
+    "y": 406,
     "precision": "aprox"
    }
   },
@@ -662,8 +662,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 655,
-    "y": 165,
+    "x": 693,
+    "y": 74,
     "precision": "aprox"
    },
    "pasos": [

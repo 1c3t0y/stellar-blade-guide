@@ -7,8 +7,8 @@
    "nombre_es": "Oasis del Great Desert",
    "region": "great-desert",
    "pos": {
-    "x": 470,
-    "y": 425,
+    "x": 555,
+    "y": 506,
     "precision": "aprox"
    },
    "como": "El lago donde vive Clyde. Aquí se abre la pesca (Looking Glass) y se compra la carnada.",
@@ -26,8 +26,8 @@
    "nombre_es": "Estanque del camino de Xion a Wasteland",
    "region": "xion",
    "pos": {
-    "x": 230,
-    "y": 935,
+    "x": 744,
+    "y": 987,
     "precision": "aprox"
    },
    "como": "En la cueva que une Xion con Wasteland: el estanque queda a la izquierda antes de salir a Wasteland.",
@@ -44,8 +44,8 @@
    "nombre_es": "Lago de la cueva al norte de la Solar Tower",
    "region": "wasteland",
    "pos": {
-    "x": 175,
-    "y": 255,
+    "x": 172,
+    "y": 341,
     "precision": "aprox"
    },
    "como": "En el borde oeste de Wasteland, entre la Solar Tower y el camino a Xion: cueva con árboles verdes en la entrada y un lago adentro.",
@@ -63,8 +63,8 @@
    "nombre_es": "Zona inundada de la Plant (sureste)",
    "region": "wasteland",
    "pos": {
-    "x": 850,
-    "y": 670,
+    "x": 891,
+    "y": 779,
     "precision": "aprox"
    },
    "como": "La zona inundada de la Plant, en la esquina sureste de Wasteland.",

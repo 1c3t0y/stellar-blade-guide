@@ -111,7 +111,7 @@ The detailed status, with what's missing and what couldn't be verified, is in [d
 - **Names:** as they appear in the game in English. With the guide in Spanish, the Spanish name goes next to it, and trophies use their official name from Spain (the Latin American ones couldn't be verified).
 - **"Unverified":** only one source mentions it, or the sources disagree. Every entry says so and links its sources.
 - **"Sources disagree":** the entry explains how they differ instead of silently picking one version.
-- **Map points:** placed by hand on original schematics, from text descriptions. That's why they are approximate. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
+- **Map points:** they are approximate. In the Great Desert, Wasteland and Xion, the schematic follows the in-game map's shape (an outline of our own, simplified from screenshots), the camps were placed by eye on screenshots of the map, and every other point goes next to its camp. In the other regions, I placed them by hand on original schematics, from text descriptions. In linear regions (with no in-game map), the schematic is a route: it follows the order of the path, not the geography.
 
 ## Other ways: computer and phone
 
@@ -130,7 +130,7 @@ The guide doesn't include images of the game, but you can use your own. Xion, Wa
 1. Take a screenshot of the in-game map, zoomed out as far as it goes. To get it from the PS5 to your phone or computer, you have two options:
    - turn on auto-upload in the PS5's capture settings and download it from the [PlayStation App](https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/), which keeps it for 14 days;
    - or copy it to a USB drive from the [media gallery](https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/).
-2. In **Map → Own background**, load it. The points show up on top right away, approximately.
+2. In **Map → Own background**, load it. The points show up on top right away, approximately. The schematics of these three regions follow the in-game map's shape, so if your screenshot shows the whole map and little else, the camps land almost in place from the start.
 3. **Optional:** if your screenshot has borders or menus, tap **Adjust points → Mark the map's area** and tap two corners of the map.
 4. **While you play:** when you recognize a camp on your image, place it. You can do it in two ways:
    - in **Adjust points**, pick it and tap where it is;

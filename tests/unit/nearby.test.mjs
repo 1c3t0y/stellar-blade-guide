@@ -21,12 +21,12 @@ test('Great Desert: 20 camps, 52 memory sticks, 19 documents, 16 cans', () => {
 test('near the Opera House: sorted by distance and without what is already done', () => {
   const p = new Progress(catalog, emptyState());
   p.set('e-an5409p', true); // the tear at the theater is already done
-  const res = nearby(catalog, p, { region: 'great-desert', origen: { x: 840, y: 365 } });
+  const res = nearby(catalog, p, { region: 'great-desert', origen: { x: 819, y: 442 } });
   assert.ok(res.items.length > 10);
   for (let i = 1; i < res.items.length; i++) assert.ok(res.items[i - 1].d <= res.items[i].d, 'ordenado');
   assert.ok(!res.items.some((r) => r.it.id === 'e-an5409p'), 'no lista lo conseguido');
   assert.equal(res.items[0].d < 30, true, 'lo primero está pegado al teatro');
-  const cans = nearby(catalog, p, { region: 'great-desert', origen: { x: 840, y: 365 }, categorias: ['lata'] });
+  const cans = nearby(catalog, p, { region: 'great-desert', origen: { x: 819, y: 442 }, categorias: ['lata'] });
   assert.ok(cans.items.every((r) => r.it.cat === 'lata'));
   assert.ok(cans.items.slice(0, 8).some((r) => r.it.id === 'c-starwell'), 'Starwell está entre las latas cercanas al teatro');
 });
@@ -42,7 +42,7 @@ test('directions and closest camp', () => {
   assert.equal(direction({ x: 500, y: 500 }, { x: 700, y: 700 }), 'se');
   assert.equal(direction({ x: 500, y: 500 }, { x: 505, y: 505 }), 'aqui');
   assert.equal(directionLabel('se'), 'al sureste');
-  const c = nearestCamp(catalog, 'great-desert', { x: 470, y: 340 });
+  const c = nearestCamp(catalog, 'great-desert', { x: 560, y: 455 });
   assert.equal(c.c.id, 'cp-oasis-supply-camp');
 });
 

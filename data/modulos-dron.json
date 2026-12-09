@@ -11,8 +11,8 @@
     "Lo suelta el robot detrás del muro de cajas, junto al carro de Scavenger 388's Plea."
    ],
    "pos": {
-    "x": 752,
-    "y": 560,
+    "x": 815,
+    "y": 630,
     "precision": "aprox"
    },
    "num": 1,
@@ -31,8 +31,8 @@
     "En las ruinas al este del campamento Twin Rocks (el mismo edificio del documento Ark-tech pioneers): desde la roca de afuera, sube hasta arriba y déjate caer."
    ],
    "pos": {
-    "x": 470,
-    "y": 150,
+    "x": 421,
+    "y": 227,
     "precision": "aprox"
    },
    "discrepancia": "PowerPyx cuenta 3 módulos del dron en el desierto; Game8 lista 4 y un comentario de PowerPyx señala uno más en este edificio, cerca de la caja que se rompe en la cornisa de la entrada.",
@@ -51,8 +51,8 @@
     "Lo suelta el robot que da vueltas alrededor de la estatua del ángel, al oeste del campamento Twin Rocks."
    ],
    "pos": {
-    "x": 320,
-    "y": 125,
+    "x": 315,
+    "y": 203,
     "precision": "aprox"
    },
    "num": 2,
@@ -71,8 +71,8 @@
     "Encima del hipertubo, cerca del campamento Abyss Levoire Entrance."
    ],
    "pos": {
-    "x": 600,
-    "y": 195,
+    "x": 642,
+    "y": 327,
     "precision": "aprox"
    },
    "num": 3,
@@ -148,8 +148,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 503,
-    "y": 720,
+    "x": 539,
+    "y": 831,
     "precision": "aprox"
    },
    "pasos": [
@@ -167,8 +167,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 808,
-    "y": 320,
+    "x": 828,
+    "y": 409,
     "precision": "aprox"
    },
    "pasos": [
@@ -186,8 +186,8 @@
    "region": "wasteland",
    "campamento": "cp-junkyard-supply-camp",
    "pos": {
-    "x": 777,
-    "y": 451,
+    "x": 774,
+    "y": 584,
     "precision": "aprox"
    },
    "pasos": [
@@ -205,8 +205,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 676,
-    "y": 857,
+    "x": 660,
+    "y": 819,
     "precision": "aprox"
    },
    "pasos": [

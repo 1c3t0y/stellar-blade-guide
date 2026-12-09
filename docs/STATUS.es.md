@@ -65,7 +65,7 @@ Además de los coleccionables, la guía cubre estas categorías, que no dependen
 ## Estado de los datos
 
 <!-- STATUS:START -->
-Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
+Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-09.
 
 | Región | Trajes | Latas | Campamentos | Beta Cores | Body Cores | Peces | Stellar Tears | Bone-Wrenches | Misiones secundarias | Peticiones del tablón | Contraseñas | Retos de fotos | Exospinas | Módulos del Tumbler | Módulos del dron | Núcleos de arma | Documentos | Memory sticks | Datos de Naytiba | Cajas | Boss Challenge | Trofeos | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -89,6 +89,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 ## Decisiones
 
 - **Coordenadas:** las páginas de Wand y MapGenie traen coordenadas en sus datos. No las uso, ni siquiera transformadas. Los puntos se ubican a mano desde descripciones de texto, y el jugador puede corregirlos con su propio fondo y el modo edición.
+- **Great Desert, Wasteland y Xion siguen el mapa del juego** (decisión del dueño del repositorio, 2026-12-08). El contorno de cada esquema es propio: se sacó y simplificó de capturas del mapa del juego que tomó el propio dueño, y las capturas no están en el repositorio. Los campamentos se ubicaron a ojo sobre capturas suyas de un mapa interactivo de fans con íconos: es la excepción a la regla anterior, porque se usó la posición que se ve en la imagen, aunque no los datos ni las coordenadas del sitio. El resto de los puntos se movió junto con su campamento (misma distancia y dirección, a la escala nueva), o con los campamentos cercanos si estaba lejos de todos. En `maps/spec/*.json`, `area` es el rectángulo del esquema que cubre una captura completa del mapa: con eso, una captura así queda alineada desde el principio.
 - **Nombres de trofeos:** la única lista oficial en español que pude leer es la de España (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). Los nombres latinoamericanos que usaba la versión anterior de esta guía ("Regreso a la Colonia", "Costo de los recuerdos perdidos") no los pude verificar. Cada trofeo guarda los dos y los IDs viejos quedan como alias, para que el progreso anterior se importe sin perder marcas.
 - **Zona final:** es una región propia en la guía, aunque PowerPyx la cuente dentro de Xion y Wasteland.
 - **IDs de peces y contraseñas:** los peces usan `p-<slug del nombre en inglés>`, como el Banco de datos de EVE. Las contraseñas, que usaban `p-`, pasaron a `pw-`. Los IDs anteriores (`fi-…` y `p-gd-1`, etc.) quedan como alias y se traducen al importar y al cargar el progreso guardado.
@@ -106,10 +107,12 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-08.
 - **Códigos de las Stellar Tears:** la ubicación está verificada con Sportskeeda, pero el código de cada una solo viene de la versión anterior de esta guía.
 - **Sin punto en el mapa:** la entrada a Matrix 11 en el Great Desert, la biblioteca de Eidos 7, la Villa de Wasteland y lo de la zona final. Ninguna fuente de texto dice dónde están.
 - **Misiones sin detalle:** First Customer, Angel of Death, I Won't Forget You, Stubbornness, Fallen Angel y Siren's Song solo aparecen en listas; la guía dice dónde se aceptan, pero no su recompensa.
-- **Todas las posiciones son aproximadas:** se colocaron a mano a partir de descripciones de texto. La forma de mejorarlas es el modo edición y el envío de correcciones.
+- **Todas las posiciones son aproximadas:** se colocaron a mano a partir de descripciones de texto, o a ojo sobre capturas en Great Desert, Wasteland y Xion. La forma de mejorarlas es el modo edición y el envío de correcciones.
+- **Qué campamento es cada ícono** en Great Desert y Wasteland se dedujo de las descripciones de texto y está sin verificar, sobre todo en las Buried Ruins, donde hay ocho juntos. Great Desert Supply Camp no se veía en la captura y quedó donde lo ponía el esquema anterior, ajustado a los campamentos cercanos. Central Great Desert Supply Camp tampoco se veía y quedó al sur del Oasis, como dicen las fuentes. Hypertube Legion Camp va donde lo puso el jugador en su alineación. En Xion, los lugares (tiendas, tablón, salidas) se ubicaron por la forma de la ciudad; los de tienda van sobre íconos de tienda, pero no se sabe cuál es cuál.
 
 ## Bitácora
 
+- 2026-12-08: Great Desert, Wasteland y Xion se parecen al mapa del juego. El contorno se sacó, simplificado, de las capturas del jugador; los campamentos se ubicaron a ojo sobre una captura con íconos y cada punto se movió junto con su campamento. Cada esquema dice qué parte cubre una captura completa del mapa (`area`), así que con una captura así los puntos caen casi en su lugar sin acomodar nada. Prueba nueva: ningún punto de esas regiones queda fuera del contorno.
 - 2026-12-08: íconos del mapa más fáciles de leer. Cada categoría tiene su propio dibujo, blanco sobre su color, con borde blanco y halo oscuro para verse sobre el esquema y sobre una captura oscura. La leyenda debajo del mapa dice qué es cada ícono, solo con las categorías que hay en pantalla. Los dibujos son propios, no los del juego.
 - 2026-12-08: botón Deshacer en el mapa. Revierte uno por uno los cambios de puntos de la región: puntos y campamentos arrastrados, lugares acomodados, el área del mapa y pines. Los campamentos movidos sobre la imagen no tenían cómo regresar; ahora su ficha tiene "Volver a la posición de la guía".
 - 2026-12-08: instalación en Claude corregida tras una prueba desde cero. Los archivos se descargan de un Release de GitHub (`index.html`, `conocimiento.zip`, `knowledge.zip`), sin cuenta de GitHub ni Actions. Ahora explica los dos tipos de proyecto de Claude, aclara que se sube solo `index.html`, dice que hay que elegir el tipo de partida antes de importar explica qué da compartir tu artifact frente a que cada quien publique su copia, y cómo actualizar el artifact. Confirmado: un chat normal de Claude publica el artifact.

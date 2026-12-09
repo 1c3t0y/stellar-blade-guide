@@ -34,8 +34,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 350,
-    "y": 470,
+    "x": 249,
+    "y": 313,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -56,8 +56,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 365,
-    "y": 550,
+    "x": 146,
+    "y": 271,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -78,8 +78,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 310,
-    "y": 880,
+    "x": 328,
+    "y": 822,
     "precision": "aprox"
    },
    "notas": "PowerPyx numera los campamentos sin nombre; este nombre se dedujo cruzando su recorrido con Game8. Puede estar intercambiado con otro campamento cercano."
@@ -100,8 +100,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 480,
-    "y": 590,
+    "x": 575,
+    "y": 600,
     "precision": "aprox"
    }
   },
@@ -121,8 +121,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 620,
-    "y": 725,
+    "x": 711,
+    "y": 833,
     "precision": "aprox"
    }
   },
@@ -142,8 +142,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 780,
-    "y": 735,
+    "x": 798,
+    "y": 830,
     "precision": "aprox"
    }
   },
@@ -163,8 +163,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 720,
-    "y": 590,
+    "x": 789,
+    "y": 654,
     "precision": "aprox"
    }
   },
@@ -184,8 +184,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 820,
-    "y": 645,
+    "x": 721,
+    "y": 528,
     "precision": "aprox"
    },
    "relacion": [
@@ -208,8 +208,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 640,
-    "y": 470,
+    "x": 737,
+    "y": 431,
     "precision": "aprox"
    }
   },
@@ -229,8 +229,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 760,
-    "y": 420,
+    "x": 783,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -250,8 +250,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 700,
-    "y": 370,
+    "x": 758,
+    "y": 402,
     "precision": "aprox"
    }
   },
@@ -271,8 +271,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 850,
-    "y": 470,
+    "x": 865,
+    "y": 482,
     "precision": "aprox"
    }
   },
@@ -292,8 +292,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 470,
-    "y": 345,
+    "x": 555,
+    "y": 441,
     "precision": "aprox"
    }
   },
@@ -313,8 +313,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 760,
-    "y": 300,
+    "x": 785,
+    "y": 371,
     "precision": "aprox"
    }
   },
@@ -334,8 +334,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 790,
-    "y": 215,
+    "x": 732,
+    "y": 350,
     "precision": "aprox"
    }
   },
@@ -355,8 +355,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 530,
-    "y": 205,
+    "x": 585,
+    "y": 335,
     "precision": "aprox"
    }
   },
@@ -376,8 +376,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 420,
-    "y": 120,
+    "x": 380,
+    "y": 203,
     "precision": "aprox"
    }
   },
@@ -397,8 +397,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 90,
-    "y": 540,
+    "x": 214,
+    "y": 419,
     "precision": "aprox"
    }
   },
@@ -418,8 +418,8 @@
     "wand-gd"
    ],
    "pos": {
-    "x": 215,
-    "y": 650,
+    "x": 365,
+    "y": 584,
     "precision": "aprox"
    }
   },
@@ -702,8 +702,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 430,
-    "y": 470,
+    "x": 340,
+    "y": 668,
     "precision": "aprox"
    }
   },
@@ -720,8 +720,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 353,
-    "y": 348,
+    "x": 181,
+    "y": 726,
     "precision": "aprox"
    }
   },
@@ -738,8 +738,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 190,
-    "y": 430,
+    "x": 319,
+    "y": 400,
     "precision": "aprox"
    }
   },
@@ -756,8 +756,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 260,
-    "y": 795,
+    "x": 289,
+    "y": 889,
     "precision": "aprox"
    }
   },
@@ -774,8 +774,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 483,
-    "y": 765,
+    "x": 519,
+    "y": 876,
     "precision": "aprox"
    }
   },
@@ -792,8 +792,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 540,
-    "y": 320,
+    "x": 594,
+    "y": 429,
     "precision": "aprox"
    }
   },
@@ -810,8 +810,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 640,
-    "y": 150,
+    "x": 677,
+    "y": 66,
     "precision": "aprox"
    }
   },
@@ -828,8 +828,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 785,
-    "y": 290,
+    "x": 805,
+    "y": 379,
     "precision": "aprox"
    }
   },
@@ -846,8 +846,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 760,
-    "y": 545,
+    "x": 734,
+    "y": 688,
     "precision": "aprox"
    }
   },
@@ -864,8 +864,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 800,
-    "y": 770,
+    "x": 864,
+    "y": 871,
     "precision": "aprox"
    }
   },
@@ -882,8 +882,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 640,
-    "y": 880,
+    "x": 637,
+    "y": 849,
     "precision": "aprox"
    }
   },

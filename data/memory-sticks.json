@@ -27,8 +27,8 @@
     "El cuerpo está en lo más alto."
    ],
    "pos": {
-    "x": 350,
-    "y": 575,
+    "x": 133,
+    "y": 291,
     "precision": "aprox"
    },
    "lily": true,
@@ -47,8 +47,8 @@
     "En el cuarto escondido detrás de la reja de los robots de mantenimiento (junto a la caja #2)."
    ],
    "pos": {
-    "x": 250,
-    "y": 630,
+    "x": 393,
+    "y": 567,
     "precision": "aprox"
    },
    "lily": true,
@@ -67,8 +67,8 @@
     "En un cuerpo junto a un hueco entre las rocas, al sur del punto de viaje rápido."
    ],
    "pos": {
-    "x": 360,
-    "y": 800,
+    "x": 389,
+    "y": 748,
     "precision": "aprox"
    },
    "lily": true,
@@ -87,8 +87,8 @@
     "Dentro del mismo hueco entre las rocas que Sentinel 82's Memory."
    ],
    "pos": {
-    "x": 368,
-    "y": 806,
+    "x": 396,
+    "y": 755,
     "precision": "aprox"
    },
    "lily": true,
@@ -107,8 +107,8 @@
     "En un cuerpo detrás del hueco de la caja #6 (el de las tablas)."
    ],
    "pos": {
-    "x": 418,
-    "y": 848,
+    "x": 450,
+    "y": 798,
     "precision": "aprox"
    },
    "lily": true,
@@ -127,8 +127,8 @@
     "En un cuerpo junto a la pared de roca del sur, cerca de la entrada a Xion."
    ],
    "pos": {
-    "x": 380,
-    "y": 925,
+    "x": 343,
+    "y": 837,
     "precision": "aprox"
    },
    "lily": true,
@@ -147,8 +147,8 @@
     "Debajo del puente roto, recargado en un pilar."
    ],
    "pos": {
-    "x": 520,
-    "y": 690,
+    "x": 594,
+    "y": 707,
     "precision": "aprox"
    },
    "lily": true,
@@ -167,8 +167,8 @@
     "En un cuerpo dentro del mismo edificio que la contraseña μηζεεγ (detrás de cajas que se rompen)."
    ],
    "pos": {
-    "x": 580,
-    "y": 695,
+    "x": 679,
+    "y": 808,
     "precision": "aprox"
    },
    "lily": true,
@@ -187,8 +187,8 @@
     "Sube por las cornisas amarillas del mismo edificio: el cuerpo está hasta arriba."
    ],
    "pos": {
-    "x": 585,
-    "y": 688,
+    "x": 683,
+    "y": 803,
     "precision": "aprox"
    },
    "lily": true,
@@ -207,8 +207,8 @@
     "Frente al autobús junto al puente roto."
    ],
    "pos": {
-    "x": 600,
-    "y": 745,
+    "x": 695,
+    "y": 849,
     "precision": "aprox"
    },
    "lily": true,
@@ -227,8 +227,8 @@
     "Junto a los escombros del puente, cerca del campamento."
    ],
    "pos": {
-    "x": 628,
-    "y": 718,
+    "x": 718,
+    "y": 827,
     "precision": "aprox"
    },
    "lily": true,
@@ -247,8 +247,8 @@
     "Al final de la calle del campamento Abandoned Overpass, detrás de un carro rojo (cerca de un robot que se reinicia)."
    ],
    "pos": {
-    "x": 710,
-    "y": 728,
+    "x": 741,
+    "y": 824,
     "precision": "aprox"
    },
    "notas": "PowerPyx no lo incluye en su lista (le falta el memory stick #40); lo confirman Game8 y varios comentarios.",
@@ -268,8 +268,8 @@
     "Junto a un poste en la parte de atrás de la Solar Tower, entre las rocas al sureste."
    ],
    "pos": {
-    "x": 690,
-    "y": 925,
+    "x": 794,
+    "y": 943,
     "precision": "aprox"
    },
    "lily": true,
@@ -288,8 +288,8 @@
     "Desde la caja #17, entra por el hueco al siguiente túnel y cruza las barras: es el primer cuerpo."
    ],
    "pos": {
-    "x": 812,
-    "y": 850,
+    "x": 710,
+    "y": 822,
     "precision": "aprox"
    },
    "lily": true,
@@ -308,8 +308,8 @@
     "Déjate caer: el cuerpo está frente a la puerta."
    ],
    "pos": {
-    "x": 816,
-    "y": 860,
+    "x": 715,
+    "y": 831,
     "precision": "aprox"
    },
    "lily": true,
@@ -328,8 +328,8 @@
     "Sube por el puente: el cuerpo está recargado en un carro, en el extremo sur del Collapsed Overpass."
    ],
    "pos": {
-    "x": 828,
-    "y": 905,
+    "x": 749,
+    "y": 877,
     "precision": "aprox"
    },
    "lily": true,
@@ -348,8 +348,8 @@
     "Desde la caja #25, súbete al autobús y cruza las barras hasta la azotea."
    ],
    "pos": {
-    "x": 680,
-    "y": 530,
+    "x": 757,
+    "y": 605,
     "precision": "aprox"
    },
    "lily": true,
@@ -368,8 +368,8 @@
     "Debajo del letrero gigante de Daily Grind."
    ],
    "pos": {
-    "x": 850,
-    "y": 605,
+    "x": 745,
+    "y": 495,
     "precision": "aprox"
    },
    "lily": true,
@@ -388,8 +388,8 @@
     "Recargado en un carro en la entrada sur de las Buried Ruins, con varios enemigos."
    ],
    "pos": {
-    "x": 745,
-    "y": 555,
+    "x": 810,
+    "y": 626,
     "precision": "aprox"
    },
    "lily": true,
@@ -408,8 +408,8 @@
     "En un cuerpo bajo un poste de luz, cerca del campamento West of Buried Ruins."
    ],
    "pos": {
-    "x": 650,
-    "y": 490,
+    "x": 745,
+    "y": 447,
     "precision": "aprox"
    },
    "lily": true,
@@ -428,8 +428,8 @@
     "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
    ],
    "pos": {
-    "x": 610,
-    "y": 520,
+    "x": 713,
+    "y": 472,
     "precision": "aprox"
    },
    "requisitos": {
@@ -453,8 +453,8 @@
     "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
    ],
    "pos": {
-    "x": 616,
-    "y": 520,
+    "x": 717,
+    "y": 472,
     "precision": "aprox"
    },
    "requisitos": {
@@ -478,8 +478,8 @@
     "Acepta en Xion la misión A Treasure with a Name; lo recoges durante la misión."
    ],
    "pos": {
-    "x": 622,
-    "y": 520,
+    "x": 722,
+    "y": 472,
     "precision": "aprox"
    },
    "requisitos": {
@@ -503,8 +503,8 @@
     "En la planta baja de las ruinas al sur del campamento West of Buried Ruins, cuidado por 2 Guard Turrets y un Tentacle."
    ],
    "pos": {
-    "x": 645,
-    "y": 520,
+    "x": 741,
+    "y": 472,
     "precision": "aprox"
    },
    "lily": true,
@@ -523,8 +523,8 @@
     "En un cuerpo sobre los escombros al oeste del campamento North of Buried Ruins."
    ],
    "pos": {
-    "x": 720,
-    "y": 300,
+    "x": 752,
+    "y": 371,
     "precision": "aprox"
    },
    "lily": true,
@@ -544,8 +544,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 775,
-    "y": 440,
+    "x": 795,
+    "y": 475,
     "precision": "aprox"
    },
    "requisitos": {
@@ -570,8 +570,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 781,
-    "y": 440,
+    "x": 800,
+    "y": 475,
     "precision": "aprox"
    },
    "requisitos": {
@@ -596,8 +596,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 787,
-    "y": 440,
+    "x": 805,
+    "y": 475,
     "precision": "aprox"
    },
    "requisitos": {
@@ -622,8 +622,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 775,
-    "y": 446,
+    "x": 795,
+    "y": 479,
     "precision": "aprox"
    },
    "requisitos": {
@@ -648,8 +648,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 781,
-    "y": 446,
+    "x": 800,
+    "y": 479,
     "precision": "aprox"
    },
    "requisitos": {
@@ -674,8 +674,8 @@
     "Lo suelta el Abaddon al que vences en la azotea de los edificios en ruinas."
    ],
    "pos": {
-    "x": 787,
-    "y": 446,
+    "x": 805,
+    "y": 479,
     "precision": "aprox"
    },
    "requisitos": {
@@ -699,8 +699,8 @@
     "Justo debajo del campamento Crumbling Rooftop: en el edificio roto detrás de la máquina expendedora de Johnson's Highball Ginger."
    ],
    "pos": {
-    "x": 750,
-    "y": 450,
+    "x": 775,
+    "y": 483,
     "precision": "aprox"
    },
    "lily": true,
@@ -719,8 +719,8 @@
     "En un cuerpo en el callejón de atrás, junto a la caja #44."
    ],
    "pos": {
-    "x": 668,
-    "y": 336,
+    "x": 732,
+    "y": 374,
     "precision": "aprox"
    },
    "lily": true,
@@ -739,8 +739,8 @@
     "En un cuerpo recargado en el autobús, al norte de las Buried Ruins."
    ],
    "pos": {
-    "x": 835,
-    "y": 330,
+    "x": 846,
+    "y": 396,
     "precision": "aprox"
    },
    "lily": true,
@@ -761,8 +761,8 @@
     "El cuerpo está junto a la última caja de fusibles."
    ],
    "pos": {
-    "x": 920,
-    "y": 410,
+    "x": 906,
+    "y": 467,
     "precision": "aprox"
    },
    "notas": "Un comentario de PowerPyx dice que para que aparezca hay que completar antes la misión Taboo (si no, Luther no muere).",
@@ -782,8 +782,8 @@
     "Recargado en una roca al oeste (suroeste) del Oasis."
    ],
    "pos": {
-    "x": 390,
-    "y": 460,
+    "x": 281,
+    "y": 305,
     "precision": "aprox"
    },
    "lily": true,
@@ -802,8 +802,8 @@
     "En medio de las dunas cerca del Oasis (Game8: al noroeste)."
    ],
    "pos": {
-    "x": 380,
-    "y": 330,
+    "x": 456,
+    "y": 398,
     "precision": "aprox"
    },
    "lily": true,
@@ -823,8 +823,8 @@
     "Para llegar, salta desde el borde marcado en amarillo con doble salto y dash."
    ],
    "pos": {
-    "x": 300,
-    "y": 390,
+    "x": 382,
+    "y": 429,
     "precision": "aprox"
    },
    "discrepancia": "Las descripciones no coinciden: un comentario de PowerPyx lo pone al noroeste del Tetrapod, entre dos tramos grandes de túnel roto; otro, entre el Opera House y un campamento; Game8, encima del edificio al final del hipertubo enterrado.",
@@ -844,8 +844,8 @@
     "Recargado en un edificio roto, al noreste del desierto."
    ],
    "pos": {
-    "x": 850,
-    "y": 175,
+    "x": 781,
+    "y": 317,
     "precision": "aprox"
    },
    "lily": true,
@@ -864,8 +864,8 @@
     "En un cuerpo dentro de un edificio derrumbado al noreste."
    ],
    "pos": {
-    "x": 860,
-    "y": 190,
+    "x": 789,
+    "y": 330,
     "precision": "aprox"
    },
    "lily": true,
@@ -884,8 +884,8 @@
     "En un cuerpo junto a unas cajas, al norte de la entrada de Abyss Levoire."
    ],
    "pos": {
-    "x": 545,
-    "y": 175,
+    "x": 597,
+    "y": 310,
     "precision": "aprox"
    },
    "lily": true,
@@ -904,8 +904,8 @@
     "Dentro del edificio roto frente a las rocas, junto al bloque naranja (detrás del contenedor naranja grande)."
    ],
    "pos": {
-    "x": 385,
-    "y": 145,
+    "x": 352,
+    "y": 223,
     "precision": "aprox"
    },
    "lily": true,
@@ -924,8 +924,8 @@
     "En un cuerpo cerca del campamento Great Desert Outskirts."
    ],
    "pos": {
-    "x": 100,
-    "y": 555,
+    "x": 222,
+    "y": 431,
     "precision": "aprox"
    },
    "lily": true,
@@ -944,8 +944,8 @@
     "En un cuerpo bajo una roca junto a unos árboles. Al acercarte entras en una tormenta de arena que te frena: sigue avanzando."
    ],
    "pos": {
-    "x": 120,
-    "y": 300,
+    "x": 356,
+    "y": 499,
     "precision": "aprox"
    },
    "discrepancia": "PowerPyx lo pone en su ruta entre Great Desert Outskirts y la zona del Behemoth (oeste); Game8 lo ubica bajo un árbol en el extremo noreste del desierto. El punto del mapa sigue a PowerPyx.",
@@ -965,8 +965,8 @@
     "Sobre un contenedor de carga cerca de la entrada del hipertubo."
    ],
    "pos": {
-    "x": 200,
-    "y": 690,
+    "x": 356,
+    "y": 616,
     "precision": "aprox"
    },
    "lily": true,
@@ -985,8 +985,8 @@
     "Acepta la misión A United People Cannot be Defeated; lo recoges durante el objetivo, en la estatua."
    ],
    "pos": {
-    "x": 232,
-    "y": 575,
+    "x": 379,
+    "y": 523,
     "precision": "aprox"
    },
    "requisitos": {
@@ -1010,8 +1010,8 @@
     "En un cuerpo recargado en la estatua gigante, al este del campamento Great Desert Outskirts."
    ],
    "pos": {
-    "x": 222,
-    "y": 552,
+    "x": 304,
+    "y": 471,
     "precision": "aprox"
    },
    "lily": true,
@@ -1030,8 +1030,8 @@
     "En otro cuerpo recargado en la misma estatua gigante."
    ],
    "pos": {
-    "x": 226,
-    "y": 548,
+    "x": 300,
+    "y": 464,
     "precision": "aprox"
    },
    "lily": true,
@@ -1051,8 +1051,8 @@
     "En el camino hacia la salida de la cueva."
    ],
    "pos": {
-    "x": 775,
-    "y": 175,
+    "x": 720,
+    "y": 317,
     "precision": "aprox"
    },
    "requisitos": {
@@ -1077,8 +1077,8 @@
     "También en el camino hacia la salida de la cueva."
    ],
    "pos": {
-    "x": 780,
-    "y": 182,
+    "x": 724,
+    "y": 323,
     "precision": "aprox"
    },
    "requisitos": {
@@ -1102,8 +1102,8 @@
     "Acepta la misión Let There be Light Again; está en un cuerpo encima del hipertubo cerca de Abyss Levoire."
    ],
    "pos": {
-    "x": 610,
-    "y": 200,
+    "x": 650,
+    "y": 331,
     "precision": "aprox"
    },
    "requisitos": {
@@ -1910,8 +1910,8 @@
    "region": "wasteland",
    "campamento": "cp-hidden-path-supply-camp",
    "pos": {
-    "x": 433,
-    "y": 435,
+    "x": 343,
+    "y": 633,
     "precision": "aprox"
    },
    "pasos": [
@@ -1935,8 +1935,8 @@
    "region": "wasteland",
    "campamento": "cp-hidden-path-supply-camp",
    "pos": {
-    "x": 453,
-    "y": 500,
+    "x": 367,
+    "y": 697,
     "precision": "aprox"
    },
    "pasos": [
@@ -1960,8 +1960,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 300,
-    "y": 360,
+    "x": 129,
+    "y": 738,
     "precision": "aprox"
    },
    "pasos": [
@@ -1980,8 +1980,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 303,
-    "y": 325,
+    "x": 132,
+    "y": 703,
     "precision": "aprox"
    },
    "pasos": [
@@ -2000,8 +2000,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 255,
-    "y": 379,
+    "x": 357,
+    "y": 412,
     "precision": "aprox"
    },
    "pasos": [
@@ -2020,8 +2020,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 321,
-    "y": 314,
+    "x": 149,
+    "y": 692,
     "precision": "aprox"
    },
    "pasos": [
@@ -2040,8 +2040,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 316,
-    "y": 409,
+    "x": 144,
+    "y": 787,
     "precision": "aprox"
    },
    "pasos": [
@@ -2060,8 +2060,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 268,
-    "y": 406,
+    "x": 370,
+    "y": 419,
     "precision": "aprox"
    },
    "pasos": [
@@ -2080,8 +2080,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 293,
-    "y": 304,
+    "x": 122,
+    "y": 682,
     "precision": "aprox"
    },
    "pasos": [
@@ -2100,8 +2100,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 108,
-    "y": 385,
+    "x": 136,
+    "y": 370,
     "precision": "aprox"
    },
    "pasos": [
@@ -2120,8 +2120,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 128,
-    "y": 450,
+    "x": 288,
+    "y": 441,
     "precision": "aprox"
    },
    "pasos": [
@@ -2140,8 +2140,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 167,
-    "y": 451,
+    "x": 301,
+    "y": 428,
     "precision": "aprox"
    },
    "pasos": [
@@ -2160,8 +2160,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 192,
-    "y": 250,
+    "x": 181,
+    "y": 353,
     "precision": "aprox"
    },
    "pasos": [
@@ -2179,8 +2179,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 142,
-    "y": 760,
+    "x": 170,
+    "y": 851,
     "precision": "aprox"
    },
    "pasos": [
@@ -2199,8 +2199,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 322,
-    "y": 890,
+    "x": 356,
+    "y": 980,
     "precision": "aprox"
    },
    "pasos": [
@@ -2222,8 +2222,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 303,
-    "y": 855,
+    "x": 332,
+    "y": 949,
     "precision": "aprox"
    },
    "pasos": [
@@ -2242,8 +2242,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 323,
-    "y": 920,
+    "x": 358,
+    "y": 987,
     "precision": "aprox"
    },
    "pasos": [
@@ -2265,8 +2265,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 392,
-    "y": 820,
+    "x": 424,
+    "y": 913,
     "precision": "aprox"
    },
    "pasos": [
@@ -2285,8 +2285,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 457,
-    "y": 821,
+    "x": 493,
+    "y": 931,
     "precision": "aprox"
    },
    "pasos": [
@@ -2308,8 +2308,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 503,
-    "y": 830,
+    "x": 539,
+    "y": 940,
     "precision": "aprox"
    },
    "pasos": [
@@ -2328,8 +2328,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 457,
-    "y": 711,
+    "x": 493,
+    "y": 822,
     "precision": "aprox"
    },
    "pasos": [
@@ -2348,8 +2348,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 441,
-    "y": 683,
+    "x": 457,
+    "y": 801,
     "precision": "aprox"
    },
    "pasos": [
@@ -2368,8 +2368,8 @@
    "region": "wasteland",
    "campamento": "cp-central-scrap-plains-supply-camp",
    "pos": {
-    "x": 585,
-    "y": 336,
+    "x": 639,
+    "y": 445,
     "precision": "aprox"
    },
    "pasos": [
@@ -2388,8 +2388,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 605,
-    "y": 86,
+    "x": 669,
+    "y": 62,
     "precision": "aprox"
    },
    "pasos": [
@@ -2413,7 +2413,7 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 515,
+    "x": 460,
     "y": 89,
     "precision": "aprox"
    },
@@ -2438,8 +2438,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 581,
-    "y": 24,
+    "x": 525,
+    "y": 35,
     "precision": "aprox"
    },
    "pasos": [
@@ -2463,8 +2463,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 662,
-    "y": 245,
+    "x": 686,
+    "y": 236,
     "precision": "aprox"
    },
    "pasos": [
@@ -2483,8 +2483,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 803,
-    "y": 170,
+    "x": 799,
+    "y": 211,
     "precision": "aprox"
    },
    "pasos": [
@@ -2506,8 +2506,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 712,
-    "y": 310,
+    "x": 732,
+    "y": 399,
     "precision": "aprox"
    },
    "pasos": [
@@ -2526,8 +2526,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 847,
-    "y": 426,
+    "x": 848,
+    "y": 529,
     "precision": "aprox"
    },
    "pasos": [
@@ -2551,8 +2551,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 873,
-    "y": 370,
+    "x": 886,
+    "y": 458,
     "precision": "aprox"
    },
    "pasos": [
@@ -2576,8 +2576,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 867,
-    "y": 665,
+    "x": 897,
+    "y": 775,
     "precision": "aprox"
    },
    "pasos": [
@@ -2596,8 +2596,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 777,
-    "y": 791,
+    "x": 832,
+    "y": 872,
     "precision": "aprox"
    },
    "pasos": [
@@ -2616,8 +2616,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 761,
-    "y": 763,
+    "x": 825,
+    "y": 864,
     "precision": "aprox"
    },
    "pasos": [
@@ -2636,8 +2636,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 685,
-    "y": 896,
+    "x": 690,
+    "y": 855,
     "precision": "aprox"
    },
    "pasos": [
@@ -2675,8 +2675,8 @@
    "region": "wasteland",
    "campamento": "cp-junkyard-supply-camp",
    "pos": {
-    "x": 902,
-    "y": 491,
+    "x": 876,
+    "y": 604,
     "precision": "aprox"
    },
    "pasos": [

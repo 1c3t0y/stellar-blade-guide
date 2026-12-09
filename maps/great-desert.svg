@@ -1,111 +1,113 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
 <title>Great Desert · esquema no oficial</title>
-<rect width="1000" height="1000" fill="#e9dcc0"/>
+<rect width="1000" height="1000" fill="#8f8b84"/>
+<path d="M3 137L3 518L56 520L59 500L86 478L118 457L153 454L249 454L304 491L319 495L349 562L349 697L345 705L333 705L333 753L343 765L344 777L317 795L317 819L333 840L364 852L367 875L378 875L375 845L350 834L346 827L346 808L357 795L368 795L391 808L403 806L431 822L471 824L484 840L499 849L505 861L516 862L542 877L567 872L576 878L579 890L592 896L626 896L632 890L688 893L703 906L730 909L744 917L753 933L773 933L777 949L811 951L818 941L825 941L830 923L852 899L872 890L875 859L867 845L883 835L893 845L916 849L936 866L930 877L933 899L920 930L922 951L941 954L945 943L967 943L970 926L996 901L996 116L634 113L555 37L106 37Z" fill="#e9dcc0" fill-rule="evenodd" stroke="#4b4842" stroke-width="3" stroke-linejoin="round"/>
 <g stroke="#000" stroke-opacity=".08" stroke-width="1"><line x1="100" y1="0" x2="100" y2="1000"/><line x1="0" y1="100" x2="1000" y2="100"/><line x1="200" y1="0" x2="200" y2="1000"/><line x1="0" y1="200" x2="1000" y2="200"/><line x1="300" y1="0" x2="300" y2="1000"/><line x1="0" y1="300" x2="1000" y2="300"/><line x1="400" y1="0" x2="400" y2="1000"/><line x1="0" y1="400" x2="1000" y2="400"/><line x1="500" y1="0" x2="500" y2="1000"/><line x1="0" y1="500" x2="1000" y2="500"/><line x1="600" y1="0" x2="600" y2="1000"/><line x1="0" y1="600" x2="1000" y2="600"/><line x1="700" y1="0" x2="700" y2="1000"/><line x1="0" y1="700" x2="1000" y2="700"/><line x1="800" y1="0" x2="800" y2="1000"/><line x1="0" y1="800" x2="1000" y2="800"/><line x1="900" y1="0" x2="900" y2="1000"/><line x1="0" y1="900" x2="1000" y2="900"/></g><g font-size="14" fill="#000" fill-opacity=".45" font-weight="600"><text x="50" y="16" text-anchor="middle">A</text><text x="6" y="55">1</text><text x="150" y="16" text-anchor="middle">B</text><text x="6" y="155">2</text><text x="250" y="16" text-anchor="middle">C</text><text x="6" y="255">3</text><text x="350" y="16" text-anchor="middle">D</text><text x="6" y="355">4</text><text x="450" y="16" text-anchor="middle">E</text><text x="6" y="455">5</text><text x="550" y="16" text-anchor="middle">F</text><text x="6" y="555">6</text><text x="650" y="16" text-anchor="middle">G</text><text x="6" y="655">7</text><text x="750" y="16" text-anchor="middle">H</text><text x="6" y="755">8</text><text x="850" y="16" text-anchor="middle">I</text><text x="6" y="855">9</text><text x="950" y="16" text-anchor="middle">J</text><text x="6" y="955">10</text></g>
-<polygon points="0,0 1000,0 1000,1000 0,1000 0,960 260,975 420,950 560,975 760,960 960,980 975,700 955,520 975,300 950,60 700,30 470,40 250,30 40,60 30,300 50,520 25,760 40,960 0,960" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
-<ellipse cx="300" cy="760" rx="120" ry="50" fill="#e2cfa6" stroke="#c2aa7a" stroke-width="1.5" stroke-linejoin="round"/>
-<ellipse cx="560" cy="560" rx="90" ry="35" fill="#e2cfa6" stroke="#c2aa7a" stroke-width="1.5" stroke-linejoin="round"/>
-<ellipse cx="330" cy="300" rx="110" ry="45" fill="#e2cfa6" stroke="#c2aa7a" stroke-width="1.5" stroke-linejoin="round"/>
-<polygon points="610,250 730,230 900,240 950,300 955,560 870,600 760,610 650,560 610,450" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="740,590 960,580 960,720 860,700 760,690" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
-<rect x="860" y="262" width="75" height="50" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<rect x="740" y="615" width="50" height="40" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<rect x="860" y="655" width="55" height="40" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<ellipse cx="840" cy="365" rx="38" ry="34" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<rect x="775" y="120" width="50" height="36" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<ellipse cx="470" cy="425" rx="88" ry="56" fill="#9ccbe0" stroke="#5f97b3" stroke-width="2" stroke-linejoin="round"/>
-<ellipse cx="388" cy="410" rx="16" ry="12" fill="#b9cf9b" stroke="#7f9a5f" stroke-width="1.5" stroke-linejoin="round"/>
-<ellipse cx="392" cy="440" rx="12" ry="10" fill="#b9cf9b" stroke="#7f9a5f" stroke-width="1.5" stroke-linejoin="round"/>
-<rect x="548" y="428" width="26" height="20" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="225,405 300,395 310,445 280,480 230,470" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
-<polygon points="230,600 300,592 292,640 240,648" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
-<ellipse cx="432" cy="78" rx="22" ry="18" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
-<ellipse cx="468" cy="88" rx="20" ry="16" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
-<ellipse cx="170" cy="238" rx="78" ry="50" fill="none" stroke="#6e6a62" stroke-width="2" stroke-dasharray="10 8" stroke-linejoin="round"/>
-<polygon points="120,230 205,215 225,240 140,255" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<polyline points="205,640 150,505 172,335 268,232 420,206 560,196 690,225 742,252" fill="none" stroke="#5b7f99" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="430,700 560,720 720,736" fill="none" stroke="#8f8a80" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<polyline points="790,745 806,840 836,928" fill="none" stroke="#8f8a80" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="630" y="855" width="40" height="40" rx="6" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="880,770 960,760 965,840 900,845" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
-<ellipse cx="760" cy="692" rx="28" ry="16" fill="#e8b9a8" stroke="#a8361a" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="330,790 380,780 400,820 360,840 325,825" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="220,830 280,825 290,870 235,880" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="300,140 390,125 400,175 320,190" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="455,150 520,145 525,185 462,190" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
-<text x="690" y="272" font-size="22" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Buried Ruins</text>
-<text x="897" y="258" font-size="13" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Parking</text>
-<text x="800" y="114" font-size="13" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Smiths</text>
-<text x="470" y="430" font-size="22" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Oasis</text>
-<text x="170" y="180" font-size="13" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Barco encallado (arena del Behemoth)</text>
-<path d="M339 478 L350 459 L361 478 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M354 558 L365 539 L376 558 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M299 888 L310 869 L321 888 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M469 598 L480 579 L491 598 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M609 733 L620 714 L631 733 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M769 743 L780 724 L791 743 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M709 598 L720 579 L731 598 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M809 653 L820 634 L831 653 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M629 478 L640 459 L651 478 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M749 428 L760 409 L771 428 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M689 378 L700 359 L711 378 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M839 478 L850 459 L861 478 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M459 353 L470 334 L481 353 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M749 308 L760 289 L771 308 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M779 223 L790 204 L801 223 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M519 213 L530 194 L541 213 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M409 128 L420 109 L431 128 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M79 548 L90 529 L101 548 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<path d="M204 658 L215 639 L226 658 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
-<circle cx="395" cy="508" r="5" fill="#3b3730"/>
-<circle cx="840" cy="365" r="5" fill="#3b3730"/>
-<circle cx="560" cy="455" r="5" fill="#3b3730"/>
-<circle cx="172" cy="335" r="5" fill="#3b3730"/>
-<circle cx="650" cy="875" r="5" fill="#3b3730"/>
-<circle cx="806" cy="840" r="5" fill="#3b3730"/>
-<circle cx="550" cy="150" r="5" fill="#3b3730"/>
-<circle cx="318" cy="118" r="5" fill="#3b3730"/>
-<circle cx="235" cy="565" r="5" fill="#3b3730"/>
-<circle cx="265" cy="625" r="5" fill="#3b3730"/>
-<circle cx="450" cy="95" r="5" fill="#3b3730"/>
-<circle cx="300" cy="945" r="5" fill="#3b3730"/>
-<circle cx="760" cy="692" r="5" fill="#3b3730"/>
-<circle cx="530" cy="765" r="5" fill="#3b3730"/>
-<circle cx="920" cy="800" r="5" fill="#3b3730"/>
-<text x="366" y="476" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert</text>
-<text x="381" y="556" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Northern Great Desert</text>
-<text x="326" y="886" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Exile&#39;s Passage</text>
-<text x="496" y="596" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Central Great Desert</text>
-<text x="604" y="731" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abandoned Overpass</text>
-<text x="796" y="741" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Way to the Solar Tower</text>
-<text x="736" y="596" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">South of Buried Ruins</text>
-<text x="804" y="651" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Debris-filled Entryway</text>
-<text x="656" y="476" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">West of Buried Ruins</text>
-<text x="776" y="426" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Crumbling Rooftop</text>
-<text x="684" y="376" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Buried Ruins Outskirts</text>
-<text x="850" y="514" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Middle Path between Ruins</text>
-<text x="486" y="351" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Oasis</text>
-<text x="776" y="306" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">North of Buried Ruins</text>
-<text x="774" y="221" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Underground Secret Passage</text>
-<text x="514" y="211" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abyss Levoire Entrance</text>
-<text x="436" y="126" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Twin Rocks</text>
-<text x="106" y="546" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert Outskirts</text>
-<text x="231" y="656" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hypertube</text>
-<text x="411" y="514" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Tetrapod</text><text class="es" x="411" y="530" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Nave de EVE</text>
-<text x="856" y="371" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Opera House</text><text class="es" x="856" y="387" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Teatro (cúpula)</text>
-<text x="560" y="425" font-size="14" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Clyde</text><text class="es" x="560" y="441" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Pesca y tienda</text>
-<text x="172" y="305" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hypertube</text><text class="es" x="172" y="321" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hipertubo</text>
-<text x="650" y="845" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Solar Tower</text><text class="es" x="650" y="861" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Torre solar</text>
-<text x="806" y="866" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Collapsed Overpass</text>
-<text x="566" y="156" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abyss Levoire</text><text class="es" x="566" y="172" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Entrada</text>
-<text x="318" y="88" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Angel statue</text><text class="es" x="318" y="104" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Estatua del ángel</text>
-<text x="235" y="609" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Giant statue</text><text class="es" x="235" y="625" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Estatua gigante</text>
-<text x="281" y="631" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Maintenance robots</text><text class="es" x="281" y="647" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Muro de los robots</text>
-<text x="450" y="81" font-size="14" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Twin Rocks</text>
-<text x="316" y="951" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Xion</text><text class="es" x="316" y="967" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Entrada a Xion</text>
-<text x="776" y="698" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Quicksand</text><text class="es" x="776" y="714" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Arenas movedizas</text>
-<text x="546" y="771" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Petlos Plaza</text><text class="es" x="546" y="787" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Espectacular</text>
-<text x="904" y="806" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Lesser Behemoth</text><text class="es" x="904" y="822" font-size="12" font-weight="500" fill="#4a463f" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Acantilado</text>
+<polygon points="686,392 760,380 905,378 908,500 890,582 780,584 700,542 686,470" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="547,761 547,779 558,779 558,772 568,769 579,753 577,738 592,729 600,736 599,742 592,742 592,748 613,756 640,758 647,750 682,748 688,735 703,727 703,721 698,716 691,726 681,726 677,713 669,707 674,703 693,708 708,697 698,687 708,679 708,674 688,667 690,656 685,644 695,639 698,647 707,645 707,654 695,656 708,658 714,642 711,634 703,637 692,634 690,628 716,621 697,621 658,608 661,616 656,621 655,630 648,637 648,650 655,668 652,675 642,676 642,685 629,695 623,716 608,721 603,713 579,719 568,741" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="806,586 793,605 801,608 821,594 870,589 872,584 890,585 888,597 899,613 896,649 886,655 854,660 841,668 833,676 833,682 843,691 846,703 855,706 859,713 870,719 891,713 907,697 904,683 915,679 925,647 922,626 904,619 904,602 896,595 901,584 896,580 913,566 928,560 941,544 944,534 936,531 919,554 904,560 876,581" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="637,882 650,890 691,890 703,904 711,901 716,906 733,906 747,918 751,927 774,931 777,935 774,943 788,949 809,949 815,939 825,935 828,921 843,909 847,899 870,888 870,882 857,881 856,872 872,861 856,845 856,854 846,872 853,884 850,890 841,893 835,913 827,914 821,924 806,925 804,919 792,919 781,913 780,906 775,914 769,909 763,911 751,901 756,885 756,861 751,843 753,814 748,808 748,820 741,824 722,827 679,824 690,832 732,832 747,828 745,841 737,851 748,864 744,898 735,901 727,896 716,898 711,893 690,887 701,857 711,853 711,845 687,853 677,872 678,887 651,887 645,878 648,869 640,869 645,878" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="531,438 539,443 534,452 542,461 539,470 547,475 550,468 557,474 555,489 565,492 568,499 600,504 607,494 613,491 621,494 616,489 613,460 608,458 597,436 574,430 564,438 550,438 539,430" fill="#9ccbe0" stroke="#5f97b3" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="122,169 122,185 127,186 132,203 130,214 148,230 167,230 172,227 173,219 182,224 190,216 190,171 204,166 206,158 201,158 196,166 190,156 151,158" fill="#bfbcb5" stroke="#7d7a73" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="896,840 899,845 909,843 916,846 938,866 938,873 933,877 936,901 930,906 930,921 922,930 922,949 938,951 947,940 962,943 968,923 989,904 980,903 978,898 970,896 945,898 941,887 946,885 947,875 954,875 954,869 947,869 930,848 916,845 915,840" fill="#b89c74" stroke="#7b6446" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="600,391 611,393 614,386 630,375 640,378 642,370 674,372 681,362 711,362 730,367 727,358 737,362 740,346 735,343 733,354 645,362 619,375 609,388 600,386" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="674,594 674,600 693,608 703,597 708,601 708,608 716,608 730,594 730,586 722,581 703,584 690,578" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="412,811 431,816 438,813 441,819 455,822 471,822 489,840 497,843 494,833 500,824 478,814 467,814 465,808 454,811 449,803 444,803 432,814 422,811 423,793 418,793 412,798" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="711,795 711,814 724,814 728,804 737,806 741,796 753,793 753,766 759,758 756,753 740,764 742,789 734,795 722,785 721,792" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="167,399 169,415 174,415 176,407 180,408 185,422 182,429 185,444 206,441 204,436 196,435 185,415 193,412 193,407 188,404 188,380 167,378 170,384" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="769,745 772,750 782,753 794,748 796,761 817,761 819,756 817,748 810,750 804,737 796,733 793,716 782,724 787,728 787,733 777,732 777,739" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="362,510 357,526 374,526 375,534 381,536 381,529 394,523 396,504 391,501 404,489 404,483 378,497 375,507 381,509 379,520 366,520" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="333,153 336,164 354,171 365,166 362,137 354,137 352,142 346,140" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="354,687 357,703 365,682 362,653 365,628 368,619 378,618 386,608 375,597 370,600 372,609 359,616 359,666" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="563,864 587,890 605,893 593,887 592,864 582,857 584,853 595,856 589,845 576,851" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="389,623 396,625 394,642 403,632 410,637 408,630 425,621 436,634 428,642 439,642 444,637 437,633 439,626 431,618 420,613 406,616 399,613 394,618 389,616" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="756,356 761,367 782,362 769,341 785,330 782,317 772,319 772,331 767,333" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="513,486 521,498 521,510 538,518 542,526 547,526 544,502 539,491" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="592,655 584,671 597,682 611,679 616,674 613,660 604,660 600,655" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="211,137 222,142 238,142 241,140 241,134 235,132 238,121 235,119 217,121" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="666,534 669,541 677,541 690,534 690,526 679,507 674,507 674,514 669,515 671,531" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="550,206 552,222 558,227 566,227 571,222 569,213 581,206 581,198 576,195 566,208 558,203" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="365,179 370,181 367,190 375,198 386,195 389,182 381,169 370,169" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="489,227 492,232 502,227 543,196 560,187 576,171 566,174 562,182" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="420,195 423,211 431,216 444,214 444,203 433,193" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="788,343 790,349 803,351 811,343 804,322 796,325 795,339" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="315,465 317,470 322,465 338,465 333,446 328,444 322,446 325,453 320,454" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="778,369 774,375 793,375 797,370 806,370 822,354 830,338 822,338 819,347 809,354 809,360 802,367 793,362 789,372" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="381,312 386,314 405,296 436,277 447,264 441,264 438,271 428,275 427,279 418,282" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="796,766 790,769 788,785 809,779 809,769" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="777,927 789,933 796,946 802,943 804,949 811,946 812,936 822,935 806,927 801,933 796,932 796,927 784,930 782,922" fill="#a9a7a2" stroke="#6b6964" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="656,687 666,705 666,692 672,680 693,682 693,676 671,676 664,684 658,682" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="682,586 679,600 687,605 693,605 693,598 700,594 690,586" fill="#c7b08b" stroke="#8c7656" stroke-width="2" stroke-linejoin="round"/>
+<polyline points="640,594 690,603 731,619" fill="none" stroke="#8f8a80" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="822" y="574" font-size="18" font-weight="600" fill="#3b3730" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Buried Ruins</text>
+<path d="M238 321 L249 302 L260 321 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M135 279 L146 260 L157 279 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M317 830 L328 811 L339 830 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M564 608 L575 589 L586 608 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M700 841 L711 822 L722 841 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M787 838 L798 819 L809 838 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M778 662 L789 643 L800 662 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M710 536 L721 517 L732 536 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M726 439 L737 420 L748 439 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M772 466 L783 447 L794 466 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M747 410 L758 391 L769 410 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M854 490 L865 471 L876 490 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M544 449 L555 430 L566 449 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M774 379 L785 360 L796 379 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M721 358 L732 339 L743 358 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M574 343 L585 324 L596 343 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M369 211 L380 192 L391 211 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M203 427 L214 408 L225 427 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<path d="M354 592 L365 573 L376 592 Z" fill="#2e7d32" stroke="#ffffff" stroke-width="2"/>
+<circle cx="227" cy="291" r="5" fill="#3b3730"/>
+<circle cx="819" cy="442" r="5" fill="#3b3730"/>
+<circle cx="627" cy="468" r="5" fill="#3b3730"/>
+<circle cx="414" cy="549" r="5" fill="#3b3730"/>
+<circle cx="782" cy="940" r="5" fill="#3b3730"/>
+<circle cx="705" cy="814" r="5" fill="#3b3730"/>
+<circle cx="605" cy="334" r="5" fill="#3b3730"/>
+<circle cx="313" cy="197" r="5" fill="#3b3730"/>
+<circle cx="314" cy="480" r="5" fill="#3b3730"/>
+<circle cx="377" cy="553" r="5" fill="#3b3730"/>
+<circle cx="363" cy="163" r="5" fill="#3b3730"/>
+<circle cx="343" cy="837" r="5" fill="#3b3730"/>
+<circle cx="764" cy="746" r="5" fill="#3b3730"/>
+<circle cx="613" cy="801" r="5" fill="#3b3730"/>
+<circle cx="860" cy="805" r="5" fill="#3b3730"/>
+<text x="265" y="319" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert</text>
+<text x="162" y="277" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Northern Great Desert</text>
+<text x="312" y="828" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Exile&#39;s Passage</text>
+<text x="591" y="606" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Central Great Desert</text>
+<text x="695" y="839" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abandoned Overpass</text>
+<text x="814" y="836" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Way to the Solar Tower</text>
+<text x="805" y="660" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">South of Buried Ruins</text>
+<text x="737" y="534" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Debris-filled Entryway</text>
+<text x="737" y="457" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">West of Buried Ruins</text>
+<text x="783" y="502" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Crumbling Rooftop</text>
+<text x="774" y="408" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Buried Ruins Outskirts</text>
+<text x="865" y="508" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Middle Path between Ruins</text>
+<text x="571" y="447" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Oasis</text>
+<text x="801" y="377" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">North of Buried Ruins</text>
+<text x="732" y="318" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Underground Secret Passage</text>
+<text x="569" y="341" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abyss Levoire Entrance</text>
+<text x="396" y="209" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Twin Rocks</text>
+<text x="230" y="425" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert Outskirts</text>
+<text x="381" y="590" font-size="14" font-weight="600" fill="#1f4d22" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hypertube</text>
+<text x="227" y="243" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Tetrapod</text><text class="es" x="227" y="259" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Nave de EVE</text>
+<text x="835" y="448" font-size="16" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Opera House</text><text class="es" x="835" y="464" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Teatro (cúpula)</text>
+<text x="627" y="512" font-size="14" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Clyde</text><text class="es" x="627" y="528" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Pesca y tienda</text>
+<text x="414" y="519" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hypertube</text><text class="es" x="414" y="535" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Hipertubo</text>
+<text x="782" y="910" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Solar Tower</text><text class="es" x="782" y="926" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Torre solar</text>
+<text x="705" y="800" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Collapsed Overpass</text>
+<text x="605" y="286" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Abyss Levoire</text><text class="es" x="605" y="302" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Entrada</text>
+<text x="297" y="203" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Angel statue</text><text class="es" x="297" y="219" font-size="12" font-weight="500" fill="#4a463f" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Estatua del ángel</text>
+<text x="298" y="486" font-size="13" font-weight="700" fill="#1d1b18" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Giant statue</text><text class="es" x="298" y="502" font-size="12" font-weight="500" fill="#4a463f" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Estatua gigante</text>
+<text x="361" y="559" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Maintenance robots</text><text class="es" x="361" y="575" font-size="12" font-weight="500" fill="#4a463f" text-anchor="end" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Muro de los robots</text>
+<text x="363" y="149" font-size="14" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Twin Rocks</text>
+<text x="359" y="843" font-size="15" font-weight="700" fill="#1d1b18" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Xion</text><text class="es" x="359" y="859" font-size="12" font-weight="500" fill="#4a463f" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Entrada a Xion</text>
+<text x="764" y="716" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Quicksand</text><text class="es" x="764" y="732" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Arenas movedizas</text>
+<text x="613" y="771" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Petlos Plaza</text><text class="es" x="613" y="787" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Espectacular</text>
+<text x="860" y="775" font-size="12" font-weight="700" fill="#1d1b18" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Lesser Behemoth</text><text class="es" x="860" y="791" font-size="12" font-weight="500" fill="#4a463f" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Acantilado</text>
 <g transform="translate(950 70)"><circle r="30" fill="#fff" fill-opacity=".8" stroke="#3b3730"/><path d="M0 -24 L8 4 L0 -2 L-8 4 Z" fill="#a8361a"/><text y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#3b3730">N</text></g>
-<text x="500" y="985" font-size="15" font-weight="600" fill="#3b3730" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert · esquema aproximado, no oficial</text>
+<text x="16" y="988" font-size="15" font-weight="600" fill="#3b3730" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Great Desert · esquema aproximado, no oficial</text>
 </svg>

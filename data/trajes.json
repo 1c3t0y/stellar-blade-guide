@@ -51,8 +51,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -81,8 +81,8 @@
     "ppx-xion"
    ],
    "pos": {
-    "x": 151,
-    "y": 783,
+    "x": 710,
+    "y": 658,
     "precision": "aprox"
    }
   },
@@ -141,8 +141,8 @@
    ],
    "campamento": "cp-debris-filled-entryway-supply-camp",
    "pos": {
-    "x": 905,
-    "y": 625,
+    "x": 790,
+    "y": 512,
     "precision": "aprox"
    },
    "relacion": [
@@ -173,8 +173,8 @@
    ],
    "campamento": "cp-way-to-the-solar-tower-supply-camp",
    "pos": {
-    "x": 805,
-    "y": 765,
+    "x": 818,
+    "y": 854,
     "precision": "aprox"
    },
    "relacion": [
@@ -205,8 +205,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 769,
-    "y": 183,
+    "x": 787,
+    "y": 220,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -238,8 +238,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 455,
-    "y": 375,
+    "x": 542,
+    "y": 466,
     "precision": "aprox"
    },
    "relacion": [
@@ -268,8 +268,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -294,8 +294,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -320,8 +320,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -442,8 +442,8 @@
    ],
    "campamento": "cp-twin-rocks-supply-camp",
    "pos": {
-    "x": 375,
-    "y": 150,
+    "x": 343,
+    "y": 227,
     "precision": "aprox"
    },
    "relacion": [
@@ -495,8 +495,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 783,
-    "y": 105,
+    "x": 768,
+    "y": 135,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -525,8 +525,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -550,8 +550,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -578,8 +578,8 @@
    ],
    "contrasena": "βθαλδζ",
    "pos": {
-    "x": 81,
-    "y": 753,
+    "x": 126,
+    "y": 844,
     "precision": "aprox"
    },
    "campamento": "cp-western-great-canyon-supply-camp",
@@ -641,8 +641,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -673,8 +673,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 560,
-    "y": 430,
+    "x": 672,
+    "y": 398,
     "precision": "aprox"
    }
   },
@@ -731,8 +731,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -789,8 +789,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -931,8 +931,8 @@
     "ppx-xion"
    ],
    "pos": {
-    "x": 459,
-    "y": 563,
+    "x": 430,
+    "y": 516,
     "precision": "aprox"
    }
   },
@@ -991,8 +991,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 193,
-    "y": 280,
+    "x": 182,
+    "y": 368,
     "precision": "aprox"
    },
    "campamento": "cp-barren-land-legion-camp",
@@ -1120,8 +1120,8 @@
     "ppx-wl"
    ],
    "pos": {
-    "x": 948,
-    "y": 500,
+    "x": 876,
+    "y": 604,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp",
@@ -1152,8 +1152,8 @@
    ],
    "etiqueta": "Deluxe",
    "pos": {
-    "x": 212,
-    "y": 790,
+    "x": 654,
+    "y": 681,
     "precision": "aprox"
    }
   },
@@ -1261,8 +1261,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 455,
-    "y": 375,
+    "x": 542,
+    "y": 466,
     "precision": "aprox"
    },
    "relacion": [
@@ -1382,8 +1382,8 @@
    ],
    "campamento": "cp-twin-rocks-supply-camp",
    "pos": {
-    "x": 375,
-    "y": 150,
+    "x": 343,
+    "y": 227,
     "precision": "aprox"
    },
    "relacion": [
@@ -1432,8 +1432,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 769,
-    "y": 183,
+    "x": 787,
+    "y": 220,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -1462,8 +1462,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -1518,8 +1518,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -1544,8 +1544,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -1591,8 +1591,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 783,
-    "y": 105,
+    "x": 768,
+    "y": 135,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -1621,8 +1621,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -1648,8 +1648,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -1674,8 +1674,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -1742,8 +1742,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -1833,8 +1833,8 @@
    ],
    "discrepancia": "Las guías no coinciden en cuándo aparece el patrón en la tienda de Roxanne: unas dicen después de Abyss Levoire y otras al volver de Spire 4.",
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -1881,8 +1881,8 @@
     "ppx-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -1939,8 +1939,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 193,
-    "y": 280,
+    "x": 182,
+    "y": 368,
     "precision": "aprox"
    },
    "campamento": "cp-barren-land-legion-camp",
@@ -1969,8 +1969,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 948,
-    "y": 500,
+    "x": 876,
+    "y": 604,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp",
@@ -2060,8 +2060,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 455,
-    "y": 585,
+    "x": 453,
+    "y": 538,
     "precision": "aprox"
    }
   },
@@ -2088,8 +2088,8 @@
    ],
    "campamento": "cp-way-to-the-solar-tower-supply-camp",
    "pos": {
-    "x": 805,
-    "y": 765,
+    "x": 818,
+    "y": 854,
     "precision": "aprox"
    },
    "relacion": [
@@ -2120,8 +2120,8 @@
    ],
    "campamento": "cp-debris-filled-entryway-supply-camp",
    "pos": {
-    "x": 905,
-    "y": 625,
+    "x": 790,
+    "y": 512,
     "precision": "aprox"
    },
    "relacion": [
@@ -2198,8 +2198,8 @@
     "steam-iron"
    ],
    "pos": {
-    "x": 948,
-    "y": 500,
+    "x": 876,
+    "y": 604,
     "precision": "aprox"
    },
    "campamento": "cp-junkyard-supply-camp",
@@ -2227,8 +2227,8 @@
     "steam-iron"
    ],
    "pos": {
-    "x": 808,
-    "y": 770,
+    "x": 821,
+    "y": 858,
     "precision": "aprox"
    },
    "campamento": "cp-way-to-the-solar-tower-supply-camp"
@@ -2277,8 +2277,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 455,
-    "y": 375,
+    "x": 542,
+    "y": 466,
     "precision": "aprox"
    },
    "relacion": [
@@ -2571,8 +2571,8 @@
    ],
    "campamento": "cp-debris-filled-entryway-supply-camp",
    "pos": {
-    "x": 905,
-    "y": 625,
+    "x": 790,
+    "y": 512,
     "precision": "aprox"
    },
    "relacion": [
@@ -2632,8 +2632,8 @@
     "steam-iron"
    ],
    "pos": {
-    "x": 769,
-    "y": 183,
+    "x": 787,
+    "y": 220,
     "precision": "aprox"
    },
    "campamento": "cp-scrap-yard-entrance-supply-camp",
@@ -2681,8 +2681,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 448,
-    "y": 522,
+    "x": 359,
+    "y": 723,
     "precision": "aprox"
    },
    "campamento": "cp-hidden-path-supply-camp"
@@ -2729,8 +2729,8 @@
    ],
    "discrepancia": "Algunas guías dicen que solo sale en NG++; la guía de Steam de Iron lo pone en la tienda de Roxanne con afinidad 3, sin pedir NG++.",
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -2774,8 +2774,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 448,
-    "y": 522,
+    "x": 359,
+    "y": 723,
     "precision": "aprox"
    },
    "campamento": "cp-hidden-path-supply-camp"
@@ -2800,8 +2800,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 448,
-    "y": 522,
+    "x": 359,
+    "y": 723,
     "precision": "aprox"
    },
    "campamento": "cp-hidden-path-supply-camp"
@@ -2847,8 +2847,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -2892,8 +2892,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -2917,8 +2917,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 490,
-    "y": 505,
+    "x": 399,
+    "y": 458,
     "precision": "aprox"
    }
   },
@@ -2942,8 +2942,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 448,
-    "y": 522,
+    "x": 359,
+    "y": 723,
     "precision": "aprox"
    },
    "campamento": "cp-hidden-path-supply-camp"
@@ -3010,8 +3010,8 @@
     "gr-trajes"
    ],
    "pos": {
-    "x": 448,
-    "y": 522,
+    "x": 359,
+    "y": 723,
     "precision": "aprox"
    },
    "campamento": "cp-hidden-path-supply-camp"
@@ -3139,8 +3139,8 @@
    "discrepancia": "La guía de Steam de Iron dice que hay rumores de que no hace falta llevar puesto Ocean Maid y un comentario dice que salió de una caja resistente (sturdy box), no de la caja vieja.",
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 500,
-    "y": 420,
+    "x": 579,
+    "y": 502,
     "precision": "aprox"
    }
   },
@@ -3208,8 +3208,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 560,
-    "y": 430,
+    "x": 672,
+    "y": 398,
     "precision": "aprox"
    }
   },
@@ -3234,8 +3234,8 @@
    ],
    "campamento": "cp-oasis-supply-camp",
    "pos": {
-    "x": 560,
-    "y": 430,
+    "x": 672,
+    "y": 398,
     "precision": "aprox"
    }
   },

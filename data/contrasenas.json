@@ -12,8 +12,8 @@
     "Abre el cofre sumergido del Oasis (caja #53), donde está Cybernetic Bondage."
    ],
    "pos": {
-    "x": 258,
-    "y": 632,
+    "x": 400,
+    "y": 569,
     "precision": "aprox"
    },
    "contrasena": "λλλλαθ",
@@ -40,8 +40,8 @@
     "Abre una de las cajas de lo alto de la Solar Tower (caja #16)."
    ],
    "pos": {
-    "x": 575,
-    "y": 700,
+    "x": 675,
+    "y": 813,
     "precision": "aprox"
    },
    "contrasena": "μηζεεγ",
@@ -67,8 +67,8 @@
     "Abre la reja cerrada de Xion junto a las escaleras que bajan a Sisters' Junk."
    ],
    "pos": {
-    "x": 694,
-    "y": 930,
+    "x": 791,
+    "y": 943,
     "precision": "aprox"
    },
    "contrasena": "ηαεδγγ",
@@ -90,8 +90,8 @@
     "Abre la caja #47, en un edificio roto al sureste del campamento North of Buried Ruins."
    ],
    "pos": {
-    "x": 840,
-    "y": 372,
+    "x": 820,
+    "y": 447,
     "precision": "aprox"
    },
    "contrasena": "ηηαμμδ",
@@ -117,8 +117,8 @@
     "Abre la caja #56."
    ],
    "pos": {
-    "x": 765,
-    "y": 265,
+    "x": 789,
+    "y": 343,
     "precision": "aprox"
    },
    "contrasena": "λβιιδα",
@@ -275,8 +275,8 @@
    "nombre_en": "Box #6 Passcode",
    "region": "xion",
    "pos": {
-    "x": 517,
-    "y": 181,
+    "x": 289,
+    "y": 189,
     "precision": "aprox"
    },
    "pasos": [
@@ -297,8 +297,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 97,
-    "y": 781,
+    "x": 128,
+    "y": 869,
     "precision": "aprox"
    },
    "pasos": [
@@ -319,8 +319,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 596,
-    "y": 47,
+    "x": 543,
+    "y": 48,
     "precision": "aprox"
    },
    "pasos": [
@@ -345,8 +345,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 788,
-    "y": 255,
+    "x": 808,
+    "y": 344,
     "precision": "aprox"
    },
    "pasos": [
@@ -367,8 +367,8 @@
    "region": "wasteland",
    "campamento": "cp-bus-stop-legion-camp",
    "pos": {
-    "x": 893,
-    "y": 435,
+    "x": 892,
+    "y": 535,
     "precision": "aprox"
    },
    "pasos": [

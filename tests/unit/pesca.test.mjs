@@ -43,8 +43,8 @@ test('each fish shows up nearby in every region where it is caught, at the close
   const koi = catalog.BY_ID.get('p-koi');
   for (const region of ['xion', 'wasteland', 'eidos-7']) assert.equal(effectivePos(koi, {}, catalog, region).region, region);
   const en = (origen) => nearby(catalog, p, { region: 'wasteland', origen, categorias: ['pez'] }).items.find((x) => x.it.id === 'p-koi').pos.lugar;
-  assert.equal(en({ x: 170, y: 260 }), 'lp-wasteland-cueva');
-  assert.equal(en({ x: 850, y: 660 }), 'lp-wasteland-planta');
+  assert.equal(en({ x: 172, y: 330 }), 'lp-wasteland-cueva');
+  assert.equal(en({ x: 880, y: 770 }), 'lp-wasteland-planta');
 });
 
 test('cross-checks the fish in datos-banco-eve.json (if present on this machine)', (t) => {

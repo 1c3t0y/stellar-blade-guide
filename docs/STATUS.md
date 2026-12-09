@@ -65,7 +65,7 @@ Besides the collectibles, the guide covers these categories, which don't depend 
 ## Data status
 
 <!-- STATUS:START -->
-Each cell: **items / with location / verified**. Generated on 2026-12-08.
+Each cell: **items / with location / verified**. Generated on 2026-12-09.
 
 | Region | Outfits | Cans | Camps | Beta Cores | Body Cores | Fish | Stellar Tears | Bone-Wrenches | Side quests | Bulletin board requests | Passcodes | Photo challenges | Exospines | Tumbler modules | Drone modules | Weapon Cores | Documents | Memory sticks | Naytiba data | Supply boxes | Boss Challenge | Trophies | Total |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -89,6 +89,7 @@ Each cell: **items / with location / verified**. Generated on 2026-12-08.
 ## Decisions
 
 - **Coordinates:** the Wand and MapGenie pages include coordinates in their data. They aren't used, not even transformed. Points are placed by hand from text descriptions, and players can correct them with their own background and edit mode.
+- **The Great Desert, Wasteland and Xion follow the in-game map** (decision by the repository's owner, 2026-12-08). Each schematic's outline is our own: it was taken and simplified from screenshots of the in-game map that the owner took, and the screenshots aren't in the repository. The camps were placed by eye on the owner's screenshots of an interactive fan map with icons. That's the exception to the rule above: the position seen in the image was used, though not the site's data or coordinates. Every other point moved with its camp (same distance and direction, at the new scale), or with the nearby camps if it was far from all of them. In `maps/spec/*.json`, `area` is the rectangle of the schematic that a full screenshot of the map covers: with it, such a screenshot is aligned from the start.
 - **Trophy names:** the only official Spanish list that could be read is the one from Spain (Eliteguías: "Vuelta a la Colonia", "Coste de los recuerdos perdidos", "Técnica minuciosa"). The Latin American names used by the previous version of this guide ("Regreso a la Colonia", "Costo de los recuerdos perdidos") couldn't be verified. Each trophy stores both, and the old IDs remain as aliases so earlier progress is imported without losing marks.
 - **Final area:** it's a region of its own in the guide, even though PowerPyx counts it inside Xion and Wasteland.
 - **Fish and passcode IDs:** fish use `p-<slug of the English name>`, like the "Banco de datos de EVE". Passcodes, which used `p-`, moved to `pw-`. The previous IDs (`fi-…`, `p-gd-1`, etc.) remain as aliases and are translated when importing and when loading saved progress.
@@ -106,10 +107,12 @@ Each cell: **items / with location / verified**. Generated on 2026-12-08.
 - **Stellar Tear codes:** the location is verified with Sportskeeda, but each code comes only from the previous version of this guide.
 - **No map point:** the entrance to Matrix 11 in the Great Desert, the Eidos 7 library, the Wasteland Villa and everything in the final area. No text source says where they are.
 - **Quests without details:** First Customer, Angel of Death, I Won't Forget You, Stubbornness, Fallen Angel and Siren's Song only appear in lists; the guide says where they are accepted, but not their reward.
-- **All positions are approximate:** they were placed by hand from text descriptions. The way to improve them is edit mode and sending corrections.
+- **All positions are approximate:** they were placed by hand from text descriptions, or by eye on screenshots in the Great Desert, Wasteland and Xion. The way to improve them is edit mode and sending corrections.
+- **Which camp each icon is** in the Great Desert and Wasteland was deduced from the text descriptions and is unverified, above all in the Buried Ruins, where there are eight close together. Great Desert Supply Camp couldn't be seen in the screenshot and stayed where the previous schematic had it, adjusted to the nearby camps. Central Great Desert Supply Camp couldn't be seen either and is south of the Oasis, as the sources say. Hypertube Legion Camp is where the player put it in their alignment. In Xion, the places (shops, bulletin board, exits) were placed by the city's shape; the shops sit on shop icons, but which is which isn't known.
 
 ## Log
 
+- 2026-12-08: the Great Desert, Wasteland and Xion look like the in-game map. The outline was taken, simplified, from the player's screenshots; the camps were placed by eye on a screenshot with icons and every point moved with its camp. Each schematic says which part a full screenshot of the map covers (`area`), so with such a screenshot the points land almost in place without adjusting anything. New test: no point of those regions falls outside the outline.
 - 2026-12-08: map icons that are easier to read. Each category has its own pictogram, white on its color, with a white edge and a dark halo so it shows on the schematic and on a dark screenshot. The legend under the map says what each icon is, only for the categories on screen. The pictograms are original, not the game's.
 - 2026-12-08: Undo button on the map. It reverts the region's point changes one at a time: dragged points and camps, placed places, the map's area and pins. Camps moved on the image had no way back; their card now has "Back to the guide's position".
 - 2026-12-08: Claude setup fixed after a from-scratch test. The files are downloaded from a GitHub Release (`index.html`, `conocimiento.zip`, `knowledge.zip`), with no GitHub account and no Actions. It now explains Claude's two kinds of project, says to upload only `index.html` and to choose the playthrough type before importing, explains what sharing your artifact gives compared with each person publishing their own copy, and how to update the artifact. Confirmed: a regular Claude chat publishes the artifact.

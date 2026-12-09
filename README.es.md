@@ -111,7 +111,7 @@ El estado detallado, con lo que falta y lo que no se pudo verificar, está en [d
 - **Nombres:** objetos, lugares y campamentos en inglés, como aparecen en el juego, con el español al lado. Los trofeos usan su nombre oficial en español (el de España; los latinoamericanos no se pudieron verificar).
 - **"Sin verificar":** solo una fuente lo menciona, o las fuentes no coinciden. Cada ficha lo dice y enlaza sus fuentes.
 - **"Las fuentes no coinciden":** la ficha explica en qué difieren, en lugar de elegir una versión en silencio.
-- **Puntos del mapa:** los dibujé a mano sobre esquemas propios a partir de descripciones de texto. Por eso son aproximados. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
+- **Puntos del mapa:** son aproximados. En Great Desert, Wasteland y Xion, el esquema sigue la forma del mapa del juego (un contorno propio, simplificado a partir de capturas), los campamentos se ubicaron a ojo sobre capturas del mapa y el resto de los puntos va junto a su campamento. En las demás regiones, los dibujé a mano sobre esquemas propios a partir de descripciones de texto. En las regiones lineales (sin mapa en el juego), el esquema es una ruta: sigue el orden del recorrido, no la geografía.
 
 ## Otras formas: computadora y celular
 
@@ -130,7 +130,7 @@ La guía no incluye imágenes del juego, pero puedes usar las tuyas. Xion, Waste
 1. Toma una captura del mapa del juego, lo más alejado que se pueda. Para pasarla del PS5 a tu celular o computadora, tienes dos opciones:
    - activa la subida automática en los ajustes de capturas del PS5 y descárgala desde la [PlayStation App](https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/), que la guarda 14 días;
    - o cópiala a una USB desde la [galería de medios](https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/).
-2. En **Mapa → Fondo propio**, cárgala. Los puntos aparecen encima de inmediato, aproximados.
+2. En **Mapa → Fondo propio**, cárgala. Los puntos aparecen encima de inmediato, aproximados. Los esquemas de estas tres regiones siguen la forma del mapa del juego, así que si tu captura muestra el mapa completo y poco más, los campamentos caen casi en su lugar desde el principio.
 3. **Opcional:** si tu captura tiene bordes o menús, toca **Acomodar puntos → Marcar el área del mapa** y toca dos esquinas del mapa.
 4. **Mientras juegas:** cuando reconozcas un campamento en tu imagen, acomódalo. Puedes hacerlo de dos formas:
    - en **Acomodar puntos**, elígelo y toca dónde está;

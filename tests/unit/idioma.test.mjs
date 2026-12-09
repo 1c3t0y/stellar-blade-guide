@@ -57,7 +57,7 @@ test('"Take it to Claude" and the tools speak English', () => {
   const text = buildHandoffText({ catalog: catEN, progress, region: 'great-desert', campamento: 'cp-crumbling-rooftop-legion-camp' });
   assert.match(text, /First playthrough/);
   assert.match(text, /What's next from where I am\?/);
-  assert.match(text, /c-starwell · Starwell · Can · /);
+  assert.match(text, /c-johnson-s-highball-ginger · Johnson's Highball Ginger · Can · /);
   assert.doesNotMatch(text.replace(/Café/g, ''), /[áéíóúñ¿¡]|campamento| sin /);
   assert.match(decodeURIComponent(claudeUrl('x'.repeat(13000)).url), /Paste here/);
   const T = Object.fromEntries(createTools({ catalog: catEN, progress, confirm: async () => true, show: () => ({}) }).map((x) => [x.name, x]));

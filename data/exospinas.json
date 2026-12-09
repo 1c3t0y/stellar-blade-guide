@@ -11,8 +11,8 @@
     "Dentro de la caja #14, al final del puente del campamento Abandoned Overpass."
    ],
    "pos": {
-    "x": 702,
-    "y": 740,
+    "x": 778,
+    "y": 845,
     "precision": "aprox"
    },
    "fuentes": [
@@ -30,8 +30,8 @@
     "Dentro de la caja #64, en la plataforma de metal cerca de la estatua gigante."
    ],
    "pos": {
-    "x": 263,
-    "y": 615,
+    "x": 404,
+    "y": 555,
     "precision": "aprox"
    },
    "fuentes": [
@@ -112,8 +112,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 289,
-    "y": 403,
+    "x": 124,
+    "y": 778,
     "precision": "aprox"
    },
    "pasos": [
@@ -134,8 +134,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 141,
-    "y": 397,
+    "x": 291,
+    "y": 382,
     "precision": "aprox"
    },
    "pasos": [
@@ -156,8 +156,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 823,
-    "y": 800,
+    "x": 872,
+    "y": 867,
     "precision": "aprox"
    },
    "pasos": [
