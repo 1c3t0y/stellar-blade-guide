@@ -13,5 +13,6 @@ mi-progreso*.json
 /CONTEXTO.md
 /PROMPT.md
 /datos-banco-eve.json
-# Compressed backups
+# Compressed backups (except the downloads, which are part of the repo)
 *.zip
+!descargas/*.zip

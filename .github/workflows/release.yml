@@ -32,7 +32,7 @@ jobs:
       - name: Files for the release (descargas/, checked against the code)
         run: |
           node scripts/descargas.mjs
-          git diff --exit-code --stat -- descargas/ || { echo "::error::descargas/ is out of date: run npm run descargas and commit the result"; exit 1; }
+          git status --porcelain --ignored -- descargas/; test -z "$(git status --porcelain --ignored -- descargas/)" || { echo "::error::descargas/ is out of date or not committed: run npm run descargas and commit the result"; exit 1; }
           unzip -l descargas/conocimiento.zip
           unzip -l descargas/knowledge.zip
       - name: Publish
