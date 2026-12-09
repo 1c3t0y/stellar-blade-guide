@@ -112,6 +112,7 @@ Cada celda: **objetos / con ubicación / verificados**. Generado el 2026-12-09.
 
 ## Bitácora
 
+- 2026-12-09: dentro de Claude, el Inicio también se abre cuando las marcas llegan de la cuenta después de abrir la guía (el almacenamiento del navegador puede empezar vacío), si el jugador no ha empezado a hacer algo. El repositorio es público y la guía se publica en GitHub Pages.
 - 2026-12-09: **perfiles de seguimiento**. Cada partida sigue un solo perfil (antes Platino y Todos los trajes se podían sumar, y al elegir Platino se marcaba solo el de trajes). La guía trae Todo, Platino, Todos los trajes y Banco de datos de EVE (trofeos, trajes, latas, Stellar Tears, retos de fotos y peces); el jugador crea, edita y borra los suyos (nombre, descripción, categorías) o hace su versión de uno de la guía. Se guardan con el progreso y se sincronizan. El filtro ahora es estricto: la búsqueda y la Lista ya no muestran lo que queda fuera, y Claude solo responde sobre lo que incluye el perfil (sus herramientas solo devuelven eso y no marcan lo demás). Los campamentos siguen en el mapa como referencia. Las selecciones del formato anterior se convierten en el perfil de la guía igual o en uno propio, «Mi selección».
 - 2026-12-09: nuevo campamento **Xion Helipad Supply Camp** (punto de Wand). El trofeo pide 89 y la guía ya tenía 89 sin Xion; una guía de trofeos supone que los de Xion no cuentan (sin verificar).
 - 2026-12-09: el mapa tiene un botón ⌖ junto al zoom para centrarlo y volver a ver toda la región.

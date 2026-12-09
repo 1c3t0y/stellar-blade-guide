@@ -86,11 +86,25 @@ function start() {
   // The home screen opens once per visit (not on reloads), if there's progress to summarize.
   const nuevaVisita = !sessionGet(KEYS.inicio);
   sessionSet(KEYS.inicio, '1');
-  const conMarcas = app.progress.perfiles.some((p) => Object.keys(p.checked).length);
-  if (nuevaVisita && conMarcas && app.ui.inicio !== false) inicial = 'inicio';
+  const conMarcas = () => app.progress.perfiles.some((p) => Object.keys(p.checked).length);
+  const quiereInicio = nuevaVisita && app.ui.inicio !== false;
+  if (quiereInicio && conMarcas()) inicial = 'inicio';
   else if (inicial === 'inicio' && nuevaVisita) inicial = app.ui.donde || 'lista';
   document.getElementById('ir-inicio').addEventListener('click', (e) => { e.preventDefault(); setView('inicio', { focus: true }); });
   setView(inicial);
+  // Inside Claude the browser's storage may start empty and the marks arrive from the account a moment later:
+  // then the home screen opens, as long as the player hasn't started doing something.
+  if (quiereInicio && inicial !== 'inicio') {
+    let quieto = true;
+    const mover = () => { quieto = false; };
+    document.addEventListener('pointerdown', mover, { once: true, capture: true });
+    document.addEventListener('keydown', mover, { once: true, capture: true });
+    const off = app.progress.onChange((reason) => {
+      if (reason !== 'nube') return;
+      off();
+      if (quieto && app.ui.vista === inicial && conMarcas()) setView('inicio');
+    });
+  }
   connectCloud();
 
   if (import.meta.env.MODE !== 'single' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {

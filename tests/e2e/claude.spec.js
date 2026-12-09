@@ -295,3 +295,24 @@ test('Claude tab on the web: opens in the list; the tab has "Llevar a Claude" wi
   await page.click('#dlg-claude-btn');
   await expect(page.locator('#hc-pregunta')).toHaveValue(/Starwell.*\(c-starwell\)/);
 });
+
+test('inside Claude, marks that arrive from the account open the home screen, unless the player already started', async ({ page, context }) => {
+  const cuenta = { perfiles: [{ id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 'c-starwell': true, 's-base-black-wave': true } }], perfilActivo: 'p1', checked: { 'c-starwell': true, 's-base-black-wave': true } };
+  // The browser's storage starts empty and the account answers a moment later.
+  await context.addInitScript((d) => { window.__leer = () => new Promise((r) => setTimeout(() => r(d), 600)); }, cuenta);
+  await page.addInitScript(mockClaude(), { mode: 'ok' });
+  await page.goto(SINGLE);
+  await expect(page.locator('#view-claude')).toBeVisible();
+  await expect(page.locator('#view-inicio')).toBeVisible();
+  await expect(page.locator('#view-inicio')).toContainText('¡Hola de nuevo!');
+  await expect(page.locator('#view-inicio')).toContainText('2 / ');
+  // A new visit where the player taps a tab before the account answers: it stays there.
+  const p2 = await context.newPage();
+  await p2.addInitScript(mockClaude(), { mode: 'ok' });
+  await p2.goto(SINGLE);
+  await p2.click('.tabs button[data-view=lista]');
+  await expect(p2.locator('#f-cat')).toBeVisible();
+  await p2.waitForTimeout(1000);
+  await expect(p2.locator('#view-lista')).toBeVisible();
+  await expect(p2.locator('#view-inicio')).toBeHidden();
+});

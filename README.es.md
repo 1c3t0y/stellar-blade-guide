@@ -119,7 +119,7 @@ El estado detallado, con lo que falta y lo que no se pudo verificar, está en [d
 
 Sin Claude, la guía también funciona como página web. Ahí el progreso se queda en cada dispositivo y no aparece el panel "Pregúntale a la guía".
 
-- **En el navegador:** abre la página de GitHub Pages del repositorio (`https://<usuario>.github.io/<repositorio>/`), disponible cuando el repositorio es público.
+- **En el navegador:** abre https://1c3t0y.github.io/stellar-blade-guide/ (en un fork, `https://<usuario>.github.io/<repositorio>/`, si el repositorio es público).
 - **Instalada en iPhone (Safari):** abre esa página, toca Compartir (el cuadro con la flecha hacia arriba) y elige "Agregar a pantalla de inicio".
 - **Instalada en Android (Chrome):** abre esa página, toca ⋮ y elige "Instalar app" (o "Agregar a pantalla principal").
 
