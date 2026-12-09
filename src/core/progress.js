@@ -160,7 +160,8 @@ export class Progress {
   }
 
   onChange(fn) { this.listeners.add(fn); return () => this.listeners.delete(fn); }
-  emit(reason) { this.state.updatedAt = Date.now(); for (const fn of this.listeners) fn(reason); }
+  /** `data`: for 'set', the IDs that changed and whether they were marked ({ ids, value }). */
+  emit(reason, data) { this.state.updatedAt = Date.now(); for (const fn of this.listeners) fn(reason, data); }
 
   get perfiles() { return this.state.perfiles; }
   get active() { return this.state.perfiles.find((p) => p.id === this.state.perfilActivo) || this.state.perfiles[0]; }
@@ -195,7 +196,7 @@ export class Progress {
     const c = this.active.checked;
     const had = !!c[id];
     if (value) c[id] = true; else delete c[id];
-    if (had !== !!value) this.emit('set');
+    if (had !== !!value) this.emit('set', { ids: [id], value: !!value });
     return had !== !!value;
   }
 
@@ -211,7 +212,7 @@ export class Progress {
       if (value) c[id] = true; else delete c[id];
       if (had !== !!value) cambiados.push(id);
     }
-    if (cambiados.length) this.emit('set');
+    if (cambiados.length) this.emit('set', { ids: cambiados, value: !!value });
     return { cambiados, desconocidos };
   }
 

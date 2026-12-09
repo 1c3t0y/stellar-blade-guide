@@ -49,4 +49,5 @@ export const KEYS = {
   puntos: 'sbg.puntos.v1',
   sync: 'sbg.sync.v1',
   vista: 'sbg.vista',
+  inicio: 'sbg.inicio', // set once the home screen had its chance in this visit
 };

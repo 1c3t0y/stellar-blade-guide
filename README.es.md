@@ -11,6 +11,7 @@ Una guía interactiva, en español y en inglés, para llegar al 100% de Stellar 
 - **Mapas esquemáticos propios** de cada región, con cada punto marcado como aproximado o confirmado, modo edición para corregir puntos y agregar pines, y la opción de ver los puntos encima de tu propia captura del mapa del juego.
 - **"Cerca de mí"**: tocas el mapa o eliges un campamento y te lista lo que te falta alrededor, del más cercano al más lejano.
 - **Varias partidas** (primera, NG+, NG++…) con progreso separado; lo que se acumula entre partidas (latas, campamentos, trajes, banco de datos, peces) se cuenta solo.
+- **Pantalla de inicio** al abrir la guía: tu avance, lo último que marcaste, dónde te quedaste y qué te falta por ahí, con un botón para seguir donde te quedaste. Para volver a ella, toca el título de la guía.
 - **Elige qué seguir** en cada partida: todo (100%), solo el platino, todos los trajes o las categorías que quieras (por ejemplo, platino + Body Cores). La Lista, el Mapa, Cerca y el Progreso muestran solo eso; si buscas algo por nombre, aparece igual.
 - **Español e inglés**: el botón **ES / EN** de arriba cambia toda la guía, sin recargar y sin tocar tu progreso.
 - **Modo sin spoilers**: eliges hasta qué región vas y se ocultan jefes, regiones y finales posteriores.

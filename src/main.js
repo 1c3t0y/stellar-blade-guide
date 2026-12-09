@@ -11,9 +11,10 @@ import { initNearbyView, refreshNearbyView } from './ui/nearby-view.js';
 import { initProgressView, render as renderProgress } from './ui/progress-view.js';
 import { initSettings, render as renderSettings, applyTheme } from './ui/settings.js';
 import { initClaude } from './claude/index.js';
+import { initHome, render as renderHome } from './ui/home.js';
 import { connectCloud } from './cloud.js';
 
-const VIEWS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
+const VIEWS = ['inicio', 'claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
 
 function setView(v, { focus = false } = {}) {
   if (!VIEWS.includes(v)) v = 'lista';
@@ -31,6 +32,7 @@ function setView(v, { focus = false } = {}) {
   if (v === 'cerca') refreshNearbyView();
   if (v === 'progreso') renderProgress();
   if (v === 'mas') renderSettings();
+  if (v === 'inicio') renderHome();
   if (focus) document.getElementById('main').focus({ preventScroll: true });
   window.scrollTo(0, 0);
 }
@@ -78,7 +80,17 @@ function start() {
   app.on('idioma', () => { translatePage(); setView(app.ui.vista); }); // after every view has rebuilt itself
   // Inside Claude, each visit starts in the Claude tab; a reload stays where the player was.
   // On the web, where Claude can't answer in the page, it opens the last tab.
-  setView(enArtifact() ? sessionGet(KEYS.vista) || 'claude' : app.ui.vista);
+  let inicial = enArtifact() ? sessionGet(KEYS.vista) || 'claude' : app.ui.vista;
+  if (!VIEWS.includes(inicial)) inicial = 'lista';
+  initHome(document.querySelector('#view-inicio .content'), app.ui.donde || (inicial === 'inicio' ? 'lista' : inicial));
+  // The home screen opens once per visit (not on reloads), if there's progress to summarize.
+  const nuevaVisita = !sessionGet(KEYS.inicio);
+  sessionSet(KEYS.inicio, '1');
+  const conMarcas = app.progress.perfiles.some((p) => Object.keys(p.checked).length);
+  if (nuevaVisita && conMarcas && app.ui.inicio !== false) inicial = 'inicio';
+  else if (inicial === 'inicio' && nuevaVisita) inicial = app.ui.donde || 'lista';
+  document.getElementById('ir-inicio').addEventListener('click', (e) => { e.preventDefault(); setView('inicio', { focus: true }); });
+  setView(inicial);
   connectCloud();
 
   if (import.meta.env.MODE !== 'single' && 'serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {

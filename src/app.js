@@ -14,6 +14,9 @@ const UI_DEFAULT = {
   spoiler: null, // null = no limit; number = order of the last visible region
   tema: 'auto',
   idioma: null, // 'es' | 'en'; null = first visit, detected below
+  inicio: true, // show the home screen (progress summary) when opening the guide
+  donde: null, // the last screen used other than home: "Seguir donde me quedé" goes back there
+  ultimas: [], // [{id, p: playthrough, at}] the last marks on this device, newest first
 };
 
 function loadUI() {
@@ -115,6 +118,17 @@ export const app = {
 };
 
 app.setIdioma(idiomaInicial(app.ui));
+
+// The last things marked (only on this device), for "La última vez" on the home screen.
+const ULTIMAS = 8;
+app.progress.onChange((reason, data) => {
+  if (reason !== 'set' || !data) return;
+  const perfil = app.progress.active.id;
+  let u = (app.ui.ultimas || []).filter((x) => !(x.p === perfil && data.ids.includes(x.id)));
+  if (data.value) u = [...data.ids.slice(-ULTIMAS).reverse().map((id) => ({ id, p: perfil, at: Date.now() })), ...u];
+  app.ui.ultimas = u.slice(0, ULTIMAS);
+  app.saveUI();
+});
 
 app.progress.onChange(() => {
   const ok = writeJSON(KEYS.progreso, app.progress.state);

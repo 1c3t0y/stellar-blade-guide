@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import fs from 'node:fs';
 import path from 'node:path';
+import AxeBuilder from '@axe-core/playwright';
 import { SINGLE, PAGES, ROOT, watch } from './helpers.js';
 
 const VISTAS = ['claude', 'lista', 'mapa', 'cerca', 'progreso', 'mas'];
@@ -160,4 +161,40 @@ test('what to track: platinum hides what no trophy asks for, a search still find
   await page.click('#seg-todo');
   await page.click('.tabs button[data-view=lista]');
   await expect(page.locator('.list-summary')).not.toContainText('que no sigues');
+});
+
+test('home: a new visit with progress opens a summary, "last time" and the way back; reloads and the setting skip it', async ({ page, context }) => {
+  await page.goto(SINGLE);
+  await expect(page.locator('#view-lista')).toBeVisible(); // nothing marked: no home screen
+  await page.fill('#f-q', 'Starwell');
+  await page.locator('#cb-c-starwell').check();
+  await page.click('.tabs button[data-view=mapa]');
+  await page.selectOption('#m-region', 'great-desert');
+  await page.reload();
+  await expect(page.locator('#view-mapa')).toBeVisible(); // a reload stays where it was
+  // A new visit (new tab, new session).
+  const p2 = await context.newPage();
+  await p2.goto(SINGLE);
+  await expect(p2.locator('#view-inicio')).toBeVisible();
+  await expect(p2.locator('#view-inicio')).toContainText('¡Hola de nuevo!');
+  await expect(p2.locator('#view-inicio')).toContainText('Starwell');
+  await expect(p2.locator('#view-inicio')).toContainText('hace un momento');
+  await expect(p2.locator('#view-inicio')).toContainText('Estabas en el Mapa de Great Desert');
+  await expect(p2.locator('#view-inicio')).toContainText('Te falta en Great Desert');
+  const r = await new AxeBuilder({ page: p2 }).withTags(['wcag2a', 'wcag2aa']).analyze();
+  expect(r.violations.map((x) => x.id)).toEqual([]);
+  await p2.click('#inicio-seguir');
+  await expect(p2.locator('#view-mapa')).toBeVisible();
+  // The title goes back home; "Qué me falta cerca" opens Nearby on the item's camp.
+  await p2.click('#ir-inicio');
+  await expect(p2.locator('#view-inicio')).toBeVisible();
+  await p2.click('#inicio-cerca');
+  await expect(p2.locator('#view-cerca')).toBeVisible();
+  await expect(p2.locator('#c-camp')).not.toHaveValue('');
+  // Turned off, the next visit opens where the player was.
+  await p2.click('#ir-inicio');
+  await p2.uncheck('#inicio-mostrar');
+  const p3 = await context.newPage();
+  await p3.goto(SINGLE);
+  await expect(p3.locator('#view-inicio')).toBeHidden();
 });
