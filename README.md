@@ -69,8 +69,36 @@ Progress is saved in your account, at `data/users/<your id>/progress`. If the ch
 
 ### 5. Share it
 
-- **Your artifact:** share it from Claude. Each person opens it with their own account: their progress is saved apart from yours (not even you can see it), and their questions to the assistant count toward their plan. They don't need GitHub.
-- **Their own copy:** they follow these same steps with the files from the Release.
+There are two ways, and they don't give the same thing:
+
+| | Share your artifact | Each person publishes their own copy |
+|---|---|---|
+| **See the guide** (lists, maps, entries) | Yes | Yes |
+| **Save their progress** | No | Yes, in their account |
+| **Use the assistant** | Probably not | Yes, with their plan |
+| **What they need** | Just the link | A paid Claude plan and a few minutes |
+
+**To share your artifact:**
+1. Open it in Claude on the web or the desktop app. Who it's shared with can't be changed from the mobile apps.
+2. Tap **Share** and, under **Who has access**, choose **Anyone with the link**.
+3. Copy the link and send it.
+
+To stop sharing it, go back to **Share** and choose **Only you**.
+
+**What happens with your link,** according to [Claude's help](https://support.claude.com/en/articles/9547008-publish-and-share-artifacts) and the artifacts' data rules:
+- **Nobody sees your progress.** Each person's data in `data/users/<id>/` is private, even from whoever published the artifact.
+- **They can't save their progress:** someone who only views an artifact can read its data but not write it.
+- **The assistant probably won't work for them.** The help says the parts that use Claude don't work for people opening the link from outside your organization, and on a personal plan that's everyone but you. Another help page says each person uses it with their own account. I haven't tested it.
+
+**For them to use all of it,** each person follows steps 1 to 3 with the files from the Release. Their progress and yours never mix.
+
+### 6. When a new version comes out
+
+1. First, just in case, save a backup with **More → Export all playthroughs**.
+2. Download `index.html` from the [latest Release](https://github.com/1c3t0y/stellar-blade-guide/releases/latest).
+3. Upload it to a Claude chat and ask: *"Publish this file as a new version of my artifact <your artifact's link>, without changing its capabilities."* If that chat can't, ask in [Claude Code](https://code.claude.com/docs/en/artifacts).
+4. The link stays the same and what you already saved is kept.
+5. If you shared it, people with your link keep seeing the previous version until, in **Share**, you move the shared version to the new one.
 
 ## What it covers
 
@@ -99,7 +127,9 @@ Once installed, open it one time while online; after that it works offline.
 
 The guide doesn't include images of the game, but you can use your own. Xion, Wasteland and the Great Desert have an in-game map.
 
-1. Take a screenshot of the in-game map, zoomed out as far as it goes.
+1. Take a screenshot of the in-game map, zoomed out as far as it goes. To get it from the PS5 to your phone or computer, you have two options:
+   - turn on auto-upload in the PS5's capture settings and download it from the [PlayStation App](https://www.playstation.com/en-us/support/games/ps5-game-captures-ps-app/), which keeps it for 14 days;
+   - or copy it to a USB drive from the [media gallery](https://www.playstation.com/en-us/support/games/ps5-media-gallery-view-screenshots/).
 2. In **Map → Own background**, load it. The points show up on top right away, approximately.
 3. **Optional:** if your screenshot has borders or menus, tap **Adjust points → Mark the map's area** and tap two corners of the map.
 4. **While you play:** when you recognize a camp on your image, place it. You can do it in two ways:
