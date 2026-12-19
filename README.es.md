@@ -57,8 +57,10 @@ Guardar tu progreso en un artifact pide un plan de pago de Claude.
 1. Sube **solo `index.html`** a un chat normal de Claude, sin el zip, y pide: *"Publica este archivo tal como está, como artifact con las capacidades `db`, `user`, `sample` y `downloads`."*
 2. Abre el artifact. Empieza privado: solo tú lo ves.
 3. **Si ya tenías progreso en otro lado:**
-   1. Primero, en **Más → Tus partidas → Editar → Tipo de partida**, elige la tuya (por ejemplo, **NG+ o posterior**). Las marcas entran en la partida activa.
-   2. Luego, en **Más → Importar progreso**, elige tu archivo.
+   - **Es de tu primera partida y ahora empiezas NG+:** con «Primera partida» en uso (es la que trae la guía), impórtalo en **Más → Importar progreso**. Después crea la NG+ en **Más → Tus partidas → Agregar una partida**, con el tipo NG+. Así la guía sabe qué conseguiste antes y qué traje te toca en cada cofre.
+   - **Es de la partida que juegas ahora:** crea o elige esa partida en **Más → Tus partidas** y luego importa. Si es NG+ o posterior, la guía te pregunta si las marcas son de esa partida o de una anterior.
+
+   En la guía, **Más → Tus partidas → ¿Ya jugaste tu primera partida sin la guía?** lo explica paso a paso.
 
 El progreso se guarda en tu cuenta, en `data/users/<tu id>/progress`. Si el chat no puede publicar el archivo, pide lo mismo en [Claude Code](https://code.claude.com/docs/en/artifacts), desde la carpeta donde lo tengas.
 

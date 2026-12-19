@@ -115,6 +115,12 @@ function renderProfiles() {
       h('div', { class: 'row-btns' },
         h('label', { class: 'field' }, h('span', null, t('perfil.nueva.tipo')), nuevoTipo),
         h('button', { type: 'button', class: 'btn primary', onclick: () => { p.addProfile(PARTIDAS[nuevoTipo.value], nuevoTipo.value); toast(t('perfil.creada')); enfocar('#sec-perfiles .profile.active button, #sec-perfiles h2'); } }, '＋ ' + t('perfil.nuevo')))),
+    // Starting NG+ with the guide after a first playthrough without it: the order is what keeps outfit chains right.
+    h('details', { class: 'profile-help', id: 'pf-empezar' }, h('summary', null, t('perfil.empezar.titulo')),
+      h('p', { class: 'small' }, t('perfil.empezar.intro')),
+      h('ol', { class: 'small pasos-empezar' }, ['1', '2', '3'].map((k) => h('li', null, t('perfil.empezar.' + k)))),
+      h('p', { class: 'small' }, t('perfil.empezar.trajes')),
+      h('p', { class: 'small' }, t('perfil.empezar.error'))),
     h('details', { class: 'profile-help' }, h('summary', null, t('perfil.comofunciona')),
       h('p', { class: 'small' }, t('perfil.ayuda')),
       h('p', { class: 'small' }, t('perfil.ayuda.2')),
@@ -296,6 +302,14 @@ function renderImport() {
   clear(sec).append(
     h('h2', null, t('mas.importar')),
     h('p', { class: 'small' }, t('mas.importar.destino.1'), h('strong', { id: 'imp-destino' }, profileName(app.progress.active)), t('mas.importar.destino.2')),
+    h('p', { class: 'small' }, t('mas.importar.empezar') + ' ',
+      h('button', { type: 'button', class: 'linklike', id: 'imp-empezar', onclick: () => {
+        const d = root.querySelector('#pf-empezar');
+        if (!d) return;
+        d.open = true;
+        d.scrollIntoView({ block: 'start' });
+        d.querySelector('summary').focus({ preventScroll: true });
+      } }, t('mas.importar.empezar.ver'))),
     h('label', { class: 'btn primary wide file-btn' }, '📂 ' + t('mas.importar.archivo'), file),
     res,
     h('details', { id: 'imp-pegar' }, h('summary', null, t('mas.importar.opegar')),

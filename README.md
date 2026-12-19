@@ -57,8 +57,10 @@ Saving your progress in an artifact needs a paid Claude plan.
 1. Upload **only `index.html`** to a regular Claude chat, not the zip, and ask: *"Publish this file as it is, as an artifact with the `db`, `user`, `sample` and `downloads` capabilities."*
 2. Open the artifact. It starts private: only you can see it.
 3. **If you already had progress somewhere else:**
-   1. First, in **More → Your playthroughs → Edit → Playthrough type**, choose yours (for example, **NG+ or later**). Marks go into the active playthrough.
-   2. Then, in **More → Import progress**, choose your file.
+   - **It's from your first playthrough and you're starting NG+:** with "First playthrough" in use (the one the guide starts with), import it in **More → Import progress**. Then create the NG+ in **More → Your playthroughs → Add a playthrough**, with the type NG+. That way the guide knows what you got before and which outfit is yours in each chest.
+   - **It's from the playthrough you're playing now:** create or choose that playthrough in **More → Your playthroughs** and then import. If it's NG+ or later, the guide asks whether the marks are from that playthrough or an earlier one.
+
+   In the guide, **More → Your playthroughs → Already played your first playthrough without the guide?** explains it step by step.
 
 Progress is saved in your account, at `data/users/<your id>/progress`. If the chat can't publish the file, ask for the same thing in [Claude Code](https://code.claude.com/docs/en/artifacts), from the folder where you have it.
 

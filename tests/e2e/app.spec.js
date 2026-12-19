@@ -486,3 +486,19 @@ test('earlier playthrough: from an outfit\'s detail, "No" on the notice, and imp
   expect(st.perfilActivo).toBe('p1');
   expect(Object.keys(st.perfiles[0].checked).sort()).toEqual(['c-starwell', 's-base-photogenic']);
 });
+
+test('help for starting NG+ after a first playthrough without the guide, linked from Import', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=mas]');
+  const ayuda = page.locator('#pf-empezar');
+  await expect(ayuda.locator('summary')).toHaveText('¿Ya jugaste tu primera partida sin la guía?');
+  await expect(ayuda).not.toHaveAttribute('open', '');
+  await page.click('#imp-empezar');
+  await expect(ayuda).toHaveAttribute('open', '');
+  await expect(ayuda.locator('summary')).toBeFocused();
+  await expect(ayuda.locator('ol li')).toHaveCount(3);
+  await expect(ayuda).toContainText('Agregar una partida');
+  await expect(ayuda).toContainText('De una anterior');
+  // The steps name the real controls.
+  await expect(page.locator('#sec-perfiles .profile-new h3')).toHaveText('Agregar una partida');
+});

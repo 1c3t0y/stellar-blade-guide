@@ -183,6 +183,8 @@ input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--accent)
 .aviso-anterior { border-left: 4px solid var(--accent); }
 .anterior-lista { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 2px; }
 .anterior-lista .badge { margin-left: 8px; }
+.pasos-empezar { padding-left: 1.4em; margin: 6px 0; }
+.pasos-empezar li { margin: 4px 0; }
 .badge.warn { background: var(--warn-bg); color: var(--warn-text); border-color: transparent; }
 .badge.lily { background: var(--lily-soft); color: var(--lily); border-color: transparent; }
 .badge.perd { color: var(--danger); }
@@ -397,7 +399,7 @@ textarea.pregunta { font-family: inherit; font-size: 1rem; }
 .toc { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr)); gap: 6px; margin: 0 0 14px; }
 .toc a, .toc .chip-mas { font-size: .85rem; padding: 6px 10px; border-radius: 10px; background: var(--surface); border: 1px solid var(--border); text-decoration: none; color: var(--text); min-height: 40px; display: flex; align-items: center; }
 .toc .chip-mas { justify-content: center; color: var(--accent); font-weight: 600; font-family: inherit; cursor: pointer; }
-.mech, #prog-trofeos, #view-mas .card { scroll-margin-top: 120px; }
+.mech, #prog-trofeos, #view-mas .card, #pf-empezar { scroll-margin-top: 120px; }
 input[type="number"] { font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 10px; min-height: 44px; padding: 8px 10px; width: 8rem; }
 
 .pin.spot { width: 28px; height: 28px; margin: 2px; background: #00838f; }

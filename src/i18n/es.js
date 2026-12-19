@@ -550,4 +550,13 @@ export default {
   'mas.importar.cual.anterior': 'De una anterior',
   'mas.importar.cual.esta': 'De {partida}',
   'mas.importar.ok.anterior': 'Listo: {total} marcas en una nueva «{nombre}», arriba de {partida} ({nuevos} nuevas). Lo que se acumula también cuenta en {partida}.',
+  'perfil.empezar.titulo': '¿Ya jugaste tu primera partida sin la guía?',
+  'perfil.empezar.intro': 'El orden importa: primero lo de tu primera vuelta y después la NG+. Así la guía sabe qué conseguiste antes.',
+  'perfil.empezar.1': 'Marca lo de tu primera vuelta en «Primera partida», la que trae la guía al empezar: trajes, latas, campamentos, banco de datos, peces y trofeos. Si lo tienes en un archivo de otra guía o tracker, impórtalo en «Importar progreso» con esa partida en uso. Lo que se repite en cada partida (cores, módulos, misiones, peticiones, fotos) no hace falta.',
+  'perfil.empezar.2': 'Crea la NG+ aquí arriba, en «Agregar una partida», con el tipo NG+. Queda debajo de «Primera partida» y en uso.',
+  'perfil.empezar.3': 'En NG+ marca solo lo que consigas en NG+. No vuelvas a marcar lo de la primera vuelta: lo que se acumula ya aparece como «De Primera partida».',
+  'perfil.empezar.trajes': 'Con eso la guía te sugiere en cada cofre el traje que te toca: la variante NG+ si ya tenías la base, o la base si no la tenías. Para NG++, repite el paso 2 con el tipo NG++.',
+  'perfil.empezar.error': '¿Ya lo marcaste todo en tu NG+? Tiene arreglo: el aviso de Inicio «¿Tus trajes vienen de una partida anterior?» o el botón «Conseguí … en una partida anterior» de la ficha de cada traje los pasan a una «Primera partida». Y al importar en una NG+, elige «De una anterior».',
+  'mas.importar.empezar': '¿Es de tu primera partida y vas a empezar NG+?',
+  'mas.importar.empezar.ver': 'Mira cómo hacerlo',
 };

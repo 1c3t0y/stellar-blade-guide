@@ -550,4 +550,13 @@ export default {
   'mas.importar.cual.anterior': 'An earlier one',
   'mas.importar.cual.esta': 'From {partida}',
   'mas.importar.ok.anterior': 'Done: {total} marks in a new "{nombre}", above {partida} ({nuevos} new). What carries over counts in {partida} too.',
+  'perfil.empezar.titulo': 'Already played your first playthrough without the guide?',
+  'perfil.empezar.intro': 'Order matters: first what you got in your first run, then the NG+. That way the guide knows what you got before.',
+  'perfil.empezar.1': 'Mark what you got in your first run in "First playthrough", the one the guide starts with: outfits, cans, camps, data bank, fish and trophies. If you have it in a file from another guide or tracker, import it in "Import progress" with that playthrough in use. What repeats in each playthrough (cores, modules, quests, requests, photos) isn\'t needed.',
+  'perfil.empezar.2': 'Create the NG+ above, in "Add a playthrough", with the type NG+. It goes below "First playthrough" and stays in use.',
+  'perfil.empezar.3': 'In NG+, mark only what you get in NG+. Don\'t mark your first run again: what carries over already shows as "From First playthrough".',
+  'perfil.empezar.trajes': 'With that, the guide suggests in each chest the outfit that is yours: the NG+ variant if you already had the base, or the base if you didn\'t. For NG++, repeat step 2 with the type NG++.',
+  'perfil.empezar.error': 'Already marked everything in your NG+? It can be fixed: the Home notice "Are your outfits from an earlier playthrough?" or the "I got … in an earlier playthrough" button in each outfit\'s detail move them to a "First playthrough". And when importing into an NG+, choose "An earlier one".',
+  'mas.importar.empezar': 'Is it from your first playthrough, and you\'re starting NG+?',
+  'mas.importar.empezar.ver': 'See how',
 };
