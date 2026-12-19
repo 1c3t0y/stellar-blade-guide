@@ -2,6 +2,7 @@ import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
 import { nameNodes, itemBadges, plainName, catOf, notaPartida } from './common.js';
 import { cadena } from '../core/variantes.js';
+import { moverUno, destinoAnterior } from './anterior.js';
 import { effectivePos } from '../core/nearby.js';
 import { profileName } from '../core/progress.js';
 
@@ -90,6 +91,15 @@ function fill(id) {
           ' · ' + (x.grupo === 'base' ? t('var.base') : x.grupo === 'ngpp' ? 'NG++' : 'NG+'),
           app.progress.isDone(x.id) ? h('span', { class: 'badge inh' }, '✓ ' + t('var.tienes')) : null))),
         st.done ? null : h('p', { class: 'note' + (nota ? ' warn' : ''), role: 'note' }, nota ? nota + '.' : t('var.ahora')));
+      // "Used" because an earlier outfit of the chain is marked in this playthrough: maybe it's from an earlier one.
+      const e = st.done ? null : app.progress.enPartida(it);
+      const destino = e?.estado === 'usado' && c.indexOf(e.otro) < c.indexOf(it) && app.progress.active.checked[e.otro.id] ? destinoAnterior() : null;
+      if (destino) {
+        body.push(h('div', { class: 'var-anterior' },
+          h('button', { type: 'button', class: 'btn', id: 'var-anterior', onclick: () => { if (moverUno(e.otro)) dlg.querySelector('.dlg-close')?.focus(); } },
+            t('var.anterior', { nombre: S(e.otro.nombre) })),
+          h('p', { class: 'small muted' }, t('var.anterior.ayuda', { destino }))));
+      }
     }
     if (it.premio) body.push(h('h3', null, t('item.premio')), h('p', null, S(it.premio)));
     if (it.contrasena) body.push(h('h3', null, t('item.contrasena')), h('p', { class: 'code' }, it.contrasena));

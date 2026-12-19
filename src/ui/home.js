@@ -5,6 +5,7 @@ import { h, t, clear } from '../lib/dom.js';
 import { lang } from '../i18n/index.js';
 import { progressBar, plainName } from './common.js';
 import { openDetail } from './detail.js';
+import { avisoAnterior } from './anterior.js';
 import { profileName } from '../core/progress.js';
 import { effectivePos, nearestCamp } from '../core/nearby.js';
 
@@ -106,6 +107,9 @@ export function render() {
         all.total > all.done ? t('inicio.faltan', { n: (all.total - all.done).toLocaleString(lang()) }) : null,
         tro.length ? t('inicio.trofeos', { n: nt.done, total: nt.total }) : null,
       ].filter(Boolean).join(' · '))));
+    // A whole history in one NG+ playthrough: ask which outfits are from before, so their variants show.
+    const aviso = avisoAnterior('inicio');
+    if (aviso) parts.push(aviso);
 
     // Last time: what was marked, where the player was, and the way back.
     const marcas = ultimas();

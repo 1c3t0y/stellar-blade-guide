@@ -22,6 +22,8 @@ export const PARTIDAS = {
 export function profileName(p) { return p?.nombre === PARTIDAS.ng ? t('perfil.primera') : p?.nombre; }
 
 const CUENTA = new Set(['trofeo', 'jefe']);
+// The playthrough type that comes right before each one (for "Primera partida" placed above an NG+, and so on).
+const TIPO_ANTERIOR = { ngp: 'ng', ngpp: 'ngp', ng3: 'ngpp' };
 
 export function emptyState() {
   return {
@@ -175,7 +177,8 @@ export function merge3(base, remote, local) {
   }
   if (!out.length) out.push(...local.perfiles);
   const orden = (s) => s.perfiles.map((p) => p.id).join();
-  if (base && orden(base) !== orden(local)) {
+  // The order is the player's (it decides what is inherited): a reorder or a playthrough inserted here keeps its place.
+  if (base ? orden(base) !== orden(local) : out.some((p) => !R.has(p.id))) {
     const pos = (id) => { const i = local.perfiles.findIndex((p) => p.id === id); return i < 0 ? out.length : i; };
     out.sort((a, b) => pos(a.id) - pos(b.id));
   }
@@ -274,7 +277,7 @@ export class Progress {
    * Imports {"checked": {...}} into the active profile (unites, never removes marks), or a full backup with profiles.
    * Old IDs are translated through the aliases; unknown ones are kept so nothing is lost.
    */
-  importData(obj, { reemplazarTodo = false } = {}) {
+  importData(obj, { reemplazarTodo = false, anterior = false } = {}) {
     if (!obj || typeof obj !== 'object') throw new Error(t('error.formato'));
     if (Array.isArray(obj.perfiles) && reemplazarTodo) {
       this.state = this.load(obj);
@@ -285,6 +288,17 @@ export class Progress {
       : (Array.isArray(obj.perfiles) ? (obj.perfiles.find((p) => p.id === obj.perfilActivo) || obj.perfiles[0] || {}).checked : null);
     if (!src || typeof src !== 'object') throw new Error(t('error.checked'));
     const { checked, alias, desconocidos } = this.translate(src);
+    if (anterior && TIPO_ANTERIOR[this.active.partida]) {
+      // Marks from an earlier playthrough: they go to a new one right above the active one. What carries over
+      // leaves the active one, so the outfit chains know it wasn't taken here.
+      const act = this.active;
+      const nuevos = Object.keys(checked).filter((id) => !this.isDone(id)).length;
+      const dest = this.insertarAntes(TIPO_ANTERIOR[act.partida]);
+      dest.checked = checked;
+      for (const id of Object.keys(checked)) if (this.scope(id) === 'acumula') delete act.checked[id];
+      this.emit('import');
+      return { modo: 'anterior', destino: dest.id, total: Object.keys(cleanChecked(src)).length, nuevos, alias, desconocidos };
+    }
     let nuevos = 0;
     for (const id of Object.keys(checked)) {
       if (!this.active.checked[id]) { this.active.checked[id] = true; nuevos++; }
@@ -328,6 +342,56 @@ export class Progress {
     this.state.perfilActivo = id;
     this.emit('perfil');
     return id;
+  }
+
+  /** A new, empty playthrough of this type right above the active one, which stays active. */
+  insertarAntes(tipo) {
+    let id = 'p' + Date.now().toString(36);
+    while (this.indexOf(id) >= 0) id += 'x';
+    const p = { id, nombre: PARTIDAS[tipo] || PARTIDAS.ng, partida: PARTIDAS[tipo] ? tipo : 'ng', checked: {}, ...(this.active?.seguir ? { seguir: this.active.seguir } : {}) };
+    this.state.perfiles.splice(this.indexOf(this.active.id), 0, p);
+    return p;
+  }
+
+  /**
+   * Where marks "from an earlier playthrough" go: the playthrough right above the active one or, if the active one is
+   * at the top and isn't a first playthrough, a new one to create above it (`nueva`, with the type just before:
+   * "Primera partida" for an NG+). Null for a first playthrough at the top: nothing comes before it.
+   */
+  partidaAnterior() {
+    const ai = this.indexOf(this.active.id);
+    if (ai > 0) return { perfil: this.state.perfiles[ai - 1], nueva: false };
+    const tipo = TIPO_ANTERIOR[this.active.partida];
+    return tipo ? { perfil: { nombre: PARTIDAS[tipo], partida: tipo }, nueva: true } : null;
+  }
+
+  /**
+   * Moves marks from the active playthrough to an earlier one. For a player whose whole history is in one NG+
+   * playthrough (imported, from another tracker): the guide can't tell where each mark was obtained, and an outfit
+   * marked here makes its chest "used" in this playthrough. Only what carries over ('acumula') moves, and it still
+   * counts as done here, inherited; account and per-playthrough marks stay. `destinoId` must be above the active one;
+   * without it, see partidaAnterior(). Returns { movidos, destino, creada } or null if nothing moved.
+   */
+  moverAPartidaAnterior(ids, destinoId) {
+    const act = this.active;
+    const ai = this.indexOf(act.id);
+    const mover = [...new Set((ids || []).map((x) => this.catalog.resolve(String(x)) || String(x)))]
+      .filter((id) => act.checked[id] && this.scope(id) === 'acumula');
+    if (!mover.length) return null;
+    let dest = null;
+    let creada = false;
+    if (destinoId) {
+      dest = this.state.perfiles.find((p) => p.id === destinoId);
+      if (!dest || this.indexOf(dest.id) >= ai) return null;
+    } else {
+      const ant = this.partidaAnterior();
+      if (!ant) return null;
+      creada = ant.nueva;
+      dest = ant.nueva ? this.insertarAntes(ant.perfil.partida) : ant.perfil;
+    }
+    for (const id of mover) { dest.checked[id] = true; delete act.checked[id]; }
+    this.emit('mover', { ids: mover, destino: dest.id });
+    return { movidos: mover, destino: dest.id, creada };
   }
 
   updateProfile(id, { nombre, partida }) {

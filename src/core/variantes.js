@@ -54,3 +54,26 @@ export function enPartida(progress, it) {
   if (sigue && sigue !== it) return nivel(sigue) <= P ? { estado: 'antes', otro: sigue } : { estado: 'partida', desde: it.requisitos?.partida };
   return nivel(it) <= P ? { estado: 'ahora' } : { estado: 'partida', desde: it.requisitos?.partida };
 }
+
+/**
+ * Chain outfits marked in the active playthrough that may come from an earlier one. Only asked when the active
+ * playthrough is at the top of the list and isn't a first one (a whole history imported into one NG+, say): the
+ * outfit is of an earlier type and has a variant after it, so marking it here hides that variant. `seguro`: the
+ * variant is marked here too, so the outfit can only come from an earlier playthrough.
+ * @returns {{ it: any, seguro: boolean }[]}
+ */
+export function marcasDeAntes(progress) {
+  const act = progress.active;
+  if (progress.indexOf(act.id) !== 0 || act.partida === 'ng') return [];
+  const P = NIVEL_PARTIDA[act.partida] || 1;
+  const out = [];
+  for (const id of Object.keys(act.checked)) {
+    const it = progress.catalog.BY_ID.get(id);
+    const c = it?.cat === 'traje' ? cadena(progress.catalog, it) : null;
+    if (!c) continue;
+    const i = c.indexOf(it);
+    if (i === c.length - 1 || nivel(it) >= P) continue;
+    out.push({ it, seguro: !!act.checked[c[i + 1].id] });
+  }
+  return out.sort((a, b) => (b.seguro - a.seguro) || a.it.nombre.localeCompare(b.it.nombre));
+}

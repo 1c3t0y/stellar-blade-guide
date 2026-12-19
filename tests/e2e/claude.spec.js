@@ -358,3 +358,42 @@ test('spoiler-free mode reaches Claude: its tools cover what is later, and "Llev
   expect(texto).toContain('Estoy en modo sin spoilers: he llegado hasta Eidos 7, Xion.');
   for (const oculta of ['Wasteland', 'Great Desert', 'Matrix 11']) expect(texto).not.toContain(oculta);
 });
+
+test('a whole history in one NG+: Home and Progress ask which outfits are from before; the account keeps the move', async ({ page }) => {
+  const ng = ['s-base-black-rose', 's-base-photogenic', 's-base-la-vie-en-rose'];
+  const aqui = ['s-base-cybernetic-bondage', 's-base-daily-sailor', 's-base-black-wave', 's-base-planet-diving-suit-6th', 's-base-punk-top'];
+  const todas = Object.fromEntries([...ng, ...aqui].map((id) => [id, true]));
+  const cuenta = await conCuenta(page, { perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked: todas }], perfilActivo: 'p1', checked: todas, updatedAt: 1 });
+  await page.addInitScript(mockClaude(), { mode: 'ok' });
+  await page.goto(SINGLE);
+  await page.click('.tabs button[data-view=progreso]');
+  await expect(page.locator('#prog-anterior')).toContainText('Tienes 8 trajes con variantes marcados en NG+');
+  await page.click('.tabs button[data-view=inicio]');
+  const aviso = page.locator('#inicio-anterior');
+  await expect(aviso).toContainText('una nueva «Primera partida»');
+  await page.click('#inicio-anterior-elegir');
+  const dlg = page.locator('#dlg-anterior');
+  await expect(dlg.locator('input[type=checkbox]')).toHaveCount(8);
+  await expect(dlg.locator('input:checked')).toHaveCount(0); // no variant marked: none is sure
+  await page.click('#ant-mover');
+  await expect(page.locator('#ant-error')).toHaveText('Elige al menos uno.');
+  for (const id of ng) await page.check('#ant-' + id);
+  await page.click('#ant-mover');
+  await expect(page.locator('#toast')).toContainText('3 trajes pasaron a «Primera partida»');
+  await expect(aviso).toHaveCount(0);
+  // The account: a first playthrough on top, the three there, and `checked` equal to the NG+ one.
+  await expect.poll(() => cuenta.doc.perfiles.map((p) => p.partida).join()).toBe('ng,ngp');
+  expect(Object.keys(cuenta.doc.perfiles[0].checked).sort()).toEqual([...ng].sort());
+  expect(cuenta.doc.perfilActivo).toBe('p1');
+  expect(cuenta.doc.checked).toEqual(cuenta.doc.perfiles[1].checked);
+  // After reloading: Angelic Rose is pending now; Autonetic Bondage still waits (Cybernetic Bondage is from this NG+).
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Angelic Rose');
+  const fila = (id) => page.locator('#lista-items li.item').filter({ has: page.locator(`[data-open="${id}"]`) });
+  await expect(fila('s-ngp-angelic-rose').locator('.badge.var')).toHaveCount(0);
+  await page.fill('#f-q', 'Autonetic');
+  await expect(fila('s-ngp-autonetic-bondage').locator('.badge.var')).toHaveText('En esta partida ya sacaste Cybernetic Bondage de ahí');
+  await page.click('.tabs button[data-view=progreso]');
+  await expect(page.locator('#prog-anterior')).toHaveCount(0);
+});

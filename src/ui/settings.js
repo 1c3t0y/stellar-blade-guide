@@ -270,8 +270,15 @@ function renderImport() {
         r = app.progress.importData(obj, { reemplazarTodo: true });
         res.textContent = t('mas.importar.respaldo', { n: r.perfiles });
       } else {
-        r = app.progress.importData(obj);
-        res.textContent = t('mas.importar.ok', { nuevos: r.nuevos, total: r.total, alias: r.alias.length, desc: r.desconocidos.length });
+        // In an NG+ or later, marks may be from an earlier playthrough: they then go to a new one above it, so
+        // the outfit chains know where each one was obtained.
+        const act = app.progress.active;
+        const anterior = act.partida !== 'ng'
+          ? await ask({ texto: t('mas.importar.cual', { partida: profileName(act) }), si: t('mas.importar.cual.anterior'), no: t('mas.importar.cual.esta', { partida: profileName(act) }) }) : false;
+        r = app.progress.importData(obj, { anterior: !!anterior });
+        res.textContent = r.modo === 'anterior'
+          ? t('mas.importar.ok.anterior', { total: r.total, nuevos: r.nuevos, nombre: profileName(app.progress.perfiles.find((p) => p.id === r.destino)), partida: profileName(act) })
+          : t('mas.importar.ok', { nuevos: r.nuevos, total: r.total, alias: r.alias.length, desc: r.desconocidos.length });
       }
       toast(t('mas.importar.hecho'));
     } catch (e) {

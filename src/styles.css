@@ -178,6 +178,11 @@ input[type="range"] { width: 100%; min-height: 44px; accent-color: var(--accent)
 .cadena li { margin: 4px 0; }
 .cadena li.actual { font-weight: 600; }
 .cadena .badge { margin-left: 6px; }
+.var-anterior { margin: 4px 0 8px; }
+.var-anterior .small { margin: 6px 0 0; }
+.aviso-anterior { border-left: 4px solid var(--accent); }
+.anterior-lista { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 2px; }
+.anterior-lista .badge { margin-left: 8px; }
 .badge.warn { background: var(--warn-bg); color: var(--warn-text); border-color: transparent; }
 .badge.lily { background: var(--lily-soft); color: var(--lily); border-color: transparent; }
 .badge.perd { color: var(--danger); }

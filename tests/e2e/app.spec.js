@@ -446,3 +446,43 @@ test('map: what you have got can be taken off the map instead of faded; camps st
   await page.uncheck('#m-quitar-hechos');
   await expect(starwell.locator('.pin.done')).toHaveCount(1);
 });
+
+test('earlier playthrough: from an outfit\'s detail, "No" on the notice, and importing into an NG+', async ({ page }) => {
+  const ponerPartidas = (st) => page.evaluate((s) => { localStorage.setItem('sbg.progreso.v1', JSON.stringify(s)); sessionStorage.setItem('sbg.inicio', '1'); }, st);
+  const unaNGp = (checked) => ({ version: 1, perfilActivo: 'p1', perfiles: [{ id: 'p1', nombre: 'NG+', partida: 'ngp', checked }], updatedAt: 1 });
+  await page.goto(SINGLE);
+  await ponerPartidas(unaNGp({ 's-base-black-rose': true }));
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Angelic Rose');
+  await page.locator('[data-open="s-ngp-angelic-rose"]').click();
+  await expect(page.locator('dialog .cadena + .note')).toContainText('En esta partida ya sacaste Black Rose de ahí');
+  await page.click('#var-anterior');
+  await expect(page.locator('#toast')).toContainText('Black Rose pasó a «Primera partida»');
+  await expect(page.locator('dialog .cadena + .note')).toHaveText('En esta partida te toca este.');
+  await expect(page.locator('#var-anterior')).toHaveCount(0);
+  await page.keyboard.press('Escape');
+  await page.click('.tabs button[data-view=mas]');
+  await expect(page.locator('#sec-perfiles .profile').first()).toContainText('Primera partida');
+  // "No, I got them here": not asked again, even after reloading.
+  await ponerPartidas(unaNGp({ 's-base-black-rose': true }));
+  await page.reload();
+  await page.click('.tabs button[data-view=inicio]');
+  await page.getByRole('button', { name: 'No, los saqué en esta partida' }).click();
+  await expect(page.locator('#inicio-anterior')).toHaveCount(0);
+  await page.reload();
+  await page.click('.tabs button[data-view=inicio]');
+  await expect(page.locator('#inicio-anterior')).toHaveCount(0);
+  // Importing into an NG+: the guide asks; "An earlier one" goes to a new playthrough above.
+  await page.click('.tabs button[data-view=mas]');
+  await page.click('#imp-pegar summary');
+  await page.fill('#imp-text', JSON.stringify({ checked: { 's-base-photogenic': true, 'c-starwell': true } }));
+  await page.getByRole('button', { name: 'Importar texto' }).click();
+  await expect(page.locator('dialog.ask')).toContainText('Tu partida activa es NG+');
+  await page.getByRole('button', { name: 'De una anterior' }).click();
+  await expect(page.locator('#imp-res')).toContainText('2 marcas en una nueva «Primera partida», arriba de NG+');
+  const st = await page.evaluate(() => JSON.parse(localStorage.getItem('sbg.progreso.v1')));
+  expect(st.perfiles.map((p) => p.partida)).toEqual(['ng', 'ngp']);
+  expect(st.perfilActivo).toBe('p1');
+  expect(Object.keys(st.perfiles[0].checked).sort()).toEqual(['c-starwell', 's-base-photogenic']);
+});

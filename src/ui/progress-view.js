@@ -2,6 +2,7 @@ import { app } from '../app.js';
 import { h, t, clear } from '../lib/dom.js';
 import { progressBar, plainName, nameNodes, plegar } from './common.js';
 import { openDetail } from './detail.js';
+import { avisoAnterior } from './anterior.js';
 import { renderMechanics } from './mechanics.js';
 import { profileName } from '../core/progress.js';
 
@@ -57,6 +58,8 @@ export function render() {
       h('span', { class: 'avance-pct' }, `${all.total ? Math.round((all.done / all.total) * 100) : 0}%`)),
     h('p', { class: 'small seguir-linea' }, t('seguir.progreso', { nombre: app.progress.seguimiento.nombre }), ' ',
       h('button', { type: 'button', class: 'linklike', id: 'prog-seguir', onclick: () => app.emit('ir-mas', 'sec-seguir') }, t('seguir.cambiar'))));
+  const aviso = avisoAnterior('prog');
+  if (aviso) root.append(aviso);
 
   // By category
   const cats = app.catalog.categorias.filter((c) => items.some((i) => i.cat === c.id));

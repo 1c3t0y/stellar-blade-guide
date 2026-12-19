@@ -16,6 +16,7 @@ const UI_DEFAULT = {
   inicio: true, // show the home screen (progress summary) when opening the guide
   donde: null, // the last screen used other than home: "Seguir donde me quedé" goes back there
   ultimas: [], // [{id, p: playthrough, at}] the last marks on this device, newest first
+  anteriorNo: {}, // {playthroughId: true}: the player said their outfits are from this playthrough, don't ask again
 };
 
 function loadUI() {
