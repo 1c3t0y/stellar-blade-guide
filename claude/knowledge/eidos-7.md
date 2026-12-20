@@ -7,15 +7,15 @@ First region. A ruined, linear city with no in-game map. You come back later to 
 Format: `id` name · nearby camp · how to get there · requirements · passcode · reward · warnings · [sources]. "Lily+" = raises Lily's bar according to guides. "map x,y" = approximate point on the guide's schematic (1000x1000, north up).
 
 ## Outfits (9)
-- `s-base-planet-diving-suit-7th-v2` Planet Diving Suit (7th) V2 · camp. Eidos 7 Camp #6 · Eidos 7, room under the monorail station. · map 93,363 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
-- `s-base-red-passion` Red Passion · camp. Eidos 7 Camp #11 · Eidos 7, Construction Zone, with the right crane. · map 152,657 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
-- `s-base-wasteland-adventurer` Wasteland Adventurer · camp. Eidos 7 Camp #7 · Eidos 7, flooded sector, after draining it in Oblivion. · map 139,537 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
-- `s-ngp-emerald-passion` Emerald Passion · camp. Eidos 7 Camp #11 · Variant of Red Passion. Eidos 7. · Req.: NG+ · Variant of `s-base-red-passion` · map 152,657 · [g8-trajes, gr-trajes]
-- `s-ngp-planet-diving-suit-7th-v3` Planet Diving Suit (7th) V3 · Variant of the (7th) V2. Eidos 7. · Req.: NG+ · Variant of `s-base-planet-diving-suit-7th-v2` · map 93,363 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
-- `s-ngp-wasteland-explorer` Wasteland Explorer · camp. Eidos 7 Camp #7 · Variant of Wasteland Adventurer. Eidos 7. · Req.: NG+ · Variant of `s-base-wasteland-adventurer` · map 139,537 · [g8-trajes, gr-trajes]
-- `s-ngpp-black-lotus` Black Lotus · Eidos 7, flooded sector, after Oblivion. · Req.: NG++ · Variant of `s-ngp-wasteland-explorer` · map 139,537 (point of `s-ngp-wasteland-explorer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
-- `s-ngpp-peony` Peony · camp. Eidos 7 Camp #11 · Variant of Emerald Passion. Eidos 7, Construction Zone, behind the right mural near the exit. · Req.: NG++ · Variant of `s-ngp-emerald-passion` · map 152,657 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron]
-- `s-ngpp-planet-diving-protection-suit-7th` Planet Diving Protection Suit (7th) · Eidos 7, Petelos Plaza, under the monorail. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-7th-v3` · map 93,363 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
+- `s-base-planet-diving-suit-7th-v2` Planet Diving Suit (7th) V2 · camp. Eidos 7 Camp #6 · Eidos 7, room under the monorail station. · map 67,419 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
+- `s-base-red-passion` Red Passion · camp. Eidos 7 Camp #11 · Eidos 7, Construction Zone, with the right crane. · map 189,766 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
+- `s-base-wasteland-adventurer` Wasteland Adventurer · camp. Eidos 7 Camp #7 · Eidos 7, flooded sector, after draining it in Oblivion. · map 255,508 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
+- `s-ngp-emerald-passion` Emerald Passion · camp. Eidos 7 Camp #11 · Variant of Red Passion. Eidos 7. · Req.: NG+ · Variant of `s-base-red-passion` · map 189,766 · [g8-trajes, gr-trajes]
+- `s-ngp-planet-diving-suit-7th-v3` Planet Diving Suit (7th) V3 · Variant of the (7th) V2. Eidos 7. · Req.: NG+ · Variant of `s-base-planet-diving-suit-7th-v2` · map 67,419 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
+- `s-ngp-wasteland-explorer` Wasteland Explorer · camp. Eidos 7 Camp #7 · Variant of Wasteland Adventurer. Eidos 7. · Req.: NG+ · Variant of `s-base-wasteland-adventurer` · map 255,508 · [g8-trajes, gr-trajes]
+- `s-ngpp-black-lotus` Black Lotus · Eidos 7, flooded sector, after Oblivion. · Req.: NG++ · Variant of `s-ngp-wasteland-explorer` · map 255,508 (point of `s-ngp-wasteland-explorer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-peony` Peony · camp. Eidos 7 Camp #11 · Variant of Emerald Passion. Eidos 7, Construction Zone, behind the right mural near the exit. · Req.: NG++ · Variant of `s-ngp-emerald-passion` · map 189,766 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-planet-diving-protection-suit-7th` Planet Diving Protection Suit (7th) · Eidos 7, Petelos Plaza, under the monorail. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-7th-v3` · map 67,419 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 
 ## Cans (3)
 - `c-cryo-original` Cryo Original · camp. Eidos 7 Camp #7 · After draining with Oblivion: vending machine in the lower part, on the way to Warehouse 77. · Req.: quest: Oblivion (drain the Eidos 7 flooded sector) · Lily+ · map 160,546 · [ppx-latas, ppx-e7, g8-latas]
@@ -92,9 +92,9 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `pw-e7-6` Box #40 Passcode · camp. Eidos 7 Camp #7 · Go down the ramp: the robot below drops the passcode. · Req.: quest: Oblivion · Passcode: αααδδκ · [unverified] · map 213,454 · [ppx-e7]
 
 ## Exospines (3)
-- `x-chain-type-exospine` Chain-Type Exospine · camp. Eidos 7 Camp #4 · Go down to the tower's 2nd floor: a Cricket Boomer patrols next to the box (contains the Chain-Type Exospine). · [unverified] · map 787,254 · [ppx-e7, ppx-exospinas]
-- `x-grenadier-type-exospine` Grenadier-Type Exospine · camp. Eidos 7 Camp #7 · Cross the bridge on the left, go down the yellow ledge to another plaza with a Mutated Hydra: the box has the Grenadier-Type Exospine. · [unverified] · map 228,477 · [ppx-e7, ppx-exospinas]
-- `x-protection-type-exospine` Protection-Type Exospine · camp. Eidos 7 Camp #11 · Go back to the generator and climb the ledge: the box has the Protection-Type Exospine. · [unverified] · map 153,698 · [ppx-e7, ppx-exospinas]
+- `x-chain-type-exospine` Chain-Type Exospine · camp. Eidos 7 Camp #4 · Go down to the tower's 2nd floor: a Cricket Boomer patrols next to the box (contains the Chain-Type Exospine). · [unverified] · map 797,338 · [ppx-e7, ppx-exospinas]
+- `x-grenadier-type-exospine` Grenadier-Type Exospine · camp. Eidos 7 Camp #7 · Cross the bridge on the left, go down the yellow ledge to another plaza with a Mutated Hydra: the box has the Grenadier-Type Exospine. · [unverified] · map 153,493 · [ppx-e7, ppx-exospinas]
+- `x-protection-type-exospine` Protection-Type Exospine · camp. Eidos 7 Camp #11 · Go back to the generator and climb the ledge: the box has the Protection-Type Exospine. · [unverified] · map 215,735 · [ppx-e7, ppx-exospinas]
 
 ## Tumbler modules (4)
 - `mt-e7-1` Tumbler Expansion Module #1 · Follow the edge of the pool-like area to an alley with small enemies; the one carrying a sort of backpack drops the module. · [unverified] · map 215,120 · [ppx-e7]

@@ -13,13 +13,12 @@
    ],
    "verificado": true,
    "fuentes": [
-    "sk-lagrimas",
-    "wand-wl"
+    "sk-lagrimas"
    ],
-   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía.",
+   "notas": "La ubicación coincide entre la versión anterior de esta guía y Sportskeeda; el código viene de la versión anterior de esta guía. El punto se puso a mano al oeste de la Solar Tower: el punto de Wand que se le había asignado (el más cercano) estaba en la cueva del oasis escondido, lejos de la torre.",
    "pos": {
-    "x": 120,
-    "y": 413,
+    "x": 108,
+    "y": 706,
     "precision": "aprox"
    }
   },

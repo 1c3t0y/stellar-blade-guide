@@ -7,14 +7,14 @@ Guía no oficial, sin relación con Shift Up ni Sony. Datos CC BY 4.0 de la Guí
 Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).
 
 ## Trajes (8)
-- `s-base-black-rose` Black Rose (Rosa negra) · camp. Spire 4 Camp #7 · Spire 4, sala principal del centro aeroespacial (esquiva los láseres). · mapa 556,546 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-base-orca-engineer` Orca Engineer (Ingeniera de Orca) · camp. Spire 4 Camp #3 · Spire 4: justo después de vencer a Belial, sube la escalera metálica al campamento. La caja roja pequeña está detrás de él. · mapa 796,260 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-base-photogenic` Photogenic (Fotogénico) · camp. Spire 4 Camp #12 · Spire 4, después de la pelea con Karakuri. · mapa 507,887 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-ngp-angelic-rose` Angelic Rose (Rosa angelical) · camp. Spire 4 Camp #7 · Variante de Rosa negra. Spire 4. · Req.: NG+ · Variante de `s-base-black-rose` · mapa 556,546 · [g8-trajes, gr-trajes]
-- `s-ngp-orca-techie` Orca Techie (Tecnóloga de Orca) · Variante NG+ de Orca Engineer. Sale de la misma caja roja tras vencer a Belial en Spire 4 si ya tenías el traje base de una partida anterior. · Req.: NG+ · Variante de `s-base-orca-engineer` · mapa 796,260 (punto de `s-base-orca-engineer`, otra versión del traje en el mismo cofre) · [g8-trajes, gr-trajes]
-- `s-ngp-telegenic` Telegenic (Telegénico) · camp. Spire 4 Camp #12 · Variante de Fotogénico. Spire 4. · Req.: NG+ · Variante de `s-base-photogenic` · mapa 507,887 · [g8-trajes, gr-trajes]
-- `s-ngpp-silver-kunoichi` Silver Kunoichi (Kunoichi plateada) · Variante de Tecnóloga de Orca. Spire 4, entrada del Space Logistics Complex. · Req.: NG++ · Variante de `s-ngp-orca-techie` · mapa 796,260 (punto de `s-base-orca-engineer`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
-- `s-ngpp-ultimate-bunny` Ultimate Bunny (Conejita definitiva) · camp. Spire 4 Camp #7 · Variante de Rosa angelical. Spire 4, sala de la trampa láser. · Req.: NG++ · Variante de `s-ngp-angelic-rose` · mapa 556,546 · [gr-trajes, steam-iron]
+- `s-base-black-rose` Black Rose (Rosa negra) · camp. Spire 4 Camp #7 · Spire 4, sala principal del centro aeroespacial (esquiva los láseres). · mapa 641,488 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-base-orca-engineer` Orca Engineer (Ingeniera de Orca) · camp. Spire 4 Camp #3 · Spire 4: justo después de vencer a Belial, sube la escalera metálica al campamento. La caja roja pequeña está detrás de él. · mapa 770,316 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-base-photogenic` Photogenic (Fotogénico) · camp. Spire 4 Camp #12 · Spire 4, después de la pelea con Karakuri. · mapa 494,940 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-ngp-angelic-rose` Angelic Rose (Rosa angelical) · camp. Spire 4 Camp #7 · Variante de Rosa negra. Spire 4. · Req.: NG+ · Variante de `s-base-black-rose` · mapa 641,488 · [g8-trajes, gr-trajes]
+- `s-ngp-orca-techie` Orca Techie (Tecnóloga de Orca) · Variante NG+ de Orca Engineer. Sale de la misma caja roja tras vencer a Belial en Spire 4 si ya tenías el traje base de una partida anterior. · Req.: NG+ · Variante de `s-base-orca-engineer` · mapa 770,316 (punto de `s-base-orca-engineer`, otra versión del traje en el mismo cofre) · [g8-trajes, gr-trajes]
+- `s-ngp-telegenic` Telegenic (Telegénico) · camp. Spire 4 Camp #12 · Variante de Fotogénico. Spire 4. · Req.: NG+ · Variante de `s-base-photogenic` · mapa 494,940 · [g8-trajes, gr-trajes]
+- `s-ngpp-silver-kunoichi` Silver Kunoichi (Kunoichi plateada) · Variante de Tecnóloga de Orca. Spire 4, entrada del Space Logistics Complex. · Req.: NG++ · Variante de `s-ngp-orca-techie` · mapa 770,316 (punto de `s-base-orca-engineer`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-ultimate-bunny` Ultimate Bunny (Conejita definitiva) · camp. Spire 4 Camp #7 · Variante de Rosa angelical. Spire 4, sala de la trampa láser. · Req.: NG++ · Variante de `s-ngp-angelic-rose` · mapa 641,488 · [gr-trajes, steam-iron, gfuze-ngpp]
 
 ## Latas (4)
 - `c-milky-pop` Milky Pop · camp. Spire 4 Camp #3 · Tras la primera pelea con Belial, pasa el supply camp, rodea el muro y sigue hasta el final. · Lily+ · mapa 816,325 · [ppx-latas, ppx-s4, g8-latas]
@@ -54,7 +54,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `pw-s4-2` Gate 2 Passcode · camp. Spire 4 Camp #7 · Junto al muro de vidrio hay un sillón con un cuerpo recargado atrás: memory stick y contraseña de la Gate 2. · Contraseña: ηεγβεγ · [sin verificar] · mapa 577,543 · [ppx-s4]
 
 ## Exospinas (1)
-- `x-judgement-type-exospine` Judgement-Type Exospine · camp. Spire 4 Camp #3 · Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type. · [sin verificar] · mapa 578,288 · [ppx-s4, ppx-exospinas]
+- `x-judgement-type-exospine` Judgement-Type Exospine · camp. Spire 4 Camp #3 · Empuja todas las esferas de metal a las placas rojas: baja un contenedor con la caja de la exospina Judgement-Type. · [sin verificar] · mapa 640,325 · [ppx-s4, ppx-exospinas]
 
 ## Módulos del Tumbler (3)
 - `mt-s4-1` Tumbler Expansion Module #1 · camp. Spire 4 Camp #2 · Baja más: en el centro hay una caja con varios enemigos y un robot con el módulo del Tumbler. · [sin verificar] · mapa 836,109 · [ppx-s4]
@@ -157,7 +157,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `b-s4-34` Supply Box #34 · camp. Spire 4 Camp #11 · Tras quitar el Code Red y subir al segundo piso del Passenger Elevator, a la derecha. · [sin verificar] · mapa 122,875 · [ppx-s4]
 - `b-s4-35` Supply Box #35 · camp. Spire 4 Camp #11 · En la zona tipo sala, junto a uno de los sillones. · [sin verificar] · mapa 80,903 · [ppx-s4]
 - `b-s4-36` Supply Box #36 · camp. Spire 4 Camp #12 · Al final del pasillo, después de la pelea: dos cajas; una trae Photogenic. · [sin verificar] · mapa 494,940 · [ppx-s4]
-- `b-s4-37` Supply Box #37 · camp. Spire 4 Camp #12 · Al final del pasillo, después de la pelea: dos cajas; una trae Photogenic. · [sin verificar] · mapa 432,903 · [ppx-s4]
+- `b-s4-37` Supply Box #37 · camp. Spire 4 Camp #12 · Al final del pasillo, después de la pelea: dos cajas; una trae Photogenic. · [sin verificar] · mapa 494,940 · [ppx-s4]
 - `b-s4-38` Supply Box #38 · camp. Spire 4 Camp #12 · En el cubo del elevador: en la primera cornisa amarilla móvil salta a la derecha; en la tercera, otra caja. · [sin verificar] · mapa 460,953 · [ppx-s4]
 - `b-s4-39` Supply Box #39 · camp. Spire 4 Camp #12 · En el cubo del elevador: en la primera cornisa amarilla móvil salta a la derecha; en la tercera, otra caja. · [sin verificar] · mapa 450,869 · [ppx-s4]
 

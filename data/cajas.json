@@ -13,8 +13,8 @@
     "La lata Nectar Cranberry está en esta caja."
    ],
    "pos": {
-    "x": 259,
-    "y": 388,
+    "x": 376,
+    "y": 602,
     "precision": "aprox"
    },
    "num": 1,
@@ -621,8 +621,8 @@
     "Después, lleva la caja naranja a las cornisas amarillas y sube hasta arriba."
    ],
    "pos": {
-    "x": 903,
-    "y": 792,
+    "x": 877,
+    "y": 707,
     "precision": "aprox"
    },
    "num": 31,
@@ -732,8 +732,8 @@
     "Pon una Smart Mine en ese punto: cuando el Lurker la pisa, sale la caja con la lata (y unos enemigos)."
    ],
    "pos": {
-    "x": 724,
-    "y": 460,
+    "x": 691,
+    "y": 528,
     "precision": "aprox"
    },
    "num": 36,
@@ -819,8 +819,8 @@
     "Baja un nivel y cruza con cuidado los láseres hasta la caja con la lata."
    ],
    "pos": {
-    "x": 710,
-    "y": 460,
+    "x": 704,
+    "y": 484,
     "precision": "aprox"
    },
    "num": 40,
@@ -905,8 +905,8 @@
     "Dentro, empuja la caja naranja hasta la cornisa amarilla y sal al callejón de atrás: ahí está la caja con la lata."
    ],
    "pos": {
-    "x": 733,
-    "y": 373,
+    "x": 860,
+    "y": 504,
     "precision": "aprox"
    },
    "num": 44,
@@ -929,8 +929,8 @@
     "Con los láseres bloqueados, abre la caja."
    ],
    "pos": {
-    "x": 881,
-    "y": 509,
+    "x": 858,
+    "y": 433,
     "precision": "aprox"
    },
    "num": 45,
@@ -995,8 +995,8 @@
     "A la izquierda del estacionamiento: mueve los carritos de basura a las plataformas hasta que todos los podios estén en verde; se abre una reja."
    ],
    "pos": {
-    "x": 866,
-    "y": 416,
+    "x": 815,
+    "y": 384,
     "precision": "aprox"
    },
    "num": 48,
@@ -1014,8 +1014,8 @@
     "Detrás de la misma reja que la caja #48; una de las dos trae la lata The Haven Milk Tea."
    ],
    "pos": {
-    "x": 871,
-    "y": 415,
+    "x": 815,
+    "y": 384,
     "precision": "aprox"
    },
    "num": 49,
@@ -1056,8 +1056,8 @@
     "Después del reto de los fusibles, baja por la escalera: la reja de abajo ya se abre y adentro está la caja con la lata."
    ],
    "pos": {
-    "x": 920,
-    "y": 444,
+    "x": 737,
+    "y": 508,
     "precision": "aprox"
    },
    "num": 51,
@@ -1148,8 +1148,8 @@
     "Mira hacia las barras, dispara al blanco para soltar una cuerda y cruza hasta lo más alto del acantilado."
    ],
    "pos": {
-    "x": 330,
-    "y": 414,
+    "x": 327,
+    "y": 462,
     "precision": "aprox"
    },
    "num": 55,
@@ -1195,8 +1195,8 @@
     "En la azotea del edificio junto al campamento. Al tocarla llegan drones con barriles explosivos: destrúyelos todos para que se abra."
    ],
    "pos": {
-    "x": 801,
-    "y": 345,
+    "x": 843,
+    "y": 315,
     "precision": "aprox"
    },
    "num": 57,
@@ -1283,8 +1283,8 @@
     "Caja a mitad del desierto: al tocarla aparecen 3 blancos; dispárales en el orden en que aparecen."
    ],
    "pos": {
-    "x": 305,
-    "y": 365,
+    "x": 224,
+    "y": 238,
     "precision": "aprox"
    },
    "num": 61,
@@ -1422,8 +1422,8 @@
     "Sigue el hipertubo hasta su extremo (súbete por el lado oeste): la caja con la lata está al final."
    ],
    "pos": {
-    "x": 716,
-    "y": 388,
+    "x": 722,
+    "y": 353,
     "precision": "aprox"
    },
    "num": 67,
@@ -2414,8 +2414,8 @@
    "nombre_en": "Supply Box #4",
    "region": "xion",
    "pos": {
-    "x": 501,
-    "y": 476,
+    "x": 521,
+    "y": 513,
     "precision": "aprox"
    },
    "pasos": [
@@ -2640,8 +2640,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 132,
-    "y": 711,
+    "x": 112,
+    "y": 672,
     "precision": "aprox"
    },
    "pasos": [
@@ -2660,8 +2660,8 @@
    "region": "wasteland",
    "campamento": "cp-solar-tower-entrance-supply-camp",
    "pos": {
-    "x": 87,
-    "y": 414,
+    "x": 132,
+    "y": 693,
     "precision": "aprox"
    },
    "pasos": [
@@ -2774,8 +2774,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 314,
-    "y": 976,
+    "x": 307,
+    "y": 772,
     "precision": "aprox"
    },
    "pasos": [
@@ -2793,8 +2793,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 299,
-    "y": 969,
+    "x": 401,
+    "y": 784,
     "precision": "aprox"
    },
    "pasos": [
@@ -2831,8 +2831,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 395,
-    "y": 847,
+    "x": 438,
+    "y": 759,
     "precision": "aprox"
    },
    "pasos": [
@@ -2850,8 +2850,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 446,
-    "y": 858,
+    "x": 348,
+    "y": 876,
     "precision": "aprox"
    },
    "pasos": [
@@ -2888,8 +2888,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 292,
-    "y": 854,
+    "x": 256,
+    "y": 875,
     "precision": "aprox"
    },
    "pasos": [
@@ -2907,8 +2907,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 515,
-    "y": 909,
+    "x": 566,
+    "y": 890,
     "precision": "aprox"
    },
    "pasos": [
@@ -3008,8 +3008,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 495,
-    "y": 89,
+    "x": 437,
+    "y": 207,
     "precision": "aprox"
    },
    "pasos": [
@@ -3166,8 +3166,8 @@
    "region": "wasteland",
    "campamento": "cp-scrap-yard-entrance-supply-camp",
    "pos": {
-    "x": 780,
-    "y": 156,
+    "x": 784,
+    "y": 229,
     "precision": "aprox"
    },
    "pasos": [
@@ -3356,8 +3356,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 895,
-    "y": 776,
+    "x": 887,
+    "y": 815,
     "precision": "aprox"
    },
    "pasos": [
@@ -3394,8 +3394,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 787,
-    "y": 913,
+    "x": 773,
+    "y": 802,
     "precision": "aprox"
    },
    "pasos": [
@@ -3432,8 +3432,8 @@
    "region": "wasteland",
    "campamento": "cp-altess-levoire-entrance-supply-camp",
    "pos": {
-    "x": 564,
-    "y": 883,
+    "x": 594,
+    "y": 841,
     "precision": "aprox"
    },
    "pasos": [
@@ -3519,8 +3519,8 @@
    "region": "wasteland",
    "campamento": "cp-central-great-canyon-legion-camp",
    "pos": {
-    "x": 470,
-    "y": 893,
+    "x": 504,
+    "y": 854,
     "precision": "aprox"
    },
    "pasos": [
@@ -3600,8 +3600,8 @@
    "region": "wasteland",
    "campamento": "cp-junkyard-supply-camp",
    "pos": {
-    "x": 932,
-    "y": 504,
+    "x": 928,
+    "y": 522,
     "precision": "aprox"
    },
    "pasos": [
@@ -3643,8 +3643,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 161,
-    "y": 903,
+    "x": 141,
+    "y": 837,
     "precision": "aprox"
    },
    "pasos": [
@@ -3668,8 +3668,8 @@
    "region": "wasteland",
    "campamento": "cp-western-great-canyon-supply-camp",
    "pos": {
-    "x": 144,
-    "y": 836,
+    "x": 141,
+    "y": 837,
     "precision": "aprox"
    },
    "pasos": [
@@ -6003,8 +6003,8 @@
    "region": "spire-4",
    "campamento": "cp-s4-12",
    "pos": {
-    "x": 432,
-    "y": 903,
+    "x": 494,
+    "y": 940,
     "precision": "aprox"
    },
    "pasos": [

@@ -7,14 +7,14 @@ Last explorable area. Finishing it brings the second point of no return.
 Format: `id` name · nearby camp · how to get there · requirements · passcode · reward · warnings · [sources]. "Lily+" = raises Lily's bar according to guides. "map x,y" = approximate point on the guide's schematic (1000x1000, north up).
 
 ## Outfits (8)
-- `s-base-black-rose` Black Rose · camp. Spire 4 Camp #7 · Spire 4, main room of the aerospace center (dodge the lasers). · map 556,546 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-base-orca-engineer` Orca Engineer · camp. Spire 4 Camp #3 · Spire 4: right after defeating Belial, climb the metal stairs to the camp. The small red box is behind it. · map 796,260 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-base-photogenic` Photogenic · camp. Spire 4 Camp #12 · Spire 4, after the fight with Karakuri. · map 507,887 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
-- `s-ngp-angelic-rose` Angelic Rose · camp. Spire 4 Camp #7 · Variant of Black Rose. Spire 4. · Req.: NG+ · Variant of `s-base-black-rose` · map 556,546 · [g8-trajes, gr-trajes]
-- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-orca-engineer` · map 796,260 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
-- `s-ngp-telegenic` Telegenic · camp. Spire 4 Camp #12 · Variant of Photogenic. Spire 4. · Req.: NG+ · Variant of `s-base-photogenic` · map 507,887 · [g8-trajes, gr-trajes]
-- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · Variant of `s-ngp-orca-techie` · map 796,260 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
-- `s-ngpp-ultimate-bunny` Ultimate Bunny · camp. Spire 4 Camp #7 · Variant of Angelic Rose. Spire 4, laser trap room. · Req.: NG++ · Variant of `s-ngp-angelic-rose` · map 556,546 · [gr-trajes, steam-iron]
+- `s-base-black-rose` Black Rose · camp. Spire 4 Camp #7 · Spire 4, main room of the aerospace center (dodge the lasers). · map 641,488 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-base-orca-engineer` Orca Engineer · camp. Spire 4 Camp #3 · Spire 4: right after defeating Belial, climb the metal stairs to the camp. The small red box is behind it. · map 770,316 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-base-photogenic` Photogenic · camp. Spire 4 Camp #12 · Spire 4, after the fight with Karakuri. · map 494,940 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
+- `s-ngp-angelic-rose` Angelic Rose · camp. Spire 4 Camp #7 · Variant of Black Rose. Spire 4. · Req.: NG+ · Variant of `s-base-black-rose` · map 641,488 · [g8-trajes, gr-trajes]
+- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-orca-engineer` · map 770,316 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
+- `s-ngp-telegenic` Telegenic · camp. Spire 4 Camp #12 · Variant of Photogenic. Spire 4. · Req.: NG+ · Variant of `s-base-photogenic` · map 494,940 · [g8-trajes, gr-trajes]
+- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · Variant of `s-ngp-orca-techie` · map 770,316 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-ultimate-bunny` Ultimate Bunny · camp. Spire 4 Camp #7 · Variant of Angelic Rose. Spire 4, laser trap room. · Req.: NG++ · Variant of `s-ngp-angelic-rose` · map 641,488 · [gr-trajes, steam-iron, gfuze-ngpp]
 
 ## Cans (4)
 - `c-milky-pop` Milky Pop · camp. Spire 4 Camp #3 · After the first fight with Belial, go past the supply camp, around the wall and on to the end. · Lily+ · map 816,325 · [ppx-latas, ppx-s4, g8-latas]
@@ -54,7 +54,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `pw-s4-2` Gate 2 Passcode · camp. Spire 4 Camp #7 · Next to the glass wall there's a couch with a body leaning behind it: memory stick and passcode for Gate 2. · Passcode: ηεγβεγ · [unverified] · map 577,543 · [ppx-s4]
 
 ## Exospines (1)
-- `x-judgement-type-exospine` Judgement-Type Exospine · camp. Spire 4 Camp #3 · Push all the metal spheres onto the red plates: a container comes down with the Judgement-Type Exospine box. · [unverified] · map 578,288 · [ppx-s4, ppx-exospinas]
+- `x-judgement-type-exospine` Judgement-Type Exospine · camp. Spire 4 Camp #3 · Push all the metal spheres onto the red plates: a container comes down with the Judgement-Type Exospine box. · [unverified] · map 640,325 · [ppx-s4, ppx-exospinas]
 
 ## Tumbler modules (3)
 - `mt-s4-1` Tumbler Expansion Module #1 · camp. Spire 4 Camp #2 · Go further down: in the center there's a box with several enemies and a robot with the Tumbler module. · [unverified] · map 836,109 · [ppx-s4]
@@ -157,7 +157,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `b-s4-34` Supply Box #34 · camp. Spire 4 Camp #11 · After clearing the Code Red and going up to the second floor of the Passenger Elevator, on the right. · [unverified] · map 122,875 · [ppx-s4]
 - `b-s4-35` Supply Box #35 · camp. Spire 4 Camp #11 · In the lounge area, next to one of the couches. · [unverified] · map 80,903 · [ppx-s4]
 - `b-s4-36` Supply Box #36 · camp. Spire 4 Camp #12 · At the end of the hallway, after the fight: two boxes; one has Photogenic. · [unverified] · map 494,940 · [ppx-s4]
-- `b-s4-37` Supply Box #37 · camp. Spire 4 Camp #12 · At the end of the hallway, after the fight: two boxes; one has Photogenic. · [unverified] · map 432,903 · [ppx-s4]
+- `b-s4-37` Supply Box #37 · camp. Spire 4 Camp #12 · At the end of the hallway, after the fight: two boxes; one has Photogenic. · [unverified] · map 494,940 · [ppx-s4]
 - `b-s4-38` Supply Box #38 · camp. Spire 4 Camp #12 · In the elevator shaft: at the first moving yellow ledge jump right; at the third, another box. · [unverified] · map 460,953 · [ppx-s4]
 - `b-s4-39` Supply Box #39 · camp. Spire 4 Camp #12 · In the elevator shaft: at the first moving yellow ledge jump right; at the third, another box. · [unverified] · map 450,869 · [ppx-s4]
 

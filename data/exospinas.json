@@ -46,8 +46,8 @@
    "region": "eidos-7",
    "campamento": "cp-e7-4",
    "pos": {
-    "x": 787,
-    "y": 254,
+    "x": 797,
+    "y": 338,
     "precision": "aprox"
    },
    "pasos": [
@@ -68,8 +68,8 @@
    "region": "eidos-7",
    "campamento": "cp-e7-7",
    "pos": {
-    "x": 228,
-    "y": 477,
+    "x": 153,
+    "y": 493,
     "precision": "aprox"
    },
    "pasos": [
@@ -90,8 +90,8 @@
    "region": "eidos-7",
    "campamento": "cp-e7-11",
    "pos": {
-    "x": 153,
-    "y": 698,
+    "x": 215,
+    "y": 735,
     "precision": "aprox"
    },
    "pasos": [
@@ -112,8 +112,8 @@
    "region": "wasteland",
    "campamento": "cp-barren-land-legion-camp",
    "pos": {
-    "x": 285,
-    "y": 733,
+    "x": 323,
+    "y": 656,
     "precision": "aprox"
    },
    "pasos": [
@@ -156,8 +156,8 @@
    "region": "wasteland",
    "campamento": "cp-eastern-great-canyon-legion-camp",
    "pos": {
-    "x": 872,
-    "y": 867,
+    "x": 862,
+    "y": 838,
     "precision": "aprox"
    },
    "pasos": [
@@ -178,8 +178,8 @@
    "region": "matrix-11",
    "campamento": "cp-m11-1",
    "pos": {
-    "x": 563,
-    "y": 83,
+    "x": 625,
+    "y": 120,
     "precision": "aprox"
    },
    "pasos": [
@@ -200,8 +200,8 @@
    "region": "matrix-11",
    "campamento": "cp-m11-5",
    "pos": {
-    "x": 147,
-    "y": 519,
+    "x": 237,
+    "y": 516,
     "precision": "aprox"
    },
    "pasos": [
@@ -222,8 +222,8 @@
    "region": "matrix-11",
    "campamento": "cp-m11-6",
    "pos": {
-    "x": 861,
-    "y": 488,
+    "x": 762,
+    "y": 473,
     "precision": "aprox"
    },
    "pasos": [
@@ -244,8 +244,8 @@
    "region": "spire-4",
    "campamento": "cp-s4-3",
    "pos": {
-    "x": 578,
-    "y": 288,
+    "x": 640,
+    "y": 325,
     "precision": "aprox"
    },
    "pasos": [

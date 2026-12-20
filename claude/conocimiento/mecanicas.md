@@ -7,7 +7,7 @@ Hay dos. El juego tiene un solo guardado automático por partida: antes de cada 
 - Primero: misión principal Orcal's Testimony, al terminar Abyss Levoire. Si le dices "Sí" a Adam, ya no puedes hacer misiones secundarias, peticiones ni recoger coleccionables en Xion.
 - Las peticiones del tablón se cierran antes: al viajar a Eidos 9 o a Spire 4, lo que llegue primero (el juego avisa).
 - Segundo: misión principal Burning Xion, al terminar Spire 4. Si sigues la señal de la moto al hablar con Lily, ya no puedes volver a ninguna región anterior.
-- Antes del segundo deberías llevar 87 de 89 campamentos y 61 a 63 de 67 datos de Naytiba; el resto está en la zona final y en el final Vuelta a la Colonia.
+- Antes del segundo deberías llevar 87 de 89 campamentos y 63 de 67 datos de Naytiba (PowerPyx: 61 al vencer a Demogorgon y 2 más en la pelea siguiente); el resto está en la zona final y en el final Vuelta a la Colonia.
 - Lo que se pierde se puede recuperar en NG+: los coleccionables, exospinas y equipo se conservan y se pueden volver a buscar.
 - Eidos 7 se puede volver a visitar después de la misión principal de Altess Levoire, por si te faltó algo de ahí.
 - Fuentes: g8-perdibles, ppx-trofeos, ppx-tablon
@@ -112,14 +112,14 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 - Retos de fotos (prefijo de ID `f-`): 4 retos del tablón de Xion con 31 selfies. Cuenta por partida.
 - Exospinas (prefijo de ID `x-`): 12 exospinas (más variantes MK2 en NG+). Cuenta por partida.
 - Módulos del Tumbler (prefijo de ID `mt-`): 15 módulos de expansión del Tumbler. Cuenta por partida.
-- Módulos del dron (prefijo de ID `md-`): 25 módulos de mejora del dron. Cuenta por partida.
-- Núcleos de arma (prefijo de ID `na-`): Weapon Cores y Damaged Weapon Cores. Cuenta por partida.
+- Módulos del dron (prefijo de ID `md-`): 25 módulos de mejora del dron según PowerPyx, más uno que Game8 lista en el Great Desert (26 aquí; ver su discrepancia). Cuenta por partida.
+- Núcleos de arma (prefijo de ID `na-`): Weapon Cores y Damaged Weapon Cores: 14 y 6, los que listan las páginas de PowerPyx de cada región. Su lista general dice 15 y 6 (sin verificar cuál falta). Cuenta por partida.
 - Equipo (Gear) (prefijo de ID `g-`): Equipo que las fuentes ubican en un punto concreto. Cuenta por partida.
 - Documentos (prefijo de ID `d-`): Documentos del banco de datos. Suben la barra de Lily, según guías. Se acumula entre partidas.
 - Memory sticks (prefijo de ID `m-`): Memory sticks del banco de datos. Suben la barra de Lily, según guías. Se acumula entre partidas.
-- Datos de Naytiba (prefijo de ID `n-`): Información de cada Naytiba (trofeo Investigadora de Naytibos). Se acumula entre partidas.
+- Datos de Naytiba (prefijo de ID `n-`): Información de cada Naytiba (trofeo Investigadora de Naytibos): 64 de los 67, los que listan las páginas de PowerPyx de cada región y de la zona final, incluidos los 3 que solo se registran en el final Vuelta a la Colonia. Ninguna fuente legible nombra los 3 que faltan. Se acumula entre partidas.
 - Cajas (prefijo de ID `b-`): Cajas de suministros (trofeo Cazacajas: 200). Se acumula entre partidas.
-- Boss Challenge (prefijo de ID `bo-`): Los 19 jefes del modo Boss Challenge, con sus recompensas. Se acumula entre partidas.
+- Boss Challenge (prefijo de ID `bo-`): Retos del modo Boss Challenge con premio conocido. El modo tiene 19 jefes; ninguna fuente legible da la lista completa (ver mecánicas). Se acumula entre partidas.
 - Trofeos (prefijo de ID `t-`): Los 45 trofeos: 43 del juego base y 2 de NG+. Se acumula entre partidas.
 
 ## Regiones (orden de la historia)

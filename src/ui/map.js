@@ -329,7 +329,8 @@ function visibleCats() {
 // find your way and travel), and so does everything while correcting points.
 const quitarHechos = () => !!app.ui.mapa.quitarHechos && mode !== 'editar';
 
-// Outfits of one chest on the same point (with the done ones showing): each next one a little to the side, in pixels.
+// Things on the same point (a box and what it holds, the outfits of one chest...): each next one a little to the side,
+// in pixels, so none hides another.
 const LADOS = [[0, 0], [11, -7], [-11, -7], [0, 11]];
 function iconFor(it, done, pos, lado = 0) {
   const cat = catOf(it);
@@ -367,7 +368,7 @@ function drawMarkers() {
   const cats = visibleCats();
   const editing = mode === 'editar';
   const enMapa = new Set();
-  const encima = new Map(); // outfits already on each point
+  const encima = new Map(); // markers already on each point
   for (const it of app.catalog.items) {
     if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
@@ -377,12 +378,9 @@ function drawMarkers() {
     if (!pos || pos.viaCampamento) continue;
     const done = app.progress.isDone(it.id);
     if (done && it.cat !== 'campamento' && quitarHechos()) continue;
-    let lado = 0;
-    if (it.cat === 'traje') {
-      const k = `${Math.round(pos.x)},${Math.round(pos.y)}`;
-      lado = encima.get(k) || 0;
-      encima.set(k, lado + 1);
-    }
+    const k = `${Math.round(pos.x)},${Math.round(pos.y)}`;
+    const lado = it.cat === 'campamento' ? 0 : encima.get(k) || 0;
+    if (it.cat !== 'campamento') encima.set(k, lado + 1);
     const m = L.marker(llDe(it, pos), { icon: iconFor(it, done, pos, lado), title: plainName(it), alt: plainName(it), keyboard: true, draggable: editing, riseOnHover: true, zIndexOffset: it.cat === 'campamento' ? -100 : 0 });
     m.on('click', () => openPopup(it, m));
     m.on('dragend', () => {

@@ -7,19 +7,19 @@ Zona subterránea lineal, sin mapa en el juego.
 Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).
 
 ## Trajes (10)
-- `s-base-daily-force` Daily Force (Fuerza cotidiana) · camp. Matrix 11 Camp #7 · Matrix 11, pasando el Rotten Labyrinth. · mapa 797,748 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-base-daily-knitted-dress` Daily Knitted Dress (Vestido de punto cotidiano) · Matrix 11, vagón de tren a la izquierda en la estación. · mapa 451,78 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-base-daily-mascot` Daily Mascot (Mascota cotidiana) · camp. Matrix 11 Camp #5 · Matrix 11, alcantarillas: en el hoyo que abre un enemigo. · mapa 153,493 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-ngp-comfort-force` Comfort Force (Fuerza cómoda) · camp. Matrix 11 Camp #7 · Variante de Fuerza cotidiana. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-force` · mapa 797,748 · [g8-trajes, gr-trajes]
-- `s-ngp-comfort-knitted-dress` Comfort Knitted Dress (Vestido de punto cómodo) · Variante de Vestido de punto cotidiano. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-knitted-dress` · mapa 451,78 · [g8-trajes, gr-trajes]
-- `s-ngp-comfort-mascot` Comfort Mascot (Mascota cómoda) · camp. Matrix 11 Camp #5 · Variante de Mascota cotidiana. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-mascot` · mapa 153,493 · [g8-trajes, gr-trajes]
-- `s-ngpp-aqua-pearl` Aqua Pearl (Perla aguamarina) · Variante de Vestido de punto cómodo. Matrix 11, Closed Off Platform, dentro de un vagón. · Req.: NG++ · Variante de `s-ngp-comfort-knitted-dress` · mapa 451,78 · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) (Traje de buceo planetario (5º)) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variante de `s-ngp-comfort-force` · mapa 797,748 (punto de `s-ngp-comfort-force`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
-- `s-ngpp-shadow-kunoichi` Shadow Kunoichi (Kunoichi de las sombras) · Matrix 11, alcantarillas. · Req.: NG++ · Variante de `s-ngp-comfort-mascot` · mapa 153,493 (punto de `s-ngp-comfort-mascot`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron]
+- `s-base-daily-force` Daily Force (Fuerza cotidiana) · camp. Matrix 11 Camp #7 · Matrix 11, pasando el Rotten Labyrinth. · mapa 844,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-base-daily-knitted-dress` Daily Knitted Dress (Vestido de punto cotidiano) · Matrix 11, vagón de tren a la izquierda en la estación. · mapa 352,63 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-base-daily-mascot` Daily Mascot (Mascota cotidiana) · camp. Matrix 11 Camp #5 · Matrix 11, alcantarillas: en el hoyo que abre un enemigo. · mapa 215,530 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-ngp-comfort-force` Comfort Force (Fuerza cómoda) · camp. Matrix 11 Camp #7 · Variante de Fuerza cotidiana. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-force` · mapa 844,682 · [g8-trajes, gr-trajes]
+- `s-ngp-comfort-knitted-dress` Comfort Knitted Dress (Vestido de punto cómodo) · Variante de Vestido de punto cotidiano. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-knitted-dress` · mapa 352,63 · [g8-trajes, gr-trajes]
+- `s-ngp-comfort-mascot` Comfort Mascot (Mascota cómoda) · camp. Matrix 11 Camp #5 · Variante de Mascota cotidiana. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-mascot` · mapa 215,530 · [g8-trajes, gr-trajes]
+- `s-ngpp-aqua-pearl` Aqua Pearl (Perla aguamarina) · Variante de Vestido de punto cómodo. Matrix 11, Closed Off Platform, dentro de un vagón. · Req.: NG++ · Variante de `s-ngp-comfort-knitted-dress` · mapa 352,63 · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) (Traje de buceo planetario (5º)) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variante de `s-ngp-comfort-force` · mapa 844,682 (punto de `s-ngp-comfort-force`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-shadow-kunoichi` Shadow Kunoichi (Kunoichi de las sombras) · Matrix 11, alcantarillas. · Req.: NG++ · Variante de `s-ngp-comfort-mascot` · mapa 215,530 (punto de `s-ngp-comfort-mascot`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-extra-ocean-string` Ocean String (Cuerda oceánica) · camp. Matrix 11 Camp #7 · Es una puerta secreta (sala de desarrolladores) al final del Rotten Labyrinth, en Matrix 11. Viaja al campamento Rail Yard y sigue el camino de la historia por el Underground Sewer y el Rotten Labyrinth. Pasa el refugio de los sobrevivientes. Antes del elevador que baja a Temporary Armory, mata a los Cricket Butchers: la puerta queda a tu izquierda. Abre la puerta con θεθλβλ y, en la segunda sala, el cofre con θβδζκε. · Req.: misión: CnL - Communicate and Link, Madame Machine, Strange Signal (entregada en el tablón) · Contraseña: Puerta θεθλβλ · cofre θβδζκε · FUENTES NO COINCIDEN: Game Rant y otras guías mandan a salir de Temporary Armory Entrance y subir por el elevador. Esa ruta no funciona: desde ahí el juego no deja regresar, como lo confirma un comentario en la propia página de Game Rant. · mapa 690,700 · [grant-ocean, steam-iron, gr-trajes]
 
 ## Latas (3)
-- `c-newfoundland-dry` Newfoundland Dry · camp. Matrix 11 Camp #8 · Arena del Juggernaut: sube por los contenedores azules a la barricada y baja las escaleras. · Lily+ · mapa 387,748 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
+- `c-newfoundland-dry` Newfoundland Dry · camp. Matrix 11 Camp #8 · Arena del Juggernaut: sube por los contenedores azules a la barricada y baja las escaleras. · Lily+ · mapa 434,682 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 - `c-cryo-cafe-vanilla` Cryo Café Vanilla · camp. Matrix 11 Camp #4 · Tras el Stalker, detrás de la plataforma giratoria gigante. Sube la cornisa. · Lily+ · mapa 215,325 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 - `c-corsair-ale` Corsair Ale · camp. Matrix 11 Camp #9 · Zona de agua del final: nada a la derecha, pasa bajo la reja y sube a la plataforma. · Lily+ · mapa 126,785 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 
@@ -59,9 +59,9 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `pw-m11-4` Train Graveyard Gate Passcode · camp. Matrix 11 Camp #9 · Sigue los trenes hundidos: en el último, un cuerpo trae la contraseña. · Contraseña: μηλδκα · [sin verificar] · mapa 113,838 · [ppx-m11]
 
 ## Exospinas (3)
-- `x-reflex-type-exospine` Reflex-Type Exospine · camp. Matrix 11 Camp #1 · Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type. · [sin verificar] · mapa 563,83 · [ppx-m11, ppx-exospinas]
-- `x-burst-trace-type-exospine` Burst Trace-Type Exospine · camp. Matrix 11 Camp #5 · Date la vuelta y toma la izquierda: caja al final del camino sin salida, con la exospina Burst Trace-Type. · [sin verificar] · mapa 147,519 · [ppx-m11, ppx-exospinas]
-- `x-beta-trance-type-exospine` Beta Trance-Type Exospine · camp. Matrix 11 Camp #6 · Date la vuelta y baja por el camino izquierdo: al final, la caja con la exospina Beta Trance-Type, con enemigos. · [sin verificar] · mapa 861,488 · [ppx-m11, ppx-exospinas]
+- `x-reflex-type-exospine` Reflex-Type Exospine · camp. Matrix 11 Camp #1 · Entra al tren que esquivaste: la caja está al fondo y trae la exospina Reflex-Type. · [sin verificar] · mapa 625,120 · [ppx-m11, ppx-exospinas]
+- `x-burst-trace-type-exospine` Burst Trace-Type Exospine · camp. Matrix 11 Camp #5 · Date la vuelta y toma la izquierda: caja al final del camino sin salida, con la exospina Burst Trace-Type. · [sin verificar] · mapa 237,516 · [ppx-m11, ppx-exospinas]
+- `x-beta-trance-type-exospine` Beta Trance-Type Exospine · camp. Matrix 11 Camp #6 · Date la vuelta y baja por el camino izquierdo: al final, la caja con la exospina Beta Trance-Type, con enemigos. · [sin verificar] · mapa 762,473 · [ppx-m11, ppx-exospinas]
 
 ## Módulos del Tumbler (4)
 - `mt-m11-1` Tumbler Expansion Module #1 · En el tren con un Hive, sal por la puerta izquierda y mira a la derecha: el cuerpo; en el siguiente vagón, el robot con el módulo del Tumbler. · [sin verificar] · mapa 391,34 · [ppx-m11]

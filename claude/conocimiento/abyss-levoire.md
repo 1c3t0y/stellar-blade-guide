@@ -7,9 +7,9 @@ Instalación lineal, sin mapa ni escaneo. Al terminarla llega el primer punto de
 Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar · requisitos · contraseña · premio · avisos · [fuentes]. "Lily+" = sube la barra de Lily según guías. "mapa x,y" = punto aproximado en el esquema de la guía (1000x1000, norte arriba).
 
 ## Trajes (3)
-- `s-base-planet-diving-suit-3rd` Planet Diving Suit (3rd) (Traje de buceo planetario (3º)) · camp. Abyss Levoire Camp #2 · Abyss Levoire, instalación científica (esquiva los láseres). · mapa 778,288 · [g8-trajes, gr-trajes, ppx-trajes, ppx-abl]
-- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 (Traje de buceo planetario (3º) V2) · Variante del (3º). Abyss Levoire. · Req.: NG+ · Variante de `s-base-planet-diving-suit-3rd` · mapa 778,288 (punto de `s-base-planet-diving-suit-3rd`, otra versión del traje en el mismo cofre) · [g8-trajes, gr-trajes, rpgsite-trajes]
-- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 (Traje de protección de buceo planetario (7º) V2) · Abyss Levoire, Closed Lobby. · Req.: NG++ · Variante de `s-ngp-planet-diving-suit-3rd-v2` · mapa 778,288 (punto de `s-base-planet-diving-suit-3rd`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron]
+- `s-base-planet-diving-suit-3rd` Planet Diving Suit (3rd) (Traje de buceo planetario (3º)) · camp. Abyss Levoire Camp #2 · Abyss Levoire, instalación científica (esquiva los láseres). · mapa 840,325 · [g8-trajes, gr-trajes, ppx-trajes, ppx-abl]
+- `s-ngp-planet-diving-suit-3rd-v2` Planet Diving Suit (3rd) V2 (Traje de buceo planetario (3º) V2) · Variante del (3º). Abyss Levoire. · Req.: NG+ · Variante de `s-base-planet-diving-suit-3rd` · mapa 840,325 (punto de `s-base-planet-diving-suit-3rd`, otra versión del traje en el mismo cofre) · [g8-trajes, gr-trajes, rpgsite-trajes]
+- `s-ngpp-planet-diving-protection-suit-7th-v2` Planet Diving Protection Suit (7th) V2 (Traje de protección de buceo planetario (7º) V2) · Abyss Levoire, Closed Lobby. · Req.: NG++ · Variante de `s-ngp-planet-diving-suit-3rd-v2` · mapa 840,325 (punto de `s-base-planet-diving-suit-3rd`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
 
 ## Campamentos (7)
 - `cp-abl-1` Abyss Levoire Camp #1 · Al principio de la zona, bajando la primera escalera. · Nota: Las fuentes de texto consultadas no dan el nombre de este campamento en el juego; se usa el número de PowerPyx. · [sin verificar] · mapa 761,90 · [ppx-abl]
@@ -61,6 +61,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-abl: https://www.powerpyx.com/stellar-blade-abyss-levoire-collectible-locations/
 - rpgsite-trajes: https://www.rpgsite.net/guide/15766-stellar-blade-outfit-guide-where-to-find-and-how-to-earn-every-nano-suit-costume-in-the-game
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - g8-abl: https://game8.co/games/Stellar-Blade/archives/452906
 - ppx-trofeos: https://www.powerpyx.com/stellar-blade-trophy-guide-roadmap/
 - eliteguias: https://www.eliteguias.com/trucos/s/stellar-blade.php

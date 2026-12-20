@@ -539,3 +539,24 @@ test('help for starting NG+ after a first playthrough without the guide, linked 
   // The steps name the real controls.
   await expect(page.locator('#sec-perfiles .profile-new h3')).toHaveText('Agregar una partida');
 });
+
+test('a box and what it holds share a point on the map, side by side', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.evaluate(() => {
+    localStorage.setItem('sbg.ui.v1', JSON.stringify({ mapa: { capas: 'todas' } }));
+    sessionStorage.setItem('sbg.inicio', '1');
+  });
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Camouflage');
+  await page.locator('[data-open="x-camouflage-type-exospine"]').click();
+  await page.locator('dialog#detalle').getByRole('button', { name: /Ver en el mapa/ }).click();
+  const caja = page.locator('.leaflet-marker-icon[title^="Supply Box #7"]');
+  const exo = page.locator('.leaflet-marker-icon[title^="Camouflage-Type Exospine"]');
+  await expect(caja).toHaveCount(1);
+  await expect(exo).toHaveCount(1);
+  const donde = (l) => l.evaluate((el) => ({ t: el.style.transform, m: `${el.style.marginLeft},${el.style.marginTop}` }));
+  const [a, b] = [await donde(caja), await donde(exo)];
+  expect(a.t).toBe(b.t); // same point...
+  expect(a.m).not.toBe(b.m); // ...and neither hides the other
+});

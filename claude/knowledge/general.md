@@ -40,7 +40,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `t-coleccionista-de-nanotrajes` Nano Suit Collector · Obtain 30 Nano Suits. · [ppx-trofeos, eliteguias]
 - `t-coleccionista-de-registros` Records Collector · 200 data bank entries: memory sticks, documents or passcodes. · [ppx-trofeos, eliteguias]
 - `t-cazacajas` Box Hunter · Open 200 supply boxes. There are about 299, so you don't need them all. · [ppx-trofeos, eliteguias]
-- `t-investigadora-de-naytibos` Naytiba Researcher · Information on every Naytiba (67). You should have 63 before Spire 4; the last 3 only exist in the Return to the Colony ending. · Note: The previous version of this guide called it "Investigadora Naytiba" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
+- `t-investigadora-de-naytibos` Naytiba Researcher · Information on every Naytiba (67). When you finish Spire 4, before the second point of no return, you should have 63 (PowerPyx); of the 4 left, 3 only exist in the Return to the Colony ending. · Note: The previous version of this guide called it "Investigadora Naytiba" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
 - `t-exploradora-meticulosa` Meticulous Explorer · Activate all 89 camps. You should have 87 before Spire 4; the last 2 are in the final area. · [ppx-trofeos, eliteguias]
 - `t-exoespina-perfecta` Perfect Exospine · Fully upgrade 10 exospines. · [ppx-trofeos, eliteguias]
 - `t-filo-sangriento-perfecto` Perfect Blood Edge · Fully upgrade the Blood Edge with Weapon Cores. · [ppx-trofeos, eliteguias]

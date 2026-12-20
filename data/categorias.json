@@ -164,7 +164,7 @@
    "acumula": false,
    "color": "#558b2f",
    "prioridad": 15,
-   "descripcion": "25 módulos de mejora del dron."
+   "descripcion": "25 módulos de mejora del dron según PowerPyx, más uno que Game8 lista en el Great Desert (26 aquí; ver su discrepancia)."
   },
   {
    "id": "nucleo",
@@ -175,7 +175,7 @@
    "acumula": false,
    "color": "#bf360c",
    "prioridad": 16,
-   "descripcion": "Weapon Cores y Damaged Weapon Cores."
+   "descripcion": "Weapon Cores y Damaged Weapon Cores: 14 y 6, los que listan las páginas de PowerPyx de cada región. Su lista general dice 15 y 6 (sin verificar cuál falta)."
   },
   {
    "id": "equipo",
@@ -219,7 +219,7 @@
    "acumula": true,
    "color": "#8d6e63",
    "prioridad": 20,
-   "descripcion": "Información de cada Naytiba (trofeo Investigadora de Naytibos)."
+   "descripcion": "Información de cada Naytiba (trofeo Investigadora de Naytibos): 64 de los 67, los que listan las páginas de PowerPyx de cada región y de la zona final, incluidos los 3 que solo se registran en el final Vuelta a la Colonia. Ninguna fuente legible nombra los 3 que faltan."
   },
   {
    "id": "caja",
@@ -241,7 +241,7 @@
    "acumula": true,
    "color": "#b71c1c",
    "prioridad": 22,
-   "descripcion": "Los 19 jefes del modo Boss Challenge, con sus recompensas."
+   "descripcion": "Retos del modo Boss Challenge con premio conocido. El modo tiene 19 jefes; ninguna fuente legible da la lista completa (ver mecánicas)."
   },
   {
    "id": "trofeo",

@@ -426,7 +426,7 @@
     "Barra de Lily por debajo del 100%, no visites Eidos 9 y toma la mano de Adam en el Nido. Choca con Creando nuevos recuerdos, así que conviene en otra partida."
    ],
    "requisitos": {
-    "partida": "ngp"
+    "partida": "cualquiera"
    },
    "verificado": true,
    "fuentes": [
@@ -587,7 +587,7 @@
    "perdible": true,
    "historia": false,
    "pasos": [
-    "Información de todos los Naytibas (67). Debes llevar 63 antes de Spire 4; los últimos 3 solo existen en el final Vuelta a la Colonia."
+    "Información de todos los Naytibas (67). Al terminar Spire 4, antes del segundo punto de no retorno, deberías llevar 63 (PowerPyx); de los 4 que faltan, 3 solo existen en el final Vuelta a la Colonia."
    ],
    "requisitos": {
     "partida": "primera"

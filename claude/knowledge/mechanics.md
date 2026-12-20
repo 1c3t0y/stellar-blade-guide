@@ -7,7 +7,7 @@ There are two. The game has a single autosave per playthrough: make a cloud save
 - First: main quest Orcal's Testimony, when you finish Abyss Levoire. If you answer "Yes" to Adam, you can no longer do side quests or requests, or pick up collectibles in Xion.
 - Bulletin board requests close earlier: when you travel to Eidos 9 or Spire 4, whichever comes first (the game warns you).
 - Second: main quest Burning Xion, when you finish Spire 4. If you follow the bike's signal when talking to Lily, you can't go back to any earlier region.
-- Before the second one you should have 87 of 89 camps and 61 to 63 of 67 Naytiba data; the rest is in the final area and in the Return to the Colony ending.
+- Before the second one you should have 87 of 89 camps and 63 of 67 Naytiba data (PowerPyx: 61 when you beat Demogorgon and 2 more in the next fight); the rest is in the final area and in the Return to the Colony ending.
 - Whatever you miss can be recovered in NG+: collectibles, exospines and gear are kept and can be looked for again.
 - Eidos 7 can be revisited after the Altess Levoire main quest, in case you missed something there.
 - Sources: g8-perdibles, ppx-trofeos, ppx-tablon
@@ -112,14 +112,14 @@ Emil drives around Wasteland and the Great Desert in a small cart playing music;
 - Photo challenges (ID prefix `f-`): 4 challenges from the Xion bulletin board, with 31 selfies. Counts per playthrough.
 - Exospines (ID prefix `x-`): 12 exospines (plus MK2 variants in NG+). Counts per playthrough.
 - Tumbler modules (ID prefix `mt-`): 15 Tumbler expansion modules. Counts per playthrough.
-- Drone modules (ID prefix `md-`): 25 drone upgrade modules. Counts per playthrough.
-- Weapon Cores (ID prefix `na-`): Weapon Cores and Damaged Weapon Cores. Counts per playthrough.
+- Drone modules (ID prefix `md-`): 25 drone upgrade modules according to PowerPyx, plus one Game8 lists in the Great Desert (26 here; see its discrepancy). Counts per playthrough.
+- Weapon Cores (ID prefix `na-`): Weapon Cores and Damaged Weapon Cores: 14 and 6, the ones PowerPyx's region pages list. Its overall list says 15 and 6 (unverified which one is missing). Counts per playthrough.
 - Gear (ID prefix `g-`): Gear that the sources place at a specific point. Counts per playthrough.
 - Documents (ID prefix `d-`): Data bank documents. They raise Lily's bar, according to guides. Carries over between playthroughs.
 - Memory sticks (ID prefix `m-`): Data bank memory sticks. They raise Lily's bar, according to guides. Carries over between playthroughs.
-- Naytiba data (ID prefix `n-`): Information on each Naytiba (Naytiba Researcher trophy). Carries over between playthroughs.
+- Naytiba data (ID prefix `n-`): Each Naytiba's information (Naytiba Researcher trophy): 64 of the 67, the ones PowerPyx's pages for each region and the final area list, including the 3 that are only recorded in the Return to the Colony ending. No readable source names the 3 that are missing. Carries over between playthroughs.
 - Supply boxes (ID prefix `b-`): Supply boxes (Box Hunter trophy: 200). Carries over between playthroughs.
-- Boss Challenge (ID prefix `bo-`): The 19 bosses of Boss Challenge mode, with their rewards. Carries over between playthroughs.
+- Boss Challenge (ID prefix `bo-`): Boss Challenge mode challenges with a known reward. The mode has 19 bosses; no readable source gives the full list (see mechanics). Carries over between playthroughs.
 - Trophies (ID prefix `t-`): All 45 trophies: 43 from the base game and 2 from NG+. Carries over between playthroughs.
 
 ## Regions (story order)

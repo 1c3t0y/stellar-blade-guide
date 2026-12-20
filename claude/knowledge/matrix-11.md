@@ -7,19 +7,19 @@ Linear underground area, with no in-game map.
 Format: `id` name · nearby camp · how to get there · requirements · passcode · reward · warnings · [sources]. "Lily+" = raises Lily's bar according to guides. "map x,y" = approximate point on the guide's schematic (1000x1000, north up).
 
 ## Outfits (10)
-- `s-base-daily-force` Daily Force · camp. Matrix 11 Camp #7 · Matrix 11, past the Rotten Labyrinth. · map 797,748 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-base-daily-knitted-dress` Daily Knitted Dress · Matrix 11, train car on the left at the station. · map 451,78 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-base-daily-mascot` Daily Mascot · camp. Matrix 11 Camp #5 · Matrix 11, sewers: in the hole an enemy opens. · map 153,493 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
-- `s-ngp-comfort-force` Comfort Force · camp. Matrix 11 Camp #7 · Variant of Daily Force. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-force` · map 797,748 · [g8-trajes, gr-trajes]
-- `s-ngp-comfort-knitted-dress` Comfort Knitted Dress · Variant of Daily Knitted Dress. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-knitted-dress` · map 451,78 · [g8-trajes, gr-trajes]
-- `s-ngp-comfort-mascot` Comfort Mascot · camp. Matrix 11 Camp #5 · Variant of Daily Mascot. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-mascot` · map 153,493 · [g8-trajes, gr-trajes]
-- `s-ngpp-aqua-pearl` Aqua Pearl · Variant of Comfort Knitted Dress. Matrix 11, Closed Off Platform, inside a train car. · Req.: NG++ · Variant of `s-ngp-comfort-knitted-dress` · map 451,78 · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variant of `s-ngp-comfort-force` · map 797,748 (point of `s-ngp-comfort-force`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
-- `s-ngpp-shadow-kunoichi` Shadow Kunoichi · Matrix 11, sewers. · Req.: NG++ · Variant of `s-ngp-comfort-mascot` · map 153,493 (point of `s-ngp-comfort-mascot`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
+- `s-base-daily-force` Daily Force · camp. Matrix 11 Camp #7 · Matrix 11, past the Rotten Labyrinth. · map 844,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-base-daily-knitted-dress` Daily Knitted Dress · Matrix 11, train car on the left at the station. · map 352,63 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-base-daily-mascot` Daily Mascot · camp. Matrix 11 Camp #5 · Matrix 11, sewers: in the hole an enemy opens. · map 215,530 · [g8-trajes, gr-trajes, ppx-trajes, ppx-m11]
+- `s-ngp-comfort-force` Comfort Force · camp. Matrix 11 Camp #7 · Variant of Daily Force. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-force` · map 844,682 · [g8-trajes, gr-trajes]
+- `s-ngp-comfort-knitted-dress` Comfort Knitted Dress · Variant of Daily Knitted Dress. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-knitted-dress` · map 352,63 · [g8-trajes, gr-trajes]
+- `s-ngp-comfort-mascot` Comfort Mascot · camp. Matrix 11 Camp #5 · Variant of Daily Mascot. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-mascot` · map 215,530 · [g8-trajes, gr-trajes]
+- `s-ngpp-aqua-pearl` Aqua Pearl · Variant of Comfort Knitted Dress. Matrix 11, Closed Off Platform, inside a train car. · Req.: NG++ · Variant of `s-ngp-comfort-knitted-dress` · map 352,63 · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variant of `s-ngp-comfort-force` · map 844,682 (point of `s-ngp-comfort-force`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-shadow-kunoichi` Shadow Kunoichi · Matrix 11, sewers. · Req.: NG++ · Variant of `s-ngp-comfort-mascot` · map 215,530 (point of `s-ngp-comfort-mascot`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-extra-ocean-string` Ocean String · camp. Matrix 11 Camp #7 · It's a secret door (developer room) at the end of the Rotten Labyrinth, in Matrix 11. Travel to the Rail Yard camp and follow the story path through the Underground Sewer and the Rotten Labyrinth. Go past the survivors' shelter. Before the elevator down to Temporary Armory, kill the Cricket Butchers: the door is on your left. Open the door with θεθλβλ and, in the second room, the chest with θβδζκε. · Req.: quest: CnL - Communicate and Link, Madame Machine, Strange Signal (turned in at the bulletin board) · Passcode: Puerta θεθλβλ · cofre θβδζκε · SOURCES DISAGREE: Game Rant and other guides tell you to leave from Temporary Armory Entrance and take the elevator up. That route doesn't work: the game doesn't let you go back from there, as a comment on Game Rant's own page confirms. · map 690,700 · [grant-ocean, steam-iron, gr-trajes]
 
 ## Cans (3)
-- `c-newfoundland-dry` Newfoundland Dry · camp. Matrix 11 Camp #8 · Juggernaut arena: climb the blue containers to the barricade and go down the stairs. · Lily+ · map 387,748 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
+- `c-newfoundland-dry` Newfoundland Dry · camp. Matrix 11 Camp #8 · Juggernaut arena: climb the blue containers to the barricade and go down the stairs. · Lily+ · map 434,682 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 - `c-cryo-cafe-vanilla` Cryo Café Vanilla · camp. Matrix 11 Camp #4 · After the Stalker, behind the giant turntable. Climb the ledge. · Lily+ · map 215,325 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 - `c-corsair-ale` Corsair Ale · camp. Matrix 11 Camp #9 · Water area at the end: swim right, go under the gate and climb onto the platform. · Lily+ · map 126,785 · [ppx-latas, ppx-m11, g8-m11, g8-latas]
 
@@ -59,9 +59,9 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `pw-m11-4` Train Graveyard Gate Passcode · camp. Matrix 11 Camp #9 · Follow the sunken trains: in the last one, a body has the passcode. · Passcode: μηλδκα · [unverified] · map 113,838 · [ppx-m11]
 
 ## Exospines (3)
-- `x-reflex-type-exospine` Reflex-Type Exospine · camp. Matrix 11 Camp #1 · Enter the train you dodged: the box is at the back and has the Reflex-Type Exospine. · [unverified] · map 563,83 · [ppx-m11, ppx-exospinas]
-- `x-burst-trace-type-exospine` Burst Trace-Type Exospine · camp. Matrix 11 Camp #5 · Turn around and go left: box at the dead end, with the Burst Trace-Type Exospine. · [unverified] · map 147,519 · [ppx-m11, ppx-exospinas]
-- `x-beta-trance-type-exospine` Beta Trance-Type Exospine · camp. Matrix 11 Camp #6 · Turn around and go down the left path: at the end, the box with the Beta Trance-Type Exospine, with enemies. · [unverified] · map 861,488 · [ppx-m11, ppx-exospinas]
+- `x-reflex-type-exospine` Reflex-Type Exospine · camp. Matrix 11 Camp #1 · Enter the train you dodged: the box is at the back and has the Reflex-Type Exospine. · [unverified] · map 625,120 · [ppx-m11, ppx-exospinas]
+- `x-burst-trace-type-exospine` Burst Trace-Type Exospine · camp. Matrix 11 Camp #5 · Turn around and go left: box at the dead end, with the Burst Trace-Type Exospine. · [unverified] · map 237,516 · [ppx-m11, ppx-exospinas]
+- `x-beta-trance-type-exospine` Beta Trance-Type Exospine · camp. Matrix 11 Camp #6 · Turn around and go down the left path: at the end, the box with the Beta Trance-Type Exospine, with enemies. · [unverified] · map 762,473 · [ppx-m11, ppx-exospinas]
 
 ## Tumbler modules (4)
 - `mt-m11-1` Tumbler Expansion Module #1 · In the train with a Hive, leave through the left door and look right: the body; in the next car, the robot with the Tumbler module. · [unverified] · map 391,34 · [ppx-m11]

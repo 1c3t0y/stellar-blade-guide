@@ -25,7 +25,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 ## Trophies (4)
 - `t-raven` Raven · Story boss in Wasteland, outside the Nest. · [ppx-trofeos, eliteguias]
 - `t-vuelta-a-la-colonia` Return to the Colony · In the Nest, don't take Adam's hand. That way you fight the Elder Naytiba. Make a cloud save before the decision so you can get another ending from there. · Note: The previous version of this guide called it "Regreso a la Colonia" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
-- `t-coste-de-los-recuerdos-perdidos` Cost of Lost Memories · Lily's bar below 100%, don't visit Eidos 9, and take Adam's hand in the Nest. It clashes with Making New Memories, so it's best done in another playthrough. · Req.: NG+ · Note: The previous version of this guide called it "Costo de los recuerdos perdidos" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
+- `t-coste-de-los-recuerdos-perdidos` Cost of Lost Memories · Lily's bar below 100%, don't visit Eidos 9, and take Adam's hand in the Nest. It clashes with Making New Memories, so it's best done in another playthrough. · Note: The previous version of this guide called it "Costo de los recuerdos perdidos" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
 - `t-creando-nuevos-recuerdos` Making New Memories · Lily's bar at 100%, visit Eidos 9 before Spire 4 and take Adam's hand in the Nest. · Note: The previous version of this guide called it "Making New Memories" in Spanish; that name (possibly the Latin American one) couldn't be verified. · [ppx-trofeos, eliteguias]
 
 
