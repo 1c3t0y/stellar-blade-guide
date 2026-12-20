@@ -21,7 +21,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-ngpp-extreme-bunny` Extreme Bunny · camp. Junkyard · Variant of Sporty Energy. Forbidden Area, after the Brute. · Req.: NG++ · Variant of `s-ngp-sporty-energy` · map 928,522 · [gr-trajes, steam-iron]
 - `s-ngpp-office-style` Office Style · Wasteland, mountain next to Altess Levoire. According to GamesFuze: in southeastern Wasteland, climb down the rocks to a chest next to a wooden bridge. · Req.: NG++ · Variant of `s-ngp-crew-style` · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-prototype-neurolink-suit` Prototype Neurolink Suit · Wasteland Basin. · Req.: NG++ · Variant of `s-ngp-holiday-bunny` · map 768,135 (point of `s-ngp-holiday-bunny`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
-- `s-ngpp-sensate-skin` Sensate Skin · Wasteland, Barren Land. · Req.: NG++ · Variant of `s-ngp-speeder-s-high` · SOURCES DISAGREE: Game Rant and the Steam guide put it in Barren Land (Wasteland), and this guide treats it as Speeder's High's chest, whose point it borrows. GamesFuze says "the chest just north of the Solar Tower", in western Wasteland: it may or may not be the same chest. · [unverified] · map 153,438 (point of `s-ngp-speeder-s-high`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-sensate-skin` Sensate Skin · Wasteland, Barren Land. Route: take the dirt path up the hill north of the Solar Tower to the cave, walk east from the entrance to the edge of the cliff and drop down to the rock ledge. The black box is there, the same one as Racer's High (base) and Speeder's High (NG+). · Req.: NG++ · Variant of `s-ngp-speeder-s-high` · map 153,438 (point of `s-ngp-speeder-s-high`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp, sbg-trajes, neo-trajes]
 - `s-ngpp-white-pearl` White Pearl · camp. Scrap Yard Entrance · Variant of Cyber Trickster. Wasteland Basin. Shoot the white targets, not the red ones. · Req.: NG++ · Variant of `s-ngp-cyber-trickster` · map 790,213 · [gr-trajes, steam-iron]
 - `s-extra-cooling-suit` Cooling Suit · camp. Hidden Path · Volt's shop, 1 Bone-Wrench. · map 309,470 · [g8-trajes, gr-trajes]
 - `s-extra-elegant-dress` Elegant Dress · camp. Hidden Path · Volt's shop (Wasteland), 1 Bone-Wrench. · map 309,470 · [g8-trajes, gr-trajes]
@@ -310,6 +310,8 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - wand-wl: https://wand.com/maps/stellar-blade/wasteland/checklist
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
 - gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
+- sbg-trajes: https://stellarbladeguide.com/cosmetics/nano-suits
+- neo-trajes: https://www.neoseeker.com/stellar-blade/Collectables_and_useful_item_locations/Nano_Suits
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-wl: https://game8.co/games/Stellar-Blade/archives/452476
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309

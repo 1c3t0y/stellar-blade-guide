@@ -121,3 +121,17 @@ test('outfits without a point, before and after: only global ones and quests wit
   for (const id of regionales.filter((x) => it(x).region === 'xion')) assert.ok(['mision', 'premio'].includes(it(id).obtencion), id);
   console.log(`# outfits without a point: ${antes.length} before, ${despues.length} after (${regionales.length} with a region)`);
 });
+
+test('Sensate Skin: the chest of Racer\'s High and Speeder\'s High, with its route and no disagreement', () => {
+  const ss = it('s-ngpp-sensate-skin');
+  assert.equal(ss.variante_de, 's-ngp-speeder-s-high');
+  assert.equal(ss.discrepancia, undefined);
+  assert.equal(ss.verificado, true);
+  assert.ok(ss.pasos.some((p) => p.includes('norte de la Solar Tower') && p.includes('saliente de roca') && p.includes('caja negra')));
+  for (const f of ['sbg-trajes', 'neo-trajes']) assert.ok(ss.fuentes.includes(f) && catalog.FUENTE.has(f), f);
+  const speeder = it('s-ngp-speeder-s-high');
+  const p = effectivePos(ss, {}, catalog);
+  assert.deepEqual([p.x, p.y, p.viaVariante], [speeder.pos.x, speeder.pos.y, 's-ngp-speeder-s-high']);
+  assert.equal(speeder.campamento, 'cp-barren-land-legion-camp');
+  assert.ok(it('s-ngpp-office-style').fuentes.includes('gfuze-ngpp') && catalog.FUENTE.has('gfuze-ngpp'));
+});

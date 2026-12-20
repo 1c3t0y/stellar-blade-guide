@@ -21,7 +21,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-ngpp-extreme-bunny` Extreme Bunny (Conejita extrema) · camp. Junkyard · Variante de Energía deportiva. Forbidden Area, tras el Brute. · Req.: NG++ · Variante de `s-ngp-sporty-energy` · mapa 928,522 · [gr-trajes, steam-iron]
 - `s-ngpp-office-style` Office Style (Estilo de oficina) · Wasteland, montaña junto a Altess Levoire. Según GamesFuze: en el sureste de Wasteland, baja por las rocas hasta un cofre junto a un puente de madera. · Req.: NG++ · Variante de `s-ngp-crew-style` · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-prototype-neurolink-suit` Prototype Neurolink Suit (Prototipo de traje Neurolink) · Wasteland Basin. · Req.: NG++ · Variante de `s-ngp-holiday-bunny` · mapa 768,135 (punto de `s-ngp-holiday-bunny`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron]
-- `s-ngpp-sensate-skin` Sensate Skin (Piel sensorial) · Wasteland, Barren Land. · Req.: NG++ · Variante de `s-ngp-speeder-s-high` · FUENTES NO COINCIDEN: Game Rant y la guía de Steam lo ponen en Barren Land (Wasteland), y esta guía lo da como el cofre de Speeder's High, de quien toma el punto. GamesFuze dice «el cofre justo al norte de la Solar Tower», en el oeste de Wasteland: puede ser el mismo cofre o no. · [sin verificar] · mapa 153,438 (punto de `s-ngp-speeder-s-high`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-sensate-skin` Sensate Skin (Piel sensorial) · Wasteland, Barren Land. Ruta: sube por el sendero de tierra de la colina al norte de la Solar Tower hasta la cueva, camina al este desde la entrada hasta el borde del acantilado y déjate caer al saliente de roca. Ahí está la caja negra, la misma de Racer's High (base) y Speeder's High (NG+). · Req.: NG++ · Variante de `s-ngp-speeder-s-high` · mapa 153,438 (punto de `s-ngp-speeder-s-high`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp, sbg-trajes, neo-trajes]
 - `s-ngpp-white-pearl` White Pearl (Perla blanca) · camp. Scrap Yard Entrance · Variante de Cibertimadora. Wasteland Basin. Dispara a los blancos, no a los rojos. · Req.: NG++ · Variante de `s-ngp-cyber-trickster` · mapa 790,213 · [gr-trajes, steam-iron]
 - `s-extra-cooling-suit` Cooling Suit (Traje refrigerante) · camp. Hidden Path · Tienda de Volt, 1 Bone-Wrench. · mapa 309,470 · [g8-trajes, gr-trajes]
 - `s-extra-elegant-dress` Elegant Dress (Vestido elegante) · camp. Hidden Path · Tienda de Volt (Wasteland), 1 Bone-Wrench. · mapa 309,470 · [g8-trajes, gr-trajes]
@@ -310,6 +310,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - wand-wl: https://wand.com/maps/stellar-blade/wasteland/checklist
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
 - gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
+- sbg-trajes: https://stellarbladeguide.com/cosmetics/nano-suits
+- neo-trajes: https://www.neoseeker.com/stellar-blade/Collectables_and_useful_item_locations/Nano_Suits
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-wl: https://game8.co/games/Stellar-Blade/archives/452476
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309

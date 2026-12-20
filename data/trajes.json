@@ -2529,17 +2529,19 @@
    "region": "wasteland",
    "obtencion": "cofre",
    "pasos": [
-    "Wasteland, Barren Land."
+    "Wasteland, Barren Land.",
+    "Ruta: sube por el sendero de tierra de la colina al norte de la Solar Tower hasta la cueva, camina al este desde la entrada hasta el borde del acantilado y déjate caer al saliente de roca. Ahí está la caja negra, la misma de Racer's High (base) y Speeder's High (NG+)."
    ],
-   "discrepancia": "Game Rant y la guía de Steam lo ponen en Barren Land (Wasteland), y esta guía lo da como el cofre de Speeder's High, de quien toma el punto. GamesFuze dice «el cofre justo al norte de la Solar Tower», en el oeste de Wasteland: puede ser el mismo cofre o no.",
    "requisitos": {
     "partida": "ngpp"
    },
-   "verificado": false,
+   "verificado": true,
    "fuentes": [
     "gr-trajes",
     "steam-iron",
-    "gfuze-ngpp"
+    "gfuze-ngpp",
+    "sbg-trajes",
+    "neo-trajes"
    ]
   },
   {
