@@ -285,6 +285,21 @@
    "id": "grant-ocean",
    "nombre": "Game Rant: sala secreta y Ocean String (y su comentario con la ruta corregida)",
    "url": "https://gamerant.com/stellar-blade-ocean-string-outfit-dev-room-strrange-signal/"
+  },
+  {
+   "id": "namu-lagrimas",
+   "nombre": "Namu Wiki: Stellar Tears (en coreano)",
+   "url": "https://en.namu.wiki/w/%EC%8A%A4%ED%85%94%EB%9D%BC%20%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C/%EB%B3%84%EC%9D%98%20%EB%88%88%EB%AC%BC"
+  },
+  {
+   "id": "gg-bolsa",
+   "nombre": "Gamer Guides: objetos varios de la bolsa y si pasan a NG+",
+   "url": "https://www.gamerguides.com/stellar-blade/database/bag/miscellaneous"
+  },
+  {
+   "id": "gr-nikke",
+   "nombre": "Game Rant: trajes del DLC de NIKKE",
+   "url": "https://gamerant.com/stellar-blade-all-nikke-dlc-outfits-costumes-skins/"
   }
  ]
 }

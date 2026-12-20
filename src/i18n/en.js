@@ -17,7 +17,7 @@ export default {
   'perfil.borrar.confirmar': 'Delete the playthrough "{nombre}"? Its marks ({n}) are lost, and the other playthroughs stop counting what you marked in it. This can\'t be undone.',
   'perfil.tipo': 'Playthrough type',
   'perfil.heredado': 'From {perfil}',
-  'perfil.ayuda': 'What you mark in cans, camps, outfits, data bank and fish carries over to later playthroughs. Trophies and the Boss Challenge count for the whole account.',
+  'perfil.ayuda': 'What you mark in cans, camps, outfits, data bank, fish, Stellar Tears and Bone-Wrenches carries over to later playthroughs. Trophies and the Boss Challenge count for the whole account.',
 
   'filtro.buscar': 'Search',
   'filtro.buscar.ph': 'Name, code, place…',

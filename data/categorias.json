@@ -73,10 +73,10 @@
    "singular": "Stellar Tear",
    "prefijo": "e-",
    "archivo": "lagrimas.json",
-   "acumula": false,
+   "acumula": true,
    "color": "#4527a0",
    "prioridad": 7,
-   "descripcion": "DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil."
+   "descripcion": "DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil. Se conservan entre partidas. Con la tienda comprada entera y la despedida de Emil, ni él ni las lágrimas vuelven a aparecer (sin verificar; en NG++, sin fuente)."
   },
   {
    "id": "bone-wrench",
@@ -84,10 +84,10 @@
    "singular": "Bone-Wrench",
    "prefijo": "bw-",
    "archivo": "bone-wrenches.json",
-   "acumula": false,
+   "acumula": true,
    "color": "#ad1457",
    "prioridad": 8,
-   "descripcion": "DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt."
+   "descripcion": "DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt. Se conservan entre partidas. Con la tienda comprada entera, Scarlet y Volt se van (sin verificar si vuelven en NG+ o NG++)."
   },
   {
    "id": "mision",

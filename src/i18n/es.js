@@ -17,7 +17,7 @@ export default {
   'perfil.borrar.confirmar': '¿Borrar la partida «{nombre}»? Se pierden sus marcas ({n}) y las demás partidas dejan de contar lo que marcaste en ella. No se puede deshacer.',
   'perfil.tipo': 'Tipo de partida',
   'perfil.heredado': 'De {perfil}',
-  'perfil.ayuda': 'Lo marcado en latas, campamentos, trajes, banco de datos y peces se acumula en las partidas siguientes. Los trofeos y el Boss Challenge cuentan para toda la cuenta.',
+  'perfil.ayuda': 'Lo marcado en latas, campamentos, trajes, banco de datos, peces, Stellar Tears y Bone-Wrenches se acumula en las partidas siguientes. Los trofeos y el Boss Challenge cuentan para toda la cuenta.',
 
   'filtro.buscar': 'Buscar',
   'filtro.buscar.ph': 'Nombre, código, lugar…',

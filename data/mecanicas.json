@@ -86,7 +86,7 @@
    "puntos": [
     "Al empezar NG+ recibes el Raven Suit; también hay mejoras nuevas del dron y 12 habilidades exclusivas de NG+ (trofeo Hoja infinita).",
     "Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. De cada cofre, tienda o misión sale un solo traje por partida: si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+. La guía lo calcula con tus partidas: en la Lista, Cerca, el Mapa y con Claude solo te sugiere el traje que te toca en la partida activa.",
-    "En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos y peces se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.",
+    "En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos, peces y las monedas de los DLC (Stellar Tears y Bone-Wrenches) se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.",
     "Las latas de partidas anteriores cuentan para Coleccionista de latas; se revisan en la máquina del refugio de Xion."
    ],
    "discrepancia": "La versión anterior de esta guía dice que el progreso de campamentos se acumula entre partidas; un comentario del autor de PowerPyx dice que los campamentos que vuelves a activar en NG+ no cuentan para el trofeo (sin confirmar).",
@@ -138,13 +138,16 @@
    "puntos": [
     "5 misiones de Scarlet y Volt; cada una da 2 Bone-Wrenches (10 en total). Las primeras se pueden hacer pronto; las demás piden haber llegado al Great Desert.",
     "Tienda de Volt: 5 trajes (Elegant Dress, Elysion Combat Uniform, Never Look Back, Missing Link y Cooling Suit) y peinados; cada uno cuesta 1 Bone-Wrench.",
-    "Wandering Swordfighter: vence a Scarlet en el Boss Challenge (Normal o más)."
+    "Wandering Swordfighter: vence a Scarlet en el Boss Challenge (Normal o más).",
+    "NG+ y partidas siguientes: los Bone-Wrenches pasan a NG+ (Gamer Guides). Con los 10 objetos de la tienda comprados, Scarlet y Volt se van (Game Rant); ninguna fuente dice si vuelven en NG+ o NG++ (sin verificar). En esta guía las 5 misiones se acumulan: lo que marcas en una partida cuenta en las siguientes."
    ],
    "discrepancia": "Game8 dice que hay 5 peinados de NIKKE, pero en su lista aparecen 6 nombres (Noble Elegance, Standard Long, Energetic Bangs, First Affection, Poppin' Twin Tails y Moonlit Beauty).",
    "fuentes": [
     "g8-nikke",
     "g8-nikke-trajes",
-    "g8-nikke-inicio"
+    "g8-nikke-inicio",
+    "gg-bolsa",
+    "gr-nikke"
    ]
   },
   {
@@ -154,12 +157,15 @@
    "puntos": [
     "15 Stellar Tears: 8 en Wasteland y 7 en el Great Desert.",
     "Tienda de Emil: los 4 trajes YoRHa de EVE cuestan 2 cada uno; Battle Goggles, cada uno de los 3 peinados, Emil's Head (Adam), el uniforme YoRHa No.9 Type S (Lily) y el Pod 042 Pack (dron) cuestan 1. Total: 15.",
-    "Si no aparece, viaja a otro punto y vuelve al campamento Junkyard."
+    "Si no aparece, viaja a otro punto y vuelve al campamento Junkyard.",
+    "NG+ y partidas siguientes: las Stellar Tears pasan a NG+ (Gamer Guides). Según Namu Wiki, si compras toda la tienda y ves la despedida de Emil, ni Emil ni las lágrimas vuelven en NG+ (sin verificar). Ninguna fuente dice qué pasa en NG++. En esta guía se acumulan: lo que marcas en una partida cuenta en las siguientes."
    ],
    "fuentes": [
     "g8-emil",
     "g8-nier",
-    "wand-lagrimas"
+    "wand-lagrimas",
+    "namu-lagrimas",
+    "gg-bolsa"
    ]
   },
   {

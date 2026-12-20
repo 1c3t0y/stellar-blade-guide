@@ -49,7 +49,7 @@ Se deciden en la misión Selection of Species, en el Nido: tomar o no la mano de
 Al terminar el juego se abre NG+ (y el modo Difícil). Pasan a la siguiente partida las habilidades, el equipo, los objetos y los registros del banco de datos.
 - Al empezar NG+ recibes el Raven Suit; también hay mejoras nuevas del dron y 12 habilidades exclusivas de NG+ (trofeo Hoja infinita).
 - Variantes de trajes: en NG+ salen del mismo cofre, tienda o misión que el traje base, solo si ya tenías ese traje de una partida anterior. De cada cofre, tienda o misión sale un solo traje por partida: si consigues el base en la partida actual, la variante se recorre a la siguiente. NG++ funciona igual con las variantes de NG+. La guía lo calcula con tus partidas: en la Lista, Cerca, el Mapa y con Claude solo te sugiere el traje que te toca en la partida activa.
-- En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos y peces se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.
+- En esta guía, cada partida es un perfil. Latas, campamentos, trajes, banco de datos, peces y las monedas de los DLC (Stellar Tears y Bone-Wrenches) se acumulan en las partidas siguientes; trofeos y Boss Challenge cuentan para toda la cuenta.
 - Las latas de partidas anteriores cuentan para Coleccionista de latas; se revisan en la máquina del refugio de Xion.
 - FUENTES NO COINCIDEN: La versión anterior de esta guía dice que el progreso de campamentos se acumula entre partidas; un comentario del autor de PowerPyx dice que los campamentos que vuelves a activar en NG+ no cuentan para el trofeo (sin confirmar).
 - Fuentes: g8-finales, g8-perdibles, ppx-colec
@@ -79,15 +79,17 @@ Se empieza examinando al perro robot Volt, al sur de la entrada de Wasteland, un
 - 5 misiones de Scarlet y Volt; cada una da 2 Bone-Wrenches (10 en total). Las primeras se pueden hacer pronto; las demás piden haber llegado al Great Desert.
 - Tienda de Volt: 5 trajes (Elegant Dress, Elysion Combat Uniform, Never Look Back, Missing Link y Cooling Suit) y peinados; cada uno cuesta 1 Bone-Wrench.
 - Wandering Swordfighter: vence a Scarlet en el Boss Challenge (Normal o más).
+- NG+ y partidas siguientes: los Bone-Wrenches pasan a NG+ (Gamer Guides). Con los 10 objetos de la tienda comprados, Scarlet y Volt se van (Game Rant); ninguna fuente dice si vuelven en NG+ o NG++ (sin verificar). En esta guía las 5 misiones se acumulan: lo que marcas en una partida cuenta en las siguientes.
 - FUENTES NO COINCIDEN: Game8 dice que hay 5 peinados de NIKKE, pero en su lista aparecen 6 nombres (Noble Elegance, Standard Long, Energetic Bangs, First Affection, Poppin' Twin Tails y Moonlit Beauty).
-- Fuentes: g8-nikke, g8-nikke-trajes, g8-nikke-inicio
+- Fuentes: g8-nikke, g8-nikke-trajes, g8-nikke-inicio, gg-bolsa, gr-nikke
 
 ## DLC NieR:Automata: Emil y Stellar Tears
 Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seguido cerca del campamento Junkyard. Dispárale con el dron para que se detenga.
 - 15 Stellar Tears: 8 en Wasteland y 7 en el Great Desert.
 - Tienda de Emil: los 4 trajes YoRHa de EVE cuestan 2 cada uno; Battle Goggles, cada uno de los 3 peinados, Emil's Head (Adam), el uniforme YoRHa No.9 Type S (Lily) y el Pod 042 Pack (dron) cuestan 1. Total: 15.
 - Si no aparece, viaja a otro punto y vuelve al campamento Junkyard.
-- Fuentes: g8-emil, g8-nier, wand-lagrimas
+- NG+ y partidas siguientes: las Stellar Tears pasan a NG+ (Gamer Guides). Según Namu Wiki, si compras toda la tienda y ves la despedida de Emil, ni Emil ni las lágrimas vuelven en NG+ (sin verificar). Ninguna fuente dice qué pasa en NG++. En esta guía se acumulan: lo que marcas en una partida cuenta en las siguientes.
+- Fuentes: g8-emil, g8-nier, wand-lagrimas, namu-lagrimas, gg-bolsa
 
 ## Colaboración Bayonetta
 4 trajes gratis con la actualización 1.015 (5 de noviembre de 2026): Bayonetta, Jeanne, Black Tresses y la Monja, con lentes y aretes.
@@ -102,8 +104,8 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 - Beta Cores (prefijo de ID `bc-`): 20 Beta Cores para mejorar la energía beta. Cuenta por partida.
 - Body Cores (prefijo de ID `bd-`): 20 Body Cores para mejorar la salud. Cuenta por partida.
 - Peces (prefijo de ID `p-`): 25 especies en 7 lugares de pesca. La pesca se abre en el Great Desert. Se acumula entre partidas.
-- Stellar Tears (prefijo de ID `e-`): DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil. Cuenta por partida.
-- Bone-Wrenches (prefijo de ID `bw-`): DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt. Cuenta por partida.
+- Stellar Tears (prefijo de ID `e-`): DLC NieR:Automata: 15 lágrimas (8 en Wasteland, 7 en Great Desert) para la tienda de Emil. Se conservan entre partidas. Con la tienda comprada entera y la despedida de Emil, ni él ni las lágrimas vuelven a aparecer (sin verificar; en NG++, sin fuente). Se acumula entre partidas.
+- Bone-Wrenches (prefijo de ID `bw-`): DLC NIKKE: se ganan con las peticiones de Scarlet y Volt y se cambian en la tienda de Volt. Se conservan entre partidas. Con la tienda comprada entera, Scarlet y Volt se van (sin verificar si vuelven en NG+ o NG++). Se acumula entre partidas.
 - Misiones secundarias (prefijo de ID `q-`): Misiones secundarias: qué desbloquean y si suben la barra de Lily. Cuenta por partida.
 - Peticiones del tablón (prefijo de ID `r-`): Peticiones del tablón de Xion y de otros personajes. Cuenta por partida.
 - Contraseñas (prefijo de ID `pw-`): Contraseñas de cofres y puertas. Se acumula entre partidas.
@@ -151,7 +153,10 @@ Emil anda en un carrito con música por Wasteland y el Great Desert; aparece seg
 - g8-nikke: https://game8.co/games/Stellar-Blade/archives/528694
 - g8-nikke-trajes: https://game8.co/games/Stellar-Blade/archives/528880
 - g8-nikke-inicio: https://game8.co/games/Stellar-Blade/archives/528700
+- gg-bolsa: https://www.gamerguides.com/stellar-blade/database/bag/miscellaneous
+- gr-nikke: https://gamerant.com/stellar-blade-all-nikke-dlc-outfits-costumes-skins/
 - g8-emil: https://game8.co/games/Stellar-Blade/archives/530014
 - g8-nier: https://game8.co/games/Stellar-Blade/archives/530163
 - wand-lagrimas: https://wand.com/maps/stellar-blade/great-desert/checklist/additional-contents/stellar-tears-dlc
+- namu-lagrimas: https://en.namu.wiki/w/%EC%8A%A4%ED%85%94%EB%9D%BC%20%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C/%EB%B3%84%EC%9D%98%20%EB%88%88%EB%AC%BC
 - ath-bayo: https://allthings.how/stellar-blade-bayonetta-collaboration-all-four-couture-bullet-outfits/

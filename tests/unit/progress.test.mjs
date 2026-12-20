@@ -40,13 +40,13 @@ test('imports contexto/mi-progreso.json in full (if present on this machine)', {
 test('what carries over from an earlier playthrough counts in the next one; per-playthrough items do not', () => {
   const p = new Progress(catalog, emptyState());
   p.set('c-starwell', true); // can: carries over
-  p.set('e-a02489j', true); // Stellar Tear: per playthrough
+  p.set('bc-gd-1', true); // Beta Core: per playthrough
   p.set('t-cazacajas', true); // trophy: account
   p.addProfile('NG+', 'ngp');
   assert.ok(p.isDone('c-starwell'));
   assert.equal(p.status('c-starwell').own, false);
   assert.equal(p.status('c-starwell').desde.nombre, 'Primera partida');
-  assert.equal(p.isDone('e-a02489j'), false);
+  assert.equal(p.isDone('bc-gd-1'), false);
   assert.ok(p.isDone('t-cazacajas'));
   // Items from a later playthrough don't count in the earlier one, except trophies.
   p.set('c-moonwell', true);
