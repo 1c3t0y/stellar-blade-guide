@@ -14,8 +14,8 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - `s-ngp-comfort-knitted-dress` Comfort Knitted Dress (Vestido de punto cómodo) · Variante de Vestido de punto cotidiano. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-knitted-dress` · mapa 451,78 · [g8-trajes, gr-trajes]
 - `s-ngp-comfort-mascot` Comfort Mascot (Mascota cómoda) · camp. Matrix 11 Camp #5 · Variante de Mascota cotidiana. Matrix 11. · Req.: NG+ · Variante de `s-base-daily-mascot` · mapa 153,493 · [g8-trajes, gr-trajes]
 - `s-ngpp-aqua-pearl` Aqua Pearl (Perla aguamarina) · Variante de Vestido de punto cómodo. Matrix 11, Closed Off Platform, dentro de un vagón. · Req.: NG++ · Variante de `s-ngp-comfort-knitted-dress` · mapa 451,78 · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) (Traje de buceo planetario (5º)) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variante de `s-ngp-comfort-force` · [gr-trajes, steam-iron]
-- `s-ngpp-shadow-kunoichi` Shadow Kunoichi (Kunoichi de las sombras) · Matrix 11, alcantarillas. · Req.: NG++ · Variante de `s-ngp-comfort-mascot` · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) (Traje de buceo planetario (5º)) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variante de `s-ngp-comfort-force` · mapa 797,748 (punto de `s-ngp-comfort-force`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-shadow-kunoichi` Shadow Kunoichi (Kunoichi de las sombras) · Matrix 11, alcantarillas. · Req.: NG++ · Variante de `s-ngp-comfort-mascot` · mapa 153,493 (punto de `s-ngp-comfort-mascot`, otra versión del traje en el mismo cofre) · [gr-trajes, steam-iron]
 - `s-extra-ocean-string` Ocean String (Cuerda oceánica) · camp. Matrix 11 Camp #7 · Es una puerta secreta (sala de desarrolladores) al final del Rotten Labyrinth, en Matrix 11. Viaja al campamento Rail Yard y sigue el camino de la historia por el Underground Sewer y el Rotten Labyrinth. Pasa el refugio de los sobrevivientes. Antes del elevador que baja a Temporary Armory, mata a los Cricket Butchers: la puerta queda a tu izquierda. Abre la puerta con θεθλβλ y, en la segunda sala, el cofre con θβδζκε. · Req.: misión: CnL - Communicate and Link, Madame Machine, Strange Signal (entregada en el tablón) · Contraseña: Puerta θεθλβλ · cofre θβδζκε · FUENTES NO COINCIDEN: Game Rant y otras guías mandan a salir de Temporary Armory Entrance y subir por el elevador. Esa ruta no funciona: desde ahí el juego no deja regresar, como lo confirma un comentario en la propia página de Game Rant. · mapa 690,700 · [grant-ocean, steam-iron, gr-trajes]
 
 ## Latas (3)
@@ -182,6 +182,7 @@ Formato: `id` nombre en inglés (español) · campamento cercano · cómo llegar
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-m11: https://www.powerpyx.com/stellar-blade-matrix-11-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - grant-ocean: https://gamerant.com/stellar-blade-ocean-string-outfit-dev-room-strrange-signal/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-m11: https://game8.co/games/Stellar-Blade/archives/453170

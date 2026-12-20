@@ -14,14 +14,14 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-sporty-yellow` Sporty Yellow · camp. Junkyard · Wasteland, Forbidden Area. Requires defeating the Brute. · map 928,522 · [g8-trajes, gr-trajes, ppx-trajes, wand-xion, ppx-wl]
 - `s-ngp-crew-style` Crew Style · NG+ exclusive chest, south of Wasteland. · Req.: NG+ · [g8-trajes, gr-trajes, wand-wl]
 - `s-ngp-cyber-trickster` Cyber Trickster · camp. Scrap Yard Entrance · Variant of Cyber Magician. Wasteland. · Req.: NG+ · Variant of `s-base-cyber-magician` · map 790,213 · [g8-trajes, gr-trajes]
-- `s-ngp-fourseconds-striped-denim` FourSeconds Striped Denim · It comes from the ship's container in Great Canyon (Wasteland), with passcode βθαλδζ from the request Recruit Passcode Specialists, in NG+ and only if you already had La Vie en Rose from an earlier playthrough. · Req.: NG+ · Passcode: βθαλδζ · Variant of `s-base-la-vie-en-rose` · SOURCES DISAGREE: Game Rant lists it as an NG++ variant; this guide records it as NG+, a variant of La Vie en Rose. · [gr-trajes, steam-iron]
+- `s-ngp-fourseconds-striped-denim` FourSeconds Striped Denim · It comes from the ship's container in Great Canyon (Wasteland), with passcode βθαλδζ from the request Recruit Passcode Specialists, in NG+ and only if you already had La Vie en Rose from an earlier playthrough. · Req.: NG+ · Passcode: βθαλδζ · Variant of `s-base-la-vie-en-rose` · SOURCES DISAGREE: Game Rant lists it as an NG++ variant; this guide records it as NG+, a variant of La Vie en Rose. · map 129,877 (point of `s-base-la-vie-en-rose`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
 - `s-ngp-holiday-bunny` Holiday Bunny · camp. Scrap Yard Entrance · Variant of Holiday Rabbit. Wasteland. · Req.: NG+ · Variant of `s-base-holiday-rabbit` · map 768,135 · [g8-trajes, gr-trajes]
 - `s-ngp-speeder-s-high` Speeder's High · camp. Barren Land · Variant of Racer's High. Wasteland. · Req.: NG+ · Variant of `s-base-racer-s-high` · map 153,438 · [g8-trajes, gr-trajes]
 - `s-ngp-sporty-energy` Sporty Energy · camp. Junkyard · Variant of Sporty Yellow. Forbidden Area. · Req.: NG+ · Variant of `s-base-sporty-yellow` · map 928,522 · [g8-trajes, gr-trajes]
 - `s-ngpp-extreme-bunny` Extreme Bunny · camp. Junkyard · Variant of Sporty Energy. Forbidden Area, after the Brute. · Req.: NG++ · Variant of `s-ngp-sporty-energy` · map 928,522 · [gr-trajes, steam-iron]
-- `s-ngpp-office-style` Office Style · Wasteland, mountain next to Altess Levoire. · Req.: NG++ · Variant of `s-ngp-crew-style` · [gr-trajes, steam-iron]
-- `s-ngpp-prototype-neurolink-suit` Prototype Neurolink Suit · Wasteland Basin. · Req.: NG++ · Variant of `s-ngp-holiday-bunny` · [gr-trajes, steam-iron]
-- `s-ngpp-sensate-skin` Sensate Skin · Wasteland, Barren Land. · Req.: NG++ · Variant of `s-ngp-speeder-s-high` · [gr-trajes, steam-iron]
+- `s-ngpp-office-style` Office Style · Wasteland, mountain next to Altess Levoire. According to GamesFuze: in southeastern Wasteland, climb down the rocks to a chest next to a wooden bridge. · Req.: NG++ · Variant of `s-ngp-crew-style` · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-prototype-neurolink-suit` Prototype Neurolink Suit · Wasteland Basin. · Req.: NG++ · Variant of `s-ngp-holiday-bunny` · map 768,135 (point of `s-ngp-holiday-bunny`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
+- `s-ngpp-sensate-skin` Sensate Skin · Wasteland, Barren Land. · Req.: NG++ · Variant of `s-ngp-speeder-s-high` · SOURCES DISAGREE: Game Rant and the Steam guide put it in Barren Land (Wasteland), and this guide treats it as Speeder's High's chest, whose point it borrows. GamesFuze says "the chest just north of the Solar Tower", in western Wasteland: it may or may not be the same chest. · [unverified] · map 153,438 (point of `s-ngp-speeder-s-high`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-white-pearl` White Pearl · camp. Scrap Yard Entrance · Variant of Cyber Trickster. Wasteland Basin. Shoot the white targets, not the red ones. · Req.: NG++ · Variant of `s-ngp-cyber-trickster` · map 790,213 · [gr-trajes, steam-iron]
 - `s-extra-cooling-suit` Cooling Suit · camp. Hidden Path · Volt's shop, 1 Bone-Wrench. · map 309,470 · [g8-trajes, gr-trajes]
 - `s-extra-elegant-dress` Elegant Dress · camp. Hidden Path · Volt's shop (Wasteland), 1 Bone-Wrench. · map 309,470 · [g8-trajes, gr-trajes]
@@ -309,6 +309,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - wand-xion: https://wand.com/maps/stellar-blade/xion/checklist
 - wand-wl: https://wand.com/maps/stellar-blade/wasteland/checklist
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-wl: https://game8.co/games/Stellar-Blade/archives/452476
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309

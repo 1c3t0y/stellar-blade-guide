@@ -107,6 +107,7 @@ for (const it of [...all, ...[...LUGAR.values()].map((l) => ({ ...l, _file: 'lug
   const nivel = (it) => ({ cualquiera: 1, primera: 1, ngp: 2, ngpp: 3, ng3: 4 })[it.requisitos?.partida || 'cualquiera'] || 1;
   const hijos = new Map();
   for (const it of all) {
+    if (it.mismo_lugar && !it.variante_de) err(`${it._file} → ${it.id}: mismo_lugar without variante_de`);
     if (!it.variante_de) continue;
     const p = BY.get(it.variante_de);
     if (!p) { err(`${it._file} → ${it.id}: unknown variante_de "${it.variante_de}"`); continue; }

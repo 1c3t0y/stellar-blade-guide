@@ -559,4 +559,10 @@ export default {
   'perfil.empezar.error': '¿Ya lo marcaste todo en tu NG+? Tiene arreglo: el aviso de Inicio «¿Tus trajes vienen de una partida anterior?» o el botón «Conseguí … en una partida anterior» de la ficha de cada traje los pasan a una «Primera partida». Y al importar en una NG+, elige «De una anterior».',
   'mas.importar.empezar': '¿Es de tu primera partida y vas a empezar NG+?',
   'mas.importar.empezar.ver': 'Mira cómo hacerlo',
+  'item.viavariante': 'Punto de otra versión de este traje (mismo cofre, aproximado):',
+  'item.viavariante.sitio': 'Punto de otra versión de este traje (mismo sitio, aproximado):',
+  'item.viavariante.corto': 'Punto de otra versión del traje',
+  'cerca.viavariante': 'punto de otra versión',
+  'txt.viavariante': 'punto de {nombre}, otra versión del traje',
+  'tool.viavariante': 'Sin punto propio: se usa el de {nombre} ({id}), otra versión del traje que sale en el mismo sitio. Aproximado.',
 };

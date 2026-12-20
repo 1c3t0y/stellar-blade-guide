@@ -1,12 +1,18 @@
 // "Near me": pending items sorted by distance on the region's schematic.
 // Schematic coordinates: 1000 x 1000 grid, origin at the top left, north up.
 import { t } from '../i18n/index.js';
+import { cadena } from './variantes.js';
 
 /**
  * An item's point on the schematic. Fish have no point of their own: they use their fishing spot in the
- * requested region or, if none is requested, the best spot.
+ * requested region or, if none is requested, the best spot. An outfit variant with no point of its own uses the
+ * one of its chain (same chest, one playthrough apart): see puntoDeCadena.
  */
 export function effectivePos(it, overrides, catalog, region) {
+  return propio(it, overrides, catalog, region) || puntoDeCadena(it, overrides, catalog);
+}
+
+function propio(it, overrides, catalog, region) {
   if (it.lugares && catalog) {
     const ls = it.lugares.map((l) => catalog.LUGAR.get(l.id)).filter(Boolean);
     const l = region ? ls.find((x) => x.region === region) : ls[0];
@@ -21,6 +27,37 @@ export function effectivePos(it, overrides, catalog, region) {
     const c = catalog.BY_ID.get(it.campamento);
     const cp = c && (overrides?.[c.id] || c.pos);
     if (cp) return { x: cp.x, y: cp.y, precision: 'aprox', corregido: false, viaCampamento: true };
+  }
+  return null;
+}
+
+/**
+ * Many NG+ and NG++ variants only have their region in the sources, but they drop from the same chest as the
+ * outfit before them (RPG Site: "almost all of the New Game Plus suits are placed in the exact same spots").
+ * The closest outfit of the chain with a point (the player's correction, its own point or its camp) lends it:
+ * first the ones before, then the ones after. Only while the chain stays in the same region and is obtained the
+ * same way (chest, shop…), unless the data says a link is the same place (`mismo_lugar`: a base that also comes
+ * as a quest or pre-order reward, say). `viaVariante` is the outfit the point comes from.
+ */
+function puntoDeCadena(it, overrides, catalog) {
+  if (!catalog || it.lugares || !it.id) return null;
+  const c = cadena(catalog, it);
+  if (!c) return null;
+  const i = c.indexOf(it);
+  // Can the point travel from c[a] to c[b]? Every link in between keeps the region and the way it's obtained.
+  const une = (a, b) => {
+    for (let k = Math.min(a, b); k < Math.max(a, b); k++) {
+      const [x, y] = [c[k], c[k + 1]];
+      if (x.region !== y.region) return false;
+      if (x.obtencion !== y.obtencion && !y.mismo_lugar) return false;
+    }
+    return true;
+  };
+  const orden = [...c.slice(0, i).map((_, k) => i - 1 - k), ...c.slice(i + 1).map((_, k) => i + 1 + k)];
+  for (const j of orden) {
+    if (!une(i, j)) continue;
+    const p = propio(c[j], overrides, catalog);
+    if (p) return { x: p.x, y: p.y, precision: 'aprox', corregido: false, viaVariante: c[j].id, ...(p.viaCampamento ? { viaCampamento: true } : {}) };
   }
   return null;
 }

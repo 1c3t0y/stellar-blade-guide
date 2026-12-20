@@ -407,6 +407,43 @@ test('outfit chains: the List, the detail and Nearby follow what each playthroug
   await expect(cerca).not.toContainText('Black Wave (Ola negra)'); // already had: its name, not the "variant of" text
 });
 
+test('a variant with no point of its own uses its chest\'s: detail, map (side by side) and Nearby', async ({ page }) => {
+  await page.goto(SINGLE);
+  await page.evaluate(() => {
+    localStorage.setItem('sbg.progreso.v1', JSON.stringify({ version: 1, perfilActivo: 'p2', updatedAt: 1, perfiles: [
+      { id: 'p1', nombre: 'Primera partida', partida: 'ng', checked: { 's-base-orca-engineer': true } },
+      { id: 'p2', nombre: 'NG+', partida: 'ngp', checked: {} }] }));
+    sessionStorage.setItem('sbg.inicio', '1');
+  });
+  await page.reload();
+  await page.click('.tabs button[data-view=lista]');
+  await page.fill('#f-q', 'Orca Techie');
+  await page.locator('[data-open="s-ngp-orca-techie"]').click();
+  const dlg = page.locator('dialog#detalle');
+  await expect(dlg.locator('.dlg-actions')).toContainText('Punto de otra versión de este traje (mismo cofre, aproximado): Orca Engineer');
+  await expect(dlg.locator('.dlg-actions')).not.toContainText('Sin punto en el mapa');
+  await dlg.locator('#dlg-via').click(); // the link opens the outfit it comes from
+  await expect(dlg.locator('.cadena li.actual')).toContainText('Orca Engineer');
+  await dlg.locator('.cadena button', { hasText: 'Orca Techie' }).click();
+  await dlg.getByRole('button', { name: /Ver en el mapa/ }).click();
+  // On the map: Orca Techie next to Orca Engineer (done, from the first playthrough), not on top of it.
+  const techie = page.locator('.leaflet-marker-icon[title^="Orca Techie"]');
+  const engineer = page.locator('.leaflet-marker-icon[title^="Orca Engineer"]');
+  await expect(techie).toHaveCount(1);
+  await expect(engineer.locator('.pin.done')).toHaveCount(1);
+  const margen = (l) => l.evaluate((el) => `${el.style.marginLeft},${el.style.marginTop}`);
+  expect(await margen(techie)).not.toBe(await margen(engineer));
+  await expect(page.locator('.leaflet-popup')).toContainText('Punto de otra versión del traje');
+  // Nearby: with a distance, and it says whose point it is.
+  await page.click('.tabs button[data-view=cerca]');
+  await page.selectOption('#c-region', 'spire-4');
+  await page.selectOption('#c-camp', 'cp-s4-3');
+  await page.click('#c-cats button[data-cat=traje]');
+  const fila = page.locator('#c-results li.near-item').filter({ hasText: 'Orca Techie' });
+  await expect(fila).toHaveCount(1);
+  await expect(fila.locator('.badge', { hasText: 'punto de otra versión' })).toHaveCount(1);
+});
+
 test('map: what you have got can be taken off the map instead of faded; camps stay', async ({ page }) => {
   await page.goto(SINGLE);
   await page.evaluate(() => {

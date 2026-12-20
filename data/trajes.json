@@ -1568,6 +1568,7 @@
    "nombre_es_oficial": false,
    "grupo": "ngp",
    "variante_de": "s-base-la-vie-en-rose",
+   "mismo_lugar": true,
    "region": "wasteland",
    "obtencion": "cofre",
    "pasos": [
@@ -1787,7 +1788,8 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "rpgsite-trajes"
    ]
   },
   {
@@ -1797,6 +1799,7 @@
    "nombre_es_oficial": false,
    "grupo": "ngp",
    "variante_de": "s-base-planet-diving-suit-6th",
+   "mismo_lugar": true,
    "region": "eidos-9",
    "obtencion": "cofre",
    "pasos": [
@@ -1809,7 +1812,8 @@
    "verificado": true,
    "fuentes": [
     "g8-trajes",
-    "gr-trajes"
+    "gr-trajes",
+    "rpgsite-trajes"
    ],
    "etiqueta": "Eidos 9"
   },
@@ -2211,7 +2215,8 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ]
   },
   {
@@ -2337,7 +2342,8 @@
    "region": "wasteland",
    "obtencion": "cofre",
    "pasos": [
-    "Wasteland, montaña junto a Altess Levoire."
+    "Wasteland, montaña junto a Altess Levoire.",
+    "Según GamesFuze: en el sureste de Wasteland, baja por las rocas hasta un cofre junto a un puente de madera."
    ],
    "requisitos": {
     "partida": "ngpp"
@@ -2345,7 +2351,8 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ]
   },
   {
@@ -2441,7 +2448,8 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ]
   },
   {
@@ -2454,15 +2462,18 @@
    "region": "eidos-9",
    "obtencion": "cofre",
    "pasos": [
-    "Eidos 9, Sector 1."
+    "Eidos 9, Sector 1.",
+    "Según GamesFuze: en la zona secreta de Eidos 9, uno de los edificios en medio del mar, con un cofre en un cuarto oscuro."
    ],
+   "discrepancia": "Esta guía lo da como la misma caja que el Planet Diving Suit (6th) (Fallen Overpass) y usa su punto; GamesFuze lo pone en un edificio en medio del mar, sin decir que sea la misma caja.",
    "requisitos": {
     "partida": "ngpp"
    },
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ],
    "etiqueta": "Eidos 9"
   },
@@ -2520,13 +2531,15 @@
    "pasos": [
     "Wasteland, Barren Land."
    ],
+   "discrepancia": "Game Rant y la guía de Steam lo ponen en Barren Land (Wasteland), y esta guía lo da como el cofre de Speeder's High, de quien toma el punto. GamesFuze dice «el cofre justo al norte de la Solar Tower», en el oeste de Wasteland: puede ser el mismo cofre o no.",
    "requisitos": {
     "partida": "ngpp"
    },
-   "verificado": true,
+   "verificado": false,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ]
   },
   {
@@ -2569,7 +2582,8 @@
    "verificado": true,
    "fuentes": [
     "gr-trajes",
-    "steam-iron"
+    "steam-iron",
+    "gfuze-ngpp"
    ]
   },
   {

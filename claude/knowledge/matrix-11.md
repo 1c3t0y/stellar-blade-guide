@@ -14,8 +14,8 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-ngp-comfort-knitted-dress` Comfort Knitted Dress · Variant of Daily Knitted Dress. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-knitted-dress` · map 451,78 · [g8-trajes, gr-trajes]
 - `s-ngp-comfort-mascot` Comfort Mascot · camp. Matrix 11 Camp #5 · Variant of Daily Mascot. Matrix 11. · Req.: NG+ · Variant of `s-base-daily-mascot` · map 153,493 · [g8-trajes, gr-trajes]
 - `s-ngpp-aqua-pearl` Aqua Pearl · Variant of Comfort Knitted Dress. Matrix 11, Closed Off Platform, inside a train car. · Req.: NG++ · Variant of `s-ngp-comfort-knitted-dress` · map 451,78 · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variant of `s-ngp-comfort-force` · [gr-trajes, steam-iron]
-- `s-ngpp-shadow-kunoichi` Shadow Kunoichi · Matrix 11, sewers. · Req.: NG++ · Variant of `s-ngp-comfort-mascot` · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-suit-5th` Planet Diving Suit (5th) · Matrix 11, Rotten Labyrinth. · Req.: NG++ · Variant of `s-ngp-comfort-force` · map 797,748 (point of `s-ngp-comfort-force`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
+- `s-ngpp-shadow-kunoichi` Shadow Kunoichi · Matrix 11, sewers. · Req.: NG++ · Variant of `s-ngp-comfort-mascot` · map 153,493 (point of `s-ngp-comfort-mascot`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
 - `s-extra-ocean-string` Ocean String · camp. Matrix 11 Camp #7 · It's a secret door (developer room) at the end of the Rotten Labyrinth, in Matrix 11. Travel to the Rail Yard camp and follow the story path through the Underground Sewer and the Rotten Labyrinth. Go past the survivors' shelter. Before the elevator down to Temporary Armory, kill the Cricket Butchers: the door is on your left. Open the door with θεθλβλ and, in the second room, the chest with θβδζκε. · Req.: quest: CnL - Communicate and Link, Madame Machine, Strange Signal (turned in at the bulletin board) · Passcode: Puerta θεθλβλ · cofre θβδζκε · SOURCES DISAGREE: Game Rant and other guides tell you to leave from Temporary Armory Entrance and take the elevator up. That route doesn't work: the game doesn't let you go back from there, as a comment on Game Rant's own page confirms. · map 690,700 · [grant-ocean, steam-iron, gr-trajes]
 
 ## Cans (3)
@@ -182,6 +182,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-m11: https://www.powerpyx.com/stellar-blade-matrix-11-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - grant-ocean: https://gamerant.com/stellar-blade-ocean-string-outfit-dev-room-strrange-signal/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-m11: https://game8.co/games/Stellar-Blade/archives/453170

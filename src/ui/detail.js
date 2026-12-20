@@ -112,7 +112,13 @@ function fill(id) {
   const actions = h('div', { class: 'dlg-actions' });
   if (pos && vis && it.region && it.region !== 'global') {
     actions.append(h('button', { type: 'button', class: 'btn primary', onclick: () => { dlg.close(); app.emit('mostrar', { ids: [it.id] }); } }, '📍 ' + t('item.vermapa')));
-    actions.append(h('span', { class: 'muted small' }, pos.corregido ? t('item.corregida') : pos.precision === 'confirmada' ? t('item.confirmada') : t('item.aprox')));
+    const via = pos.viaVariante && app.catalog.BY_ID.get(pos.viaVariante);
+    if (via) { // a variant with no point of its own: the chest's, from another outfit of its chain
+      actions.append(h('span', { class: 'muted small via-variante' }, t(it.obtencion === 'cofre' ? 'item.viavariante' : 'item.viavariante.sitio') + ' ',
+        h('button', { type: 'button', class: 'linklike', id: 'dlg-via', onclick: () => openDetail(via.id) }, S(plainName(via)))));
+    } else {
+      actions.append(h('span', { class: 'muted small' }, pos.corregido ? t('item.corregida') : pos.precision === 'confirmada' ? t('item.confirmada') : t('item.aprox')));
+    }
   } else {
     actions.append(h('span', { class: 'muted small' }, t('item.sinpunto')));
   }

@@ -559,4 +559,10 @@ export default {
   'perfil.empezar.error': 'Already marked everything in your NG+? It can be fixed: the Home notice "Are your outfits from an earlier playthrough?" or the "I got … in an earlier playthrough" button in each outfit\'s detail move them to a "First playthrough". And when importing into an NG+, choose "An earlier one".',
   'mas.importar.empezar': 'Is it from your first playthrough, and you\'re starting NG+?',
   'mas.importar.empezar.ver': 'See how',
+  'item.viavariante': 'Point of another version of this outfit (same chest, approximate):',
+  'item.viavariante.sitio': 'Point of another version of this outfit (same place, approximate):',
+  'item.viavariante.corto': 'Another version\'s point',
+  'cerca.viavariante': 'another version\'s point',
+  'txt.viavariante': 'point of {nombre}, another version of the outfit',
+  'tool.viavariante': 'No point of its own: it uses the one of {nombre} ({id}), another version of the outfit that drops in the same place. Approximate.',
 };

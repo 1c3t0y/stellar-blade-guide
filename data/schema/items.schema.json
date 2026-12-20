@@ -220,6 +220,10 @@
           "type": "string",
           "description": "Outfits: the outfit this one is a variant of (same chest, shop or quest, one playthrough later)."
         },
+        "mismo_lugar": {
+          "type": "boolean",
+          "description": "Outfits: the sources say it drops in the same place as variante_de although that one is obtained another way (a quest's container, a pre-order bonus also found in a chest). The map then lends it variante_de's point."
+        },
         "relacion": {
           "type": "array",
           "items": {

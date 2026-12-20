@@ -130,6 +130,7 @@ export function renderNearby(panel, res, { region, enMapa }) {
           h('span', { class: 'chip-cat', style: { '--c': cat.color } }, cat.singular),
           h('span', { class: 'badge' }, `${distanceLabel(d)} · ${directionLabel(dir)}`),
           pos.viaCampamento ? h('span', { class: 'badge warn' }, t('cerca.junto')) : null,
+          pos.viaVariante ? h('span', { class: 'badge', title: t('item.viavariante.corto') }, t('cerca.viavariante')) : null,
           !it.verificado ? h('span', { class: 'badge warn' }, t('item.sinverificar')) : null),
         pos.lugar ? h('p', { class: 'how' }, `${app.catalog.LUGAR.get(pos.lugar).nombre} · ${it.carnada}`)
           : it.pasos?.[0] ? h('p', { class: 'how' }, app.sinSpoilers(it.pasos[0])) : null),

@@ -11,11 +11,11 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-red-passion` Red Passion · camp. Eidos 7 Camp #11 · Eidos 7, Construction Zone, with the right crane. · map 152,657 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
 - `s-base-wasteland-adventurer` Wasteland Adventurer · camp. Eidos 7 Camp #7 · Eidos 7, flooded sector, after draining it in Oblivion. · map 139,537 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e7]
 - `s-ngp-emerald-passion` Emerald Passion · camp. Eidos 7 Camp #11 · Variant of Red Passion. Eidos 7. · Req.: NG+ · Variant of `s-base-red-passion` · map 152,657 · [g8-trajes, gr-trajes]
-- `s-ngp-planet-diving-suit-7th-v3` Planet Diving Suit (7th) V3 · Variant of the (7th) V2. Eidos 7. · Req.: NG+ · Variant of `s-base-planet-diving-suit-7th-v2` · [g8-trajes, gr-trajes]
+- `s-ngp-planet-diving-suit-7th-v3` Planet Diving Suit (7th) V3 · Variant of the (7th) V2. Eidos 7. · Req.: NG+ · Variant of `s-base-planet-diving-suit-7th-v2` · map 93,363 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
 - `s-ngp-wasteland-explorer` Wasteland Explorer · camp. Eidos 7 Camp #7 · Variant of Wasteland Adventurer. Eidos 7. · Req.: NG+ · Variant of `s-base-wasteland-adventurer` · map 139,537 · [g8-trajes, gr-trajes]
-- `s-ngpp-black-lotus` Black Lotus · Eidos 7, flooded sector, after Oblivion. · Req.: NG++ · Variant of `s-ngp-wasteland-explorer` · [gr-trajes, steam-iron]
+- `s-ngpp-black-lotus` Black Lotus · Eidos 7, flooded sector, after Oblivion. · Req.: NG++ · Variant of `s-ngp-wasteland-explorer` · map 139,537 (point of `s-ngp-wasteland-explorer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-peony` Peony · camp. Eidos 7 Camp #11 · Variant of Emerald Passion. Eidos 7, Construction Zone, behind the right mural near the exit. · Req.: NG++ · Variant of `s-ngp-emerald-passion` · map 152,657 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron]
-- `s-ngpp-planet-diving-protection-suit-7th` Planet Diving Protection Suit (7th) · Eidos 7, Petelos Plaza, under the monorail. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-7th-v3` · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-protection-suit-7th` Planet Diving Protection Suit (7th) · Eidos 7, Petelos Plaza, under the monorail. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-7th-v3` · map 93,363 (point of `s-base-planet-diving-suit-7th-v2`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
 
 ## Cans (3)
 - `c-cryo-original` Cryo Original · camp. Eidos 7 Camp #7 · After draining with Oblivion: vending machine in the lower part, on the way to Warehouse 77. · Req.: quest: Oblivion (drain the Eidos 7 flooded sector) · Lily+ · map 160,546 · [ppx-latas, ppx-e7, g8-latas]
@@ -232,6 +232,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-e7: https://www.powerpyx.com/stellar-blade-eidos-7-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/

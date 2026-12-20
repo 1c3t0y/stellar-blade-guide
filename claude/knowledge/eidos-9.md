@@ -10,11 +10,11 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-motivation` Motivation · camp. Eidos 9 Camp #5 · Eidos 9, after destroying the 6 cocoons. · map 219,682 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
 - `s-base-planet-diving-suit-6th` Planet Diving Suit (6th) · Pre-order bonus, or red box in Eidos 9 (Fallen Overpass, behind the door). · map 716,109 · [g8-trajes, gr-trajes, ppx-trajes, steam-iron, ppx-e9]
 - `s-base-punk-top` Punk Top · camp. Eidos 9 Camp #2 · Eidos 9: from the roof of the multi-story parking garage, jump to the fence and go down to the ground. The chest is there. · map 69,422 · [g8-trajes, gr-trajes, ppx-trajes, ppx-e9]
-- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 · NG+ variant of the Planet Diving Suit (6th). It comes from the same Eidos 9 box if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-planet-diving-suit-6th` · [g8-trajes, gr-trajes]
-- `s-ngp-punk-style` Punk Style · NG+ variant of Punk Top. It comes from the same Eidos 9 chest if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-punk-top` · [g8-trajes, gr-trajes]
+- `s-ngp-planet-diving-suit-6th-v2` Planet Diving Suit (6th) V2 · NG+ variant of the Planet Diving Suit (6th). It comes from the same Eidos 9 box if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-planet-diving-suit-6th` · map 716,109 (point of `s-base-planet-diving-suit-6th`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes, rpgsite-trajes]
+- `s-ngp-punk-style` Punk Style · NG+ variant of Punk Top. It comes from the same Eidos 9 chest if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-punk-top` · map 69,422 (point of `s-base-punk-top`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
 - `s-ngp-resonance` Resonance · camp. Eidos 9 Camp #5 · Variant of Motivation. Eidos 9. · Req.: NG+ · Variant of `s-base-motivation` · map 219,682 · [g8-trajes, gr-trajes, ppx-trajes]
-- `s-ngpp-hydrangea` Hydrangea · Variant of Punk Style. Eidos 9, Sector 2, near the collapsed parking garage. · Req.: NG++ · Variant of `s-ngp-punk-style` · [gr-trajes, steam-iron]
-- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 · Eidos 9, Sector 1. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-6th-v2` · [gr-trajes, steam-iron]
+- `s-ngpp-hydrangea` Hydrangea · Variant of Punk Style. Eidos 9, Sector 2, near the collapsed parking garage. · Req.: NG++ · Variant of `s-ngp-punk-style` · map 69,422 (point of `s-base-punk-top`, another version of the outfit in the same chest) · [gr-trajes, steam-iron]
+- `s-ngpp-planet-diving-suit-6th-v3` Planet Diving Suit (6th) V3 · Eidos 9, Sector 1. According to GamesFuze: in the secret area of Eidos 9, one of the buildings in the middle of the sea, with a chest in a dark room. · Req.: NG++ · Variant of `s-ngp-planet-diving-suit-6th-v2` · SOURCES DISAGREE: This guide treats it as the same box as the Planet Diving Suit (6th) (Fallen Overpass) and uses its point; GamesFuze puts it in a building in the middle of the sea, without saying it's the same box. · map 716,109 (point of `s-base-planet-diving-suit-6th`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-war-suit` War Suit · camp. Eidos 9 Camp #5 · Variant of Resonance. Eidos 9, roller coaster. · Req.: NG++ · Variant of `s-ngp-resonance` · map 219,682 · [gr-trajes, steam-iron]
 
 ## Camps (6)
@@ -91,6 +91,8 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-e9: https://www.powerpyx.com/stellar-blade-eidos-9-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- rpgsite-trajes: https://www.rpgsite.net/guide/15766-stellar-blade-outfit-guide-where-to-find-and-how-to-earn-every-nano-suit-costume-in-the-game
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - ppx-peces: https://www.powerpyx.com/stellar-blade-all-fish-locations/
 - g8-pesca: https://game8.co/games/Stellar-Blade/archives/452427
 - gradar-pesca: https://www.gamesradar.com/games/action/stellar-blade-fishing/

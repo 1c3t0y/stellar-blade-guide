@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { buildCatalog } from '../src/core/catalog.js';
+import { effectivePos } from '../src/core/nearby.js';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DATA = path.join(ROOT, 'data');
@@ -22,6 +23,7 @@ const ES = {
   global: 'Objetos sin una región concreta: trajes de premio, DLC y parches, trofeos.',
   codigo: 'código', mision: 'misión', carnada: 'Carnada', lugares: 'Lugares (guías que coinciden, de 4)', contrasena: 'Contraseña', premio: 'Premio',
   discrepancia: 'FUENTES NO COINCIDEN', variante: 'Variante de', nota: 'Nota', sinVerificar: 'sin verificar', mapa: 'mapa', fuentes: 'Fuentes', objetos: 'objetos',
+  viaVariante: (id) => `punto de \`${id}\`, otra versión del traje en el mismo cofre`,
   mecanicas: 'Mecánicas', categorias: 'Categorías y si se acumulan entre partidas', prefijo: 'prefijo de ID',
   acumula: 'Se acumula entre partidas.', porPartida: 'Cuenta por partida.', regiones: 'Regiones (orden de la historia)',
   leeme: ['# Conocimiento para un proyecto de Claude', '',
@@ -37,6 +39,7 @@ const EN = {
   global: 'Items without a specific region: reward, DLC and patch outfits, trophies.',
   codigo: 'code', mision: 'quest', carnada: 'Bait', lugares: 'Spots (guides that agree, out of 4)', contrasena: 'Passcode', premio: 'Reward',
   discrepancia: 'SOURCES DISAGREE', variante: 'Variant of', nota: 'Note', sinVerificar: 'unverified', mapa: 'map', fuentes: 'Sources', objetos: 'items',
+  viaVariante: (id) => `point of \`${id}\`, another version of the outfit in the same chest`,
   mecanicas: 'Mechanics', categorias: 'Categories and whether they carry over between playthroughs', prefijo: 'ID prefix',
   acumula: 'Carries over between playthroughs.', porPartida: 'Counts per playthrough.', regiones: 'Regions (story order)',
   leeme: ['# Knowledge for a Claude project', '',
@@ -74,6 +77,10 @@ function generate(T, cat) {
     if (it.notas) parts.push(`${T.nota}: ${it.notas}`);
     if (!it.verificado) parts.push(`[${T.sinVerificar}]`);
     if (it.pos) parts.push(`${T.mapa} ${it.pos.x},${it.pos.y}`);
+    else {
+      const v = effectivePos(it, {}, cat); // an outfit variant with no point of its own: the one its chain lends it
+      if (v?.viaVariante && !v.viaCampamento) parts.push(`${T.mapa} ${v.x},${v.y} (${T.viaVariante(v.viaVariante)})`);
+    }
     for (const f of it.fuentes) usedSrc.add(f);
     parts.push(`[${it.fuentes.join(', ')}]`);
     return '- ' + parts.join(' · ');

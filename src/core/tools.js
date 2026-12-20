@@ -50,6 +50,11 @@ export function createTools(ctx) {
     const p = plain(q).replace(/ (supply|legion) camp$/, '');
     return catalog.camps(region).find((c) => plain(c.nombre_en).includes(p)) || null;
   };
+  // A variant whose point is another outfit's of its chain (same chest): say so.
+  const viaVariante = (pos) => {
+    const src = pos?.viaVariante && catalog.BY_ID.get(pos.viaVariante);
+    return src ? t('tool.viavariante', { nombre: nombre(src), id: src.id }) : null;
+  };
   const resumen = (it) => {
     const st = progress.status(it.id);
     const camp = it.campamento ? catalog.BY_ID.get(it.campamento) : null;
@@ -63,6 +68,8 @@ export function createTools(ctx) {
       verificado: !!it.verificado,
       en_mapa: !!effectivePos(it, overrides(), catalog),
     };
+    const via = viaVariante(effectivePos(it, overrides(), catalog));
+    if (via) out.punto = via;
     if (camp) out.campamento = camp.nombre_en;
     if (it.requisitos && Object.keys(it.requisitos).length) out.requisitos = it.requisitos;
     if (it.carnada) out.carnada = it.carnada;
@@ -165,6 +172,7 @@ export function createTools(ctx) {
             distancia: distanceLabel(d), direccion: directionLabel(dir),
             como: pos.lugar ? [t('tool.cerca.pesca', { lugar: catalog.LUGAR.get(pos.lugar).nombre, carnada: it.carnada })] : (it.pasos || []).slice(0, 2),
             ...(it.requisitos?.mision ? { requisitos: it.requisitos } : {}),
+            ...(viaVariante(pos) ? { punto: viaVariante(pos) } : {}),
             verificado: !!it.verificado,
           })),
         };

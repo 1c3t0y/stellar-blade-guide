@@ -329,12 +329,17 @@ function visibleCats() {
 // find your way and travel), and so does everything while correcting points.
 const quitarHechos = () => !!app.ui.mapa.quitarHechos && mode !== 'editar';
 
-function iconFor(it, done, pos) {
+// Outfits of one chest on the same point (with the done ones showing): each next one a little to the side, in pixels.
+const LADOS = [[0, 0], [11, -7], [-11, -7], [0, 11]];
+function iconFor(it, done, pos, lado = 0) {
   const cat = catOf(it);
   const cls = ['pin', done ? 'done' : '', pos.precision === 'confirmada' ? 'conf' : 'aprox', pos.corregido ? 'fixed' : '', it.cat === 'campamento' ? 'camp' : ''].filter(Boolean).join(' ');
   const color = /^#[0-9a-f]{6}$/i.test(cat.color) ? cat.color : '#666666';
-  return L.divIcon({ className: 'pin-wrap', html: `<span class="${cls}" style="--c:${color}">${glyph(it.cat)}</span>`, iconSize: [26, 26], iconAnchor: [13, 13], popupAnchor: [0, -10] });
+  const [dx, dy] = LADOS[lado % LADOS.length];
+  return L.divIcon({ className: 'pin-wrap', html: `<span class="${cls}" style="--c:${color}">${glyph(it.cat)}</span>`, iconSize: [26, 26], iconAnchor: [13 - dx, 13 - dy], popupAnchor: [dx, dy - 10] });
 }
+/** An item's point on the image: a variant with no point of its own goes exactly where the outfit it borrows it from. */
+const llDe = (it, pos) => ll(pos, pos.viaVariante || it.id);
 
 /** A category's pictogram, as in the map's markers, for the legend and the layers panel. */
 function catIcon(c, extra = '') {
@@ -362,6 +367,7 @@ function drawMarkers() {
   const cats = visibleCats();
   const editing = mode === 'editar';
   const enMapa = new Set();
+  const encima = new Map(); // outfits already on each point
   for (const it of app.catalog.items) {
     if (it.lugares || it.region !== currentRegion || !app.visible(it)) continue; // fish go on their fishing spot
     if (cats && !cats.has(it.cat)) continue;
@@ -371,7 +377,13 @@ function drawMarkers() {
     if (!pos || pos.viaCampamento) continue;
     const done = app.progress.isDone(it.id);
     if (done && it.cat !== 'campamento' && quitarHechos()) continue;
-    const m = L.marker(ll(pos, it.id), { icon: iconFor(it, done, pos), title: plainName(it), alt: plainName(it), keyboard: true, draggable: editing, riseOnHover: true, zIndexOffset: it.cat === 'campamento' ? -100 : 0 });
+    let lado = 0;
+    if (it.cat === 'traje') {
+      const k = `${Math.round(pos.x)},${Math.round(pos.y)}`;
+      lado = encima.get(k) || 0;
+      encima.set(k, lado + 1);
+    }
+    const m = L.marker(llDe(it, pos), { icon: iconFor(it, done, pos, lado), title: plainName(it), alt: plainName(it), keyboard: true, draggable: editing, riseOnHover: true, zIndexOffset: it.cat === 'campamento' ? -100 : 0 });
     m.on('click', () => openPopup(it, m));
     m.on('dragend', () => {
       corregir(it.id, m.getLatLng());
@@ -453,7 +465,7 @@ function openPopup(it, m) {
   const pos = effectivePos(it, app.puntos.mover, app.catalog);
   const content = h('div', { class: 'popup' },
     h('strong', null, plainName(it)),
-    h('div', { class: 'muted small' }, `${catOf(it).singular} · ${pos.corregido ? t('item.corregida') : pos.precision === 'confirmada' ? t('item.confirmada') : t('item.aprox')}`),
+    h('div', { class: 'muted small' }, `${catOf(it).singular} · ${pos.viaVariante ? t('item.viavariante.corto') : pos.corregido ? t('item.corregida') : pos.precision === 'confirmada' ? t('item.confirmada') : t('item.aprox')}`),
     it.pasos?.[0] ? h('p', { class: 'small' }, app.sinSpoilers(it.pasos[0])) : null,
     h('div', { class: 'popup-actions' },
       h('label', { class: 'toggle' }, cb, h('span', null, t('item.conseguido'))),
@@ -575,12 +587,12 @@ export function showItems(sel) {
     for (const { it, pos } of sameRegion) {
       if (pos.lugar) { drawSpots(pos.lugar); continue; }
       if (markerById.has(it.id)) continue;
-      const m = L.marker(ll(pos, it.id), { icon: iconFor(it, app.progress.isDone(it.id), pos), title: plainName(it), alt: plainName(it), keyboard: true });
+      const m = L.marker(llDe(it, pos), { icon: iconFor(it, app.progress.isDone(it.id), pos), title: plainName(it), alt: plainName(it), keyboard: true });
       m.on('click', () => openPopup(it, m));
       m.addTo(markersLayer);
       markerById.set(it.id, m);
     }
-    const en = sameRegion.map(({ it, pos }) => ll(pos, pos.lugar || it.id));
+    const en = sameRegion.map(({ it, pos }) => (pos.lugar ? ll(pos, pos.lugar) : llDe(it, pos)));
     for (const donde of en) {
       L.marker(donde, { icon: L.divIcon({ className: 'pin-wrap', html: '<span class="pin pulse"></span>', iconSize: [44, 44], iconAnchor: [22, 22] }), interactive: false, keyboard: false }).addTo(highlightLayer);
     }

@@ -11,9 +11,9 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - `s-base-orca-engineer` Orca Engineer · camp. Spire 4 Camp #3 · Spire 4: right after defeating Belial, climb the metal stairs to the camp. The small red box is behind it. · map 796,260 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-base-photogenic` Photogenic · camp. Spire 4 Camp #12 · Spire 4, after the fight with Karakuri. · map 507,887 · [g8-trajes, gr-trajes, ppx-trajes, ppx-s4]
 - `s-ngp-angelic-rose` Angelic Rose · camp. Spire 4 Camp #7 · Variant of Black Rose. Spire 4. · Req.: NG+ · Variant of `s-base-black-rose` · map 556,546 · [g8-trajes, gr-trajes]
-- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-orca-engineer` · [g8-trajes, gr-trajes]
+- `s-ngp-orca-techie` Orca Techie · NG+ variant of Orca Engineer. It comes from the same red box after defeating Belial in Spire 4 if you already had the base outfit from an earlier playthrough. · Req.: NG+ · Variant of `s-base-orca-engineer` · map 796,260 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [g8-trajes, gr-trajes]
 - `s-ngp-telegenic` Telegenic · camp. Spire 4 Camp #12 · Variant of Photogenic. Spire 4. · Req.: NG+ · Variant of `s-base-photogenic` · map 507,887 · [g8-trajes, gr-trajes]
-- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · Variant of `s-ngp-orca-techie` · [gr-trajes, steam-iron]
+- `s-ngpp-silver-kunoichi` Silver Kunoichi · Variant of Orca Techie. Spire 4, entrance to the Space Logistics Complex. · Req.: NG++ · Variant of `s-ngp-orca-techie` · map 796,260 (point of `s-base-orca-engineer`, another version of the outfit in the same chest) · [gr-trajes, steam-iron, gfuze-ngpp]
 - `s-ngpp-ultimate-bunny` Ultimate Bunny · camp. Spire 4 Camp #7 · Variant of Angelic Rose. Spire 4, laser trap room. · Req.: NG++ · Variant of `s-ngp-angelic-rose` · map 556,546 · [gr-trajes, steam-iron]
 
 ## Cans (4)
@@ -173,6 +173,7 @@ Format: `id` name · nearby camp · how to get there · requirements · passcode
 - ppx-trajes: https://www.powerpyx.com/stellar-blade-all-nano-suits-outfits-costumes/
 - ppx-s4: https://www.powerpyx.com/stellar-blade-spire-4-collectible-locations/
 - steam-iron: https://steamcommunity.com/sharedfiles/filedetails/?id=3518222955
+- gfuze-ngpp: https://gamesfuze.com/locations/stellar-blade-all-25-new-nano-suits-locations-guide/
 - ppx-latas: https://www.powerpyx.com/stellar-blade-all-can-locations/
 - g8-latas: https://game8.co/games/Stellar-Blade/archives/452309
 - ppx-exospinas: https://www.powerpyx.com/stellar-blade-all-exospine-locations/

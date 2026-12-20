@@ -54,9 +54,10 @@ export function buildHandoffText(o) {
   lines.push('');
   if (res && res.items.length) {
     lines.push(t('txt.cerca', { n: res.total }));
-    for (const { it, d, dir } of res.items) {
+    for (const { it, d, dir, pos } of res.items) {
       const cat = catalog.CAT.get(it.cat).singular;
-      lines.push(`- ${it.id} · ${fullName(it)} · ${cat} · ${distanceLabel(d)}${dir !== 'aqui' ? `, ${directionLabel(dir)}` : ''}${it.verificado ? '' : ' · ' + t('txt.sinverificar')}`);
+      const via = pos.viaVariante && catalog.BY_ID.get(pos.viaVariante);
+      lines.push(`- ${it.id} · ${fullName(it)} · ${cat} · ${distanceLabel(d)}${dir !== 'aqui' ? `, ${directionLabel(dir)}` : ''}${via ? ` (${t('txt.viavariante', { nombre: via.nombre })})` : ''}${it.verificado ? '' : ' · ' + t('txt.sinverificar')}`);
     }
     lines.push('');
   }
